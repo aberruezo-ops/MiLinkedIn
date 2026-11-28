@@ -916,6 +916,10 @@ Y más abajo, con otra tinta, subrayado dos veces:
 
 *Yo creo que lo sé.*
 
+Y en la esquina de la misma página, con la letra más apretada, como escrita deprisa:
+
+*Mina Rica (Pulpí). 60 m. El cristal de yeso no deja pasar el tiempo: lo dobla, como el agua dobla una cuchara. Si el minuto está en algún sitio de este lado, está ahí dentro. Bajada n.º 9.*
+
 Pasé páginas con los dedos pegajosos. Había nombres. Cuatro, cinco, seis. Y al lado, una columna de fechas. Entre ellos, *Marcos I.*, y una fecha de hacía cuatro años. Y debajo, otra anotación, en rojo, subrayada:
 
 *«La hora que nadie mira».*

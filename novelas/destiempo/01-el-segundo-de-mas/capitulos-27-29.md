@@ -1,4 +1,4 @@
-### 26. No usar el don
+### 27. No usar el don
 
 Eran cuatro. El repartidor del chaleco naranja y el padre del mono de invernadero, los del autobús. Y otros dos que no había visto nunca: una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito, y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y se abrieron al llegar abajo, sin mirarse, como si alguien hubiera pintado en el suelo dónde tenía que ponerse cada uno.
 
@@ -326,7 +326,7 @@ Yo me quedé con la cabeza de mi abuelo en las piernas, contando. No sé qué co
 
 ---
 
-### 27. El funeral
+### 28. El funeral
 
 Los dos días siguientes los recuerdo como se recuerdan las cosas vistas a través de un cristal sucio.
 
@@ -504,7 +504,7 @@ Tenía un nudo en la garganta que no era del todo de pena. Era algo que no habí
 
 ---
 
-### 28. 4:18
+### 29. 4:18
 
 El mundo arrancó sin ruido.
 

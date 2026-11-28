@@ -6,6 +6,7 @@
 > 2. **La campanada trece.** No hay puerta verde. Al Destiempo se llega por la decimotercera campanada de los viernes, que no da la torre de la Encarnación sino la campana rajada de la iglesia de la Vera vieja. La Junta guarda un trozo de esa campana en el sótano del polígono, atado a los relojes y al aparato de Raúl, para «sujetar» la campanada un minuto entero. El «picaporte» de Edu sigue siendo su sensación interior.
 > 3. **El Destiempo es la Vera de 1518.** El pueblo que tiró el terremoto no cayó: se quedó parado en el minuto en que empezó a temblar, entre las 4:17 y las 4:18 (cálculo de Raúl, no dato histórico), debajo del cerro. Desde entonces es el trastero de la comarca: allí va a parar todo lo que se para (tardes perdidas, objetos, segundos prestados, personas en el filo como Marcos, Raúl). La Garrucha parada del cap. 19 y los demás lugares congelados son parte de ese trastero.
 > 4. **Esquelas.** Cronos anuncia los cobros como se anuncian las muertes en los pueblos: esquelas en farolas y en la puerta de la iglesia, con la hora. La de Tomás lleva añadido a máquina «Deja siete». El libro I acaba con la esquela de Pilar, con fecha de hoy y hora 4:17, antes de que ocurra.
+> 5. **La geoda de Pulpí** es central desde el libro I (cap. 16): ventana al minuto, origen del cristal del cronógrafo y, en el libro II, primera puerta física al Destiempo y vía para la noche de Pilar.
 > En el libro II, el «giro final» de la puerta pasa a ser: suena la trece y sale un Edu de treinta años.
 
 

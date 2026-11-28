@@ -1,4 +1,4 @@
-### 19. El autobús de Garrucha
+### 20. El autobús de Garrucha
 
 El lunes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
 
@@ -208,7 +208,7 @@ Ya no era un mechoncito. Era un mechón entero, ancho como un dedo, blanco de ar
 
 ---
 
-### 20. El segundo que sobraba
+### 21. El segundo que sobraba
 
 Bruno vive en un tercero sin ascensor de la calle del Mar, y su habitación es exactamente lo que uno espera, hasta que abre el armario.
 
@@ -380,7 +380,7 @@ La pantalla siguió encendida un rato largo. Luego, debajo de las tres palabras,
 
 ---
 
-### 21. Lo que no se dice en casa
+### 22. Lo que no se dice en casa
 
 Llegué a casa a las nueve de la noche con el móvil apagado, metido en una bolsa de patatas vacía que Bruno había forrado con papel de aluminio. Dijo que no servía para nada, pero que a él le dejaba más tranquilo.
 

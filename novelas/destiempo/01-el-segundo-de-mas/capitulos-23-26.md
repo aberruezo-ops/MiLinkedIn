@@ -1,4 +1,4 @@
-### 22. La ayuda de Tomás
+### 23. La ayuda de Tomás
 
 Me despertó una paloma.
 
@@ -172,7 +172,7 @@ Las torrijas estaban quemadas por un lado. Me comí cuatro.
 
 ---
 
-### 23. La llave
+### 24. La llave
 
 Dormí hasta las tres de la tarde. Mi madre no me despertó. Cuando salí del cuarto, con la marca de la almohada en la cara y la llave de hierro todavía en la mano, porque me había dormido con ella, había un pósit en la nevera, otro en la puerta del baño y un tercero pegado en la tele, todos con la misma letra redonda, como si tuviera miedo de que no viera el primero.
 
@@ -476,7 +476,7 @@ sujeto_0027  · T. M. · sin lecturas desde 1971
 
 ---
 
-### 24. El Instituto
+### 25. El Instituto
 
 La doctora Ibarra salía todos los martes a las tres y diez, sacaba el coche del aparcamiento de profesores y no volvía hasta el jueves. Los miércoles pasaba consulta en el instituto de Cuevas del Almanzora y los viernes en el de Garrucha. El Programa de Bienestar no era cosa nuestra: estaba en toda la comarca. Bruno lo había averiguado sin hackear nada, con el método tradicional de preguntárselo a Fermín mientras le alababa el periódico.
 
@@ -488,7 +488,15 @@ Nos habíamos reunido en el cuarto de mi padre. Olía a cerrado y a estaño. La 
 
 En la mesa, debajo de una sábana, estaba el aparato. Una caja de latón del tamaño de una tostadora, con un cristal redondo en el centro y, dentro del cristal, un mecanismo de relojería de verdad, con sus ruedas, soldado a una placa verde llena de chips. El CRONÓGRAFO.
 
-Bruno le había dado vueltas una hora sin tocarlo, con las manos a la espalda.
+Bruno le había dado vueltas una hora sin tocarlo, con las manos a la espalda. Al final se agachó, acercó la linterna del móvil al cristal redondo y se quedó muy quieto.
+
+«Esto no es vidrio», dijo.
+
+«¿Entonces?».
+
+«El vidrio no hace esto». Movió la linterna. La luz entró por un lado del cristal y salió por tres, doblada, partida, como en la mina. «Es yeso. Cristal de yeso. Transparente». Me miró. «Como los de la geoda, tío».
+
+Nadie dijo nada. Me acordé de la doctora en el aparcamiento de la mina. *Catorce veces en un año.* Mi padre no bajaba a mirar. Bajaba a buscar un trozo.
 
 «Esto es una locura preciosa», decía. «Tu padre era un enfermo. En el buen sentido».
 
@@ -706,7 +714,7 @@ Se paró en el último escalón.
 
 ---
 
-### 25. Lo que Ibarra quería
+### 26. Lo que Ibarra quería
 
 Nos quedamos. Claro que nos quedamos. La gente como la doctora Ibarra nunca te cierra una puerta: te pone una silla al lado.
 

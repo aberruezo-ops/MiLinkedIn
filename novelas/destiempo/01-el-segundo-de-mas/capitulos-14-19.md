@@ -388,7 +388,205 @@ Nora la había leído como quien ya se sabe el final.
 
 ---
 
-### 16. Bruno
+### 16. Sesenta metros
+
+La excursión a la geoda llevaba un mes en el tablón de corcho del pasillo, al lado del menú del comedor y de un cartel de una charla sobre el uso responsable del móvil al que no había ido nadie. *SALIDA DE CONVIVENCIA. PROGRAMA DE BIENESTAR. MINA RICA, PULPÍ. TRAER BOCADILLO Y ROPA DE ABRIGO.* Lo de la ropa de abrigo nos había hecho mucha gracia a todos, porque fuera hacía veinticinco grados.
+
+Luego bajas sesenta metros bajo tierra y entiendes el cartel.
+
+---
+
+El autobús salió a las ocho y media de la puerta del instituto. Tres clases de primero, la tutora, Salcedo con un silbato que nadie le había pedido que trajera, y, sentada delante, al lado del conductor, con un forro polar verde y las gafas en el pelo, la doctora Ibarra.
+
+Me vio subir. Me sonrió. Yo me fui al fondo.
+
+Al fondo están siempre los mismos: Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz entre las piernas. Bruno con los de Tecnología, dos filas delante, sin mirarme. Lucía y sus amigas grabándose con el filtro de orejas de gato. Y Nora, sola, junto a la ventanilla, con los auriculares puestos y la libreta en las rodillas, que había dejado el asiento de al lado libre con una mochila encima.
+
+Cuando llegué a su fila, quitó la mochila sin mirarme. Me senté.
+
+Llevábamos sin hablar desde el patio del jueves, desde la carpeta del despacho y la pestaña que ella cerró con el pie. No hablamos tampoco en el autobús. Pero a la altura de Cuevas me pasó un auricular, el sin música, y me lo puse. Y así hicimos los cuarenta minutos de carretera, entre invernaderos, campos de lechugas que parecían de juguete y montes pelados del color del cartón, cada uno con un auricular y ninguno con nada que decir. Con Nora eso era casi una conversación.
+
+En la última fila, Dani puso un reguetón a todo volumen. Salcedo le pitó con el silbato. Dani lo apagó. Lo volvió a poner más bajo. Salcedo pitó otra vez. Así todo el viaje, como un partido de tenis.
+
+---
+
+La Mina Rica está en un monte de tierra rojiza, a las afueras de un pueblo pequeño, con unas casetas de madera, un aparcamiento de grava y una boca de mina en la ladera con una puerta de hierro. Nada más. Desde fuera no parece nada. Eso fue lo primero que me gustó: que lo más bonito estuviera escondido debajo de algo tan feo.
+
+Nos dieron cascos blancos. Nos pusieron en grupos de quince. A nuestro grupo le tocó una guía joven, con el pelo rapado por un lado y la voz de alguien que ha explicado lo mismo cuatrocientas veces y todavía le gusta.
+
+«Antes de entrar, tres normas», dijo. «Una: no se toca nada. Nada. Ni las paredes, ni los cristales, ni al compañero. Dos: no se come dentro. Tres: si alguien tiene claustrofobia, que me lo diga ahora y no a cincuenta metros de profundidad».
+
+Nadie dijo nada. Dani levantó la mano, la bajó, y se rio para disimular.
+
+Me fijé en que la doctora Ibarra se había colocado en nuestro grupo. No en el de su clase de tercero. En el nuestro. Al final de la fila, detrás de Nora.
+
+---
+
+Bajamos.
+
+La galería de la mina es un túnel excavado a mano hace más de un siglo, estrecho, con el techo tan bajo que los mayores tenían que agachar la cabeza y el suelo de tierra apisonada. Huele a humedad, a piedra mojada y a algo dulce que no supe qué era. Hay luces cada pocos metros, amarillas, colgadas de un cable, y entre una luz y otra, la oscuridad es completa. A cada paso hacía más frío. A los diez minutos todos nos habíamos puesto la sudadera, y Lucía dijo «vale, lo del abrigo no era broma», y nos reímos, y la risa sonó rara allí abajo, aplastada, como si las paredes se la comieran.
+
+La guía iba contando cosas. Que de aquí sacaban plata y hierro y plomo. Que los mineros bajaban con candiles de aceite. Que algunos eran niños de nuestra edad. Que trabajaban doce horas sin ver el sol. Nadie se rio de eso.
+
+Yo contaba. Las luces. Los pasos. Los escalones de las rampas. Ciento ochenta y siete escalones. Doscientas doce. Doscientos cuarenta.
+
+A los cuarenta metros, más o menos, Nora empezó a ir más despacio.
+
+Lo noté porque dejé de oír sus pasos detrás de mí. Me giré. Estaba parada al lado de una de las luces, con una mano en la pared, aunque estaba prohibido tocar la pared, y la otra en el auricular. Tenía la cara blanca. Las manos, más blancas todavía. De cera.
+
+«Nora».
+
+«Es la mina», susurró. Casi sin voz. «Aquí abajo hay... hay mucha gente».
+
+«Somos quince».
+
+«No. Los de antes». Tragó saliva. «Los niños de los candiles. Se queda. Ya te lo dije. Como el olor a tabaco en un abrigo. Aquí hay cien años de miedo pegado a las paredes».
+
+Le cogí la mano. Estaba helada como un trozo de hielo. Detrás de ella, a dos metros, la doctora Ibarra nos miraba. No dijo nada. No se acercó. Se quedó mirando cómo le cogía la mano a Nora con una cara que no supe leer, como quien mira algo que ya ha visto antes en otra parte.
+
+«Cinco cosas», le dije a Nora, bajito.
+
+«Ahora no. Aquí todo son piedras».
+
+«Pues cinco piedras».
+
+Se le escapó una risa por la nariz. Me dijo cinco piedras. Me dijo cuatro cosas frías. Me dijo tres ruidos, y uno era Dani, que delante iba diciendo que él no tenía miedo a la oscuridad, que lo que tenía era frío. Para la una que saborees dijo «polvo», y ya estaba un poco mejor.
+
+Seguimos bajando.
+
+---
+
+La geoda está al final de todo, a sesenta metros, en el sitio donde la galería se ensancha un poco y la guía apaga las luces del techo antes de dejarte mirar.
+
+«Ahora vais a ver la segunda geoda más grande del mundo», dijo, en la oscuridad. «La encontraron en 1999 unos señores de Madrid que buscaban minerales. Picaron una pared, se abrió un agujero, metieron una linterna, y esto es lo que vieron. Os voy a pedir una cosa: no digáis nada durante diez segundos. Solo mirad».
+
+Encendió una luz pequeña, por dentro.
+
+Y todos nos callamos. Hasta Dani.
+
+No sé cómo contarlo sin quedarme corto. Imagina una habitación. Una habitación alargada, como un pasillo de ocho metros, metida dentro de la piedra. Y ahora imagina que alguien ha forrado esa habitación entera, el suelo, las paredes, el techo, de cristales. No de cristalitos. De cristales del tamaño de una persona. Transparentes como el agua, algunos. Otros blancos como el hielo. Cruzados unos con otros, en todas las direcciones, como si alguien hubiera tirado un puñado de espadas de cristal dentro de una caja y se hubieran quedado así, flotando, para siempre.
+
+La luz entraba por un lado y salía por todos. Cada cristal la cogía, la doblaba y la mandaba a otro sitio.
+
+«Son de yeso», dijo la guía, bajito, como en una iglesia. «Tardaron millones de años en crecer. El agua de la montaña iba dejando el mineral poco a poco, gota a gota, sin prisa. Es como si el tiempo se hubiera quedado aquí dentro, quieto, y se hubiera vuelto piedra».
+
+Me dio un escalofrío que no era del frío.
+
+Nos dejó asomarnos de dos en dos por la abertura, unos segundos cada uno, sin tocar. Bruno y un chaval de Tecnología. Lucía y una amiga, que se olvidó de grabar. Dani y Hugo, que se quedaron muy callados. Y luego Nora y yo.
+
+Me asomé.
+
+Al principio solo vi cristales. Luz. Mi propia cara, repetida veinte veces, deformada en las superficies, como en una feria de espejos. Y luego, poco a poco, como cuando los ojos se acostumbran a la oscuridad, vi otra cosa.
+
+Cada cristal tenía una hora.
+
+No sé decirlo de otra manera. En el que tenía más cerca, el reflejo de mi cara estaba quieto, pero detrás, dentro del cristal, como en una ventana, se veía el patio de mi instituto con el sol de mediodía, vacío, y la sombra de la canasta clavada en el suelo. Las doce. En el de al lado, la plaza de Vera de noche, con las farolas encendidas y la fuente sin agua. Las tres de la madrugada. En otro, un amanecer sobre el mar que no reconocí. En otro, una cocina con una mujer de espaldas. En otro, lluvia. Cada cristal era una hora distinta de un sitio distinto, quieta, como una foto. Cientos. Miles.
+
+Y en el fondo de la geoda, en el cristal más grande, el que cruzaba de un lado a otro como una viga, era de día y había un pueblo.
+
+Un pueblo encalado, con calles empedradas que subían por un monte, humo recto saliendo de las chimeneas, una iglesia de piedra arriba del todo con una campana en su espadaña. Lo conocía. Lo había visto una vez, un segundo, en el cerro del Espíritu Santo, con la mano de Nora en la mía.
+
+En la torre de esa iglesia había un reloj de sol. La sombra marcaba las cuatro y algo.
+
+Y en la plaza del pueblo, de espaldas, había un hombre. Alto. Con una chaqueta que no era de aquella época. Mirando hacia arriba, hacia la campana. Quieto como todo lo demás.
+
+No. No como todo lo demás.
+
+Levantó una mano. Despacio. Sin girarse. Como quien saluda a alguien que sabe que está ahí detrás.
+
+Se me paró la respiración.
+
+«Papá».
+
+No lo dije en voz alta. O sí. No lo sé. Sé que Nora me clavó las uñas en el brazo, y que el reloj de bolsillo, dentro de la sudadera, dio un golpe tan fuerte que lo noté en las costillas, y que el picaporte apareció a un palmo de mi mano, más cerca que nunca, tibio, casi caliente, y que lo único que tenía que hacer era girarlo y...
+
+Se apagó la luz.
+
+---
+
+No la de la geoda. Todas. La de la galería, la de la rampa, la del túnel. A sesenta metros bajo tierra, de golpe, la oscuridad más negra que he visto en mi vida. Tan negra que daba igual tener los ojos abiertos o cerrados.
+
+Alguien gritó. Varios. Lucía. Hugo. Un chaval de Tecnología que se puso a llorar.
+
+«¡Tranquilos!», dijo la guía, con una voz que intentaba ser tranquila y no lo era. «¡Tranquilos, que no pasa nada! ¡Es un corte, hay generador, ahora vuelve! ¡No os mováis de donde estéis!».
+
+No volvió.
+
+Pasaron cinco segundos. Diez. El generador no arrancaba. Alguien encendió la linterna del móvil, y luego otro, y otro, y empezaron a aparecer círculos de luz temblando por las paredes, y las caras de todos, blancas, con los ojos muy abiertos.
+
+Y entonces Bruno dijo:
+
+«Mirad la geoda».
+
+Nos giramos todos.
+
+La geoda brillaba.
+
+No con la luz de los móviles. Con una luz suya. Desde dentro. Muy débil, azulada, como la que tienen algunas piedras en los museos cuando apagan la sala. Cada cristal, encendido por dentro, con su hora quieta dentro. Y todos los cristales, todos a la vez, latiendo. Despacio. Muy despacio. Un latido largo, y un silencio, y otro latido. Igual que el reloj de mi sudadera. Exactamente igual.
+
+Nadie dijo nada. Ni la guía. Quince chavales de doce años, una guía y una psicóloga, a sesenta metros bajo tierra, mirando cómo latía una cueva.
+
+Yo sabía lo que era. Lo supe con todo el cuerpo. Era yo. La geoda estaba latiendo conmigo. El picaporte seguía ahí, y la geoda lo sabía, y estaba esperando a ver si lo giraba.
+
+Cinco cosas que veas.
+
+Los cristales. Las linternas. La cara de Nora. La cara de Bruno, que me miraba a mí, no a la geoda. La cara de la doctora Ibarra, al fondo, iluminada de azul, con lágrimas cayéndole por las mejillas sin hacer ruido.
+
+Cuatro que toques. La mano helada de Nora. Mi casco. La correa de la mochila. El reloj, a través de la tela.
+
+Tres que oigas. El latido. Alguien llorando. Mi respiración.
+
+Dos que huelas. Piedra mojada. Y ese olor dulce que no sabía qué era, y que de pronto supe: era el olor de la colonia de mi padre.
+
+Una que saborees.
+
+Sal. Me estaba cayendo una lágrima por la cara y no me había dado cuenta.
+
+Solté el picaporte.
+
+La geoda dejó de latir. La luz azul se fue apagando, cristal a cristal, como se apagan las ventanas de un pueblo cuando la gente se va a dormir. Y en el mismo segundo en que se apagó el último, arrancó el generador, se encendieron todas las luces de la galería, y todo el mundo gritó de alivio, y Dani dijo «yo no he llorado, eh, que conste», y Hugo dijo «sí que has llorado, tío, te he oído», y todos se rieron a la vez, demasiado fuerte, como se ríe la gente que acaba de pasar mucho miedo.
+
+La guía nos contó, temblando, que era la primera vez en cinco años que fallaba el generador. Que lo de la luz azul sería fosforescencia, que algunos minerales la tienen, que ya lo consultaría con los geólogos. Lo dijo dos veces. La segunda, más bajito, como si se lo estuviera diciendo a ella.
+
+Me asomé otra vez a la abertura antes de irnos. Solo un segundo.
+
+Eran cristales. Luz. Mi cara repetida veinte veces. Ninguna hora. Ningún pueblo. Ningún hombre levantando la mano.
+
+---
+
+Subimos en silencio. Doscientos cuarenta escalones. Doscientos doce. Ciento ochenta y siete. Al salir, la luz del sol hacía daño y el calor de octubre parecía un milagro. Lucía se tiró al suelo de grava y dijo que no pensaba volver a bajar a ningún sitio en su vida. Dani se comió el bocadillo en cuatro bocados sin decir nada.
+
+La doctora Ibarra se acercó a mí en el aparcamiento, mientras los demás hacían cola para el baño. Tenía los ojos secos ya, y las gafas otra vez en el pelo. Se puso a mi lado, mirando el monte, no a mí.
+
+«¿Qué has visto?», preguntó.
+
+«Cristales».
+
+«Ya». No insistió. Se quedó callada un rato. Luego dijo, muy bajo, sin girarse: «Tu padre bajó catorce veces. Él solo. Pidiendo permisos, diciendo que era geólogo, inventándose excusas. Catorce veces en un año. Decía que era el único sitio del mundo donde el tiempo no pasaba de largo. Que aquí se quedaba».
+
+«¿Y por qué me lo cuenta?».
+
+«Porque hoy, cuando se ha ido la luz, la geoda ha latido», dijo. «Y la última vez que eso pasó, hace tres años, tu padre estaba asomado a esa abertura, igual que tú». Se colocó las gafas. «Cuatro días después, a las cuatro y diecisiete de la tarde, desapareció en tu escalera».
+
+Se fue antes de que pudiera contestar. Subió al autobús y se sentó delante, al lado del conductor, con el forro polar verde, y no se volvió en todo el viaje de vuelta.
+
+Nora se sentó a mi lado. No me pasó el auricular. Me cogió la mano, por debajo de la mochila, para que no la viera nadie, y la tuvo cogida hasta Vera. Seguía fría. Un poco menos.
+
+«Lo has visto», dijo, a la altura de Cuevas. No era una pregunta.
+
+«¿Tú también?».
+
+Tardó mucho en contestar. Miró por la ventanilla. Los invernaderos pasaban brillando.
+
+«He oído a alguien», dijo. «Dentro de la geoda. Muy lejos. Alguien que estaba muy contento de verte».
+
+Le apreté la mano. Ella me la apretó a mí.
+
+Esa misma tarde, a la salida, en el pasillo de las taquillas, Dani Roca me estaba esperando.
+
+---
+
+### 17. Bruno
 
 A Bruno lo perdí por una mentira y lo recuperé por una pelea. Si lo pienso, es bastante nuestro.
 
@@ -448,7 +646,7 @@ Bruno entró, cerró, echó el pestillo él mismo y se quedó mirándome. Respir
 
 «Fue un reflejo».
 
-«¡NO ME DIGAS REFLEJO!». Le salió un gallo. Bajó la voz. «No me digas reflejo. Me dijiste reflejo con el balón. Me dijiste que el vídeo estaba mal comprimido. Yo edito vídeo, Edu. Sé lo que es un fallo de compresión. Me estuve tres noches mirando esos cuarenta fotogramas, pensando que el tonto era yo».
+«¡NO ME DIGAS REFLEJO!». Le salió un gallo. Bajó la voz. «No me digas reflejo. Me dijiste reflejo con el balón. Me dijiste que el vídeo estaba mal comprimido. Yo edito vídeo, Edu. Sé lo que es un fallo de compresión. Me estuve tres noches mirando esos cuarenta fotogramas, pensando que el tonto era yo». Tragó aire. «Y lo de esta mañana, en la mina. La geoda brillando sola. Latiendo. ¿Qué me vas a decir, que era fosforescencia, como la guía? Yo te estaba mirando a ti, Edu, no a la geoda. Latía cuando tú respirabas».
 
 «No eres tonto».
 
@@ -556,7 +754,7 @@ Abrí el reloj. Seguía parado en las cuatro y diecisiete. Pero en el cristal ha
 
 ---
 
-### 17. El Indalo
+### 18. El Indalo
 
 El número de Íñigo me lo dio mi madre sin preguntar para qué.
 
@@ -790,7 +988,7 @@ Me quedé mirando la pantalla hasta que se apagó sola.
 
 ---
 
-### 18. Fuera de juego
+### 19. Fuera de juego
 
 No sé por qué fui al partido de Dani. Llevo tiempo pensándolo y la respuesta más honrada que tengo es esta: porque me había devuelto el reloj caliente.
 
