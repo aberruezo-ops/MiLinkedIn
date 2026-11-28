@@ -11,7 +11,7 @@ Hasta que un balón vuela hacia su cara y el mundo se detiene. Medio segundo. Lo
 
 Esa noche, el reloj vuelve a andar.
 
-Edu puede estirar el tiempo. Lo que no sabe es que cada segundo de más se cobra, y que no siempre lo paga él. Una psicóloga demasiado amable. Dos hombres de gris que no sudan en octubre. Una aplicación que da las buenas noches a todos los chavales de la comarca y sabe exactamente qué decirle a cada uno. Y un abuelo relojero que tose, sonríe y no cuenta nada.
+Edu puede estirar el tiempo. Lo que no sabe es que cada segundo de más se cobra, y que no siempre lo paga él. Una psicóloga demasiado amable. Gente corriente que un día te sigue por la calle y al siguiente no te reconoce. Una aplicación que da las buenas noches a todos los chavales de la comarca y sabe exactamente qué decirle a cada uno. Y un abuelo relojero que tose, sonríe y no cuenta nada.
 
 Edu cree que es el único al que le pasa esto.
 

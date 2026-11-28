@@ -1,10 +1,10 @@
 ### 26. No usar el don
 
-Eran cuatro. Los dos del autobús y otros dos iguales, con el mismo abrigo y los mismos zapatos limpios. Bajaron la escalera en fila y se abrieron al llegar abajo, sin mirarse, como si alguien hubiera pintado en el suelo dónde tenía que ponerse cada uno.
+Eran cuatro. El repartidor del chaleco naranja y el padre del mono de invernadero, los del autobús. Y otros dos que no había visto nunca: una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito, y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y se abrieron al llegar abajo, sin mirarse, como si alguien hubiera pintado en el suelo dónde tenía que ponerse cada uno.
 
-Entonces me fijé en una cosa que en el autobús no había visto. Los cuatro llevaban un auricular. Pequeño, de color carne, en la oreja derecha. Y los cuatro inclinaban un poco la cabeza hacia ese lado antes de moverse, igual que un perro que oye su nombre.
+Los cuatro llevaban el auricular blanco en la oreja derecha. Y los cuatro inclinaban un poco la cabeza hacia ese lado antes de moverse, igual que un perro que oye su nombre. A la mujer de las zapatillas le seguía sonando una canción en el otro auricular, el del móvil, una canción de gimnasio, muy alegre, que se oía bajita en mitad del sótano. Eso fue lo peor. La canción.
 
-«Doctora», dijo el de los guantes. «Gracias por retenerlos. Puede retirarse».
+«Doctora», dijo el del chaleco. «Gracias por retenerlos. Puede retirarse».
 
 «Yo no he retenido a nadie».
 
@@ -14,7 +14,7 @@ Bruno me tiró de la manga.
 
 «Edu», susurró. «No hablan ellos. Mira cómo esperan. Les están dictando».
 
-Tenía razón. El de los guantes decía una frase, callaba medio segundo con los ojos un poco perdidos y decía la siguiente. No pensaba. Recibía.
+Tenía razón. El del chaleco decía una frase, callaba medio segundo con los ojos un poco perdidos y decía la siguiente. No pensaba. Recibía.
 
 «¿Quién os habla?», pregunté.
 
@@ -40,7 +40,7 @@ La doctora Ibarra se había quedado con la boca entreabierta. Miraba su propio m
 
 «¿Y por eso nos queréis?».
 
-«Por eso os necesito. Sois lo único en esta tierra que no es mío». El hombre de los guantes señaló el sillón con la mano abierta, cortés. «Siéntate, por favor. La probabilidad de que te sientes por tu propio pie es del... no lo sé. ¿Ves? No lo sé. Es muy molesto».
+«Por eso os necesito. Sois lo único en esta tierra que no es mío». El del chaleco señaló la silla con la mano abierta, cortés. «Siéntate, por favor. La probabilidad de que te sientes por tu propio pie es del... no lo sé. ¿Ves? No lo sé. Es muy molesto».
 
 No me senté. Los cuatro dieron un paso. A la vez.
 
@@ -62,7 +62,7 @@ Nora se estaba ahogando. Tenía los ojos en blanco. Los auriculares se le había
 
 Yo tenía el picaporte en la mano.
 
-Lo tenía más cerca que nunca. Y delante, en la pared, la puerta verde de verdad, latiendo al mismo ritmo que el reloj de mi sudadera. Era tan fácil. Giro. Siete segundos, diez. Saco a Nora. Saco a Bruno. O mejor: giro y no cierro, me siento en el sillón, un minuto, y que salga mi padre y lo arregle todo, que para eso es mi padre.
+Lo tenía más cerca que nunca. Y delante, en la pared, la puerta verde de verdad, latiendo al mismo ritmo que el reloj de mi sudadera. Era tan fácil. Giro. Siete segundos, diez. Saco a Nora. Saco a Bruno. O mejor: giro y no cierro, me siento en la silla, un minuto, y que salga mi padre y lo arregle todo, que para eso es mi padre.
 
 En la muñeca, la pulsera muerta marcó de pronto 141.
 
@@ -130,7 +130,7 @@ Miré la pulsera. 68.
 
 En la pared, los trescientos relojes dieron su tic atascado. La puerta verde estaba quieta. Era una tabla pintada en un muro.
 
-El hombre de los guantes tenía la cabeza inclinada hacia el auricular. Esperaba. No le llegaba nada.
+El del chaleco tenía la cabeza inclinada hacia el auricular. Esperaba. No le llegaba nada.
 
 «Interesante», dijo por fin la voz. Ya no sonaba curiosa. «Muy bien. Entonces lo haremos del otro modo».
 
@@ -162,7 +162,7 @@ Apretó otra vez. Lo agitó. Me miró con los ojos muy abiertos y los labios de 
 
 «Vacío», dijo, sin aire. «Está... vacío...».
 
-Detrás de nosotros, la persiana empezó a subir. Cuatro pares de zapatos limpios. Tres. A uno le faltaba un zapato.
+Detrás de nosotros, la persiana empezó a subir. Cuatro pares de pies que no se parecían en nada: unas botas de invernadero, unas zapatillas fosforito, unos zapatos de boda y el pie del repartidor, al que le faltaba un zapato.
 
 Delante, la calle llena.
 
@@ -298,9 +298,13 @@ Me miró el mechón blanco. Luego el bolsillo de la sudadera, donde latía el re
 
 «No uses el segundo de más», dijo. «No es tuyo».
 
-«¿De quién es?».
+«Abuelo...».
 
-Movió los labios. Vi una erre. Vi que quería. Miró por encima de mi hombro, hacia Nora, hacia Bruno, hacia el cielo de noviembre entre los tejados, y se le fue la mirada un poco más lejos, hacia alguien que yo no veía y que debía de estar riéndose delante de un Seiscientos.
+«Y la tercera, que es fácil». Me apretó los dedos con lo que le quedaba. «Sube a ver a Pilar. Todos los días. Aunque te diga que no hace falta. Prométemelo».
+
+«Te lo prometo».
+
+Asintió, muy poco. Se le fue la mirada por encima de mi hombro, hacia Nora, hacia Bruno, hacia el cielo de noviembre entre los tejados, y se le fue la mirada un poco más lejos, hacia alguien que yo no veía y que debía de estar riéndose delante de un Seiscientos.
 
 «Ya voy, mujer», dijo. «Qué prisa».
 
@@ -332,7 +336,7 @@ Mi madre llegó al hospital con el uniforme puesto. Lo vio. Lo entendió antes q
 
 La doctora Ibarra no volvió al instituto. En su despacho pusieron a un orientador joven con barba. Del cuenco de mandarinas no quedó ni el cuenco.
 
-Los hombres de gris no aparecieron. Bienestar+ me mandó esa noche su mensaje de las 23:14, tan tranquila:
+Nadie volvió a seguirnos. A la semana siguiente, el repartidor del chaleco naranja me trajo un paquete a casa, una cosa de mi madre. Silbaba. Me pidió que firmara en su pantalla, me dio las gracias y me deseó buen día. No me reconoció. Le temblaba un poco el pulso, y no sabía por qué. Bienestar+ me mandó esa noche su mensaje de las 23:14, tan tranquila:
 
 *Hola, Edu. Sentimos tu pérdida. ¿Quieres contarnos cómo te sientes?*
 
@@ -625,9 +629,9 @@ No lo había escrito yo dormido. Lo había escrito él. Con mi mano, o con la su
 
 ¿De quién?
 
-Mi abuelo se había muerto con la respuesta en la boca. Mi padre me la había escrito con mi propia mano. Y en un portátil lleno de pegatinas había una tercera columna con un código de cuatro cifras al que yo llevaba un mes sin querer mirar de frente.
+Mi abuelo me había dicho que no era mío y se había muerto antes de que yo pudiera preguntar de quién. Mi padre me lo había escrito con mi propia mano. Y en un portátil lleno de pegatinas había una tercera columna con un código de cuatro cifras al que yo llevaba un mes sin querer mirar de frente.
 
-«Bruno», dije. «El código. El de la cuenta destino».
+«Bruno», dije. «El código. El de la columna de quién paga».
 
 Bruno bajó la vista. Tardó en contestar, y en esa tardanza supe que él ya había hecho la cuenta y que no pensaba decírmela si yo no se la pedía dos veces.
 
@@ -643,16 +647,16 @@ Bruno miró el suyo y se quedó blanco. Nora miró el suyo. Yo abrí el cajón.
 
 Pantalla blanca. El reloj de arena dentro del círculo. Y debajo, en letras limpias:
 
-**CUENTA DE TOMÁS MORAL: CERRADA.**
-**SALDO PENDIENTE: 7 TITULARES.**
-**TRANSFERENCIA DE OBLIGACIONES A HEREDERO: EDUARDO MORAL.**
-**PLAZO DE REGULARIZACIÓN: 21 DÍAS.**
+**TOMÁS MORAL HA DEJADO DE PRESTAR.**
+**VIVEN DE LO QUE ÉL PRESTABA: 7 PERSONAS.**
+**DESDE HOY, ESE TIEMPO LO DEBE SU NIETO: EDUARDO MORAL.**
+**PLAZO: 21 DÍAS.**
 
 Y más abajo, más pequeño, con su puntito de escribiendo:
 
 *Sigo sin poder calcularte, Eduardo. Pero ya no me hace falta. Ahora solo tengo que esperar a que alguien a quien quieres se quede sin tiempo.*
 
-«¿Qué significa?», dijo Bruno. «¿Qué es "obligaciones"?».
+«¿Qué significa?», dijo Bruno. «¿Cómo que lo debes tú?».
 
 «Que lo que mi abuelo les daba cada mañana», dije despacio, «ahora se lo debo yo».
 
@@ -714,9 +718,9 @@ Y en mi bolsillo vibró el móvil. Uno solo. El tono grave, otra vez.
 
 Lo saqué con los dedos torpes. La pantalla blanca. El reloj de arena dentro del círculo.
 
-**PRIMER VENCIMIENTO: TITULAR Π (P. ALCARAZ).**
-**FECHA: HOY, 04:17.**
-**TIEMPO RESTANTE: 6 h 47 min.**
+**LA PRIMERA: Π (PILAR ALCARAZ).**
+**HOY, A LAS 04:17.**
+**QUEDAN 6 h 47 min.**
 
 Y debajo, con su puntito de escribiendo, tranquila, amable, como quien te da las buenas noches:
 
@@ -751,6 +755,10 @@ Abrí la puerta del cuartucho. El patio estaba oscuro y olía a flores muertas. 
 «Ya lo sé».
 
 Segundero echó a volar desde mi hombro, cruzó el patio en línea recta y se posó en la barandilla del balcón de Pilar. Se quedó mirándome con su ojo naranja. Esperando. Como llevaba cuarenta años esperando a alguien en un dintel, a las cinco menos diez.
+
+*Sube a ver a Pilar. Todos los días. Aunque te diga que no hace falta.*
+
+Se lo había prometido.
 
 Eran las nueve y media de la noche.
 

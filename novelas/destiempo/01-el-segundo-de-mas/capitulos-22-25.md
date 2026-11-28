@@ -122,7 +122,7 @@ Bebió un trago de caldo directamente del termo y se limpió con la manga. Tosi�
 
 Metió la mano en el bolsillo del abrigo. Sacó una llave. Era vieja, de hierro, con una etiqueta de cartón atada con un cordel.
 
-«La del cuarto de tu padre. Ya has entrado por la esfera del reloj, que es la puerta de atrás. Esta es la de delante. Ahí dentro hay un aparato que él hizo y que yo le ayudé a hacer sin saber del todo para qué. No lo enciendas tú solo. Que lo mire ese amigo tuyo, el de los rizos, que tiene cabeza».
+«La del cuarto de tu padre. Ya has entrado por la esfera del reloj, que es la puerta de atrás. Esta es la de delante. Ahí dentro hay un aparato que hizo él solo. Yo no quise ni mirarlo. Le dije que el tiempo no se toca, que se deja en paz, y fue la única vez en la vida que discutimos a gritos. No lo enciendas tú solo. Que lo mire ese amigo tuyo, el de los rizos, que tiene cabeza».
 
 «¿Conoces a Bruno?».
 
@@ -451,7 +451,7 @@ Mamá
 **REGISTRO INTERNO** *(fragmento capturado por Bruno desde el router del armario; formato original)*
 
 ```
-sujeto_0412  · último evento: apertura 7,0 s · cargo 49 min
+sujeto_0412  · último evento: apertura 7,0 s · deuda 49 min
               · estado: INESTABLE · claridad: ALTA
               · recomendación: aumentar presión ambiental
               · no aplicar contacto físico antes de 25/12
@@ -488,7 +488,7 @@ En la mesa, debajo de una sábana, estaba el aparato. Una caja de latón del tam
 
 Bruno le había dado vueltas una hora sin tocarlo, con las manos a la espalda.
 
-«Esto es una locura preciosa», decía. «Tu padre y tu abuelo eran unos enfermos. En el buen sentido».
+«Esto es una locura preciosa», decía. «Tu padre era un enfermo. En el buen sentido».
 
 Nora había venido, como dijo por teléfono. Con Nora las paces eran así, un apretón de manos a oscuras. Sabía que seguía callándose algo. Ella sabía que yo lo sabía. Lo habíamos dejado en un cajón, cerrado con una llave pequeña debajo de una mandarina.
 
@@ -664,7 +664,7 @@ Todos marcaban las 4:17.
 
 Y todos tenían la aguja del segundero temblando en el mismo sitio, intentando dar el paso siguiente y sin poder. Tic. Vuelta atrás. Tic. Vuelta atrás.
 
-En el centro de la nave, sobre una plataforma, había una máquina. La reconocí aunque fuera cincuenta veces más grande: un cristal redondo, un mecanismo de latón, cables. Era el aparato de mi padre, pero crecido, cebado, con tubos que entraban y salían. Delante había un sillón con correas blandas, de las de los hospitales, y una mesita con un cuenco.
+En el centro de la nave, sobre un pedestal de hierro, como una lámpara en un museo, estaba el aparato de mi padre. No una copia grande ni una máquina de película. El suyo, o uno exactamente igual, del tamaño de una tostadora, con su cristal redondo y su mecanismo de latón. Lo único distinto eran los cables: de su base salían cientos, finos como pelos, que se iban por el suelo hasta las paredes y subían, cada uno, hasta un reloj. Delante había una silla de cocina, de madera, de lo más normal, de las que hay en cualquier casa, y una mesita con un cuenco.
 
 En el cuenco había mandarinas.
 
@@ -706,7 +706,7 @@ Nos quedamos. Claro que nos quedamos. La gente como la doctora Ibarra nunca te c
 
 No se acercó. Se sentó en el último escalón, con los codos en las rodillas, y así, pequeña, debajo de trescientos relojes atascados, parecía la madre de alguien esperando en un ambulatorio.
 
-«Primero lo que os debo», dijo. «Los hombres de gris no son míos. Son de la gente que paga este edificio. A mí me dieron hasta Navidad para traerte por las buenas, Edu. Lo del autobús fue alguien que se cansó de esperar. Lo siento. Me enteré después».
+«Primero lo que os debo», dijo. «Los que os siguen no son míos. No son de nadie. Son gente, Edu. Un repartidor, una vecina, un padre que trabaja en un invernadero. Cronos les habla al oído y ellos creen que se les ha ocurrido a ellos. Mañana no se acuerdan de nada. A mí me dieron hasta Navidad para traerte por las buenas, Edu. Lo del autobús fue alguien que se cansó de esperar. Lo siento. Me enteré después».
 
 «¿Quién paga este edificio?».
 
@@ -746,7 +746,7 @@ Encajó el golpe. No se defendió.
 
 En la pared, los relojes hicieron tic, todos a la vez. Volvieron atrás.
 
-«¿Por qué?», dije. «Usted no es como los de gris. Usted pide perdón. Usted sabe lo que es esto. ¿Por qué trabaja aquí?».
+«¿Por qué?», dije. «Usted no es como los del auricular. Usted pide perdón. Usted sabe lo que es esto. ¿Por qué trabaja aquí?».
 
 Se levantó. Fue hasta la plataforma, hasta la mesita, y cogió algo que había junto al cuenco. Un marco de fotos. Lo trajo y me lo dio.
 
@@ -764,7 +764,7 @@ Cerró los ojos al oírlo. Como quien lleva mucho tiempo con sed.
 
 «Marcos».
 
-«Nadie lo dice. Nadie puede. Mi marido tampoco: mi marido cree que tuvimos un aborto. Hay una habitación en mi casa con una cama y unos pósteres y él cree que es el cuarto de la plancha». Le temblaba la boca. «Marcos era como tú, pero al revés. A ti el miedo te abre una puerta. A él, el miedo lo borraba. Cuando se asustaba, la gente dejaba de verlo. Primero un rato. Luego más. Un día, hace cuatro años y once meses, se asustó mucho, aquí, en este sótano, en ese sillón, porque su madre lo había traído a que lo ayudaran unos médicos muy amables».
+«Nadie lo dice. Nadie puede. Mi marido tampoco: mi marido cree que tuvimos un aborto. Hay una habitación en mi casa con una cama y unos pósteres y él cree que es el cuarto de la plancha». Le temblaba la boca. «Marcos era como tú, pero al revés. A ti el miedo te abre una puerta. A él, el miedo lo borraba. Cuando se asustaba, la gente dejaba de verlo. Primero un rato. Luego más. Un día, hace cuatro años y once meses, se asustó mucho. En la cocina de casa. Una noche de tormenta. Porque yo le grité». Se le quebró la voz. «Le grité por unas notas, Edu. Por un cuatro en Matemáticas. Le grité como no le había gritado nunca, y vi cómo se le iba el color, y cómo se le iban los bordes, como una foto que se quema por las esquinas. Y le seguí gritando, porque no entendía lo que estaba pasando. Y cuando quise parar ya no había nadie en la cocina. Solo una silla. Esa silla». Señaló la de madera, delante del aparato. «Me la traje de casa. Me prometieron que aquí podían traerlo de vuelta. Por eso estoy aquí».
 
 Bruno había dejado de mirar la máquina.
 
@@ -772,11 +772,11 @@ Bruno había dejado de mirar la máquina.
 
 «Yo lo veo», dije.
 
-«Lo sé. Te vi verlo. En la escalera». Dio un paso hacia mí. «Fue el mejor día que he tenido en cinco años, Edu. Y el peor. Porque entendí que eras tú de verdad, y que me iban a pedir que te sentara en ese sillón».
+«Lo sé. Te vi verlo. En la escalera». Dio un paso hacia mí. «Fue el mejor día que he tenido en cinco años, Edu. Y el peor. Porque entendí que eras tú de verdad, y que me iban a pedir que te sentara en esa silla».
 
 «¿Y me va a sentar?».
 
-«No. Te lo voy a pedir. Es distinto. A mí me lo quitaron sin preguntar; yo no hago eso».
+«No. Te lo voy a pedir. Es distinto. A mí nadie me preguntó si quería perderlo. Yo a ti sí te pregunto».
 
 Se quitó las gafas del pelo. Se las puso bien, por primera vez desde que la conocía. Con ellas parecía más vieja y más de verdad.
 

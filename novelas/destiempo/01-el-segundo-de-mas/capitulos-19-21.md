@@ -1,18 +1,20 @@
 ### 19. El autobús de Garrucha
 
-Los vi por primera vez el lunes, en la parada del autobús de la plaza, y pensé que eran dos señores esperando a un tercero.
+El lunes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
 
-Llevaban abrigos grises, de los buenos, largos hasta la rodilla. Zapatos limpios. Ni mochila, ni bolsa, ni móvil en la mano. Eso fue lo que me hizo mirar dos veces. Lo primero, que en Vera, en octubre, a mediodía hace veinticinco grados y nadie lleva abrigo. Lo segundo, que aquí nadie espera sin mirar el móvil, y ellos esperaban mirando la calle, con la paciencia de un semáforo.
+No haciendo como que no me miraba, que es lo que hace la gente normal. Mirándome. Con la cabeza un poco ladeada hacia la derecha, como quien escucha algo que le dicen al oído, y un auricular blanco, pequeño, en esa oreja. No tenía el móvil en la mano. En Vera nadie espera sin mirar el móvil. Él esperaba mirándome a mí, con la paciencia de un semáforo. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, como si se le hubiera acabado el turno.
 
-El martes estaban frente al instituto, en un coche parado. El miércoles, en el banco de enfrente de la relojería, y Segundero, desde el dintel, no les quitó el ojo en toda la tarde.
+El martes, en la puerta del instituto, era una señora con un carrito de la compra. La misma cabeza ladeada. El mismo auricular blanco. El miércoles, en el banco de enfrente de la relojería, un chaval de veinte años con el uniforme de la hamburguesería de la rotonda, que se pasó la tarde entera sentado sin comerse nada, y Segundero, desde el dintel, no le quitó el ojo de encima.
 
-«Dos tíos de gris», le dije a Nora por mensaje.
+Cada día alguien distinto. Cada día la misma postura.
+
+«Me está siguiendo gente», le dije a Nora por mensaje. «Gente normal. Pero rara».
 
 *ya*, contestó. *desde el lunes. no vayas solo a ningún sitio*
 
 *tú cómo lo sabes*
 
-*porque no sienten nada. pasas a su lado y es como pasar junto a una nevera*
+*porque mientras te miran no sienten nada. están vacíos. pasas a su lado y es como pasar junto a una nevera. y luego, de golpe, se llenan otra vez y se van a su casa como si nada*
 
 El jueves quedamos los tres por primera vez: Bruno, Nora y yo. Bruno había pedido «un sitio con wifi que no sea de nadie», así que fuimos a la biblioteca municipal, y fue raro verlos juntos. Bruno hablaba por los dos. Nora lo miraba como quien mira un fuego artificial: con interés y a cierta distancia.
 
@@ -24,7 +26,7 @@ El jueves quedamos los tres por primera vez: Bruno, Nora y yo. Bruno había pedi
 
 «No», dijo Nora.
 
-Tenía una mano en el auricular izquierdo y miraba la cristalera. Fuera, en la acera de enfrente, dos abrigos grises leían el mismo cartel de la farmacia.
+Tenía una mano en el auricular izquierdo y miraba la cristalera. Fuera, en la acera de enfrente, un señor con mono de trabajo y el repartidor del chaleco naranja leían el mismo cartel de la farmacia. Los dos con la cabeza ladeada hacia la derecha. Los dos a la vez.
 
 «Vale», dijo Bruno, tragando. «Esos no son padres recogiendo a nadie».
 
@@ -48,7 +50,7 @@ Encima del conductor, el reloj digital del autobús marcaba las 16:28. Parpadeó
 
 El conductor cerró las puertas. Las volvió a abrir.
 
-Subieron sin correr. Eso era lo peor: no corrían. Uno era alto, con el pelo muy corto. El otro, más bajo, llevaba guantes. Pagaron con monedas justas. El alto se quedó de pie junto al conductor. El de los guantes se sentó tres filas por delante de nosotros, de lado, y no nos miró.
+Subieron sin correr. Eso era lo peor: no corrían. Uno era alto, con un mono azul de invernadero manchado de tierra. El otro era el repartidor del chaleco naranja. Pagaron con monedas justas, sin buscarlas, como si alguien les hubiera dicho cuánto costaba el billete. El del mono se quedó de pie junto al conductor. El del chaleco se sentó tres filas por delante de nosotros, de lado, y no nos miró. Los dos llevaban el auricular blanco.
 
 «Nora», susurré.
 
@@ -60,7 +62,7 @@ El autobús salió del pueblo. Pasó El Palmeral, la rotonda de la autovía, el 
 
 «Eso lo han visto en las mismas películas que tú», dijo Bruno.
 
-Vera Playa. No bajamos. A la altura de las primeras casas de Garrucha, el de los guantes se levantó, vino por el pasillo agarrándose a las barras y se quedó a tres metros. Me miró. No a los tres: a mí. Y sonrió con muchísima educación, como un camarero que viene a decirte que la cocina ya ha cerrado.
+Vera Playa. No bajamos. A la altura de las primeras casas de Garrucha, el del chaleco se levantó, vino por el pasillo agarrándose a las barras y se quedó a tres metros. Me miró. No a los tres: a mí. Y sonrió con muchísima educación, como un camarero que viene a decirte que la cocina ya ha cerrado.
 
 «Eduardo», dijo. Tenía la voz suave. «No pasa nada. Solo queremos que vengas a hablar con una persona. Tus amigos pueden irse a casa».
 
@@ -70,7 +72,7 @@ Vera Playa. No bajamos. A la altura de las primeras casas de Garrucha, el de los
 
 Lo dijo así, *por tu madre*, en el mismo tono con que se dice «por favor».
 
-El autobús frenaba. La parada del puerto. Por el parabrisas vi el paseo, las palmeras, la baranda blanca del malecón. El alto esperaba ya junto a la puerta de delante, para bajar el primero y cortarnos.
+El autobús frenaba. La parada del puerto. Por el parabrisas vi el paseo, las palmeras, la baranda blanca del malecón. El del mono esperaba ya junto a la puerta de delante, para bajar el primero y cortarnos.
 
 Bruno respiraba mal. Lo oía silbar. Nora me agarró la manga.
 
@@ -86,7 +88,7 @@ Les cogí la mano a los dos. No sabía si iba a funcionar. Nunca había probado 
 
 Giré.
 
-El silencio cayó sobre el autobús como una manta. El pitido de las puertas se quedó estirado en una sola nota grave. El de los guantes tenía un pie en el aire.
+El silencio cayó sobre el autobús como una manta. El pitido de las puertas se quedó estirado en una sola nota grave. El del chaleco tenía un pie en el aire.
 
 Y Bruno y Nora también estaban quietos.
 
@@ -102,11 +104,11 @@ Volví a por Nora. La arrastré de los codos. Sus zapatillas iban dibujando dos 
 
 *Cuatro.*
 
-El alto estaba ya en la acera, de perfil, con la mano yendo hacia el bolsillo del abrigo. Pasé por detrás de él tirando de Nora. Lo vi de cerca. Tenía una oreja muy roja y un pelo en la solapa. Era una persona. Eso me asustó más que si no lo hubiera sido.
+El del mono estaba ya en la acera, de perfil, con la mano yendo hacia mí. Pasé por detrás de él tirando de Nora. Lo vi de cerca. Tenía tierra debajo de las uñas, una alianza en el dedo y una foto de dos niñas pequeñas asomando del bolsillo del pecho. Era un padre que trabajaba en un invernadero. Alguien le estaba hablando al oído. Eso me asustó más que si hubiera sido un monstruo.
 
 *Cinco. Seis.*
 
-Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. Me quedaba el de los guantes, que seguía dentro, pero no podía con él. Así que hice una cosa más sencilla: le desaté un zapato y le até el cordón a la barra del autobús.
+Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. Me quedaba el del chaleco, que seguía dentro, pero no podía con él. Así que hice una cosa más sencilla: le desaté un zapato y le até el cordón a la barra del autobús.
 
 *Siete.*
 
@@ -168,7 +170,7 @@ Olía a pescado y a gasoil. Tenía la cabeza sobre algo blando, que resultó ser
 
 «Te faltan dos». Se le rompió la voz. «No vuelvas a hacerme esto nunca».
 
-Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de yeso, y le temblaban. Hablaba en un susurro, porque no le quedaba más voz. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. Me había metido en el cuartucho, había atrancado la puerta con dos cajas de pescado y se había sentado en el suelo con mi cabeza en las rodillas. Los de gris habían vuelto al puerto a los diez minutos. Habían pasado dos veces por delante de la puerta. Nora los había oído, o más bien había oído el hueco que dejaban.
+Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de yeso, y le temblaban. Hablaba en un susurro, porque no le quedaba más voz. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. Me había metido en el cuartucho, había atrancado la puerta con dos cajas de pescado y se había sentado en el suelo con mi cabeza en las rodillas. Los del auricular habían vuelto al puerto a los diez minutos, y con ellos un tercero, un pescador con botas de agua que hasta entonces arreglaba redes en el muelle. Habían pasado dos veces por delante de la puerta. Nora los había oído, o más bien había oído el hueco que dejaban.
 
 «Y no han entrado», dijo Bruno, que estaba sentado en un cubo dado la vuelta, pálido como una pared. «Porque ella ha hecho una cosa».
 
@@ -178,7 +180,7 @@ Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de 
 
 «Bruno, cállate».
 
-«¡Que me calle! ¡Mi amigo me ha teletransportado a un quiosco de helados y tú has hipnotizado a dos sicarios desde un cuarto de redes, y que me calle!».
+«¡Que me calle! ¡Mi amigo me ha teletransportado a un quiosco de helados y tú has hipnotizado a un repartidor y a un señor del invernadero desde un cuarto de redes, y que me calle!».
 
 Nora no contestó. Me estaba mirando. Tenía las pestañas mojadas.
 
@@ -284,11 +286,11 @@ Mi nombre no salía. Salía un número: *sujeto_0412*. Y debajo, una tabla.
 
 Tenía fechas. La primera, el jueves del balón, 11:52. La segunda, esa misma noche, 23:14. Luego el sábado de la libreta roja, seis filas seguidas. El viernes de las taquillas. El jueves del autobús.
 
-Cada fila tenía tres columnas. La primera se llamaba *apertura_s*. La segunda, *cargo_min*. La tercera, *cuenta_destino*.
+Cada fila tenía tres columnas. La primera se llamaba *apertura_s*. La segunda, *deuda_min*. La tercera, *paga*.
 
 «Apertura en segundos», leyó Bruno. «Uno. Uno. Dos. Tres. Cuatro. Cinco. Seis. Uno coma cuatro. Siete».
 
-«Y cargo en minutos».
+«Y deuda en minutos».
 
 «Uno, uno, cuatro, nueve, dieciséis...». Me miró. «Tío, esto es tu libreta. Es tu libreta roja, pero la han escrito ellos. Con decimales».
 
@@ -300,7 +302,7 @@ Cada fila tenía tres columnas. La primera se llamaba *apertura_s*. La segunda, 
 
 Bruno volvió a mirar la fila. Hizo zoom con dos dedos, como si los números pudieran cambiar de cerca.
 
-«Pues aquí pone uno», dijo despacio. «Un segundo de apertura, un minuto de cargo. Lo que ellos cobran». Se quedó callado. «Entonces los otros once minutos no te los ha cobrado nadie. O los has pasado en algún sitio donde ellos no miran».
+«Pues aquí pone uno», dijo despacio. «Un segundo de apertura, un minuto de deuda. Lo que ellos apuntan». Se quedó callado. «Entonces los otros once minutos no te los ha cobrado nadie. O los has pasado en algún sitio donde ellos no miran».
 
 No dije nada. Me acordé de la silla de mi padre, separada de la mesa, tibia. Y lo aparté de la cabeza, rápido, como se aparta la mano de un fuego.
 
@@ -308,7 +310,7 @@ Me acordé de la voz de la doctora en la puerta. *Cada vez que lo haces, alguien
 
 «¿Y la tercera columna?».
 
-«Ahí es donde me pierdo». Se rascó los rizos. «"Cuenta destino". En todas pone el mismo código. RM-0001. Yo pensaba que el destino serías tú, que los minutos te los cobran a ti, que para eso te desmayas. Pero tú eres el 0412. Ese RM es otra cosa. Otro... no sé. Otro cliente».
+«Ahí es donde me pierdo». Se rascó los rizos. «"Paga". En todas pone el mismo código. RM-0001. Yo pensaba que el que paga serías tú, que los minutos te los cobran a ti, que para eso te desmayas. Pero tú eres el 0412. Ese RM es otra cosa. Otra persona... no sé. Alguien que paga lo tuyo».
 
 RM.
 
@@ -318,23 +320,23 @@ Saqué el cuaderno de mi padre de la mochila. Lo llevaba encima desde lo de Garr
 
 «Léeme eso otra vez», dijo Bruno.
 
-Se lo leí. Y pasé la página, y la siguiente, despacio, mirando por primera vez los números en lugar de los dibujos. Mi padre había hecho una tabla igual. A mano, con su letra de máquina de escribir. Tres columnas. *Apertura. Cargo. A cuenta de.*
+Se lo leí. Y pasé la página, y la siguiente, despacio, mirando por primera vez los números en lugar de los dibujos. Mi padre había hecho una tabla igual. A mano, con su letra de máquina de escribir. Tres columnas. *Apertura. Lo que cuesta. Quién lo paga.*
 
 Debajo había escrito:
 
-*El sujeto no paga el segundo. Paga el interés: el apagón. El segundo en sí, el principal, sale siempre de otra parte. No se crea tiempo. Se saca de una cuenta y se mete en otra. Si T. presta, sale de T. Si nadie presta...*
+*El que abre no paga el segundo. Paga lo que cuesta pedirlo: el apagón. El segundo en sí sale siempre de otra persona. No se crea tiempo. Se le quita a alguien y se le queda debiendo. Si T. presta, sale de T. Si nadie presta...*
 
 La frase se acababa ahí. Había una mancha, como de café, y luego, más abajo, con otra tinta:
 
-*Si nadie presta, alguien tiene que ponerse de aval.*
+*Si nadie presta, alguien tiene que dar la cara.*
 
 «No entiendo nada», dije.
 
-«Yo sí», dijo Bruno, muy bajito. «Creo que sí. Es como la tarjeta de mi madre. Cuando compras con tarjeta te parece que el dinero sale de la nada. No sale de la nada. Sale de una cuenta. Si no es la tuya, es la de otro».
+«Yo sí», dijo Bruno, muy bajito. «Creo que sí. Es como en la tienda de mi abuela, la de ultramarinos que tenía en Cuevas. La gente se llevaba el pan y no pagaba. Ella lo apuntaba en una libreta: fiado. Tú salías con tu barra y te parecía gratis. No era gratis. Alguien lo pagaba a final de mes. Si no eras tú, era otro».
 
 «Estás diciendo que mis segundos...».
 
-«Que los segundos que tú usas de más no son tuyos. Que se los estás quitando a alguien. Que el desmayo es solo la comisión».
+«Que los segundos que tú usas de más no son tuyos. Que se los estás quitando a alguien. Que el desmayo es solo lo que te cuesta pedirlo».
 
 Me quedé mirando el código. RM-0001.
 
@@ -488,7 +490,7 @@ Se lo conté de pie, andando de un lado a otro. Ella escuchaba con los ojos cerr
 
 Nora se había quedado muy quieta.
 
-«¿Quién eres?», dije. «En serio. Llegas nueva en octubre, la misma semana que la doctora. Te sientas en la ventana de enfrente la noche que me pasa lo del vaso. Sabes quiénes son los de gris antes que yo. ¿Quién te ha puesto aquí?».
+«¿Quién eres?», dije. «En serio. Llegas nueva en octubre, la misma semana que la doctora. Te sientas en la ventana de enfrente la noche que me pasa lo del vaso. Sabes quiénes son los del auricular antes que yo. ¿Quién te ha puesto aquí?».
 
 *Asignar recurso de proximidad cuando proceda.* La frase del formulario me pasó por delante como un cartel luminoso, y me dio tanto asco pensarlo que lo dije:
 

@@ -347,11 +347,11 @@ No duró mucho. Pero eso es del lunes.
 
 La asamblea fue en el salón de actos, un cuarto con olor a polvo y sillas de plástico que se pegaban a los muslos.
 
-Allí estaba el director, que parecía un globo con corbata. Estaban dos señores con traje gris, sentados al fondo, que no sonreían. Y en el centro, de pie junto al micrófono, estaba una mujer de unos cuarenta años, con el pelo rizado recogido, un jersey verde y unas gafas pequeñas que se colocaba sobre la cabeza cuando hablaba.
+Allí estaba el director, que parecía un globo con corbata. Estaban dos técnicos con un polo azul y el logo de Bienestar+ bordado en el pecho, sentados al fondo, que sonreían todo el rato. Y en el centro, de pie junto al micrófono, estaba una mujer de unos cuarenta años, con el pelo rizado recogido, un jersey verde y unas gafas pequeñas que se colocaba sobre la cabeza cuando hablaba.
 
 «Hola a todos. Me llamo Elena Ibarra», dijo. «Soy psicóloga y vengo a quedarme unas semanas con vosotros. Lo que hago no da miedo: charlamos, jugamos, os escucho. Eso es todo».
 
-Mientras hablaba, los dos señores del traje gris recorrieron las filas repartiendo pulseras negras, finas como una goma de pelo, con una pantalla del tamaño de una uña. «Pulso», decían. «Para que veáis cómo estáis. Se sincroniza con la aplicación Bienestar+ y ya está». Todos las probaron entre risas. En dos minutos el salón de actos era una competición. Dani se puso tres y gritó que tenía ciento cuarenta, que era una máquina. Lucía y sus amigas se hicieron una foto juntando las muñecas para subirla con un corazón. Uno de cuarto le preguntó a otro si la pulsera sabía cuándo te gustaba alguien y el otro le dijo que sí, que pitaba, y medio salón se rio y el otro medio se puso rojo. Bruno ya estaba intentando abrir la suya con la uña, con la lengua fuera, para ver qué llevaba dentro.
+Mientras hablaba, los dos técnicos del polo azul recorrieron las filas repartiendo pulseras negras, finas como una goma de pelo, con una pantalla del tamaño de una uña. «Pulso», decían. «Para que veáis cómo estáis. Se sincroniza con la aplicación Bienestar+ y ya está». Todos las probaron entre risas. En dos minutos el salón de actos era una competición. Dani se puso tres y gritó que tenía ciento cuarenta, que era una máquina. Lucía y sus amigas se hicieron una foto juntando las muñecas para subirla con un corazón. Uno de cuarto le preguntó a otro si la pulsera sabía cuándo te gustaba alguien y el otro le dijo que sí, que pitaba, y medio salón se rio y el otro medio se puso rojo. Bruno ya estaba intentando abrir la suya con la uña, con la lengua fuera, para ver qué llevaba dentro.
 
 Yo me abroché la mía. La pantalla marcó 78. Después 0. Después una palabra que no entendí: SIN SEÑAL.
 

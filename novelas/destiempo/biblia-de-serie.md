@@ -119,7 +119,7 @@ Regla: cada pueblo entra por una persona o por una necesidad de la trama, nunca 
 
 **Datos por comprobar antes de publicar** (los he escrito de memoria): población de Vera, año exacto del terremoto, línea y horario del autobús a Garrucha, y que el hospital de referencia es el de Huércal-Overa.
 
-**Clima.** Casi no llueve y casi no hace frío. El viento es el levante. El gorro de lana de Edu no tiene excusa, y los abrigos grises cantan a la legua.
+**Clima.** Casi no llueve y casi no hace frío. El viento es el levante. El gorro de lana de Edu no tiene excusa.
 
 ## 7. Personajes con profundidad
 
@@ -261,7 +261,7 @@ Ya escrito en el libro I (numeración antigua de 24 capítulos; equivalencias en
 - Cap. 13: Marta recuerda la mañana en que el anillo de Julia apareció en la maceta; Raúl: «que algo pase siempre no quiere decir que sea normal». Ibarra saca el reloj de pulsera de Marcos (plástico azul, parado en las 11:15) y delante de Edu da un tic, el primero en cuatro años.
 - Cap. 14: Nora cuenta que perdió a dos amigos después de contarles «una cosa que sabía de ellos» (su herida, sin desvelar que eran intervalos). Durante el registro, unos zapatos grises se paran ante la puerta del despacho en el minuto ocho; a Nora le sangra la nariz.
 - Cap. 15: en el apagón, Edu recuerda un pasillo con luz de las cuatro y una voz: «Otra vez por un gorro, campeón». Dani le devuelve el reloj de bolsillo, caliente, con una huella de pulgar: «Yo no he visto nada, ¿vale?» (primer paso de su arco).
-- Cap. 16: el reloj digital del autobús marca 4:17 un segundo cuando suben los de gris.
+- Cap. 16: el reloj digital del autobús marca 4:17 un segundo cuando suben los del auricular.
 - Cap. 17: la tabla de Cronos cobra un minuto por el vaso de leche, pero Edu perdió doce: «los otros once los has pasado en algún sitio donde ellos no miran» (paga en el cap. 24). La cuenta destino es RM-0001 (Raúl Moral). Nevera de pósits en casa de Bruno: sus padres se escriben a través de él.
 - Cap. 18: a las 4:17 de la madrugada, en el Salar, el levante deja junto a Edu el cronómetro de Raúl, con la cifra 8:43: lo que tardó Edu en dormirse en sus piernas la noche antes de la lluvia, el récord que faltaba en la nevera (cap. 12). En el cap. 19 Tomás debería verlo o preguntar por él.
 - Cap. 19: Tomás ve el cronómetro: Raúl bajó a enseñárselo esa noche («Mañana lo apunto», lo último que le oyó). «Las cosas vuelven, no siempre a quien las perdió: a quien le hacen falta». Los flamencos quietos en el aire (Tomás).
@@ -272,6 +272,13 @@ Ya escrito en el libro I (numeración antigua de 24 capítulos; equivalencias en
 - Capítulos nuevos (numeración nueva): 6, el mar de Garrucha se para a veces («el que lo ve ya no se olvida»), Iván descarga cajas a doble velocidad y saca a Edu de las rocas; 17, en Mojácar la fuente de trece caños se para tres segundos y Nora lo niega; 18, un trozo de cañaveral queda quieto contra el levante donde está Marcos; 23, el cronómetro de Raúl cuenta solo de 0 a 12 en el taller y una figura en el cristal se lleva un dedo a los labios; Segundero roba tornillos desde hace cuarenta años. Por comprobar: que la fuente de Mojácar tenga trece caños y que haya autobús de línea Vera-Mojácar.
 - Cambios por parecido con *Stranger Things* (dic. 2026): fuera las sangres de nariz. Síntoma de Nora al saturarse: se queda sin voz y las manos se le quedan heladas y blancas, de cera (labios morados en lo peor). Síntoma de Edu tras un apagón: yemas de los dedos arrugadas como de viejo y pitido en los oídos (además del pelo blanco y el sabor a hierro). La persecución en bici del cap. 24 (nuevo) se sustituye por Bruno siguiendo el punto azul de la pulsera de Ibarra en su portátil. La habitación infantil del edificio del polígono pasa a ser un almacén de objetos devueltos por el levante y requisados por Cronos, con una caja vacía rotulada por Raúl: «Para Edu. Cuando venga».
 - Golpe final del libro I (cap. 28): los geranios de Pilar mueren de golpe, se apaga su luz y Cronos anuncia el PRIMER VENCIMIENTO: titular Π (P. Alcaraz), hoy a las 4:17, quedan 6 h 47 min. Edu, que solo sabe estirar, recuerda la lección de dar cuerda (cap. 23 nuevo) y sube a casa de Pilar sin contar los escalones. El libro II debe abrir resolviendo esa madrugada. Apellido de Pilar: Alcaraz (nuevo).
+- Cambios por analogías con otras obras (dic. 2026):
+  - *Momo* (hombres grises, Caja de Ahorros del Tiempo): ya no hay hombres de gris. Cronos activa a gente corriente un rato (auricular blanco, cabeza ladeada a la derecha, «vacíos» para Nora, luego no recuerdan). Fuera el lenguaje bancario: nada de cuentas, saldos, transferencias, titulares ni vencimientos; se habla de prestar, deber, fiado y quién paga. La tabla de Cronos tiene columnas *apertura_s*, *deuda_min* y *paga*; Bruno lo explica con la libreta de fiados de la tienda de su abuela en Cuevas. Los técnicos de la asamblea llevan polo azul de Bienestar+.
+  - *Stranger Things* (Will, Joyce, laboratorio): Marcos se borró en la cocina de su casa, una noche de tormenta, mientras Ibarra le gritaba por unas notas; ella se trajo esa silla de cocina al sótano. No hay sillón con correas ni máquina gigante: el aparato de Raúl está tal cual, en un pedestal, con cables finos hasta cada reloj.
+  - *Dark* (Tannhaus): Raúl construyó el cronógrafo solo; Tomás se negó a mirarlo y discutieron a gritos.
+  - *Miss Peregrine* (últimas palabras enigmáticas): Tomás ya no deja un «¿de quién es?» con una erre a medias; da tres instrucciones claras, la tercera «Sube a ver a Pilar. Todos los días», que conecta con el golpe final.
+  - *In Time*: resuelto con el cambio de lenguaje.
+  - Las ilustraciones de «hombres de gris» del registro de Higgsfield quedan obsoletas.
 
 **Reglas.** Lo mágico nunca se explica del todo. Nadie dice «¡es magia!». Los adultos lo tratan como normal. Y siempre tiene relación con el tiempo.
 

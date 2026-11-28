@@ -356,9 +356,9 @@ Fotografié el formulario, la foto del paraguas, la gráfica. Me temblaba tanto 
 
 Entonces se oyeron pasos en el pasillo.
 
-Unos zapatos de suela dura, sin prisa. Nora se llevó las manos a los auriculares y se los apretó contra las orejas, con la cara torcida de dolor, como si los pasos no sonaran en el suelo sino dentro de su cabeza. Yo me quedé de rodillas con la carpeta abierta, sin respirar. Los pasos llegaron a la puerta. Se pararon.
+Unas botas de trabajo, de suela dura, sin prisa. Nora se llevó las manos a los auriculares y se los apretó contra las orejas, con la cara torcida de dolor, como si los pasos no sonaran en el suelo sino dentro de su cabeza. Yo me quedé de rodillas con la carpeta abierta, sin respirar. Los pasos llegaron a la puerta. Se pararon.
 
-Por la rendija de abajo se veía una sombra. Dos zapatos grises.
+Por la rendija de abajo se veía una sombra. Dos botas con barro seco de invernadero.
 
 Pasó un segundo. Dos. Cinco. Noté el picaporte, ahí, tibio, ofreciéndose. No lo toqué.
 
@@ -368,7 +368,7 @@ Nora tenía las manos blancas, de cera, apretadas contra los auriculares. Se las
 
 «Ocho», dijo, sin voz. Literalmente sin voz: le salió solo aire. «Te lo he dicho».
 
-Devolvimos la carpeta, la llave bajo la mandarina, el pomo hacia arriba. Salimos por el otro lado del pasillo, sin mirar hacia la fotocopiadora. No sé quién estaba allí. Sé que en el instituto nadie lleva zapatos grises.
+Devolvimos la carpeta, la llave bajo la mandarina, el pomo hacia arriba. Salimos por el otro lado del pasillo, sin mirar hacia la fotocopiadora. No sé quién estaba allí. Sé que en un instituto nadie lleva botas con barro de invernadero. Y sé que, cuando nos alejábamos, oí la fotocopiadora pararse de golpe y unos pasos que se iban hacia la salida con la prisa de alguien que acaba de acordarse de que tenía que estar en otro sitio.
 
 En el pasillo, Fermín pasó la página del periódico sin vernos.
 

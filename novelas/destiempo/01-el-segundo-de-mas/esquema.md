@@ -47,7 +47,7 @@ Partes: I (1-7), II (8-13), III (14-23), IV (24-28). Archivos: `capitulos-01-03`
 13. **Preguntas buenas.** Segunda sesión. Ibarra deja caer la palabra «Cronos» y le ofrece ayuda para encontrar a su padre.
 14. **El expediente.** Edu y Nora se cuelan en el despacho. La carpeta lleva fecha de hace tres años: llevan tres años esperando a Edu. Nora no se sorprende. Edu lo nota.
 15. **Bruno.** Bruno ve desaparecer a Edu, discuten, y Bruno decide creerle: «Tío, lo sabía». Entra al equipo como técnico.
-16. **El autobús de Garrucha.** Dos hombres de gris los siguen. Edu usa el don y paga caro. Antes de desmayarse, un vistazo a un puerto de Garrucha congelado. Nora lo saca.
+16. **El autobús de Garrucha.** Dos personas corrientes activadas por Cronos (auricular blanco) los siguen. Edu usa el don y paga caro. Antes de desmayarse, un vistazo a un puerto de Garrucha congelado. Nora lo saca.
 17. **El segundo que sobraba.** Con el cuaderno de Raúl y el código de Bienestar+, Bruno y Edu descubren que los segundos prestados se cobran. *Gancho:* Cronos le manda una notificación: «Sabemos que lo sabes».
 18. **Lo que no se dice en casa.** Su madre confiesa que cobra una «ayuda» mensual. Edu se va de casa. Es su noche más oscura.
 19. **La ayuda de Tomás.** El abuelo lo encuentra y le habla de Julia, su mujer. No le revela ningún don. Le da la llave del taller de su padre y le dice: «Si me pasa algo, ve a ver a Pilar».
@@ -56,9 +56,9 @@ Partes: I (1-7), II (8-13), III (14-23), IV (24-28). Archivos: `capitulos-01-03`
 
 20. **El Instituto.** Siguen a la doctora hasta un edificio sin carteles. Bruno desactiva las pulseras.
 21. **Lo que Ibarra quería.** Marcos es su hijo. Le ofrece un trato: «Tu padre y mi hijo, a cambio de ti».
-22. **No usar el don.** Edu no gira el picaporte: se calma y salva a Nora. Los hombres de gris los acorralan. Aparece Tomás, les presta diez segundos a cada uno y su cuerpo envejece cuarenta años. **Es la primera vez que Edu ve a otra persona con un don.** Muere en sus brazos a las 4:17. Última frase: «No uses el segundo de más. No es tuyo».
+22. **No usar el don.** Edu no gira el picaporte: se calma y salva a Nora. Cuatro personas corrientes con auricular los acorralan. Aparece Tomás, les presta diez segundos a cada uno y su cuerpo envejece cuarenta años. **Es la primera vez que Edu ve a otra persona con un don.** Muere en sus brazos a las 4:17. Última frase: «No uses el segundo de más. No es tuyo».
 23. **El funeral.** Dos días después, en el cementerio. Cuando bajan el ataúd, a las 16:17, el mundo se para. Edu no ha hecho nada. Y se mueven siete personas: **la señora Pilar, don Ernesto, Rosa, Nora, Marcos, Lía e Iván.** Nora se quita los auriculares: «Soy como tú. Llevo meses queriendo decírtelo». Pilar: «Tu abuelo nos mantuvo vivos cincuenta años. Prestándonos tiempo». Edu comprende que no estaba solo. Nunca lo estuvo.
-24. **4:18.** El mundo reanuda su marcha. Dos semanas después, Bruno le enseña la grabación de la cocina del capítulo 2. Una voz de hombre dice: «Hola, papá». La letra de «NO MÁS» es la de su padre. Y justo entonces, **en el móvil de Edu y en el de los siete, llega la misma notificación de Cronos: «CUENTA DE TOMÁS MORAL CERRADA. TRANSFERENCIA PENDIENTE A: EDUARDO MORAL».** El reloj de bolsillo marca las 4:18 y Nora oye un latido lejano. Edu acaba de heredar el tiempo prestado de ocho personas, y le quedan veintiún días.
+24. **4:18.** El mundo reanuda su marcha. Dos semanas después, Bruno le enseña la grabación de la cocina del capítulo 2. Una voz de hombre dice: «Hola, papá». La letra de «NO MÁS» es la de su padre. Y justo entonces, **en el móvil de Edu y en el de los siete, llega la misma notificación de Cronos: «TOMÁS MORAL HA DEJADO DE PRESTAR. DESDE HOY, ESE TIEMPO LO DEBE SU NIETO: EDUARDO MORAL».** El reloj de bolsillo marca las 4:18 y Nora oye un latido lejano. Edu acaba de heredar el tiempo prestado de ocho personas, y le quedan veintiún días.
 
 ## Cabos para el libro II
 
