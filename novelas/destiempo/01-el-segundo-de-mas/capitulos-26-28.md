@@ -1,4 +1,4 @@
-### 22. No usar el don
+### 26. No usar el don
 
 Eran cuatro. Los dos del autobús y otros dos iguales, con el mismo abrigo y los mismos zapatos limpios. Bajaron la escalera en fila y se abrieron al llegar abajo, sin mirarse, como si alguien hubiera pintado en el suelo dónde tenía que ponerse cada uno.
 
@@ -322,7 +322,7 @@ Yo me quedé con la cabeza de mi abuelo en las piernas, contando. No sé qué co
 
 ---
 
-### 23. El funeral
+### 27. El funeral
 
 Los dos días siguientes los recuerdo como se recuerdan las cosas vistas a través de un cristal sucio.
 
@@ -494,7 +494,7 @@ Tenía un nudo en la garganta que no era del todo de pena. Era algo que no habí
 
 ---
 
-### 24. 4:18
+### 28. 4:18
 
 El mundo arrancó sin ruido.
 

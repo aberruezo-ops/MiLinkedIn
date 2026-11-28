@@ -358,13 +358,239 @@ Después ella asintió, como un médico que da el visto bueno, y volvió a su li
 
 ---
 
-### 6. Lo que Bruno vio
+### 6. El malecón
 
-El fin de semana no pasó nada, y luego pasó todo de golpe.
+El sábado por la mañana mi madre dijo que nos íbamos a Garrucha a comprar pescado, y yo supe que no íbamos a comprar pescado.
 
-El sábado fui con mi madre al mercadillo de Garrucha y le llevé las bolsas sin quejarme, que es lo que hago cuando me siento culpable de algo que ella no sabe. El domingo por la tarde estuve en la tienda con mi abuelo pasándole pinzas, sin hablar de relojes que se mueven ni de señores de Bédar. Bruno no escribió. Yo tampoco. Nora estuvo dos noches sin encender la luz de su ventana.
+Mi madre no compra pescado. Le da asco limpiarlo y dice que los ojos la miran. Cuando dice «vamos a comprar pescado» quiere decir «vamos a estar juntos en un sitio donde no podamos escaparnos», que es el coche. En el coche no hay puertas por las que salir corriendo, solo ventanillas, y hay que mirar hacia delante, que es la mejor postura para decir cosas difíciles sin verse la cara.
 
-El domingo a las once y media de la noche, el móvil se me volvió loco.
+Lo sabía porque yo también le estaba escondiendo cosas. Una psicóloga que decía mi nombre por un micrófono. Un reloj que se movía. Una silla tibia. Y la mentira de ella, la del viernes por la noche, «lo han dicho en el hospital», que se me había quedado pegada como un chicle en la suela.
+
+Así que nos subimos al coche, los dos con cara de ir a comprar pescado.
+
+Durante los primeros cinco minutos no habló nadie. Pasamos la rotonda, el polígono, los primeros invernaderos, que a esa hora brillaban tanto que mi madre se tuvo que bajar la visera. Luego ella puso la radio, buscó una emisora, no la encontró, conectó el móvil y puso Estopa.
+
+Y cantó.
+
+Mi madre canta Estopa como si le fuera la vida. Con los ojos medio cerrados en los semáforos, golpeando el volante, haciendo las dos voces de los hermanos a la vez, la grave y la aguda, y fallando las dos. Yo me hundí en el asiento. En la rotonda de entrada a Garrucha paramos al lado de un coche con cuatro chavales de Bachillerato que nos miraron con la boca abierta. Mi madre bajó la ventanilla y les cantó el estribillo a ellos.
+
+«Mamá».
+
+«¿Qué?».
+
+«Que nos están grabando».
+
+«Pues que nos graben. Que se vea que en esta familia se canta bien».
+
+«En esta familia se canta fatal».
+
+«Eso también se puede grabar».
+
+Me reí. No quería, pero me reí, con la mano en la boca, como hago cuando me río de verdad, y ella me miró de reojo y sonrió con toda la cara, y durante un momento se nos olvidó a los dos que íbamos a comprar pescado.
+
+---
+
+Garrucha un sábado de octubre es otra cosa que Garrucha en verano. No hay sombrillas ni bicis de alquiler ni guiris rojos como gambas. Hay viejos sentados en los bancos del paseo con la gorra calada, señoras con carrito, gatos en la escollera, y el olor a pescado y a gasoil que sale del puerto y que a mí me gusta aunque no lo diga.
+
+Aparcamos cerca de la lonja. Mi madre compró dos kilos de gambas que no íbamos a saber pelar y una bolsa de churros que sí. Nos sentamos en la baranda del malecón, la de los balaustres blancos, a comérnoslos de cara al mar.
+
+Fue ahí donde se me cerró la garganta.
+
+No me había dado cuenta hasta que me senté. Era el mismo sitio. Los mismos balaustres, gordos como botellas, pintados de blanco, con la pintura saltada en algunos sitios. Ese tramo exacto, entre la farola grande y el quiosco de helados. Yo tenía ocho años, iba en patinete por aquí contándolos, y detrás venían mi padre e Íñigo de la mano. Y en aquel banco, el de la papelera verde, estaban sentados Dani y sus primos con su padre, comiendo pipas.
+
+Conté los balaustres sin querer. Ciento cuarenta y dos hasta la farola. Seguían siendo ciento cuarenta y dos.
+
+«¿Qué te pasa?», dijo mi madre.
+
+«Nada».
+
+«Edu. Te has puesto blanco como un churro de los de dentro».
+
+Me miré las manos. Tenía azúcar en los dedos y sangre seca en una uña.
+
+Y se lo conté. No lo de los relojes. Lo otro. Lo que llevaba cuatro años sin contarle porque ella ya tenía bastante con los turnos, con el abuelo, con la silla vacía. Que fue aquí. Que un domingo Dani nos vio. Que el lunes ya lo sabía todo el colegio. Que desde entonces había un mote que no pensaba decirle y una pregunta en el pasillo, «¿y tu padre con quién se fue?», siempre cuando había gente. Que contaba baldosas para no oírla. Que el balón del jueves no fue un accidente.
+
+Mi madre no dijo nada mientras hablaba. Se le fue cayendo un churro de la mano, poco a poco, hasta que lo soltó del todo y un gato se lo llevó.
+
+Cuando terminé, se quedó mirando el mar con la mandíbula tan apretada que le temblaba.
+
+«Cuatro años», dijo.
+
+«Sí».
+
+«Cuatro años, y yo pensando que eras callado porque eras como tu padre». Se le rompió la voz en la última palabra. «¿Por qué no me lo dijiste?».
+
+«Porque tú ya tenías bastante».
+
+Se giró hacia mí de golpe. Tenía los ojos llenos de lágrimas y de una rabia que no era conmigo.
+
+«Edu, mírame. Yo nunca tengo bastante de ti. ¿Me entiendes? Nunca. No hay una cantidad de ti que sea demasiada». Me agarró la cara con las dos manos, con azúcar y todo. «Y el lunes voy a ir a ese instituto y voy a...».
+
+«No».
+
+«¿Cómo que no?».
+
+«Que no, mamá. Si vas, es peor. Ya lo sé yo».
+
+Me miró un rato largo. Vi cómo se peleaba por dentro la enfermera que sabe lo que hay que hacer con la madre que quiere romper algo. Ganó una tercera, que no conocía.
+
+«Vale», dijo. «No voy. Esta semana. Pero me lo cuentas todo. Cada vez. Aunque sea una tontería. Y si un día te tocan un pelo, voy, y me da igual que sea peor».
+
+«Vale».
+
+«Prométemelo».
+
+«Te lo prometo».
+
+Y entonces, porque era su turno y lo sabía, esperé a que me contara ella lo suyo. Lo de la psicóloga. Lo del hospital. Le di tiempo. Conté hasta veinte. Las gaviotas gritaban encima del puerto.
+
+Mi madre abrió la boca. La cerró. Se limpió los ojos con la manga.
+
+«¿Más churros?», dijo.
+
+Y fue a por más churros.
+
+---
+
+Mientras ella hacía cola, me fui hasta el final del espigón, que es lo que hago cuando me duele algo: andar en línea recta hasta que se acaba el suelo.
+
+El espigón de Garrucha es un brazo largo de piedras grandes que se mete en el mar, con un camino de cemento por encima y, al final, una luz verde para los barcos. A un lado está el puerto, con el agua quieta y aceitosa. Al otro, el mar de verdad, el que pega contra las rocas. Aquel día había levante y las olas venían con ganas.
+
+Al final del espigón había un pescador viejo con una caña, sentado en un cubo, que no pescaba nada. Me saludó con la cabeza. Le saludé con la cabeza.
+
+Y entonces el levante me quitó la gorra.
+
+Era la gorra de mi madre, la que me había prestado en el coche para el sol. Una gorra azul del hospital, con letras blancas. La vi irse volando por encima de las rocas, dar dos vueltas en el aire y caer en una piedra plana, más abajo, a tres metros, justo donde rompían las olas.
+
+No lo pensé. Ese es mi problema y a la vez lo contrario de mi problema: o lo pienso todo o no pienso nada. Bajé por las rocas.
+
+Estaban mojadas y verdes de verdín. Resbalaban como jabón. A la segunda piedra ya me arrepentía, a la tercera ya no podía volver. Llegué a la piedra plana. Cogí la gorra. Me di la vuelta para subir.
+
+Y vi la ola.
+
+Venía de lado, grande, más grande que las otras, verde por dentro y blanca por arriba, con esa forma de pared que se dobla. Iba a romper exactamente donde yo estaba. Y yo estaba en una piedra mojada con una gorra en la mano y la espalda contra el mar.
+
+Noté el picaporte. Ahí, tibio. Lo tenía en la mano.
+
+Y no me dio tiempo a girarlo.
+
+Algo me agarró del brazo. Un tirón seco, tan fuerte que me hizo daño en el hombro, y de pronto ya no estaba en la piedra plana. Estaba arriba, en el camino de cemento del espigón, de rodillas, empapado de espuma hasta la cintura, con la gorra en la mano y el corazón reventándome las costillas. Abajo, la ola rompió contra la piedra donde yo había estado con un ruido de cañonazo.
+
+Delante de mí había un chaval.
+
+Quince años, quizá. Rapado al cero, con una cazadora roja de las de trabajo y unas botas de goma blancas, de las de la lonja. Tenía las manos llenas de escamas y respiraba tranquilo. No jadeaba. Como si subir a un crío por tres metros de roca mojada en lo que dura un parpadeo fuera lo mismo que subir una caja.
+
+«Qué canijo», dijo. Me miró de arriba abajo. «Mira por dónde pisas, ¿no?».
+
+«¿Cómo has...?».
+
+Pero ya se iba. Andando, normal, hacia la lonja, con las manos en los bolsillos de la cazadora. Lo vi meterse por la puerta de atrás, donde los hombres descargaban cajas de pescado de una furgoneta. Cogió una caja. La dejó en el suelo. Cogió otra. Y durante un segundo, solo un segundo, me pareció que lo hacía demasiado rápido. Como en un vídeo puesto a doble velocidad. Cinco cajas en lo que un hombre normal tarda en coger una.
+
+Parpadeé. Era un chaval cogiendo cajas.
+
+El pescador viejo seguía en su cubo, con la caña. Me miraba.
+
+«¿Lo ha visto?», le pregunté.
+
+«He visto que te ibas al agua y que no te has ido». Recogió un poco el sedal. «Lo demás no lo he visto, que yo ya no veo bien». Se quedó callado. Luego añadió, mirando el mar: «Pero cuidado con esta escollera, chico. Aquí el mar a veces se para. Mi abuelo lo decía. Que en Garrucha, de vez en cuando, el mar se cansa y se queda quieto un momento, como si se le olvidara qué estaba haciendo. Y que el que lo ve, ya no se olvida».
+
+«¿Usted lo ha visto?».
+
+«Una vez». Se le puso una sonrisa rara, de otro tiempo. «En el sesenta y cuatro. Yo tenía tu edad. Iba con un amigo que luego se fue a vivir a Vera y puso una relojería».
+
+Me quedé helado. Con la gorra de mi madre goteando en la mano.
+
+«¿Cómo se llamaba su amigo?».
+
+Pero el pescador ya estaba mirando su corcho, que se había hundido, y se puso a tirar, y a maldecir, y a recoger hilo, y cuando sacó el pez, que era pequeño y plateado y no valía nada, ya no me hizo caso. Le pregunté otra vez. Me dijo que no se acordaba. Que a su edad se acordaba de las caras, no de los nombres.
+
+Volví por el espigón. Mi madre venía corriendo hacia mí con una bolsa de churros en cada mano.
+
+«¿Por qué estás mojado? ¿Por qué estás MOJADO, Eduardo?».
+
+«Me ha salpicado una ola».
+
+«¡Una ola te ha salpicado hasta el cuello!».
+
+«Era una ola grande».
+
+Me miró con los ojos entrecerrados. Me olió, como hacen las madres, como si el peligro tuviera olor. Luego me puso la bolsa de churros en la mano y me quitó la gorra.
+
+«Te has jugado la vida por mi gorra del hospital».
+
+«Un poco».
+
+«Que sepas que es la más fea que tengo».
+
+«Ya lo sé».
+
+«Pues eso». Me la puso en la cabeza, mojada y todo. «Vámonos antes de que te salpique otra».
+
+En el coche de vuelta no puso Estopa. Puso la calefacción, que en Vera no se pone nunca, y me dejó secarme las zapatillas en el salpicadero, que no me deja nunca. A la altura de los invernaderos me cogió la mano por encima de la palanca de cambios y me la apretó sin mirarme.
+
+Y supe que no me iba a contar lo de la psicóloga. Ni ese día ni esa semana. Y que no era porque no me quisiera, sino al revés.
+
+Yo tampoco le conté lo del chaval de la cazadora roja. Ni lo del pescador. Ni lo del picaporte.
+
+Así que volvimos a casa los dos con un secreto más y dos kilos de gambas que acabaron en la basura.
+
+---
+
+El domingo bajé a la tienda de mi abuelo después de comer.
+
+Estaba en el banco de trabajo, como siempre, con la radio puesta, un partido de fútbol que no escuchaba. No me preguntó nada. Me dio unas pinzas. Yo se las iba pasando cuando las pedía, la de punta fina, la de punta curva, la que tiene un trozo de cinta aislante porque se le rompió el mango en 1987.
+
+A media tarde le pregunté, como quien no quiere la cosa:
+
+«Abuelo. ¿Tú tenías un amigo en Garrucha? De pequeño. Uno que pescaba».
+
+Dejó las pinzas. No mucho. Un poco. Lo justo.
+
+«Tuve muchos amigos en Garrucha. Yo nací allí».
+
+«No lo sabía».
+
+«No me lo has preguntado nunca». Volvió a coger las pinzas. «¿Por qué?».
+
+«Por nada. Un señor en el espigón. Dijo que una vez vio el mar pararse. Con un amigo suyo que luego puso una relojería».
+
+Mi abuelo no contestó. Siguió con lo suyo, una ruedecita del tamaño de una lenteja. Pero se le olvidó soplar, y él siempre sopla antes de cerrar una caja, y la cerró sin soplar, y se dio cuenta, y la volvió a abrir, y sopló, y la cerró. Todo muy despacio.
+
+«La gente mayor dice muchas cosas, Edu», dijo al fin. «Ten cuidado con las rocas del espigón. Están muy resbaladizas».
+
+Yo no le había dicho nada de las rocas.
+
+Me quedé mirándolo. Él no levantó la vista de la lupa. En el dintel, Segundero se ahuecó las plumas y cerró un ojo, como si se fuera a dormir. O como si se riera.
+
+Antes de cerrar entró la señora Pilar, la del patio, con una maceta pequeña envuelta en papel de periódico. Un esqueje de geranio. Se lo dejó a mi abuelo en el mostrador, entre dos despertadores destripados.
+
+«Para la ventana de la trastienda», dijo. «Que esto está muy triste, Tomás. Tanto reloj y ni una flor».
+
+«Los relojes no necesitan flores, Pilar».
+
+«Los relojes no. Tú sí». Luego me miró a mí, por encima de las gafas, de arriba abajo, despacio, como se mira un melón en el mercado. «Este niño está creciendo muy deprisa».
+
+«Es lo que hacen los niños», dijo mi abuelo.
+
+«No todos a la vez». Me dio dos golpecitos en la mejilla con un dedo que olía a tierra. «Riégalo tú, que tu abuelo se olvida. Por la noche. Que es cuando les gusta».
+
+«¿Por la noche?».
+
+«Como a todo lo bueno», dijo. Y se fue, con su bata de flores y sus zapatillas de andar por casa, y la campanilla de la puerta sonó dos veces aunque solo la había abierto una.
+
+Esa noche, a las once y veinte, me llegó un mensaje de Bruno. El primero desde el jueves.
+
+**Bruno:** perdón
+
+Solo eso. Una palabra. Me quedé mirándola en la oscuridad sin saber de qué me pedía perdón, si de la cara del vestuario, del visto del jueves o de algo que todavía no había hecho.
+
+Lo supe diez minutos después.
+
+---
+
+### 7. Lo que Bruno vio
+
+A las once y media de la noche, el móvil se me volvió loco.
 
 Primero una notificación. Luego diez. Luego el móvil vibrando sin parar encima de la mesilla, arrastrándose solo hacia el borde como un bicho que intenta escaparse. Solicitudes de seguimiento de cuentas que no conocía. Mensajes de números sin nombre. *eres tú el del vídeo??* *cómo lo haces bro* *pásame la app*. Un audio de alguien que solo se reía. Una cuenta sin foto que me escribió cuatro veces seguidas, a la misma hora exacta, la misma frase: *¿dónde es esto?*
 

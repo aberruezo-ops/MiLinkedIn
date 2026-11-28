@@ -3,7 +3,26 @@
 
 **Regla de oro del libro I: Edu cree que es el único.** No conoce a nadie con un don como el suyo. Se lo cuestiona todo: ¿estoy enfermo, estoy loco? Esa soledad es el motor emocional. **Solo en el final descubre que hay más, y ese descubrimiento desencadena el golpe que abre el libro II.**
 
-Narrador: Edu Moral, 12 años. Lugar: Vera (Almería), con Garrucha, el mar y los invernaderos de fondo. Extensión prevista: 65.000 palabras.
+Narrador: Edu Moral, 12 años. Lugar: Vera (Almería), con Garrucha, el mar y los invernaderos de fondo. Extensión: unas 60.000 palabras (dic. 2026).
+
+## Numeración (diciembre de 2026: de 24 a 28 capítulos)
+
+Se añadieron cuatro capítulos nuevos y se renumeró el manuscrito. Las referencias «cap. X» de la biblia, de este esquema (más abajo) y de los documentos anteriores usan la **numeración antigua**. Equivalencias:
+
+| Antiguo | Nuevo | Título |
+|---|---|---|
+| 1-5 | 1-5 | igual |
+| (nuevo) | 6 | El malecón: Garrucha con Marta; Edu le cuenta el acoso; Iván le salva en el espigón («Qué canijo»); el pescador que vio el mar pararse con Tomás en 1964; Pilar y el esqueje |
+| 6 | 7 | Lo que Bruno vio |
+| 7-12 | 8-13 | igual |
+| 13-15 | 14-16 | igual |
+| (nuevo) | 17 | El Indalo: Edu y Nora en Mojácar con Íñigo; el reloj de la mili de Raúl, parado en las 4:17, que Íñigo guarda; la fuente de trece caños se para; «Si Edu pregunta por mí, dile que cuente» |
+| (nuevo) | 18 | Fuera de juego: el partido de Dani; su padre usa el mote desde la grada; Edu se ancla sin girar; Dani vio a Marcos en el pasillo y no recuerda su cara; Bienestar+ sabe dónde ha estado Edu |
+| 16-19 | 19-22 | igual |
+| (nuevo) | 23 | La llave: Tomás enseña a Edu a dar cuerda («le das un poco de tu fuerza»); el cuarto de Raúl con la chaqueta y el ticket del cruasán; en el taller el cronómetro cuenta solo hasta 12 y una figura en el cristal pide silencio; llamada a Nora («está dorado»); Tomás a Ernesto a las 4:17: «Ya está cerca. Esta semana» |
+| 20-24 | 24-28 | igual |
+
+Partes: I (1-7), II (8-13), III (14-23), IV (24-28). Archivos: `capitulos-01-03`, `04-07`, `08-13`, `14-18`, `19-21`, `22-25`, `26-28`.
 
 ## Parte I. El segundo de más (cap. 1 a 6)
 

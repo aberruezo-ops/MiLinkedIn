@@ -3,7 +3,7 @@
 
 ---
 
-### 7. El Programa de Bienestar
+### 8. El Programa de Bienestar
 
 Mi madre llegó de la guardia a las ocho y diez, que es la hora a la que llega cuando la noche ha ido mal. Si ha ido bien, llega a las ocho menos cuarto. Si ha ido muy mal, no llega, y me manda un audio desde el coche, parada en el arcén de la autovía, diciendo que está bien y que me tome la leche.
 
@@ -219,7 +219,7 @@ No se lo había contado a nadie. Nunca.
 
 ---
 
-### 8. Nora no habla
+### 9. Nora no habla
 
 El miércoles intenté hablar con Bruno.
 
@@ -479,7 +479,7 @@ Esa noche me quedé despierto pensando en la vela.
 
 ---
 
-### 9. La deuda
+### 10. La deuda
 
 A los científicos de verdad no los fotografían nunca el sábado por la noche, solos en su habitación, con un cronómetro de móvil y una libreta de pastas rojas, intentando averiguar cuánto cuesta una cosa que no deberían estar haciendo. Pero la ciencia es así de ingrata.
 
@@ -639,7 +639,7 @@ Blanco como el de una persona de setenta años.
 
 ---
 
-### 10. El chico de la escalera
+### 11. El chico de la escalera
 
 Estuve dos días sin ir.
 
@@ -820,7 +820,7 @@ Lo que me quitaba el aliento era otra cosa: que la doctora Ibarra sabía cómo s
 
 ---
 
-### 11. Lo que escondía la relojería
+### 12. Lo que escondía la relojería
 
 Esa noche no pude dormir.
 
@@ -970,7 +970,7 @@ Me quedé mirando aquella firma, con los dedos fríos, mientras en el patio de l
 
 ---
 
-### 12. 4:17
+### 13. 4:17
 
 Lo recuerdo todo. Esa es la mala noticia.
 

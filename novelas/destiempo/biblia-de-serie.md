@@ -245,7 +245,7 @@ Lo extraordinario ocurre en el barrio con naturalidad, sin explicación y sin qu
 
 **Indicación del autor (noviembre de 2026): más magia, más sobrenatural.** Que lo extraño aparezca en casi todos los capítulos, no solo en los momentos del don. Sin romper la regla de oro del libro I: lo sobrenatural es del lugar y de los objetos, nunca otra persona con don a la vista de Edu antes del cap. 22.
 
-Ya escrito en el libro I:
+Ya escrito en el libro I (numeración antigua de 24 capítulos; equivalencias en `01-el-segundo-de-mas/esquema.md`):
 - Cap. 1: en el instante congelado, Lucía queda en el aire a mitad de su baile y su vídeo sale con un fotograma larguísimo. Una paloma gris de pata torcida (Segundero) es lo único que se mueve además de Edu.
 - Cap. 2: Segundero llega a la tienda cada día a las cinco en punto aunque ningún reloj esté en hora. El levante devuelve el globo del sexto cumpleaños de Edu. Tras los doce minutos, la silla de Raúl está separada de la mesa, tibia, y huele a su colonia; Edu tiene la cara mojada y cansada de reír. Es el «Hola, papá» del cap. 24 visto desde fuera. El móvil está en el bolsillo del pijama (lo exige la grabación del cap. 24).
 - Cap. 3: el reloj digital de la farmacia marca 4:17 un instante. El segundero del reloj de clase tiembla en el sitio cuando Nora pasa por debajo (pista: los relojes fallan cerca de un intervalo). Nora dibuja círculos de colores en su libreta.
@@ -269,6 +269,7 @@ Ya escrito en el libro I:
 - Cap. 21: en el clavo del despacho hubo primero un reloj (quitado el día que se borró Marcos) y después la foto.
 - Cap. 24: la noche del funeral, con Marta e Íñigo, Edu escribe 8:43 en la última casilla de la hoja de récords. En el instituto, gestos pequeños de Lucía, Sergio y Dani.
 - Interludios II (tras el cap. 12) y III (tras el cap. 19): grupo de clase, notificaciones de Bienestar+ (la de Bruno usa su herida familiar), hoja suelta del cuaderno de R. M., libreta de Nora (Tomás «dorado, cada día un poco menos»; Pablo y Leyre), pósit de Marta, audios de Bruno, registro interno: sujeto_0412 (Edu), sujeto_0388 rechaza ser recurso de proximidad (Nora; refuerza su «no soy eso» del cap. 18), T. M. sin lecturas desde 1971.
+- Capítulos nuevos (numeración nueva): 6, el mar de Garrucha se para a veces («el que lo ve ya no se olvida»), Iván descarga cajas a doble velocidad y saca a Edu de las rocas; 17, en Mojácar la fuente de trece caños se para tres segundos y Nora lo niega; 18, un trozo de cañaveral queda quieto contra el levante donde está Marcos; 23, el cronómetro de Raúl cuenta solo de 0 a 12 en el taller y una figura en el cristal se lleva un dedo a los labios; Segundero roba tornillos desde hace cuarenta años. Por comprobar: que la fuente de Mojácar tenga trece caños y que haya autobús de línea Vera-Mojácar.
 
 **Reglas.** Lo mágico nunca se explica del todo. Nadie dice «¡es magia!». Los adultos lo tratan como normal. Y siempre tiene relación con el tiempo.
 
