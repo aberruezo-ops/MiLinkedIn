@@ -524,25 +524,43 @@ Bruno nos miró a uno y a otra y levantó las cejas hasta los rizos. No dijo nad
 
 ---
 
-La seguimos en bici, que es la forma menos heroica que existe de seguir a alguien. El coche de la doctora, un utilitario gris con un abollón en la puerta, salió por la carretera de Garrucha, pasó la rotonda de la autovía y se metió en el polígono, que es donde Vera deja de tener escaparates y se llena de naves, de palés y de camiones aparcados. Detrás de la última calle ya no hay pueblo: empiezan los invernaderos y no se acaban hasta el mar.
+No la seguimos. La miramos.
 
-Seguirla no fue tan fácil como suena.
+Esa fue la idea de Bruno, y era tan suya que tardé un rato en entenderla. Si las pulseras chivan dónde está cada uno todo el rato, y él se había metido en medio de lo que chivaban, entonces la pulsera de la doctora también chivaba. A él.
 
-Bruno tenía una bici de montaña con veintiuna marchas de las que usaba dos. Yo llevaba la de mi padre, que había bajado del trastero esa mañana con las ruedas deshinchadas y una telaraña en el sillín, y que me quedaba grande, así que pedaleaba de pie, como un mono en un triciclo. Nora apareció con una bici de paseo de su tía, holandesa, negra, enorme, con una cesta de mimbre delante y un timbre que sonaba como una campanilla de iglesia. Iba sentada muy recta, muy digna, sin despeinarse, como si fuera a comprar el pan en 1950.
+«Nos espían con un mapa», dijo, abriendo el portátil en el banco de la plaza, delante de la fuente de los Cuatro Caños. «Pues yo también tengo mapa».
 
-«No digáis nada», dijo antes de que dijéramos nada.
+En la pantalla había un plano de Vera, gris, con las calles en blanco. Y un puntito azul que parpadeaba en el aparcamiento de profesores del instituto.
 
-«No iba a decir nada», dijo Bruno.
+A las tres y diez, el puntito se movió.
 
-«Ibas».
+«Objetivo en marcha», dijo Bruno, con voz de navegador de coche. «Sale por la calle del instituto. Gira a la derecha. Gira a la izquierda. Se salta un ceda el paso. Muy mal, doctora, muy mal».
 
-En la rotonda de la autovía, a Bruno se le salió la cadena. Se bajó, se manchó las manos de grasa hasta los codos, soltó una palabra que no repito y volvió a subir, y para entonces el coche gris ya era un punto. Pedaleamos como locos por el arcén, con los camiones pasando tan cerca que el aire nos empujaba hacia la cuneta. Uno nos pitó. Nora le contestó con el timbre de iglesia, muy seria, y Bruno se rio tanto que casi se cae.
+«Bruno», dijo Nora.
 
-En la primera calle del polígono, un perro sin collar salió de detrás de unos palés y se puso a perseguirnos. No era grande, pero era muy decidido. Nos siguió dos calles, ladrando, mordiendo el aire a la altura de mis tobillos, hasta que Nora frenó en seco, se bajó de la bici, se agachó delante de él y le miró a los ojos.
+«Rotonda. Primera salida. Carretera de Garrucha». Se le fue la voz de navegador. «Va hacia el polígono».
+
+El puntito azul se metió por las calles de las naves, dio dos vueltas, como si buscara aparcamiento, y se quedó quieto.
+
+«Ahí», dijo Bruno. «Calle once. Al fondo».
+
+Y echamos a correr.
+
+El polígono de Vera está a quince minutos andando del centro si andas, y a ocho si corres como tres idiotas con una mochila llena de cables. Es donde el pueblo deja de tener escaparates y se llena de naves, de palés, de camiones aparcados y de talleres con la persiana a medio subir y una radio puesta. Detrás de la última calle ya no hay pueblo: empiezan los invernaderos y no se acaban hasta el mar.
+
+Bruno corría con el portátil abierto en las manos, como un camarero con una bandeja, mirando la pantalla y no el suelo. Tropezó tres veces. A la tercera, Nora le quitó el portátil, lo cerró y se lo metió debajo del brazo.
+
+«Tú corres», le dijo. «Yo miro».
+
+«¡Pero si no sabes leer el mapa!».
+
+«Es un punto azul, Bruno. Hasta Segundero sabe leer un punto azul».
+
+En la calle siete, un perro sin collar salió de detrás de unos palés y se puso a perseguirnos. No era grande, pero era muy decidido. Nos siguió dos calles, ladrando, mordiendo el aire a la altura de mis tobillos, hasta que Nora se paró en seco, se agachó delante de él y le miró a los ojos.
 
 El perro se paró. Gimió. Se tumbó panza arriba.
 
-Nora le rascó la tripa dos segundos, se volvió a subir a la bici y siguió pedaleando como si nada.
+Nora le rascó la tripa dos segundos, se levantó y siguió andando como si nada, con el portátil debajo del brazo.
 
 «¿Qué le has hecho?», le pregunté.
 
@@ -550,7 +568,15 @@ Nora le rascó la tripa dos segundos, se volvió a subir a la bici y siguió ped
 
 Bruno y yo nos miramos. No dijimos nada. Ya había empezado a acostumbrarme a no decir nada con Nora.
 
-Se paró delante de una nave blanca de dos plantas.
+Al fondo de la calle once, el utilitario gris de la doctora, con su abollón en la puerta, estaba aparcado delante de una nave blanca de dos plantas. Ella seguía dentro, hablando por el móvil. Nos escondimos detrás de un contenedor, jadeando. Bruno se puso el inhalador en la boca y apretó dos veces.
+
+«Seis minutos al teléfono», susurró, mirando el portátil por encima del hombro de Nora. «Está nerviosa. Cuando está nerviosa, habla mucho».
+
+«¿Cómo sabes tú eso?».
+
+«Porque su pulsera me lo dice». Se le torció la boca. «Qué asco de aparato, ¿eh? Y qué útil».
+
+La doctora colgó. Salió del coche. Se quedó un momento mirando la nave, con las llaves en la mano, como quien mira la puerta de un examen.
 
 No tenía cartel. No tenía número. Tenía las ventanas con ese cristal que es espejo por fuera y una puerta de metal sin pomo. En la acera, ni una colilla. Eso fue lo que me puso los pelos de punta: en una calle así siempre hay colillas.
 
@@ -598,13 +624,27 @@ Una sala de espera. Sofás de colores. Juguetes en un cesto. Un mural en la pare
 
 Vacía.
 
-La segunda puerta. Una habitación con una cama pequeña, una mesilla y un oso de peluche sentado en la almohada. La cama estaba hecha. En la pared había rayas de lápiz, de las de medir a un niño, con fechas. La última era de hacía dos años.
+La segunda puerta. Un almacén. Estanterías metálicas del suelo al techo, como las de un supermercado, y en cada balda, cajas de plástico transparente con una etiqueta impresa.
 
-«Edu», dijo Nora. Se había pegado a la pared. «Aquí ha habido críos».
+Me acerqué a la primera. Dentro había un guante de niño, de lana roja. La etiqueta decía: *Vera, balcón, 4:17. Devuelto. No reclamado.* En la siguiente, una llave de buzón. *Garrucha, 4:18. Devuelto. No reclamado.* Una dentadura postiza. Un chupete. Una carta sin abrir, con sellos de hace cuarenta años. Un zapato de bebé.
 
-«¿Los oyes?».
+Cientos de cajas. Miles. Todo lo que el levante había devuelto a la comarca en años, recogido antes de que nadie lo encontrara, etiquetado y guardado en un polígono.
 
-«No. Ya no hay nadie. Pero se queda». Tragó. «Como el olor a tabaco en un abrigo».
+«No las devuelve el viento», dije, y me salió un hilo de voz. «Las devuelven... y estos las cogen antes».
+
+«Edu», dijo Nora. Se había pegado a la pared, con las manos blancas. «Aquí hay muchísima pena».
+
+«¿De quién?».
+
+«De todos los que buscaron estas cosas y no las encontraron». Tragó. «Se queda pegada. Como el olor a tabaco en un abrigo».
+
+En la última estantería, a la altura de mis ojos, había una caja con una etiqueta escrita a mano, no impresa. Con una letra que conocía. Recta, de ingeniero.
+
+*Para Edu. Cuando venga.*
+
+Estaba vacía.
+
+Metí la mano en el bolsillo de la sudadera y apreté el cronómetro, frío, con su 0:12 en la pantallita. Alguien lo había sacado de esa caja antes que ellos. Alguien había preferido que me llegara por el viento, a las cuatro y diecisiete, en mitad de un salar, antes que dejarlo aquí etiquetado.
 
 «¿Puedes seguir?».
 
@@ -776,7 +816,7 @@ Los relojes hicieron tic.
 
 «Está loca», dijo Bruno. «Edu, está loca, vámonos».
 
-«No está loca», dijo Nora. Tenía los ojos cerrados y una gota de sangre en el labio de arriba. «Ojalá. Está... no hay nada más ahí dentro. Solo él. Es como una casa con una sola habitación encendida».
+«No está loca», dijo Nora, en un susurro ronco. Tenía los ojos cerrados y las manos blancas hasta las muñecas. «Ojalá. Está... no hay nada más ahí dentro. Solo él. Es como una casa con una sola habitación encendida».
 
 La doctora la miró. La miró de verdad, por primera vez, con una atención nueva, y a Nora se le subieron los hombros hasta las orejas.
 

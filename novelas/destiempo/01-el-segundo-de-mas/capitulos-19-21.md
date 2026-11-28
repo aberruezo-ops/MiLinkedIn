@@ -168,7 +168,7 @@ Olía a pescado y a gasoil. Tenía la cabeza sobre algo blando, que resultó ser
 
 «Te faltan dos». Se le rompió la voz. «No vuelvas a hacerme esto nunca».
 
-Tenía la nariz llena de sangre seca y no era la mía: era la suya. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. Me había metido en el cuartucho, había atrancado la puerta con dos cajas de pescado y se había sentado en el suelo con mi cabeza en las rodillas. Los de gris habían vuelto al puerto a los diez minutos. Habían pasado dos veces por delante de la puerta. Nora los había oído, o más bien había oído el hueco que dejaban.
+Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de yeso, y le temblaban. Hablaba en un susurro, porque no le quedaba más voz. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. Me había metido en el cuartucho, había atrancado la puerta con dos cajas de pescado y se había sentado en el suelo con mi cabeza en las rodillas. Los de gris habían vuelto al puerto a los diez minutos. Habían pasado dos veces por delante de la puerta. Nora los había oído, o más bien había oído el hueco que dejaban.
 
 «Y no han entrado», dijo Bruno, que estaba sentado en un cubo dado la vuelta, pálido como una pared. «Porque ella ha hecho una cosa».
 

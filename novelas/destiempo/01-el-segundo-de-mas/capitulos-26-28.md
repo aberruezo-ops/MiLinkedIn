@@ -54,7 +54,7 @@ No fue un grito de miedo. Fue como si le hubieran metido un cuchillo por el oíd
 
 «¿Qué calle?».
 
-«Arriba. Fuera. Hay... cien, doscientos. Les acaba de llegar algo. A todos a la vez. Y tienen... tienen todos el mismo miedo, el mismo, igual, como una nota...». Le salía sangre de la nariz, de las dos ventanas, y de un oído. «No puedo. No puedo. Apágalo».
+«Arriba. Fuera. Hay... cien, doscientos. Les acaba de llegar algo. A todos a la vez. Y tienen... tienen todos el mismo miedo, el mismo, igual, como una nota...». La voz se le rompía en trozos, cada vez más pequeña, y tenía las manos blancas, de cera, y frías, y los labios se le estaban poniendo morados. «No puedo. No puedo. Apágalo».
 
 «He pedido un poco de ayuda», dijo la voz, amable. «Gente del polígono. Trabajadores de los invernaderos. Gente que pasaba. Cada uno ha recibido lo suyo: a uno le he dicho que su hijo no contesta, a otra que hay un escape de gas, a otro que mire en esa puerta. Nadie les ha mandado venir. Vienen solos. No vais a poder salir sin empujar a una señora de setenta años, y vosotros no sois de empujar. Eso sí lo sé».
 
@@ -102,7 +102,7 @@ Se le escapó algo que casi era una risa y casi era un sollozo.
 
 «Cuatro que toques».
 
-«El suelo. Frío. Tus manos. La sangre». Respiró. «Mi libreta».
+«El suelo. Frío. Tus manos. Mis manos, que no las noto». Respiró. «Mi libreta».
 
 «Tres que oigas».
 
@@ -124,7 +124,7 @@ Abrió los ojos. Los tenía rojos y enormes y clavados en mí.
 
 «Chocolate», dijo. «El del termo. Me acuerdo».
 
-Y se le fue. Lo vi irse, como aquella tarde en el cerro: la ola que se retira. Se quedó sentada en el suelo, temblando, con la cara llena de sangre, pero entera.
+Y se le fue. Lo vi irse, como aquella tarde en el cerro: la ola que se retira. Se quedó sentada en el suelo, temblando, con la cara llena de lágrimas y las manos recuperando el color poco a poco, pero entera.
 
 Miré la pulsera. 68.
 
@@ -602,7 +602,7 @@ Nadie dijo nada. En la tienda, al otro lado de la puerta, uno de los últimos re
 
 Yo me había quedado de pie, con las manos abiertas y el cronómetro apretado en una de ellas sin saber cuándo lo había sacado. Era su voz. Tres años intentando acordarme de cómo sonaba, y sonaba exactamente así, un poco ronca al final de las frases.
 
-No me había olvidado de él. Lo veía. Cada vez. Cada apagón que yo había contado como una multa era una visita. Doce minutos, uno, cuatro, nueve, dieciséis. Me sentaba con mi padre y le contaba cosas, y luego volvía y no me acordaba de nada, y me limpiaba la sangre de la nariz pensando que estaba enfermo.
+No me había olvidado de él. Lo veía. Cada vez. Cada apagón que yo había contado como una multa era una visita. Doce minutos, uno, cuatro, nueve, dieciséis. Me sentaba con mi padre y le contaba cosas, y luego volvía y no me acordaba de nada, y me miraba los dedos arrugados de viejo pensando que estaba enfermo.
 
 «Hay más», dijo Nora, muy bajito.
 
@@ -695,6 +695,66 @@ Nora me miró. Estaba asustada, y era la primera vez que me dejaba verlo sin esc
 En mi mano, el reloj de mi abuelo hizo tic.
 
 Y siguió andando.
+
+---
+
+Fue Bruno el que lo vio primero. Estaba mirando por la ventanita del cuartucho, hacia el patio, con la boca abierta.
+
+«Tío», dijo. «Las flores».
+
+Me asomé.
+
+En el balcón de la señora Pilar, los geranios que florecían de noche, los de color rosa fosforito que yo llevaba viendo abrirse bajo la farola desde que tenía memoria, se estaban cerrando. Todos a la vez. No como se cierran las flores, despacio, al amanecer. Como se cierra un puño. Y luego, uno detrás de otro, empezaron a soltar los pétalos. Caían al patio en silencio, girando, como confeti de una fiesta que se ha acabado de golpe, y se quedaban en las baldosas, rosas, y en un segundo ya no eran rosas, eran marrones, secos, como si llevaran cien años en el suelo.
+
+En la cocina de la señora Pilar se apagó la luz.
+
+La tos se paró.
+
+Y en mi bolsillo vibró el móvil. Uno solo. El tono grave, otra vez.
+
+Lo saqué con los dedos torpes. La pantalla blanca. El reloj de arena dentro del círculo.
+
+**PRIMER VENCIMIENTO: TITULAR Π (P. ALCARAZ).**
+**FECHA: HOY, 04:17.**
+**TIEMPO RESTANTE: 6 h 47 min.**
+
+Y debajo, con su puntito de escribiendo, tranquila, amable, como quien te da las buenas noches:
+
+*Los veintiún días son para todos, Eduardo. Pero alguien tiene que ser la primera. He pensado que te ayudaría empezar por quien más quieres después de tu familia. Así sabrás enseguida si sabes hacerlo.*
+
+Nora se había tapado la boca. Bruno miraba la pantalla por encima de mi hombro y no respiraba.
+
+«Ciento doce años», dijo Nora, muy bajito. «Lleva ciento doce años viviendo de segundos prestados. Si se los cobran de golpe...».
+
+No acabó. No hacía falta.
+
+Seis horas y cuarenta y siete minutos. Y yo no sabía dar. Yo solo sabía estirar lo que no era mío. Me lo habían dicho mi abuelo y mi padre, cada uno con su letra.
+
+Me miré las manos.
+
+Manos de futbolista, me había dicho mi abuelo. Que no sabían dar cuerda. Pero el domingo, en su salón, con un reloj de cliente que llevaba años muerto, a la quinta vez, había notado el muelle apretarse entre los dedos como una respiración que se contiene. Y había soltado. Y el reloj había echado a andar.
+
+*Le das un poco de tu fuerza a una cosa parada, y la cosa anda. Y tú te quedas con un poco menos.*
+
+Él no me estaba enseñando a arreglar relojes.
+
+Nunca me había enseñado a arreglar relojes.
+
+Abrí la puerta del cuartucho. El patio estaba oscuro y olía a flores muertas. Arriba, la ventana de la señora Pilar era un cuadrado negro.
+
+«Edu», dijo Nora detrás de mí. «No sabes si puedes».
+
+«Ya lo sé».
+
+«Te puede costar lo que le costó a él».
+
+«Ya lo sé».
+
+Segundero echó a volar desde mi hombro, cruzó el patio en línea recta y se posó en la barandilla del balcón de Pilar. Se quedó mirándome con su ojo naranja. Esperando. Como llevaba cuarenta años esperando a alguien en un dintel, a las cinco menos diez.
+
+Eran las nueve y media de la noche.
+
+Subí las escaleras corriendo. Por primera vez desde aquel martes de lluvia, sin contar los escalones.
 
 ---
 

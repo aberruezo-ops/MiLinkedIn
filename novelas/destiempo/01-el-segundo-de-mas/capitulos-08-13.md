@@ -349,7 +349,7 @@ Fue un segundo. Nora se quedó muy quieta, con la tapa del termo a medio camino 
 
 Miré. A unos cien metros, en el otro banco del mirador, una mujer mayor con un abrigo oscuro lloraba sin hacer ruido, con un pañuelo en la boca. Nada raro. Gente que sube a llorar a un cerro hay siempre.
 
-«Me pasa a veces con la gente», dijo Nora, y tenía los ojos llenos de lágrimas y un hilo de sangre en la nariz. «Cuando hay mucho… mucho de algo… me duele aquí». Se tocó la frente. «Es como estar en un sitio donde todos gritan y nadie se entera».
+«Me pasa a veces con la gente», dijo Nora, con los ojos llenos de lágrimas y una voz que se le iba apagando como una radio sin pilas. Se miró las manos: estaban blancas, blancas de cera, como si se le hubiera ido la sangre de los dedos. «Cuando hay mucho… mucho de algo… me duele aquí». Se tocó la frente. «Es como estar en un sitio donde todos gritan y nadie se entera».
 
 Me asusté. Lo normal. Y cuando me asusto, se me acelera todo, y entonces vi en su cara el miedo de que me pasara a mí delante de ella.
 
@@ -369,11 +369,11 @@ No me miró.
 
 «Un banco», dije yo en su lugar, bajito. «Una pita. Un termo. Tu libreta. El mar».
 
-Me miró. Con los ojos llenos de lágrimas y la nariz sangrando, me miró.
+Me miró. Con los ojos llenos de lágrimas y las manos blancas apretadas contra el pecho, me miró.
 
 «Cuatro cosas que toques», dije. Y ella repitió, con la voz hecha trizas: «La madera del banco. Mis pantalones. El lápiz. Tu mano».
 
-Le había cogido la mano sin darme cuenta. Estaba helada.
+Le había cogido la mano sin darme cuenta. Estaba helada, helada de verdad, como si la hubiera tenido metida en el congelador.
 
 «Tres que oigas».
 
@@ -397,7 +397,7 @@ Me había quedado con la boca abierta. Nora tenía los ojos cerrados y no sé si
 
 Lo del terremoto lo sabe cualquiera en Vera, viene en los folletos del ayuntamiento. Lo que no viene en los folletos es que a veces, si estás muy quieto, todavía se oye la campana.
 
-A Nora se le fue quitando, poco a poco, como una ola que se retira. Se sentó recta. Se limpió la sangre con la manga, con cara de cabreo, y me dijo, con la voz todavía rota:
+A Nora se le fue quitando, poco a poco, como una ola que se retira. Se sentó recta. Se frotó las manos, que poco a poco recuperaban el color, con cara de cabreo, y me dijo, con la voz todavía rota, en un susurro que casi no le salía:
 
 «Eso no es justo».
 
@@ -541,9 +541,9 @@ Miré la pantalla. Eran las 23:40. Anoté en la libreta: *Prueba 1. 1 segundo. H
 
 Y entonces el suelo se acercó muy deprisa.
 
-Me desperté con la mejilla contra la baldosa y un zumbido en los oídos. En el móvil, 23:41. Un minuto. Un minuto exacto sin acordarme de nada. Me levanté mareado, con un sabor metálico en la boca. Un hilo caliente me bajaba de la nariz.
+Me desperté con la mejilla contra la baldosa y un zumbido en los oídos. En el móvil, 23:41. Un minuto. Un minuto exacto sin acordarme de nada. Me levanté mareado, con un sabor metálico en la boca. Me miré las manos. Tenía las yemas de los dedos arrugadas, blancas, como cuando te pasas una hora en la bañera. Como las de un viejo.
 
-Escribí: *Prueba 1: 1 segundo, 1 minuto de apagón.*
+Escribí: *Prueba 1: 1 segundo, 1 minuto de apagón. Dedos arrugados (¿?). Se pasa en 5 min.*
 
 Debería haberlo dejado ahí. Lo sé. Ahora lo sé. Pero tenía doce años y una libreta, y los científicos de doce años piensan que dos datos son mejor que uno.
 
@@ -581,7 +581,7 @@ La habitación estaba vacía. Mi cama, mi silla, mi mochila tirada.
 
 «Uno… dos… tres…», conté, con la voz de disco lento, mirando el sitio vacío donde no había nadie. Y cerré la puerta.
 
-Apagón. Desperté a las 00:14. Nueve minutos, justo. Me sangraba la nariz en dos hilos y me temblaban las piernas. En el cristal de la ventana solo estaba yo, con cara de muerto. Me dije que había sido el reflejo de la puerta del armario. Me lo dije varias veces. La puerta del armario estaba cerrada.
+Apagón. Desperté a las 00:14. Nueve minutos, justo. Me pitaban los oídos con un pitido agudo, de tele vieja, y tenía las yemas de los diez dedos arrugadas hasta la segunda falange, y me temblaban las piernas. En el cristal de la ventana solo estaba yo, con cara de muerto. Me dije que había sido el reflejo de la puerta del armario. Me lo dije varias veces. La puerta del armario estaba cerrada.
 
 *Prueba 4. Cuatro segundos. 00:20.* Apagón. A las 00:36. Dieciséis minutos. Vomité en la papelera.
 

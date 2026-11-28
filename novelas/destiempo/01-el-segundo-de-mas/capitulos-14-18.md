@@ -364,9 +364,9 @@ Pasó un segundo. Dos. Cinco. Noté el picaporte, ahí, tibio, ofreciéndose. No
 
 Los zapatos siguieron andando. Hacia la fotocopiadora. Se oyó la máquina arrancar con su zumbido de nevera vieja.
 
-Nora tenía una gota de sangre en la nariz. Se la limpió con el dorso de la mano antes de que yo pudiera decir nada.
+Nora tenía las manos blancas, de cera, apretadas contra los auriculares. Se las metió en los bolsillos antes de que yo pudiera decir nada.
 
-«Ocho», dijo, sin voz. «Te lo he dicho».
+«Ocho», dijo, sin voz. Literalmente sin voz: le salió solo aire. «Te lo he dicho».
 
 Devolvimos la carpeta, la llave bajo la mandarina, el pomo hacia arriba. Salimos por el otro lado del pasillo, sin mirar hacia la fotocopiadora. No sé quién estaba allí. Sé que en el instituto nadie lleva zapatos grises.
 
