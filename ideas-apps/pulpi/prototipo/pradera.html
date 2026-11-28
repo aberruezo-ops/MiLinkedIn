@@ -119,7 +119,7 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
         <button class="card" id="go1"><img src="img/pulpi-base.png" alt=""><b>Busca las a</b><span>con Pulpi</span></button>
         <button class="card" id="go2"><img src="img/posi-base.png" alt=""><b>Sopa de vocales</b><span>con Doña Posi</span></button>
       </div>
-      <p class="note">Prototipo para probar con niños de 4 a 6 años. Sube el volumen: las instrucciones se oyen.</p>
+      <p class="note">Prototipo para probar con niños de 4 a 6 años. Sube el volumen: Pulpi y Doña Posi te hablan.</p>
     </div>
 
     <div id="play"></div>
@@ -165,7 +165,29 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
       speechSynthesis.speak(u);
     } catch (e) {}
   }
-  $('sayBtn').onclick = () => say(lastSaid, $('caption').textContent);
+  /* Voces grabadas con acento de España (Piper, es_ES-sharvard-medium) y entonación trabajada.
+     Si un audio no carga, habla la voz del navegador con el mismo texto. */
+  let voiceAudio = null, lastTalk = null;
+  function stopVoice() {
+    if (voiceAudio) { voiceAudio.onended = voiceAudio.onerror = null; voiceAudio.pause(); voiceAudio = null; }
+    if ('speechSynthesis' in window) try { speechSynthesis.cancel(); } catch (e) {}
+    duck(false);
+  }
+  function talk(keys, text, caption) {
+    lastTalk = [keys, text, caption];
+    $('caption').textContent = caption || text;
+    stopVoice();
+    const q = [...keys];
+    const fallback = () => { voiceAudio = null; duck(false); say(text, caption); };
+    const next = () => {
+      if (!q.length) { voiceAudio = null; duck(false); return; }
+      const a = new Audio('audio/voz/' + q.shift() + '.mp3'); voiceAudio = a; duck(true);
+      a.onended = next; a.onerror = fallback;
+      a.play().catch(fallback);
+    };
+    next();
+  }
+  $('sayBtn').onclick = () => lastTalk ? talk(...lastTalk) : say(lastSaid, $('caption').textContent);
 
   /* Música de fondo y efectos grabados. La música baja mientras habla un personaje. */
   const MUSIC_VOL = .28, DUCK_VOL = .1;
@@ -229,11 +251,11 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
           const t = play.querySelector('.trash:not(.gone)'); if (t) { t.classList.add('gone'); setTimeout(floaty, 150); }
           setBuddy(found % 2 ? 'img/pulpi-alegre.png' : 'img/pulpi-sorpresa.png', true);
           if (found === TOTAL) setTimeout(finish1, 700);
-          else say(pick(['¡Muy bien! Es la a.', '¡Otra a! Sigue buscando.', '¡Esa sí! a de agua.']));
+          else { const n = Math.floor(Math.random() * 3); talk(['pulpi-bien-' + (n + 1)], ['¡Muy bien! ¡Es la a!', '¡Otra a! Sigue buscando.', '¡Esa sí! A, de agua.'][n]); }
         } else {
           b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); soft();
           setBuddy('img/pulpi-timido.png');
-          say(`Esa es la ${ch}. Busca la a.`);
+          talk(['pulpi-esa-' + ch, 'pulpi-busca-a'], `Esa es la ${ch}. ¡Busca la a!`, `Esa es la «${ch}». ¡Busca la «a»!`);
           setTimeout(() => setBuddy('img/pulpi-base.png'), 1200);
         }
       };
@@ -246,12 +268,12 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
       play.appendChild(t);
     }
     setBuddy('img/pulpi-base.png');
-    say('¡Hola! Soy Pulpi. La tormenta ha dejado plásticos en la pradera. Cada vez que encuentres una a, quitamos uno. Busca todas las a.', 'Busca todas las «a». Cada «a» quita un plástico.');
+    talk(['pulpi-intro'], '¡Hola! Soy Pulpi. La tormenta ha dejado plásticos en la pradera. Cada vez que encuentres una a, quitamos uno. ¡Busca todas las a!', 'Busca todas las «a». Cada «a» quita un plástico.');
   }
   function finish1() {
     fanfare(); bubbles(18); setBuddy('img/pulpi-alegre.png', true);
     show('img/pulpi-sorpresa.png', '¡Pradera limpia!', '¿Sabías que? El pulpo cambia de color para esconderse. Por eso algunas «a» estaban camufladas.');
-    say('¡Lo has conseguido! La pradera está limpia. ¿Sabías que el pulpo cambia de color para esconderse?', '¡Pradera limpia!');
+    talk(['pulpi-fin'], '¡Lo has conseguido! ¡La pradera está limpia! ¿Sabías que el pulpo cambia de color para esconderse?', '¡Pradera limpia!');
   }
 
   /* Juego 2: Sopa de vocales. Cinco rondas; en cada una hay que tocar las tres casillas de la vocal que se oye. */
@@ -275,25 +297,25 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
             c.classList.add('ok'); hits++; good(); bubbles(3);
             if (hits === 3) {
               round++; progress(order.length, round); setBuddy('img/posi-riendo.png', true); bubbles(12);
-              say(pick(['¡Las tres! Muy bien.', '¡Estupendo! Las encontraste todas.', '¡Qué bien buscas!']));
+              { const n = Math.floor(Math.random() * 3); talk(['posi-bien-' + (n + 1)], ['¡Las tres! Muy bien.', '¡Estupendo! Las has encontrado todas.', '¡Qué bien buscas!'][n]); }
               setTimeout(() => { setBuddy('img/posi-cuenta.png'); next(); }, 1600);
             }
           } else {
             c.classList.remove('nope'); void c.offsetWidth; c.classList.add('nope'); soft();
-            say(`Esa es la ${ch}. Busca la ${v}.`, `Esa es la «${ch}». Busca la «${v}».`);
+            talk(['posi-esa-' + ch, 'posi-busca-' + v], `Esa es la ${ch}. Busca la ${v}.`, `Esa es la «${ch}». Busca la «${v}».`);
           }
         };
         board.appendChild(c);
       });
       const intro = round === 0 ? 'Hola, soy Doña Posi. Mis hojas dan oxígeno al mar. ' : '';
-      say(`${intro}Busca las tres ${v}.`, `Busca las tres «${v}».`);
+      talk([round === 0 ? 'posi-intro' : 'posi-tres-' + v], `${intro}Busca las tres ${v}.`, `Busca las tres «${v}».`);
     };
     next();
   }
   function finish2() {
     fanfare(); bubbles(20); setBuddy('img/posi-orgullosa.png', true);
     show('img/posi-orgullosa.png', '¡Todas las vocales!', '¿Sabías que? La posidonia es una planta, no un alga. Da oxígeno al mar y protege las playas.');
-    say('¡Has encontrado todas las vocales! ¿Sabías que la posidonia es una planta, no un alga? Da oxígeno al mar.', '¡Todas las vocales!');
+    talk(['posi-fin'], '¡Has encontrado todas las vocales! ¿Sabías que la posidonia es una planta, y no un alga? Da oxígeno al mar.', '¡Todas las vocales!');
   }
 
   /* Navegación */
@@ -304,12 +326,12 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
     g === 1 ? game1() : game2(); resize();
   }
   function home() {
-    if ('speechSynthesis' in window) try { speechSynthesis.cancel(); } catch (e) {}
+    stopVoice();
     play.innerHTML = ''; buddy.hidden = true; $('bar').hidden = true; $('done').hidden = true; $('home').hidden = false; resize();
   }
   $('go1').onclick = () => { startMusic(); start(1); };
   $('go2').onclick = () => { startMusic(); start(2); };
-  $('homeBtn').onclick = home;
+  $('homeBtn').onclick = () => { home(); talk(['pulpi-home'], '¡Hola! Soy Pulpi. ¿A qué jugamos hoy?'); };
   $('againBtn').onclick = () => start(current);
 })();
 </script>
