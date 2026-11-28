@@ -40,7 +40,7 @@ La doctora Ibarra se había quedado con la boca entreabierta. Miraba su propio m
 
 «¿Y por eso nos queréis?».
 
-«Por eso os necesito. Sois lo único en esta tierra que no es mío». El del chaleco señaló la silla con la mano abierta, cortés. «Siéntate, por favor. La probabilidad de que te sientes por tu propio pie es del... no lo sé. ¿Ves? No lo sé. Es muy molesto».
+«Por eso os necesito. Sois lo único en esta tierra que no es mío». El del chaleco señaló la silla con la mano abierta, cortés. «Siéntate, por favor. Faltan tres días para el viernes y prefiero que me esperes aquí, tranquilo, con la doctora. La probabilidad de que te sientes por tu propio pie es del... no lo sé. ¿Ves? No lo sé. Es muy molesto».
 
 No me senté. Los cuatro dieron un paso. A la vez.
 
@@ -62,7 +62,7 @@ Nora se estaba ahogando. Tenía los ojos en blanco. Los auriculares se le había
 
 Yo tenía el picaporte en la mano.
 
-Lo tenía más cerca que nunca. Y delante, en la pared, la puerta verde de verdad, latiendo al mismo ritmo que el reloj de mi sudadera. Era tan fácil. Giro. Siete segundos, diez. Saco a Nora. Saco a Bruno. O mejor: giro y no cierro, me siento en la silla, un minuto, y que salga mi padre y lo arregle todo, que para eso es mi padre.
+Lo tenía más cerca que nunca. Y delante, colgado de su viga, el trozo de campana, vibrando al mismo ritmo que el reloj de mi sudadera, tan fuerte ya que se oía por encima de los relojes. Era tan fácil. Giro. Siete segundos, diez. Saco a Nora. Saco a Bruno. O mejor: giro y no cierro, me siento en la silla, un minuto, y que salga mi padre y lo arregle todo, que para eso es mi padre.
 
 En la muñeca, la pulsera muerta marcó de pronto 141.
 
@@ -128,7 +128,7 @@ Y se le fue. Lo vi irse, como aquella tarde en el cerro: la ola que se retira. S
 
 Miré la pulsera. 68.
 
-En la pared, los trescientos relojes dieron su tic atascado. La puerta verde estaba quieta. Era una tabla pintada en un muro.
+En la pared, los trescientos relojes dieron su tic atascado. El trozo de campana se había callado. Era un pedazo de metal viejo colgando de cuatro cadenas.
 
 El del chaleco tenía la cabeza inclinada hacia el auricular. Esperaba. No le llegaba nada.
 
@@ -343,6 +343,12 @@ Nadie volvió a seguirnos. A la semana siguiente, el repartidor del chaleco nara
 Tiré el móvil contra la pared. No se rompió. Esas cosas no se rompen nunca.
 
 ---
+
+La funeraria pegó la esquela de mi abuelo en la puerta de la iglesia y en la farola de la plaza, como se hace aquí con todos los muertos, para que se entere el pueblo. Papel blanco con borde negro, una cruz pequeña, el nombre en mayúsculas, la edad y la hora: *falleció en Vera a las 16:17*. Me paré a leerla dos veces al ir al instituto. La segunda vez vi que abajo del todo, debajo de *sus familiares lo comunican*, había una línea más, escrita a máquina, más pequeña, que no estaba en la que pegaron en la farola.
+
+*Deja siete.*
+
+En la funeraria juraron que ellos no la habían puesto. Mi madre la arrancó con las uñas. A la mañana siguiente había otra esquela igual, nueva, en el mismo sitio. Con la misma línea.
 
 Lo enterramos un jueves, en el cementerio de Vera, que es pequeño, blanco, y tiene cipreses que se ven desde la carretera. Hacía sol y viento. Mi abuelo había dejado dicho que nada de misas, que una caja sencilla y que a las cuatro, «que es buena hora».
 
@@ -645,12 +651,12 @@ No fue la campanita. Fue un tono que no había oído antes, grave, uno solo.
 
 Bruno miró el suyo y se quedó blanco. Nora miró el suyo. Yo abrí el cajón.
 
-Pantalla blanca. El reloj de arena dentro del círculo. Y debajo, en letras limpias:
+Pantalla blanca. La compuerta dentro del círculo. Y debajo, en letras limpias:
 
 **TOMÁS MORAL HA DEJADO DE PRESTAR.**
 **VIVEN DE LO QUE ÉL PRESTABA: 7 PERSONAS.**
 **DESDE HOY, ESE TIEMPO LO DEBE SU NIETO: EDUARDO MORAL.**
-**PLAZO: 21 DÍAS.**
+**PLAZO: UNA TANDA. 21 DÍAS.**
 
 Y más abajo, más pequeño, con su puntito de escribiendo:
 
@@ -714,19 +720,30 @@ En la cocina de la señora Pilar se apagó la luz.
 
 La tos se paró.
 
-Y en mi bolsillo vibró el móvil. Uno solo. El tono grave, otra vez.
+Entonces algo golpeó la ventanita del cuartucho. Un golpe blando, de papel. Los tres dimos un salto.
 
-Lo saqué con los dedos torpes. La pantalla blanca. El reloj de arena dentro del círculo.
+Era una hoja. El levante la había traído desde la plaza, o desde ninguna parte, y la tenía aplastada contra el cristal, por fuera, temblando. Papel blanco. Borde negro. Una cruz pequeña arriba.
 
-**LA PRIMERA: Π (PILAR ALCARAZ).**
-**HOY, A LAS 04:17.**
-**QUEDAN 6 h 47 min.**
+Una esquela.
 
-Y debajo, con su puntito de escribiendo, tranquila, amable, como quien te da las buenas noches:
+Bruno abrió la ventana y la cogió antes de que se volara. La pusimos encima de la mesa de trabajo, debajo del flexo, y la leímos los tres a la vez sin decir nada.
+
+*Doña PILAR ALCARAZ*
+*falleció en Vera, a los 112 años de edad,*
+*el día de hoy, a las 4:17 horas.*
+*Sus vecinos lo comunican.*
+
+La fecha era la de hoy. La hora todavía no había llegado.
+
+Y debajo, en la línea de abajo del todo, escrita a máquina, más pequeña:
+
+*La primera de siete. Quedan 6 horas y 47 minutos.*
+
+En mi bolsillo vibró el móvil. Uno solo. El tono grave. Lo saqué. Pantalla blanca, la compuerta dentro del círculo, y debajo, con su puntito de escribiendo, tranquila, amable, como quien te da las buenas noches:
 
 *Los veintiún días son para todos, Eduardo. Pero alguien tiene que ser la primera. He pensado que te ayudaría empezar por quien más quieres después de tu familia. Así sabrás enseguida si sabes hacerlo.*
 
-Nora se había tapado la boca. Bruno miraba la pantalla por encima de mi hombro y no respiraba.
+Nora se había tapado la boca. Bruno tenía la esquela en la mano y no respiraba.
 
 «Ciento doce años», dijo Nora, muy bajito. «Lleva ciento doce años viviendo de segundos prestados. Si se los cobran de golpe...».
 

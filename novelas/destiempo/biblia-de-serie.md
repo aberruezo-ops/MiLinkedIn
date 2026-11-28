@@ -279,6 +279,7 @@ Ya escrito en el libro I (numeración antigua de 24 capítulos; equivalencias en
   - *Miss Peregrine* (últimas palabras enigmáticas): Tomás ya no deja un «¿de quién es?» con una erre a medias; da tres instrucciones claras, la tercera «Sube a ver a Pilar. Todos los días», que conecta con el golpe final.
   - *In Time*: resuelto con el cambio de lenguaje.
   - Las ilustraciones de «hombres de gris» del registro de Higgsfield quedan obsoletas.
+- Cambios de originalidad (dic. 2026), resumen; detalle en `trilogia.md`, al principio: la Junta de las horas de agua (tanda de 21 días, emblema de la compuerta), la campanada trece en lugar de la puerta verde (trozo de campana en el sótano), el Destiempo como la Vera de 1518 parada bajo el cerro (trastero de lo que se para), y las esquelas como forma de anunciar los cobros (la de Tomás: «Deja siete»; final: esquela de Pilar). Pistas sembradas: esquelas en las farolas (cap. 8), «la que sobra no la da esta torre» (cap. 10), dibujo de Raúl de la Vera de 1518 (cap. 12), Tomás y las horas de agua de su padre en Garrucha (cap. 23).
 
 **Reglas.** Lo mágico nunca se explica del todo. Nadie dice «¡es magia!». Los adultos lo tratan como normal. Y siempre tiene relación con el tiempo.
 

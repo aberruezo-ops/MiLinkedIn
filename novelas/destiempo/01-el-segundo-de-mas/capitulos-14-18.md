@@ -301,7 +301,7 @@ El cajón de abajo estaba cerrado con una llave pequeña, de las de diario. Nora
 
 «Es donde la pondría yo».
 
-Abrió. Dentro había pocas carpetas, puede que diez o doce, gruesas, de cartón azul con un reloj de arena dentro de un círculo. La mía estaba la tercera.
+Abrió. Dentro había pocas carpetas, puede que diez o doce, gruesas, de cartón azul con el dibujo de una compuerta de acequia dentro de un círculo. La mía estaba la tercera.
 
 MORAL, EDUARDO.
 

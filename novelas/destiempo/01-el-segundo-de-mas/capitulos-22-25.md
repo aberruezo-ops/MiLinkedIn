@@ -230,6 +230,8 @@ Mi abuelo me miraba con una cara que no le conocía. Como se mira algo que se va
 
 No entendí lo que me estaba diciendo. Lo entendí dos días después, en un callejón del polígono, y entonces lo entendí entero.
 
+«Mi padre regaba por horas», dijo de pronto, mirando el reloj que andaba en mi mano. «En Garrucha, de chico. Le tocaba el agua los martes, de tres a cuatro de la madrugada. Una hora cada veintiún días. Se levantaba aunque lloviera, aunque estuviera con fiebre, porque decía que una hora de agua que se pierde no vuelve nunca. Y que el que te la quita no te la devuelve: te la cobra». Se quedó callado. «Me he acordado ahora. No sé por qué».
+
 En ese momento, Segundero, que estaba en el respaldo del sillón, bajó de un salto a la mesa, cogió con el pico un tornillito de la caja de herramientas, el más pequeño, y se fue volando con él hacia la ventana del patio.
 
 «¡Eh!», dije.
@@ -672,13 +674,17 @@ En el cuenco había mandarinas.
 
 Yo no miraba la máquina. Miraba lo que había detrás.
 
-Detrás, en la pared del fondo, entre los relojes, había una puerta. Una puerta corriente, de madera, pintada de verde, con un picaporte de latón. Estaba colocada en mitad del muro, sin marco, sin escalón, como un cuadro.
+Detrás, en la pared del fondo, entre los relojes, colgaba de una viga un trozo de campana.
 
-La conocía.
+No una campana entera. Un pedazo. Bronce verde, comido, del tamaño de una puerta de armario, con el borde roto en dientes y unas letras antiguas grabadas en la curva que no se podían leer. Lo sujetaban cuatro cadenas. Del pedazo salían también cables, como del aparato de mi padre, como de cada reloj de las paredes. Todo el sótano estaba atado a aquel trozo de metal.
 
-No la había visto nunca, y la conocía igual que conoce uno su cama a oscuras. Era la mía. La que yo notaba a un palmo de la mano cuando respiraba hondo. Alguien la había sacado de dentro de mí y la había atornillado a una pared.
+Lo conocía.
 
-El reloj de bolsillo me empezó a latir en la sudadera. No a hacer tic. A latir.
+No lo había visto nunca, y lo conocía igual que conoce uno una voz. Lo había oído en el cerro, con la mano de Nora en la mía, cuando el tomillo se volvió calle empedrada y arriba sonó una campana que no existía. Lo había oído cada viernes de mi vida, a las doce de la noche, en la plaza, después de la duodécima. La que sobra. La trece.
+
+Era esa campana. Lo que quedaba de ella.
+
+El reloj de bolsillo me empezó a latir en la sudadera. No a hacer tic. A latir. Y el trozo de campana, sin que nadie lo tocara, empezó a vibrar con él, muy bajito, un zumbido grave que se notaba más en los dientes que en los oídos.
 
 «No la toques», dijo Nora, agarrándome del brazo.
 
@@ -710,7 +716,15 @@ No se acercó. Se sentó en el último escalón, con los codos en las rodillas, 
 
 «¿Quién paga este edificio?».
 
-«Un hombre muy educado que no ha cumplido años desde que yo era niña». Hizo un gesto vago, hacia arriba. «No está aquí. Nunca está en ningún sitio. Yo le he visto dos veces».
+«La Junta».
+
+Lo dijo como se dice el nombre de una enfermedad.
+
+«Son de aquí, Edu. De esta tierra. Llevan siglos. ¿Sabes cómo se repartía antes el agua del río en esta comarca? Por horas. A ti te toca el martes de cuatro a cinco. A ti, el jueves de doce a una. Una hora de agua por tantas tierras, y la vuelta entera, hasta que volvía a tocarte, duraba veintiún días. Una tanda, lo llamaban. Y alguien tenía que llevar la cuenta de a quién le tocaba qué hora, y quién se la había quitado a quién, y quién debía horas». Se pasó la mano por la cara. «Ese alguien era la Junta. Cuando el agua dejó de ser lo que más valía, no desaparecieron. Se pusieron a repartir otra cosa».
+
+«Horas», dijo Nora, muy bajo.
+
+«Horas. Las de verdad. Las de la gente». La doctora miró hacia arriba, hacia el techo, como si la Junta estuviera en el piso de encima. «El que la preside es un hombre muy educado que no ha cumplido años desde que yo era niña. Yo le he visto dos veces. Las dos me dio la mano. Las dos me sobró un poco de tiempo al soltársela, y no sé de quién era».
 
 «¿Y esto qué es?», dijo Bruno, señalando la máquina. Le podía la curiosidad más que el miedo; le ha pasado siempre.
 
@@ -720,13 +734,17 @@ No se acercó. Se sentó en el último escalón, con los codos en las rodillas, 
 
 «Sí».
 
-«¿Dentro de eso?». Señalé la puerta verde.
+«¿Dentro de eso?». Señalé el trozo de campana.
 
-«Detrás de eso».
+«Debajo de eso. Debajo del cerro».
 
 Nora me apretó el brazo. Tenía la cara gris y sudaba, pero aguantaba.
 
-«Voy a contártelo como me lo contó él a mí, que lo explicaba mejor», dijo la doctora. «Hay un minuto que no existe. Entre las cuatro y diecisiete y las cuatro y dieciocho. Todos los relojes lo cuentan, pero nadie lo mira, porque en ese minuto nunca pasa nada. Tu padre decía que el mundo necesita un sitio donde dejar el tiempo que nadie usa. Las tardes perdidas. Los segundos que alguien pide prestados y no devuelve. Y que ese sitio está ahí, en ese minuto, como un trastero».
+«Voy a contártelo como me lo contó él a mí, que lo explicaba mejor», dijo la doctora. «Hace quinientos años, en el cerro del Espíritu Santo, había un pueblo. La Vera de antes. Un terremoto la tiró una mañana y la gente bajó al llano a empezar otra vez. Eso lo sabe todo el mundo. Lo que no sabe nadie es que el pueblo de arriba no se cayó del todo. Se quedó parado. En el minuto en que empezó a temblar. Las casas a medio caer, el humo de las chimeneas a medio subir, la gente a medio correr. Tu padre calculó el minuto con su cuaderno, con los objetos que devolvía el levante y con las campanadas de los viernes. Entre las cuatro y diecisiete y las cuatro y dieciocho».
+
+Me acordé del cerro. Del humo recto, sin viento. De la mujer sacudiendo una manta en la ventana.
+
+«Desde entonces», siguió la doctora, «todo lo que se para va a parar allí. Las tardes perdidas. Las cosas que se caen de un balcón y nadie recoge. Los segundos que alguien pide prestados y no devuelve. Tu padre decía que la Vera de arriba se ha convertido en el trastero de la comarca entera. Y la campana de su iglesia, la que se rajó con el terremoto, sigue sonando una vez por semana. Es la que sobra los viernes. La trece. Es la única cosa de allí que todavía se oye aquí».
 
 *La hora que nadie mira.* Lo había leído en rojo, subrayado.
 
@@ -768,7 +786,7 @@ Cerró los ojos al oírlo. Como quien lleva mucho tiempo con sed.
 
 Bruno había dejado de mirar la máquina.
 
-«Y se borró del todo», dijo la doctora. «No se murió. Se quedó en el borde. En el quicio de esa puerta, ni dentro ni fuera. Yo soy la única persona en el mundo que lo recuerda, y no sé por qué. Supongo que porque lo parí».
+«Y se borró del todo», dijo la doctora. «No se murió. Se quedó en el borde. En el filo de ese minuto, ni dentro ni fuera. Yo soy la única persona en el mundo que lo recuerda, y no sé por qué. Supongo que porque lo parí».
 
 «Yo lo veo», dije.
 
@@ -780,7 +798,7 @@ Bruno había dejado de mirar la máquina.
 
 Se quitó las gafas del pelo. Se las puso bien, por primera vez desde que la conocía. Con ellas parecía más vieja y más de verdad.
 
-«Este es el trato. Esa máquina amplifica. Tú te sientas, respiras como sabes, encuentras tu picaporte y giras. La máquina sujeta la puerta para que no se cierre. Sesenta segundos. Un minuto entero, de las cuatro y diecisiete a las cuatro y dieciocho. En ese minuto, lo que está en el quicio puede salir. Y lo que está dentro puede acercarse».
+«Este es el trato. El viernes, a las doce, cuando suene la trece, tú te sientas en esa silla, respiras como sabes, encuentras tu picaporte y giras. Y el aparato de tu padre, con todos estos relojes y ese trozo de campana, sujeta la campanada. No la deja acabar. Sesenta segundos de campanada en vez de uno. Un minuto entero abierto. En ese minuto, lo que está en el filo puede salir. Y lo que está abajo, en la Vera de arriba, puede acercarse».
 
 «Mi padre».
 
@@ -826,7 +844,7 @@ La doctora la miró. La miró de verdad, por primera vez, con una atención nuev
 
 Fue un segundo. La doctora abrió la boca, me miró a mí, miró a Nora, y vi cómo decidía algo. Cerró la boca. No dijo más. No sé si fue por piedad o porque le convenía. Con ella nunca lo supe.
 
-Yo no estaba para atar cabos. Yo miraba la puerta verde.
+Yo no estaba para atar cabos. Yo miraba el trozo de campana, que seguía zumbando, bajito, al ritmo de mi reloj.
 
 *¿Esto lo hago por él o porque yo no aguanto?*
 
@@ -834,7 +852,7 @@ Qué pregunta más cabrona me había dejado mi abuelo. Porque la respuesta era: 
 
 «Si digo que no», pregunté, «¿qué pasa?».
 
-«Que yo os abro la puerta de arriba y vosotros os vais». La doctora Ibarra se abrazó a sí misma por encima de la bata. «Y dentro de un mes, o de dos, vendrá otra persona a por ti, que no pelará mandarinas. Y a mí me apartarán. Y mi hijo se quedará en un quicio otros cinco años, o cincuenta, oyéndome pasar».
+«Que yo os abro la puerta de arriba y vosotros os vais». La doctora Ibarra se abrazó a sí misma por encima de la bata. «Y dentro de un mes, o de dos, vendrá otra persona a por ti, que no pelará mandarinas. Y a mí me apartarán. Y mi hijo se quedará en el filo otros cinco años, o cincuenta, oyéndome pasar».
 
 «Eso es chantaje».
 

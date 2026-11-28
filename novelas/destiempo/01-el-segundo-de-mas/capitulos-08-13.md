@@ -51,6 +51,8 @@ Me pareció una frase preparada. Me pareció que la había dicho en voz alta en 
 
 El instituto está a doce minutos andando de casa si vas por la calle Mayor y a once si cortas por detrás de la plaza de toros. Yo corto siempre. Son setecientos cuarenta pasos, o eran setecientos cuarenta cuando tenía piernas de once años; ahora son seiscientos noventa y algo, y cada mañana me prometo contarlos bien y cada mañana me pierdo cuando paso por delante de la tienda de mi abuelo. Ese martes la persiana estaba a medio subir. Dentro se veía una bombilla encendida y una espalda encorvada sobre el mostrador. No me paré. Oí la tos desde la acera de enfrente.
 
+En la farola de la esquina habían pegado una esquela nueva, la de un señor de la calle Mayor al que yo solo conocía de verlo sentado en la puerta del bar. En Vera las muertes se pegan en las farolas y en la puerta de la iglesia, en un papel blanco con borde negro, y la gente se para a leerlas como quien lee el tiempo. «Mira, el de los Cañadas». «Pobre, con lo bien que estaba». Yo las leía siempre. No por morbo. Por la hora. Todas dicen a qué hora se murió cada uno, y a mí siempre me ha parecido rarísimo que alguien apunte eso, como si fuera un tren.
+
 En la puerta del instituto había el atasco de siempre: coches en doble fila, madres con el motor en marcha, un autobús de Antas soltando chavales con sueño. Uno de ellos llevaba un altavoz enganchado a la mochila con Bad Bunny a todo volumen, a las ocho y cuarto de la mañana, y nadie le decía nada porque en mi instituto el que pone la música es el que manda. Bruno estaba en el muro, con los de su clase de Tecnología, todos con la cabeza metida en el móvil, pasando vídeos cortos con el pulgar como quien reza un rosario. Me vio. Hizo como que no me había visto. Yo hice como que no había visto que hacía como que no me había visto, que es un baile que en mi instituto se aprende antes que las tablas de multiplicar.
 
 Dani me alcanzó en el pasillo de primero, al lado de las taquillas.
@@ -503,7 +505,7 @@ A nadie, pensé. No le pasa a nadie.
 
 Lo que me decidió a probar fueron las campanas.
 
-La noche anterior, el viernes, yo estaba en la plaza con una bolsa de pipas, haciendo tiempo para no llegar a casa, cuando el reloj de la iglesia empezó a dar las doce. En Vera los viernes pasa una cosa que a los de fuera les cuesta creer, y que a los de dentro ni se nos ocurre contar porque nos parece de lo más normal: el reloj de la Encarnación da trece campanadas. No a las doce. Trece. Siempre ha sido así, dice mi abuelo, desde antes de que él naciera. Los del ayuntamiento lo han mandado arreglar cuatro veces y las cuatro veces el relojero ha bajado de la torre diciendo que la máquina está perfecta.
+La noche anterior, el viernes, yo estaba en la plaza con una bolsa de pipas, haciendo tiempo para no llegar a casa, cuando el reloj de la iglesia empezó a dar las doce. En Vera los viernes pasa una cosa que a los de fuera les cuesta creer, y que a los de dentro ni se nos ocurre contar porque nos parece de lo más normal: el reloj de la Encarnación da trece campanadas. No a las doce. Trece. Siempre ha sido así, dice mi abuelo, desde antes de que él naciera. Los del ayuntamiento lo han mandado arreglar cuatro veces y las cuatro veces el relojero ha bajado de la torre diciendo que la máquina está perfecta. Los viejos dicen otra cosa. Dicen que la que sobra no la da esta torre. Que viene de arriba, del cerro, de una iglesia que ya no está. Lo dicen como quien dice que mañana va a llover, sin darle importancia, y siguen jugando al dominó.
 
 Lo bonito no son las campanadas. Lo bonito es lo que hace la gente.
 
@@ -906,6 +908,14 @@ Había una página entera titulada *LEVANTE*, con una tabla. Fechas, horas, obje
 
 Me acordé de él en el balcón, las noches de levante, con la libreta, apuntando. Y de mi madre diciéndole que se metiera, que iba a coger frío, y él diciendo «ahora voy, ahora voy», y no yendo nunca.
 
+En la página siguiente había un dibujo del cerro del Espíritu Santo visto desde el pueblo, con la estatua arriba. Y encima, a lápiz, muy flojo, como si le diera vergüenza escribirlo, un pueblo entero dibujado por encima del monte: casas, una iglesia con su torre, humo recto saliendo de las chimeneas. Debajo:
+
+*Vera, 1518. El terremoto. ¿A qué hora? Nadie lo apuntó.*
+
+Y más abajo, con otra tinta, subrayado dos veces:
+
+*Yo creo que lo sé.*
+
 Pasé páginas con los dedos pegajosos. Había nombres. Cuatro, cinco, seis. Y al lado, una columna de fechas. Entre ellos, *Marcos I.*, y una fecha de hacía cuatro años. Y debajo, otra anotación, en rojo, subrayada:
 
 *«La hora que nadie mira».*
@@ -960,7 +970,7 @@ Había un papel doblado en cuatro, pegado con celo al cuero.
 
 Lo desplegué.
 
-Un membrete azul. Un logotipo que no conocía: un reloj de arena dentro de un círculo. Un título: **ACUERDO DE COLABORACIÓN · PROGRAMA CRONOS**. Dos páginas de letra pequeña que no entendí. Y abajo, en el espacio para la firma, un nombre escrito a boli azul con una letra redonda que conocía de memoria, la letra con la que me había firmado un millón de justificantes y de notas en la nevera.
+Un membrete azul. Un logotipo que no conocía: una compuerta de acequia dentro de un círculo, de esas planchas de hierro que se suben y se bajan para dejar pasar el agua a un bancal o a otro. Un título: **ACUERDO DE COLABORACIÓN · PROGRAMA CRONOS**. Dos páginas de letra pequeña que no entendí. Y abajo, en el espacio para la firma, un nombre escrito a boli azul con una letra redonda que conocía de memoria, la letra con la que me había firmado un millón de justificantes y de notas en la nevera.
 
 *Marta Valdés.*
 
