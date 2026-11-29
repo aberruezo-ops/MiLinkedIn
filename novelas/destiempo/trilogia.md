@@ -95,6 +95,20 @@ Los griegos tenían dos palabras para el tiempo. *Chronos* es el que se mide. *K
 - **Libro II:** Pilar, que fue maestra, le cuenta a Edu lo de Chronos y Kairós en una escena corta, como un cuento de vieja. Bruno lo cruza con el artículo de física en dos frases de jerga. Nada de dioses en escena.
 - **Libro III:** la palabra kairós aparece una sola vez, al final, cuando se abre el reloj de Tomás.
 
+## 2 quater. Cinco ideas de la física cuántica que sostienen la saga (noviembre de 2026)
+
+Todas son hipótesis o interpretaciones en debate, y es lo que se busca: dan lógica a la saga sin que nadie tenga que demostrarlas. Nunca se explican en clase. Salen en boca de Raúl (notas del cuaderno), Pilar (como cuento de vieja) y Bruno (dos frases de jerga). Fuentes comprobadas: Page y Wootters (1983) y revisión de Anderson y otros (arXiv 2104.10151); Pauli y la discusión posterior (arXiv quant-ph/9908033 y 1606.02618); efecto Zenón cuántico, observado en átomos de rubidio en Cornell (arXiv 1211.3498); orden causal indefinido en el *quantum switch* (arXiv 1608.01683 y 1803.04302); flecha del tiempo y decoherencia (arXiv 2405.03418).
+
+**1. Un universo sin tiempo** (problema del tiempo; Page-Wootters). Las ecuaciones de la gravedad cuántica no llevan tiempo y el tiempo aparece al relacionar una parte con un reloj. *En la saga:* la Vera de 1518 se quedó sin campana y por eso está parada; la geoda es el reloj perfecto del pueblo. Ya está en el cuaderno de Raúl (cap. 12): «Sin reloj, el mundo está quieto».
+
+**2. El tiempo no se puede medir como otras cosas** (Pauli). En la mecánica cuántica el tiempo es un parámetro, no algo que se mida como la posición. *En la saga:* el minuto entre las 4:17 y las 4:18 es el que ningún reloj cuenta. No se puede medir, y por eso la Junta no lo controla y por eso es la puerta.
+
+**3. Lo que se vigila no cambia** (efecto Zenón cuántico: medir un sistema una y otra vez lo mantiene quieto). *En la saga:* Cronos mide sin parar y por eso la gente hace siempre lo previsible; los intervalos escapan a la medición (SIN SEÑAL) y por eso son la única gente que no controla. «La hora que nadie mira» es la que se mueve. **Mecánica de acción para el II y el III:** el Pulso mide el pulso, así que el miedo hace visible a Edu y calmarse (los cinco sentidos, el cuatro y seis) es esconderse. Las persecuciones se ganan con psicología, no con poder.
+
+**4. Qué fue antes** (orden causal indefinido, experimentos con fotones). *En la saga:* las esquelas llegan antes del cobro y el levante a veces devuelve cosas antes de que se pierdan: causa y efecto mezclados. En el libro II, el Edu del futuro trae un objeto que el joven todavía no ha perdido. En el III, no se sabe si Edu creó a Aurelio o al revés, y Raúl desapareció por algo que Edu hará.
+
+**5. La flecha del tiempo** (decoherencia: lo enredado con su entorno no se desenreda). *En la saga:* el tiempo prestado no se devuelve, se traspasa, y alguien lo paga. En el libro III, devolverle a Raúl su tiempo no deshace nada: Edu renuncia al don y paga él el coste del desenredo. Es el sentido físico de «el tiempo no se guarda, se da».
+
 ## 3. Las verdades ocultas (quién sabe qué)
 
 | Verdad | Quién la sabe al empezar |
