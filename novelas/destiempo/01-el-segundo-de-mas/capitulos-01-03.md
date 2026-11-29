@@ -10,17 +10,17 @@ Mi escalera tiene doce escalones entre cada piso. Los he contado desde que sé c
 
 Una vez salieron trece.
 
-Fue un martes de octubre, a las 4:17 de la tarde. Llovía, que aquí es noticia. Yo tenía nueve años, un paraguas verde que no era mío y la mano de mi padre, que contaba bajito, uno, dos, tres, mientras yo lo copiaba. Se paró en un rellano. Me dijo una cosa. Me pidió que cerrara los ojos y contara hasta cien, y yo lo hice, porque tenía nueve años y era mi padre.
+Fue un martes de octubre, a las 4:17 de la tarde. Yo tenía nueve años, un paraguas verde que no era mío y la mano de mi padre, que contaba bajito, uno, dos, tres, mientras yo lo copiaba. Se paró en un rellano. Se arrodilló. Me dijo una cosa, con la voz rota, que no voy a repetir todavía, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
 
 Abrí los ojos en el setenta y uno.
 
-No quedaba ni la huella mojada de sus rodillas. Ni sus pasos, ni su olor. Solo la escalera, con sus escalones de siempre, y un ruido muy lejano, de metal, como si alguien hubiera dado un golpe a una campana a kilómetros de allí.
+El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. No había pasos. No había olor a chaqueta mojada. Solo se oía, muy lejos, un golpe de metal enorme, como de una campana a kilómetros de allí, y después el silencio de un edificio donde nadie respira.
 
 Bajé a buscarlo. Fui contando los escalones sin querer, que es lo que hago cuando algo no me cabe en la cabeza. En el último tramo salieron trece.
 
-Esto fue hace casi tres años. Mi padre no ha vuelto. Mi madre dice que algún día me lo contará todo, y lleva tres años diciéndolo. En el pueblo cuentan que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
+Hace casi tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
 
-Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Solo que no se paró del todo. Yo seguía dentro. Y empecé a entender lo que pasó en aquella escalera.
+Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Solo que no se paró del todo: yo seguía dentro. Ese día empezó una cuenta atrás de cuarenta días. Yo todavía no sabía que existía.
 
 Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo se fía de que son los que son.
 

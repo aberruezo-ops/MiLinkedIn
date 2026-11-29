@@ -814,7 +814,7 @@ Abrí los ojos antes de acabar.
 
 El rellano estaba vacío. En la pared del portal había un reloj de los vecinos, de plástico, con pilas. Marcaba las 4:17. Y se había parado.
 
-Bajé corriendo los tres pisos, gritando «¡papá!», con el paraguas verde en la mano. Conté los escalones sin querer, que es lo que hago cuando algo no me cabe en la cabeza. Doce, doce, y en el último tramo, trece. Un peldaño de madera mojada que nunca había estado allí, entre el último escalón de piedra y el portal. No volví a verlo. La puerta del portal estaba abierta de par en par. Y fuera, la lluvia no caía.
+Bajé corriendo los tres pisos, gritando «¡papá!», con el paraguas verde en la mano. Conté los escalones sin querer. Doce, doce, y en el último tramo, trece. Un peldaño de madera mojada que nunca había estado allí, entre el último escalón de piedra y el portal. No volví a verlo. La puerta del portal estaba abierta de par en par. Y fuera, la lluvia no caía.
 
 Estaba quieta. Cada gota en su sitio, colgada en el aire, miles y miles, de la acera hasta los tejados, como una cortina de cuentas. La calle tenía una luz rara, fría y verdosa, como de resina, que no venía de ningún sitio. Una vecina que venía corriendo con una bolsa en la cabeza se había quedado a mitad de zancada, con un pie en el aire. Un perro sacudiéndose, con el agua saliéndole del lomo en abanico, parado.
 
