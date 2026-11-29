@@ -89,7 +89,7 @@ Me quedé callado. En la muñeca, el Pulso subió a 88.
 
 «Porque ya sabe usted la respuesta y solo quiere oírmela decir».
 
-Dejó la mandarina en el platillo. Durante un momento no fue psicóloga ni fue nada. Fue una mujer cansada en una butaca baja.
+Dejó la mandarina en el platillo. Durante un momento se le olvidó ser psicóloga y se quedó en una mujer cansada en una butaca baja.
 
 «Tienes razón», dijo. «Perdona. Era mala».
 
@@ -131,7 +131,7 @@ Lo miré. Estaba parado en las once y cuarto. Y entonces, sin que nadie lo tocar
 
 Uno solo. Tan bajito que, si no llega a ser porque en el despacho no había más relojes, no lo habría oído nadie.
 
-La doctora Ibarra se quedó blanca. Blanca de verdad, como el papel. Miró el reloj, luego a mí, luego otra vez el reloj, y vi cómo se le abría la boca y cómo la cerraba. Le temblaba la barbilla. Por un momento pensé que iba a cogerme las manos, o a echarse a llorar, o a gritar. No hizo ninguna de las tres cosas. Cogió el reloj con dos dedos, como se coge algo que quema, y lo volvió a meter en su cajita. Cerró el cajón.
+La doctora Ibarra se quedó blanca. Blanca de verdad, como el papel. Miró el reloj, luego a mí, luego otra vez el reloj, y vi cómo se le abría la boca y cómo la cerraba. Le temblaba la barbilla. Por un momento pensé que iba a cogerme las manos, o a echarse a llorar, o a gritar. No hizo nada de eso. Cogió el reloj con dos dedos, como se coge algo que quema, y lo volvió a meter en su cajita. Cerró el cajón.
 
 «Cuatro años», dijo, muy bajo, para ella. «Cuatro años sin un tic».
 
@@ -265,7 +265,7 @@ Fermín la miró. Me miró a mí. Miró la carpeta. Suspiró con el suspiro de u
 
 Cuando nos alejamos dos pasos, le susurré a Nora:
 
-«¿De dónde sacas eso?».
+«Flipo. ¿De dónde sacas eso?».
 
 «He vivido en cuatro sitios», dijo. «En los cuatro había un Fermín».
 
@@ -362,7 +362,7 @@ Por la rendija de abajo se veía una sombra. Dos botas con barro seco de inverna
 
 Pasó un segundo. Dos. Cinco. Noté el picaporte, ahí, tibio, ofreciéndose. No lo toqué.
 
-Los zapatos siguieron andando. Hacia la fotocopiadora. Se oyó la máquina arrancar con su zumbido de nevera vieja.
+Las botas siguieron andando. Hacia la fotocopiadora. Se oyó la máquina arrancar con su zumbido de nevera vieja.
 
 Nora tenía las manos blancas, de cera, apretadas contra los auriculares. Se las metió en los bolsillos antes de que yo pudiera decir nada.
 
@@ -424,11 +424,11 @@ Me fijé en que la doctora Ibarra se había colocado en nuestro grupo. No en el 
 
 Bajamos.
 
-La galería de la mina es un túnel excavado a mano hace más de un siglo, estrecho, con el techo tan bajo que los mayores tenían que agachar la cabeza y el suelo de tierra apisonada. Huele a humedad, a piedra mojada y a algo dulce que no supe qué era. Hay luces cada pocos metros, amarillas, colgadas de un cable, y entre una luz y otra, la oscuridad es completa. A cada paso hacía más frío. A los diez minutos todos nos habíamos puesto la sudadera, y Lucía dijo «vale, lo del abrigo no era broma», y nos reímos, y la risa sonó rara allí abajo, aplastada, como si las paredes se la comieran.
+La galería de la mina es un túnel excavado a mano hace más de un siglo, estrecho, con el techo tan bajo que los mayores tenían que agachar la cabeza y el suelo de tierra apisonada. Huele a humedad, a piedra mojada y a algo dulce que no supe qué era. Hay luces cada pocos metros, amarillas, colgadas de un cable, y entre una luz y otra, la oscuridad es completa. A cada paso hacía más frío. A los diez minutos todos nos habíamos puesto la sudadera, y Lucía dijo «vale, lo del abrigo no era broma, literal», y nos reímos, y la risa sonó rara allí abajo, aplastada, como si las paredes se la comieran.
 
 La guía iba contando cosas. Que de aquí sacaban plata y hierro y plomo. Que los mineros bajaban con candiles de aceite. Que algunos eran niños de nuestra edad. Que trabajaban doce horas sin ver el sol. Nadie se rio de eso.
 
-Yo contaba. Las luces. Los pasos. Los escalones de las rampas. Ciento ochenta y siete escalones. Doscientas doce. Doscientos cuarenta.
+Yo contaba. Las luces. Los pasos. Los escalones de las rampas. Ciento ochenta y siete escalones. Doscientos doce. Doscientos cuarenta.
 
 A los cuarenta metros, más o menos, Nora empezó a ir más despacio.
 
@@ -442,7 +442,7 @@ Lo noté porque dejé de oír sus pasos detrás de mí. Me giré. Estaba parada 
 
 «No. Los de antes». Tragó saliva. «Los niños de los candiles. Se queda. Ya te lo dije. Como el olor a tabaco en un abrigo. Aquí hay cien años de miedo pegado a las paredes».
 
-Le cogí la mano. Estaba helada como un trozo de hielo. Detrás de ella, a dos metros, la doctora Ibarra nos miraba. No dijo nada. No se acercó. Se quedó mirando cómo le cogía la mano a Nora con una cara que no supe leer, como quien mira algo que ya ha visto antes en otra parte.
+Le cogí la mano. Estaba helada, como si la hubiera tenido metida en la nevera. Detrás de ella, a dos metros, la doctora Ibarra nos miraba. No dijo nada. No se acercó. Se quedó mirando cómo le cogía la mano a Nora con una cara que no supe leer, como quien mira algo que ya ha visto antes en otra parte.
 
 «Cinco cosas», le dije a Nora, bajito.
 
@@ -522,7 +522,7 @@ Nos giramos todos.
 
 La geoda brillaba.
 
-No con la luz de los móviles. Con una luz suya. Desde dentro. Muy débil, azulada, como la que tienen algunas piedras en los museos cuando apagan la sala. Cada cristal, encendido por dentro, con su hora quieta dentro. Y todos los cristales, todos a la vez, latiendo. Despacio. Muy despacio. Un latido largo, y un silencio, y otro latido. Igual que el reloj de mi sudadera. Exactamente igual.
+No con la luz de los móviles. Con una luz suya. Desde dentro. Muy débil, azulada, como la que tienen algunas piedras en los museos cuando apagan la sala. Cada cristal estaba encendido por dentro, con su hora quieta. Y todos los cristales, todos a la vez, latiendo. Despacio. Muy despacio. Un latido largo, y un silencio, y otro latido. Igual que el reloj de mi sudadera. Exactamente igual.
 
 Nadie dijo nada. Ni la guía. Quince chavales de doce años, una guía y una psicóloga, a sesenta metros bajo tierra, mirando cómo latía una cueva.
 
@@ -592,7 +592,7 @@ A Bruno lo perdí por una mentira y lo recuperé por una pelea. Si lo pienso, es
 
 Fue el viernes, a la salida, en el pasillo de las taquillas. Yo iba con el gorro calado y las fotos del expediente quemándome en el bolsillo, y no vi a Dani hasta que lo tuve delante. Venía con Hugo y con Lucas, los dos de siempre, los dos del paseo de Garrucha.
 
-«Hombre, Moral. El mago».
+«Illo, Moral. El mago».
 
 «Déjame pasar, Dani».
 
@@ -642,7 +642,7 @@ Bruno entró, cerró, echó el pestillo él mismo y se quedó mirándome. Respir
 
 «Bruno...».
 
-«No. Calla. Esta vez hablo yo, que la otra vez hablaste tú y me contaste una película». Sacó el inhalador, se dio un toque, lo guardó. «Estabas contra la taquilla. Y luego no estabas. No es que te fueras rápido. Yo te estaba mirando la cara, tío. Te estaba mirando la cara y entre un fotograma y otro ya no había cara».
+«No. Calla. Esta vez hablo yo, que la otra vez hablaste tú y me contaste una película». Sacó el inhalador, se dio un toque, lo guardó. «Estabas contra la taquilla. Y luego no estabas. No es que te fueras rápido. Yo te estaba mirando la cara, tío. Te estaba mirando la cara y entre un fotograma y otro ya no había cara. Como un bug, literal».
 
 «Fue un reflejo».
 
@@ -668,7 +668,7 @@ Cuando terminé, se quedó mirando el secador de manos.
 
 «No lo paro. Lo estiro. Y sale carísimo».
 
-«Mi mejor amigo estira el tiempo, una organización secreta lo espía desde tercero de primaria, su padre está atrapado no se sabe dónde, y a mí me lo cuenta el último».
+«Mi mejor amigo estira el tiempo, una organización secreta lo espía desde tercero de primaria, su padre está atrapado no se sabe dónde, y a mí me lo cuenta el último. Qué fuerte».
 
 «El segundo. La primera fue Nora».
 
@@ -708,7 +708,7 @@ Bruno ya estaba en otra cosa. Había sacado el móvil y tecleaba con los dos pul
 
 «No sé. Le di a aceptar a todo. Nos lo dijo la tutora».
 
-«Claro que os lo dijo la tutora». Chasqueó la lengua. «Y la pulsera va por Bluetooth. Y se sincroniza cada noche a las 23:14, que es cuando te salta el mensajito».
+«Claro que os lo dijo la tutora». Chasqueó la lengua. «Y la pulsera va sin cables, conectada al móvil. Y se sincroniza cada noche a las 23:14, que es cuando te salta el mensajito».
 
 «¿Cómo sabes la hora?».
 
@@ -780,7 +780,7 @@ No le había pedido que viniera. Le había contado por mensaje que iba, y ella h
 
 «Ya. Está con su fin de semana de hacker. Me ha mandado un audio de tres minutos explicándome lo que es un router. No le he entendido nada».
 
-«¿Bruno te manda audios?».
+«¿En serio? ¿Bruno te manda audios?».
 
 «Desde ayer». Se encogió de hombros. «Me escribió para preguntarme si de verdad no me reía de ti. Le dije que no. Me dijo que vale, que entonces era de los suyos. Y desde entonces me manda audios». Hizo una pausa. «Es muy cansado. Me cae bien».
 
@@ -1050,7 +1050,7 @@ Y en el silencio se oyó al padre de Dani.
 
 No voy a poner lo que dijo. No porque no me acuerde. Me acuerdo de cada palabra. No lo voy a poner porque era el mote. El mío. El de mi padre. La misma palabra que llevaba cuatro años oyendo en el pasillo de las taquillas, dicha con la misma voz grande, desde una grada, a un niño de doce años sentado de culo en un césped falso.
 
-Así que era de ahí. Así se aprende. Así de fácil.
+Así que era de ahí. Así de fácil se aprende.
 
 Y noté el aire.
 
@@ -1102,7 +1102,7 @@ Me vio. Se puso de pie de un salto, con la cara del pasillo, la de siempre.
 
 «He venido a ver el partido».
 
-«¿Tú? ¿Al fútbol?». Se rio. Alto. Luego se dio cuenta de que no había nadie para oírlo y la risa se le quedó colgada en el aire, sin dueño, y se le apagó.
+«¿Tú? ¿Al fútbol? Ni de coña». Se rio. Alto. Luego se dio cuenta de que no había nadie para oírlo y la risa se le quedó colgada en el aire, sin dueño, y se le apagó.
 
 Nos quedamos los dos de pie, a tres metros, sin saber qué hacer. Como dos perros que se encuentran en una esquina y no han decidido si se van a pelear.
 
@@ -1132,7 +1132,7 @@ La cogió. No se la comió. Se la quedó en la mano, mirándola.
 
 «Ya lo he visto».
 
-«No, no lo has visto». Me miró con rabia. Y luego, sin rabia, mirando el grifo: «Dice cosas de todo el mundo. De mi madre. De los árbitros. De los moros del invernadero. De tu padre. De mí». Tragó saliva. «Yo ni sé lo que pienso de la mitad. Lo repito y ya está. Es más fácil que pensarlo».
+«No, no lo has visto». Me miró con rabia. Y luego, sin rabia, mirando el grifo: «Dice cosas de todo el mundo. De mi madre. De los árbitros. De los que trabajan en los invernaderos. De tu padre. De mí». Tragó saliva. «Yo ni sé lo que pienso de la mitad. Lo repito y ya está. Es más fácil que pensarlo».
 
 No dije nada. El grifo goteaba. Lo conté. Siete gotas.
 
@@ -1170,7 +1170,7 @@ Dani estaba mirando algo detrás de mí. Por encima de mi hombro. Tenía la fren
 
 «No viste nada».
 
-«Ya, ya, no vi nada». Hizo un gesto con la mano, impaciente. «Pero no es eso. Es otra cosa. Cuando desapareciste, detrás de ti, en la esquina del pasillo, había un chaval. Mayor. Con una sudadera gris. Apoyado en la pared, mirándote. Y luego tú volviste a aparecer ahí, en la esquina, y él ya no estaba». Se rascó la cabeza. «Y no me acuerdo de su cara. Te lo juro. Lo he intentado todo el fin de semana. Lo tengo aquí, en la punta, y no me acuerdo de su cara. Es como si se me borrara cada vez que lo pienso».
+«Ya, ya, no vi nada». Hizo un gesto con la mano, impaciente. «Pero no es eso. Es otra cosa. Cuando desapareciste, detrás de ti, en la esquina del pasillo, había un chaval. Mayor. Con una sudadera gris. Apoyado en la pared, mirándote. Y luego tú volviste a aparecer ahí, en la esquina, y él ya no estaba». Se rascó la cabeza. «Y no me acuerdo de su cara. Te lo juro. Lo he intentado todo el fin de semana. Lo tengo aquí, en la punta, y no me acuerdo de su cara. Es como si se me borrara cada vez que lo pienso. Y me raya, tío».
 
 Se me heló la espalda.
 
@@ -1220,6 +1220,6 @@ Yo no había dicho a nadie dónde iba. Le había dicho a mi madre que iba a casa
 
 Miré la pulsera de mi muñeca. Brillaba en la oscuridad con su lucecita verde, tranquila, latiendo a mi ritmo.
 
-Por primera vez pensé en quitármela. Y por primera vez me di cuenta de que no sabía qué pasaría si lo hacía. Y de que, de alguna manera, ellos tampoco querían que lo averiguara.
+Por primera vez pensé en quitármela. Y por primera vez me di cuenta de que no sabía qué pasaría si lo hacía. Y de que ellos tampoco querían que lo averiguara.
 
 Al día siguiente empezaron a seguirme.

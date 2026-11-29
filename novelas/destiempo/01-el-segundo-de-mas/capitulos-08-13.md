@@ -27,7 +27,7 @@ Asintió. Se sentó enfrente de mí con las manos alrededor de un vaso de leche 
 
 «Ya».
 
-«Y si te pregunta por papá…».
+«Y si te pregunta por papá...».
 
 «Que no conteste. Ya me lo dijiste».
 
@@ -49,7 +49,7 @@ Me pareció una frase preparada. Me pareció que la había dicho en voz alta en 
 
 «Llámame igual».
 
-El instituto está a doce minutos andando de casa si vas por la calle Mayor y a once si cortas por detrás de la plaza de toros. Yo corto siempre. Son setecientos cuarenta pasos, o eran setecientos cuarenta cuando tenía piernas de once años; ahora son seiscientos noventa y algo, y cada mañana me prometo contarlos bien y cada mañana me pierdo cuando paso por delante de la tienda de mi abuelo. Ese martes la persiana estaba a medio subir. Dentro se veía una bombilla encendida y una espalda encorvada sobre el mostrador. No me paré. Oí la tos desde la acera de enfrente.
+El instituto está a doce minutos andando de casa si vas por la calle Mayor y a once si cortas por detrás de la plaza de toros. Yo corto siempre. Son setecientos cuarenta pasos, o eran setecientos cuarenta cuando tenía piernas de once años. Ahora son seiscientos noventa y algo, y cada mañana me prometo contarlos bien y cada mañana me pierdo cuando paso por delante de la tienda de mi abuelo. Ese martes la persiana estaba a medio subir. Dentro se veía una bombilla encendida y una espalda encorvada sobre el mostrador. No me paré. Oí la tos desde la acera de enfrente.
 
 En la farola de la esquina habían pegado una esquela nueva, la de un señor de la calle Mayor al que yo solo conocía de verlo sentado en la puerta del bar. En Vera las muertes se pegan en las farolas y en la puerta de la iglesia, en un papel blanco con borde negro, y la gente se para a leerlas como quien lee el tiempo. «Mira, el de los Cañadas». «Pobre, con lo bien que estaba». Yo las leía siempre. No por morbo. Por la hora. Todas dicen a qué hora se murió cada uno, y a mí siempre me ha parecido rarísimo que alguien apunte eso, como si fuera un tren.
 
@@ -117,7 +117,7 @@ Dijo «decía». Lo noté, pero no supe por qué me lo había quedado.
 
 «Vale», contestó con tanta dulzura que me dieron ganas de confesarlo todo allí mismo.
 
-Y me di cuenta de que eso era exactamente lo que estaba haciendo. No con trucos. Con calidez. La doctora Ibarra no empujaba nunca. Abría una puerta y se quedaba a un lado, y uno quería entrar solo para no dejarla ahí esperando.
+Y me di cuenta de que eso era exactamente lo que estaba haciendo, y sin un solo truco. La doctora Ibarra no empujaba nunca. Abría una puerta y se quedaba a un lado, y uno quería entrar solo para no dejarla ahí esperando.
 
 Así que hice lo que mi madre me había enseñado. Cinco cosas que veas: la planta de hojas grandes, el cuenco de mandarinas, la cáscara en un platillo, un libro con el lomo azul, el cuadrado claro de la pared. Cuatro que toques: la pana del sofá, la correa de la mochila, mi pantalón, el plástico del Pulso. Respiré. Tres que oiga: la planta moviéndose en la corriente de aire, un pasillo lejano, mi propio aliento. Dos que huela: mandarina y papel viejo. Una que saboree: nada, que es la que peor sé hacer.
 
@@ -215,7 +215,7 @@ La doctora Ibarra la miró. Después me miró a mí. Me puso una mano en el homb
 
 Salí al pasillo. Había gente, timbres, taquillas. No oí nada.
 
-Porque nadie en aquel instituto sabía cómo se llamaba mi padre. Yo no lo había dicho nunca. Mi madre no lo decía. Mi abuelo, tampoco. Y lo del segundero, lo de contar segundos en voz baja, de uno en uno, «uno, dos, tres», con los labios casi cerrados: era un truco que mi padre me enseñó cuando tenía siete años y se lo había quedado el miedo entero.
+Porque nadie en aquel instituto sabía cómo se llamaba mi padre. Yo no lo había dicho nunca. Mi madre no lo decía. Mi abuelo, tampoco. Y lo del segundero, lo de contar segundos en voz baja, de uno en uno, «uno, dos, tres», con los labios casi cerrados: era un truco que mi padre me enseñó cuando tenía siete años, y desde entonces era donde iba a parar todo mi miedo.
 
 No se lo había contado a nadie. Nunca.
 
@@ -331,7 +331,7 @@ Lo dijo muy deprisa para alguien que hablaba tan despacio.
 
 «Has dicho "no es tan raro"», dije. «No has dicho "no es raro"».
 
-Se me quedó mirando. Por primera vez me pareció que me veía de verdad, no como se mira a un compañero de clase, sino como se mira algo que no esperabas encontrar en un cajón.
+Se me quedó mirando. Por primera vez me pareció que me veía de verdad, con la cara de quien abre un cajón y se encuentra algo que no esperaba.
 
 «Eres más listo de lo que parece», dijo.
 
@@ -347,11 +347,11 @@ Fue un segundo. Nora se quedó muy quieta, con la tapa del termo a medio camino 
 
 «Nora».
 
-«No… espera…». Jadeaba. «Allí. En aquel banco. Una señora…».
+«No... espera...». Jadeaba. «Allí. En aquel banco. Una señora...».
 
 Miré. A unos cien metros, en el otro banco del mirador, una mujer mayor con un abrigo oscuro lloraba sin hacer ruido, con un pañuelo en la boca. Nada raro. Gente que sube a llorar a un cerro hay siempre.
 
-«Me pasa a veces con la gente», dijo Nora, con los ojos llenos de lágrimas y una voz que se le iba apagando como una radio sin pilas. Se miró las manos: estaban blancas, blancas de cera, como si se le hubiera ido la sangre de los dedos. «Cuando hay mucho… mucho de algo… me duele aquí». Se tocó la frente. «Es como estar en un sitio donde todos gritan y nadie se entera».
+«Me pasa a veces con la gente», dijo Nora, con los ojos llenos de lágrimas y una voz que se le iba apagando como una radio sin pilas. Se miró las manos: estaban blancas, blancas de cera, como si se le hubiera ido la sangre de los dedos. «Cuando hay mucho... mucho de algo... me duele aquí». Se tocó la frente. «Es como estar en un sitio donde todos gritan y nadie se entera».
 
 Me asusté. Lo normal. Y cuando me asusto, se me acelera todo, y entonces vi en su cara el miedo de que me pasara a mí delante de ella.
 
@@ -367,7 +367,7 @@ No me miró.
 
 «Cinco cosas que veas. Ahora mismo. Dilas en voz alta».
 
-«No… no puedo…».
+«No... no puedo...».
 
 «Un banco», dije yo en su lugar, bajito. «Una pita. Un termo. Tu libreta. El mar».
 
@@ -417,7 +417,7 @@ Ella tardó en contestar. Contó con los dedos, sin prisa, como si tuviera que a
 
 «Cuatro. En tres años».
 
-«Jo».
+«Qué fuerte».
 
 «Sí». Bebió. «Cuatro institutos. Cuatro grupos de clase de los que me sacaron a la semana de irme. En uno me echaron antes de irme, que tiene su mérito».
 
@@ -455,7 +455,7 @@ Pero se lo hice.
 
 Bajamos juntos hasta la primera curva, sin hablar, y allí ella tiró hacia la carretera y yo hacia el centro. No se despidió. Levantó la mano sin girarse, como en las películas, y se puso los auriculares, que no tenían música.
 
-Volví por la plaza. A esa hora la iglesia ya tenía los focos encendidos y las torres parecían más altas, más de castillo que nunca. En los bancos de la fuente había chavales de cuarto con patinetes eléctricos y una bolsa de pipas, grabándose bailes para subirlos, repitiendo el mismo paso veinte veces hasta que salía. Una de ellas me reconoció del vídeo y le dio un codazo a la de al lado. No me dijeron nada. Me hicieron una foto. Seguí andando.
+Volví por la plaza. A esa hora la iglesia ya tenía los focos encendidos y las torres parecían más altas, más de castillo que nunca. En los bancos de la fuente había chicas y chicos de cuarto con patinetes eléctricos y una bolsa de pipas, grabándose bailes para subirlos, repitiendo el mismo paso veinte veces hasta que salía. Una de ellas me reconoció del vídeo y le dio un codazo a la de al lado. No me dijeron nada. Me hicieron una foto. Seguí andando.
 
 La persiana de la tienda estaba bajada, pero por la rendija de abajo salía una raya de luz amarilla. Me paré en la acera de enfrente. Dentro se oía la radio, una copla vieja que mi abuelo pone siempre que está solo, y por encima de la copla, cada poco, la tos. Una tos honda, de esas que parece que suben desde los zapatos.
 
@@ -507,7 +507,7 @@ Lo que me decidió a probar fueron las campanas.
 
 La noche anterior, el viernes, yo estaba en la plaza con una bolsa de pipas, haciendo tiempo para no llegar a casa, cuando el reloj de la iglesia empezó a dar las doce. En Vera los viernes pasa una cosa que a los de fuera les cuesta creer, y que a los de dentro ni se nos ocurre contar porque nos parece de lo más normal: el reloj de la Encarnación da trece campanadas. No a las doce. Trece. Siempre ha sido así, dice mi abuelo, desde antes de que él naciera. Los del ayuntamiento lo han mandado arreglar cuatro veces y las cuatro veces el relojero ha bajado de la torre diciendo que la máquina está perfecta. Los viejos dicen otra cosa. Dicen que la que sobra no la da esta torre. Que viene de arriba, del cerro, de una iglesia que ya no está. Lo dicen como quien dice que mañana va a llover, sin darle importancia, y siguen jugando al dominó.
 
-Lo bonito no son las campanadas. Lo bonito es lo que hace la gente.
+Lo que de verdad merece la pena ver es lo que hace la gente.
 
 A la duodécima, todo el mundo se calla. Los de las terrazas dejan el vaso en la mesa. La pareja que discute en la esquina deja de discutir. El de los kebabs apaga la plancha. Los chavales de los patinetes paran con un pie en el suelo. Y se quedan así, quietos, mirando a ninguna parte, esperando la que sobra.
 
@@ -531,7 +531,7 @@ Giré.
 
 El ruido se fue, el aire se hizo espeso, el latido me llenó los oídos. Pero esta vez era distinto, porque no había miedo. Era un silencio limpio, como entrar en una habitación recién barrida. Miré el cronómetro del móvil: los números cambiaban despacísimo. Vi la décima de segundo estirarse como un chicle. Me levanté sin esfuerzo, anduve hasta la ventana, volví. Conté en voz alta, y mi voz salió lenta, grave, como la de un disco puesto a una velocidad equivocada:
 
-«Un…».
+«Un...».
 
 Y cerré la puerta.
 
@@ -551,7 +551,7 @@ Debería haberlo dejado ahí. Lo sé. Ahora lo sé. Pero tenía doce años y una
 
 *Prueba 2. Dos segundos.*
 
-Esperé las 23:50. Giré. Conté: «Un… dos…». Cerré. Apagón.
+Esperé las 23:50. Giré. Conté: «Un... dos...». Cerré. Apagón.
 
 Volví en mí con los dientes apretados y el suelo en la cara. Miré el móvil: 23:54. Cuatro minutos.
 
@@ -561,7 +561,7 @@ Me quedé mirando los números. 1, 2. 1, 4.
 
 *Dos al cuadrado*, pensé.
 
-Tuve una idea muy clara y muy mala: podía comprobar la hipótesis. Si salía 3 segundos, serían 9 minutos. Si salían 6…
+Tuve una idea muy clara y muy mala: podía comprobar la hipótesis. Si salía 3 segundos, serían 9 minutos. Si salían 6...
 
 *No hagas eso*, dijo una voz en mi cabeza, que se parecía bastante a la de mi abuelo.
 
@@ -581,7 +581,7 @@ Me giré.
 
 La habitación estaba vacía. Mi cama, mi silla, mi mochila tirada.
 
-«Uno… dos… tres…», conté, con la voz de disco lento, mirando el sitio vacío donde no había nadie. Y cerré la puerta.
+«Uno... dos... tres...», conté, con la voz de disco lento, mirando el sitio vacío donde no había nadie. Y cerré la puerta.
 
 Apagón. Desperté a las 00:14. Nueve minutos, justo. Me pitaban los oídos con un pitido agudo, de tele vieja, y tenía las yemas de los diez dedos arrugadas hasta la segunda falange, y me temblaban las piernas. En el cristal de la ventana solo estaba yo, con cara de muerto. Me dije que había sido el reflejo de la puerta del armario. Me lo dije varias veces. La puerta del armario estaba cerrada.
 
@@ -589,7 +589,7 @@ Apagón. Desperté a las 00:14. Nueve minutos, justo. Me pitaban los oídos con 
 
 Lo que quiero decir es que una persona normal habría parado. Mi problema es que a los cuatro segundos ya se me había olvidado por qué lo hacía, y solo veía el patrón: una raya, una cuenta, una cosa que se podía medir. Contar me tranquiliza. Y para mí, aquello era contar.
 
-*Prueba 5. Cinco…*
+*Prueba 5. Cinco...*
 
 No recuerdo la 5.
 
@@ -617,7 +617,7 @@ Tenía los ojos llenos de lágrimas y de rabia. Me estaba cogiendo la muñeca. C
 
 «¿Qué?».
 
-«Cuarenta y dos. Tienes cuarenta y dos latidos. Eso no es normal. Eso no…». Se calló. Con la mano libre me estaba apartando el flequillo de la frente, igual que hacía cuando era pequeño. Y se detuvo.
+«Cuarenta y dos. Tienes cuarenta y dos latidos. Eso no es normal. Eso no...». Se calló. Con la mano libre me estaba apartando el flequillo de la frente, igual que hacía cuando era pequeño. Y se detuvo.
 
 Se le quedó la mano en el aire.
 
@@ -627,7 +627,7 @@ Se le quedó la mano en el aire.
 
 «Mamá».
 
-«Nada, cariño. Es… estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, igual que quien dice una mentira que repite desde hace mucho. «Duerme. Hoy no vas al instituto. Voy a pedir una cita con el médico».
+«Nada, cariño. Es... estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, igual que quien dice una mentira que repite desde hace mucho. «Duerme. Hoy no vas al instituto. Voy a pedir una cita con el médico».
 
 Me llevó a la cama. Me tapó. Salió dejando la puerta entreabierta, y oí cómo cerraba el pestillo del baño y abría el grifo para que yo no oyera que lloraba.
 
@@ -702,9 +702,9 @@ El miércoles volví al instituto con el gorro de lana hasta las cejas, que a ve
 
 Bruno y yo no nos hablábamos.
 
-Es un tipo de silencio muy especial: no es de pelea, es de dos personas que se quieren y no se atreven. Pasaba a su lado en el pasillo y se quedaba muy interesado en su taquilla. Yo me interesaba muchísimo en mis zapatos. Nos habíamos hecho invisibles el uno para el otro con una eficacia que daba hasta pena.
+Es un tipo de silencio muy especial, el de dos personas que no se han peleado y que aun así no se atreven a hablarse. Pasaba a su lado en el pasillo y se quedaba muy interesado en su taquilla. Yo me interesaba muchísimo en mis zapatos. Nos habíamos hecho invisibles el uno para el otro con una eficacia que daba hasta pena.
 
-Pero tenía otro problema, más grande, que no le había contado a nadie ni siquiera a Nora: llevaba dos semanas con la sospecha de que se me estaba yendo la cabeza.
+Pero tenía otro problema, más grande, que no le había contado a nadie, ni siquiera a Nora: llevaba dos semanas con la sospecha de que se me estaba yendo la cabeza.
 
 Porque yo había visto a ese chico en el vídeo. Y Bruno también lo había visto. Pero nadie más. Y a las cosas que ven dos personas y no ve nadie más, los médicos les tienen un nombre. Pensé en pedir cita con la doctora Ibarra y se me hizo un nudo en el estómago. Pensé en contárselo a mi madre y me di cuenta de que prefería comerme el gorro.
 
@@ -714,7 +714,7 @@ Sergio se sienta delante de mí en Geografía, y es de esos que no se meten con 
 
 A mitad de clase, mientras la profesora explicaba los ríos de Andalucía y nadie escuchaba, le di un toque en el hombro.
 
-«Oye. Lo que dijo tu hermano. Lo del vídeo».
+«Oye, tío. Lo que dijo tu hermano. Lo del vídeo».
 
 Sergio se giró a medias. Tenía el lápiz en la boca.
 
@@ -796,7 +796,7 @@ Y entonces oí tacones en el pasillo.
 
 Él también los oyó. Se puso tenso de golpe, como un gato. Giró la cabeza hacia el corredor, y yo, mirando la pared, vi con el rabillo del ojo lo que él veía. La doctora Ibarra venía caminando con una carpeta contra el pecho y las gafas encima del pelo rizado, hablando por el móvil con esa voz de sillón calentito.
 
-El chico se levantó sin hacer ruido y se pegó a la sombra del pilar, a un metro, justo detrás de mí. Dejó de existir. No es que se escondiera: es que dejó de estar. Había un chico en las escaleras, y de pronto había un hueco.
+El chico se levantó sin hacer ruido y se pegó a la sombra del pilar, a un metro, justo detrás de mí. Y dejó de estar, sin esconderse detrás de nada. Había un chico en las escaleras, y de pronto había un hueco.
 
 La doctora pasó por delante de mí. Me saludó con la mano libre, con un guiño de «nos vemos el jueves».
 
@@ -804,7 +804,7 @@ Y se detuvo.
 
 Se quedó un paso más allá, con el móvil todavía pegado a la oreja, sin oír ya lo que le decían. Miraba el pilar. Un pilar cualquiera, de hormigón. Pero lo miraba con los ojos muy abiertos y muy brillantes, como si hubiera visto algo que lleva años esperando.
 
-Bajó el móvil. Susurró, tan bajo que casi no lo oí, con un hilo de voz que no era de doctora sino de otra persona más antigua que habitaba dentro de ella:
+Bajó el móvil. Susurró, tan bajo que casi no lo oí, con un hilo de voz que parecía de otra persona, una más antigua que vivía dentro de ella:
 
 «Marcos».
 
@@ -816,9 +816,9 @@ Lo desdoblé con los dedos temblorosos.
 
 *GRACIAS POR MIRARME.*
 
-Me quedé allí, de pie, mucho rato, con el papel en la mano. Porque si estaba loco, al menos estaba loco acompañado. Y eso no era lo que me quitaba el aliento.
+Me quedé allí, de pie, mucho rato, con el papel en la mano. Si estaba loco, al menos estaba loco acompañado.
 
-Lo que me quitaba el aliento era otra cosa: que la doctora Ibarra sabía cómo se llamaba un chico que, para el resto del mundo, no existía.
+Pero lo que me quitaba el aliento era otra cosa: que la doctora Ibarra sabía cómo se llamaba un chico que, para el resto del mundo, no existía.
 
 ---
 
@@ -866,7 +866,7 @@ La tiza brillaba. No tenía polvo encima. El resto de la pizarra llevaba tres a�
 
 Me aparté de la cerradura con el corazón en la garganta. La puerta estaba cerrada. La llave la tenía mi abuelo. Y mi abuelo no escribe en las pizarras: dice que la tiza le da dentera.
 
-«Detrás del grande», dijo una voz muy bajita. Pero no era voz, era un pensamiento que no era mío.
+«Detrás del grande», dijo una voz muy bajita, aunque sonó por dentro, como un pensamiento que no era mío.
 
 Miré a Segundero. Segundero me miró a mí.
 
@@ -962,7 +962,7 @@ Aquel otoño yo hacía caso, sobre todo, a lo que la gente me pedía que no le h
 
 «Vuelve a la cama», dijo. «Es tarde».
 
-«Abuelo…».
+«Abuelo...».
 
 «Mañana». Tosió. Se tapó con la manga. «Mañana te cuento lo que pueda».
 
@@ -1050,7 +1050,7 @@ Yo sabía que era mentira por una razón muy sencilla. A los quince días, Íñi
 
 ---
 
-No volví a dormir esa noche. Leí el cuaderno entero, de la primera página a la última, sin entender casi nada y entendiéndolo todo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M. que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo.
+No volví a dormir esa noche. Leí el cuaderno entero, de la primera página a la última, sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M. que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo.
 
 A las seis y media empezó a clarear. Me acerqué a la ventana. El cielo, sobre el cerro, se ponía de un color melocotón muy flojo, y la estatua del Sagrado Corazón se recortaba negra contra él. Abajo, los primeros coches iban hacia la autovía con los faros encendidos.
 
@@ -1106,7 +1106,7 @@ Negó con la cabeza.
 
 «Porque cada vez que alguien te nombraba a tu padre te quedabas una semana sin hablar». Se le rompió la voz. «Y porque yo tampoco podía».
 
-«Me dijeron que tu padre estaba enfermo», dijo por fin, sin quitarse las manos de la cara. «Que lo que tenía no era normal. Que había un grupo de médicos, una especie de programa, que lo podía ayudar. Y que si yo firmaba, lo iban a cuidar mejor».
+«Me dijeron que tu padre estaba enfermo», dijo por fin, mirando la foto y no a mí. «Que lo que tenía no era normal. Que había un grupo de médicos, una especie de programa, que lo podía ayudar. Y que si yo firmaba, lo iban a cuidar mejor».
 
 «¿Quiénes?».
 
@@ -1116,7 +1116,7 @@ El corazón me dio un golpe.
 
 «¿La doctora Ibarra?».
 
-«No me dijo el nombre. No lo recuerdo». Se destapó la cara. Tenía los ojos rojos y las mejillas mojadas. «Firmé porque estaba desesperada, hijo. Porque tu padre llevaba meses raro, y tú pequeño, y yo con los turnos, y tu abuelo… Firmé porque me prometieron que lo iban a ayudar».
+«No me dijo el nombre. No lo recuerdo». Levantó la vista. Tenía los ojos rojos y las mejillas mojadas. «Firmé porque estaba desesperada, hijo. Porque tu padre llevaba meses raro, y tú pequeño, y yo con los turnos, y tu abuelo... Firmé porque me prometieron que lo iban a ayudar».
 
 «¿Y lo ayudaron?».
 
@@ -1128,7 +1128,7 @@ Se quedó callada. Muy callada. Tenía los labios apretados y la barbilla tembl�
 
 «No».
 
-«Tu padre se fue. No quiso quedarse. Eso es lo que te he dicho, es lo que…».
+«Tu padre se fue. No quiso quedarse. Eso es lo que te he dicho, es lo que...».
 
 «No».
 
@@ -1157,16 +1157,16 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 **Lucía:** os ha llamado ya la psicóloga??
 **Sergio:** a mí el lunes
 **Lucía:** a mí hoy. me preguntó por mi abuela y me puse a llorar como una tonta
-**Lucía:** pero bien eh. es muy maja
+**Lucía:** pero bien eh. en plan, es muy maja
 **Dani:** a mí no me ha llamado
 **Dani:** normal, yo estoy bien
 **Hugo:** jajajaja
-**Dani:** de q te ries
+**Dani:** illo de q te ries
 **Hugo:** de nada bro
 **Lucía:** el moral va todos los jueves
 **Lucía:** lo sé pq lo veo salir con cara de muerto
 **Bruno:** dejadlo ya
-**Lucía:** ??? solo lo digo
+**Lucía:** ??? qué dices, solo lo digo
 **Bruno:** ya. pues no lo digas
 *Bruno ha salido del grupo.*
 *Lucía ha añadido a Bruno.*
@@ -1188,7 +1188,7 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 ---
 
 **CUADERNO DE R. M. · Hoja suelta, sin fecha**
-*(letra pequeña y recta, con bolígrafo negro; en el margen, a lápiz)*
+*(letra pequeña y recta, con bolígrafo negro, y en el margen, a lápiz)*
 
 Cronógrafo, prueba 14. Oscilación estable durante 3,2 s. A los 3,3 s la rueda de escape se queda temblando en el sitio, como si no supiera hacia qué lado tiene que caer. Repetido cuatro veces. Siempre a los 3,3. Siempre la misma rueda.
 
@@ -1201,7 +1201,7 @@ Hipótesis: no es el aparato. Es el sitio. Hay un punto en el que el tiempo no s
 ---
 
 **LIBRETA DE NORA · Página 44**
-*(lápiz; algunas palabras borradas y vueltas a escribir)*
+*(lápiz, algunas palabras borradas y vueltas a escribir)*
 
 **Edu:** naranja con borde azul. Desde el sábado, una raya blanca en el medio, fina. No sé qué es. No quiero saberlo. Hoy no me ha contestado. Dos vistos.
 

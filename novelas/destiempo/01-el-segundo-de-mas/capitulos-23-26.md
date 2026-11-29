@@ -124,7 +124,7 @@ Metió la mano en el bolsillo del abrigo. Sacó una llave. Era vieja, de hierro,
 
 «La del cuarto de tu padre. Ya has entrado por la esfera del reloj, que es la puerta de atrás. Esta es la de delante. Ahí dentro hay un aparato que hizo él solo. Yo no quise ni mirarlo. Le dije que el tiempo no se toca, que se deja en paz, y fue la única vez en la vida que discutimos a gritos. No lo enciendas tú solo. Que lo mire ese amigo tuyo, el de los rizos, que tiene cabeza».
 
-«¿Conoces a Bruno?».
+«¿En serio? ¿Conoces a Bruno?».
 
 «Lleva seis años comiéndose mis rosquillas. Conozco a Bruno».
 
@@ -204,7 +204,7 @@ La saqué del bolsillo.
 
 Me enseñó a dar cuerda.
 
-Parece una tontería. No lo es. Mi abuelo sacó de un cajón un reloj de bolsillo viejo, uno cualquiera, de cliente, que llevaba años parado, y me lo puso en la palma de la mano.
+Parece una tontería, pero tiene su ciencia. Mi abuelo sacó de un cajón un reloj de bolsillo viejo, uno cualquiera, de cliente, que llevaba años parado, y me lo puso en la palma de la mano.
 
 «Los relojes no andan solos», dijo. «Eso es lo primero que hay que saber, y casi nadie lo sabe. Dentro tienen un muelle, enrollado, apretado. Cuando le das cuerda, lo aprietas. Y el muelle, poco a poco, se va soltando, y al soltarse mueve las ruedas. El tiempo que anda un reloj es la fuerza que le ha dado alguien con los dedos. Nada más».
 
@@ -238,7 +238,7 @@ En ese momento, Segundero, que estaba en el respaldo del sillón, bajó de un sa
 
 «Déjala», dijo mi abuelo. «Lleva cuarenta años robándome tornillos. Tiene un nido en algún sitio con más piezas que mi tienda. Un día lo encontraremos y montaremos un reloj de cuco con lo que haya dentro».
 
-«¿Cuarenta años? Las palomas no viven cuarenta años».
+«¿Cuarenta años? Qué dices. Las palomas no viven cuarenta años».
 
 Mi abuelo se encogió de hombros.
 
@@ -256,7 +256,7 @@ Y en la silla del escritorio, colgada del respaldo, una chaqueta.
 
 La chaqueta. La de aquella tarde. La que llevaba empapada en el portal cuando se arrodilló y me dijo que no lo buscara. Alguien la había colgado ahí después, para que se secara, y se había secado, y se había quedado ahí tres años con la forma de sus hombros.
 
-Me acerqué. Metí la mano en el bolsillo. No sé qué esperaba encontrar. Un papel. Una pista. Algo de las películas.
+Me acerqué. Metí la mano en el bolsillo. No sé qué esperaba encontrar. Un papel, una pista, algo como en las películas.
 
 Había un caramelo de eucalipto, de los de mi abuelo, todavía envuelto. Y un ticket de la panadería de la plaza, de dos barras y un cruasán, del martes de la lluvia, a las nueve y cuarto de la mañana.
 
@@ -268,11 +268,11 @@ Me senté en la cama de mi padre con el ticket en la mano y lloré. Mucho rato. 
 
 El taller está en el patio de abajo, junto a la puerta de atrás de la relojería, y la llave de hierro abría su puerta con un ruido de bisagra que no había oído en tres años.
 
-Ya era casi de noche. La luz entraba naranja por la ventanita alta, la de la farola. Encendí el interruptor y no pasó nada; la bombilla estaba fundida. Encendí la linterna del móvil, que había sacado de la bolsa de patatas para eso y para nada más.
+Ya era casi de noche. La luz entraba naranja por la ventanita alta, la de la farola. Encendí el interruptor y no pasó nada: la bombilla estaba fundida. Encendí la linterna del móvil, que había sacado de la bolsa de patatas para eso y para nada más.
 
 Olía a cerrado y a estaño. La mesa de trabajo, con su sábana encima. La silla de ruedas girada hacia la puerta. La pizarra borrada, gris, con el *4:18* en su esquina, brillando blanco con la luz de la linterna. Fresco.
 
-No toqué la sábana. Mi abuelo había dicho que no lo encendiera solo. No lo iba a encender. Solo quería estar ahí. En el sitio donde él había estado.
+No toqué la sábana. Mi abuelo había dicho que no lo encendiera solo. No lo iba a encender. Solo quería estar un rato en el sitio donde él había estado.
 
 Me senté en su silla.
 
@@ -423,11 +423,11 @@ Mamá
 **MENSAJES DE VOZ DE BRUNO A EDU** *(transcripción automática)*
 **Domingo, 19:48**
 
-> tío vale te cuento rápido porque mi madre está aquí al lado haciendo como que no escucha. he estado mirando lo de las pulseras. no te asustes. bueno sí asústate un poco. es que no miden. o sea miden pero no es lo importante. lo importante es que mandan. te lo explico mañana en persona porque por aquí no me fío. y. nada. que me alegro de que estés en casa. ya está. no me contestes con un pulgar que te mato
+> tío vale te cuento rápido porque mi madre está aquí al lado haciendo como que no escucha. he estado mirando lo de las pulseras. no te asustes. bueno sí asústate un poco. es que no miden. o sea en plan miden pero no es lo importante. lo importante es que mandan. te lo explico mañana en persona porque por aquí no me fío. y. nada. que me alegro de que estés en casa. ya está. no me contestes con un pulgar que te mato
 
 **Domingo, 19:50**
 
-> otra cosa. tu abuelo me ha dado rosquillas por la ventana del taller cuando he pasado. me ha dicho que cuide de ti. tío tu abuelo da un poco de miedo. buen miedo eh. pero miedo
+> otra cosa. tu abuelo me ha dado rosquillas por la ventana del taller cuando he pasado. me ha dicho que cuide de ti. tío tu abuelo tiene un aura. da un poco de miedo. buen miedo eh. pero miedo
 
 ---
 
@@ -446,7 +446,7 @@ Mamá
 **Nora (23:15):** no contestes
 **Nora (23:15):** esa tercera opción no se la ofrece a nadie más. la han escrito para ti
 **Bruno (23:17):** ya lo sé
-**Bruno (23:17):** lo peor es que me ha sentado bien leerlo
+**Bruno (23:17):** lo peor es que me ha sentado bien leerlo. qué mal rollo
 
 ---
 
@@ -498,7 +498,7 @@ Bruno le había dado vueltas una hora sin tocarlo, con las manos a la espalda. A
 
 Nadie dijo nada. Me acordé de la doctora en el aparcamiento de la mina. *Catorce veces en un año.* Mi padre no bajaba a mirar. Bajaba a buscar un trozo.
 
-«Esto es una locura preciosa», decía. «Tu padre era un enfermo. En el buen sentido».
+«Esto es de locos, pero precioso», dijo Bruno. «Tu padre era un enfermo. En el buen sentido».
 
 Nora había venido, como dijo por teléfono. Con Nora las paces eran así, un apretón de manos a oscuras. Sabía que seguía callándose algo. Ella sabía que yo lo sabía. Lo habíamos dejado en un cajón, cerrado con una llave pequeña debajo de una mandarina.
 
@@ -572,11 +572,11 @@ El perro se paró. Gimió. Se tumbó panza arriba.
 
 Nora le rascó la tripa dos segundos, se levantó y siguió andando como si nada, con el portátil debajo del brazo.
 
-«¿Qué le has hecho?», le pregunté.
+«Tía, ¿qué le has hecho?», le pregunté.
 
 «Nada. Tenía miedo. Se lo he quitado».
 
-Bruno y yo nos miramos. No dijimos nada. Ya había empezado a acostumbrarme a no decir nada con Nora.
+Bruno y yo nos miramos sin decir nada. Con Nora me estaba acostumbrando a eso: a quedarme callado y ya.
 
 Al fondo de la calle once, el utilitario gris de la doctora, con su abollón en la puerta, estaba aparcado delante de una nave blanca de dos plantas. Ella seguía dentro, hablando por el móvil. Nos escondimos detrás de un contenedor, jadeando. Bruno se puso el inhalador en la boca y apretó dos veces.
 
@@ -622,7 +622,7 @@ En mi muñeca, la pantalla parpadeó. 0. SIN SEÑAL. En la de Nora, igual. En la
 
 «Bruno».
 
-«¡Es que no lo he probado nunca en un edificio de malos!».
+«¡Es que no lo he probado nunca en un edificio de malos! Depende del lag».
 
 Cruzamos la calle. Me temblaba la mano. Acerqué la muñeca al lector.
 
@@ -674,7 +674,7 @@ Todos marcaban las 4:17.
 
 Y todos tenían la aguja del segundero temblando en el mismo sitio, intentando dar el paso siguiente y sin poder. Tic. Vuelta atrás. Tic. Vuelta atrás.
 
-En el centro de la nave, sobre un pedestal de hierro, como una lámpara en un museo, estaba el aparato de mi padre. No una copia grande ni una máquina de película. El suyo, o uno exactamente igual, del tamaño de una tostadora, con su cristal redondo y su mecanismo de latón. Lo único distinto eran los cables: de su base salían cientos, finos como pelos, que se iban por el suelo hasta las paredes y subían, cada uno, hasta un reloj. Delante había una silla de cocina, de madera, de lo más normal, de las que hay en cualquier casa, y una mesita con un cuenco.
+En el centro de la nave, sobre un pedestal de hierro, como una lámpara en un museo, estaba el aparato de mi padre. No una copia grande ni una máquina de película. El suyo, o uno exactamente igual, del tamaño de una tostadora, con su cristal redondo y su mecanismo de latón. Lo único distinto eran los cables: de su base salían cientos, finos como pelos, que se iban por el suelo hasta las paredes y subían, cada uno, hasta un reloj. Delante había una silla de cocina de madera, de las que hay en cualquier casa, y una mesita con un cuenco.
 
 En el cuenco había mandarinas.
 
@@ -734,7 +734,7 @@ Lo dijo como se dice el nombre de una enfermedad.
 
 «Horas. Las de verdad. Las de la gente». La doctora miró hacia arriba, hacia el techo, como si la Junta estuviera en el piso de encima. «El que la preside es un hombre muy educado que no ha cumplido años desde que yo era niña. Yo le he visto dos veces. Las dos me dio la mano. Las dos me sobró un poco de tiempo al soltársela, y no sé de quién era».
 
-«¿Y esto qué es?», dijo Bruno, señalando la máquina. Le podía la curiosidad más que el miedo; le ha pasado siempre.
+«¿Y esto qué es?», dijo Bruno, señalando la máquina. Le podía la curiosidad más que el miedo. Le ha pasado siempre.
 
 «Eso lo diseñó el padre de Edu. Bueno. Diseñó una cosa del tamaño de una tostadora para medir. Otros la hicieron crecer para otra cosa». Me miró. «Tu padre no sabía para qué la querían. Cuando lo supo, vino aquí una tarde, con un cuaderno, y...».
 
@@ -840,7 +840,7 @@ Silencio.
 
 Los relojes hicieron tic.
 
-«Está loca», dijo Bruno. «Edu, está loca, vámonos».
+«Está loca», dijo Bruno. «Edu, ni de coña. Está loca, vámonos».
 
 «No está loca», dijo Nora, en un susurro ronco. Tenía los ojos cerrados y las manos blancas hasta las muñecas. «Ojalá. Está... no hay nada más ahí dentro. Solo él. Es como una casa con una sola habitación encendida».
 
