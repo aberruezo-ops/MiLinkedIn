@@ -42,7 +42,7 @@ Garrucha está a diez kilómetros, tiene puerto y los jueves por la tarde tiene 
 
 Salimos por atrás, entre cajas de fruta. Corrimos hasta la marquesina. El autobús llegó con sus cinco minutos de retraso reglamentarios y subimos los últimos, detrás de una señora con un carrito. Nos fuimos al fondo. Conté los asientos hasta la puerta de delante. Cuarenta y cuatro.
 
-En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, de catorce o quince, con una trenza castaña tan larga que se le enroscaba en el regazo. Tenía una libreta apoyada en la rodilla y escribía sin levantar la vista, deprisa, como si se le fuera a olvidar algo. Me sonaba. La había visto en el mercado de Vera, un sábado, con la misma libreta apretada contra el pecho. No nos miró. No dijo nada en todo el viaje.
+En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, de catorce o quince, con una trenza castaña tan larga que se le enroscaba en el regazo. Tenía una libreta apoyada en la rodilla y escribía sin levantar la vista, deprisa, como si se le fuera a olvidar algo. Me sonaba. La había visto en el mercado de Vera, un viernes, con la misma libreta apretada contra el pecho. No nos miró. No dijo nada en todo el viaje.
 
 «Arranca», murmuraba Bruno. «Arranca, arranca, arranca».
 
@@ -108,7 +108,7 @@ El del mono estaba ya en la acera, de perfil, con la mano yendo hacia mí. Pasé
 
 Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. Me quedaba el del chaleco, que seguía dentro, pero no podía con él. Así que hice una cosa más sencilla: le desaté un zapato y le até el cordón a la barra del autobús.
 
-Doble nudo. Uno más para el cordón.
+Doble nudo. Uno más para el cordón, el séptimo.
 
 Me senté en el suelo con mis amigos. Ya me zumbaban los oídos. Hice la cuenta sin querer, porque no sé no hacerla.
 
@@ -136,7 +136,7 @@ Era el mismo y no lo era. La luz era fría y verdosa, espesa, como si alguien hu
 
 El mar estaba parado.
 
-Las olas se habían quedado a medio hacer, duras y brillantes. Contra el espigón había una rompiendo, con la espuma colgada en el aire en mil gotas quietas. Un barco de pesca entraba en el puerto y no entraba, con la estela dibujada detrás y dos gaviotas clavadas encima, las alas abiertas. En las terrazas había gente. Un hombre con el vaso a un dedo de la boca. Una niña con un helado. Bruno, un momento antes, estaba quieto pero caliente. Estos estaban quietos como los muebles de una casa donde ya no vive nadie.
+Las olas se habían quedado a medio hacer, duras y brillantes. Contra el espigón había una rompiendo, con la espuma colgada en el aire en mil gotas quietas. Un barco de pesca entraba en el puerto y no entraba, con la estela dibujada detrás y dos gaviotas clavadas encima, las alas abiertas. En las terrazas había gente. Un hombre con el vaso a un dedo de la boca. Una niña con un helado. Bruno, un momento antes, estaba quieto pero se le notaba vivo, con el color en la cara. Estos estaban quietos como los muebles de una casa donde ya no vive nadie.
 
 El reloj de la lonja marcaba las 4:17.
 
@@ -218,7 +218,7 @@ Se lo conté. La luz verdosa. El mar duro. La ola colgada contra el espigón. La
 
 «No es un videojuego, Bruno».
 
-«Ya lo sé. Por eso da más miedo». Se subió las gafas con el nudillo. «En los videojuegos, cuando encuentras un nivel oculto, es porque alguien lo ha puesto ahí para que lo encuentres».
+«Ya lo sé. Por eso da más miedo». Se rascó la nuca. «En los videojuegos, cuando encuentras un nivel oculto, es porque alguien lo ha puesto ahí para que lo encuentres».
 
 Yo todavía le doy vueltas a esa frase.
 
@@ -236,7 +236,7 @@ Su madre me miró a mí. Luego a Bruno. Luego otra vez al mechón.
 
 Se fue.
 
-«"Un abuelito interesante"», dijo Bruno. «Te lo voy a poner en una camiseta. Y mi madre no ve fútbol. Ha colado». Se sentó en el suelo con el portátil en las piernas. «A ver, te lo explico para tontos».
+«"Un abuelito interesante"», dijo Bruno. «Te lo voy a poner en una camiseta. Y a mi madre le he dicho que veníamos a hacer un trabajo. Ha colado». Se sentó en el suelo con el portátil en las piernas. «A ver, te lo explico para tontos».
 
 «Gracias».
 
@@ -262,7 +262,7 @@ Yo me había quedado en una fila.
 
 Jueves, 14:12. Tres segundos. Nueve minutos.
 
-A las dos y doce, los jueves, estamos en el comedor. Ese jueves había lentejas. Dani acababa de ponerse de pie con la bandeja para imitar a mi padre delante de todos, con la mano floja y la voz aguda, y yo había estirado tres segundos a propósito, por primera vez en mi vida a propósito, y le había volcado la bandeja encima. Se rio toda la clase. Por una vez no se reían de mí.
+A las dos y doce, los jueves, estamos en el comedor. Ese jueves había lentejas.
 
 Esa noche me había reído solo en la cama, antes de que dejara de hacerme gracia.
 

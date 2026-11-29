@@ -195,7 +195,7 @@ No le había contado nada de Bruno.
 
 Tardó mucho en contestar.
 
-«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. En el grupo de clase pusieron un mensaje y luego nadie se acordó de poner otro. A las dos semanas era como si no hubieran existido». Me miró por fin. «Lo de la psicóloga te lo digo. Eso no me lo vuelvo a callar». Se mordió el labio. «Y no es por ser psicóloga, ¿eh? En Zaragoza, después, mi madre me llevó a otra y me ayudó un montón. Es por esta. Por la del jersey verde».
+«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. En el grupo de clase pusieron un mensaje y luego nadie se acordó de poner otro. A las dos semanas era como si no hubieran existido». Me miró por fin. «Lo de la psicóloga te lo digo. Eso no me lo vuelvo a callar». Se mordió el labio. «Y no es por ser psicóloga, ¿eh? En Zaragoza, cuando pasó, mi madre me llevó a otra y me ayudó un montón. Es por esta. Por la del jersey verde».
 
 «¿Qué cosa les contaste?».
 
@@ -278,7 +278,7 @@ Debajo, un formulario. Leí a saltos, porque los ojos no me obedecían.
 *Desencadenante probable: susto físico o pérdida.*
 *Recomendación: observación pasiva. Asignar recurso de proximidad cuando proceda. NO precipitar.*
 
-Y grapadas detrás, hojas y hojas. El parte de enfermería de cuando me rompí la muñeca en quinto. Las notas de cada trimestre. Una captura de mi perfil de Bienestar+ del primer día de instituto. Una gráfica de meses con mis pulsaciones de cada noche a las 23:14.
+Y grapadas detrás, hojas y hojas. El parte de enfermería de cuando me rompí la muñeca en quinto. Las notas de cada trimestre. Una captura de mi perfil de Bienestar+ del primer día de instituto. Una gráfica de semanas con mis noches a las 23:14, llena de huecos donde ponía SIN SEÑAL.
 
 No me habían encontrado por el balón. Llevaban tres años sentados esperando a que el balón llegara.
 
@@ -298,7 +298,7 @@ Después empujó con el pie el cajón de abajo. Demasiado de golpe. No lo bastan
 
 IB
 
-*Ibarra*, pensé. *Marcos I.* Encajaba tan bien que no busqué otra pieza.
+*Ibarra*, pensé. *Marcos I.*
 
 «Hazle fotos y vámonos».
 
@@ -342,7 +342,7 @@ El autobús salió a las ocho y media. Tres clases de primero, la tutora, Salced
 
 Me sonrió. Yo me fui al fondo.
 
-Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz. Bruno con los de Tecnología, sin mirarme. Lucía y sus amigas grabándose con un filtro de orejas de gato. Y Nora, sola, junto a la ventanilla, con el asiento de al lado guardado con la mochila.
+Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz. Bruno con los de Tecnología, sin mirarme. Lucía y sus amigas grabándose un baile en el pasillo. Y Nora, sola, junto a la ventanilla, con el asiento de al lado guardado con la mochila.
 
 Cuando llegué a su fila, quitó la mochila sin mirarme. Llevábamos sin hablar desde el patio del jueves. A la altura de Cuevas me pasó un auricular, el que no tenía música, y así hicimos los cuarenta minutos de carretera, entre invernaderos y montes pelados del color del cartón. Con Nora eso era casi una conversación.
 
@@ -498,7 +498,7 @@ La doctora Ibarra se puso a mi lado en el aparcamiento, mirando el monte y no a 
 
 «¿Y por qué me lo cuenta?».
 
-«Porque hoy la geoda ha latido. Y la última vez que eso pasó, hace tres años, tu padre estaba asomado a esa abertura, igual que tú». Se colocó las gafas. «Cuatro días después, a esa misma hora de la tarde, desapareció en tu escalera».
+«Porque hoy la geoda ha latido. Y la última vez que eso pasó, hace tres años, tu padre estaba asomado a esa abertura, igual que tú». Se colocó las gafas. «Cuatro días después, por la tarde, desapareció en tu escalera».
 
 Se fue antes de que pudiera contestar. Se sentó delante, al lado del conductor, y no se volvió en todo el viaje.
 
@@ -592,7 +592,7 @@ Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
 «El segundo. La primera fue Nora».
 
-«¿La de los cascos? ¿Una que conoces de hace quince días?».
+«¿La de los cascos? ¿Una que conoces de hace tres semanas?».
 
 «Es que ella no se iba a reír».
 

@@ -43,7 +43,7 @@ Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Prog
 
 ### NORA IBÁÑEZ · 12 años
 
-**Historia.** Nació en Zaragoza. A los nueve años descubrió que oía lo que sentían los demás: no pensamientos, sino emociones, como una radio mal sintonizada. Se lo contó a sus dos mejores amigos, Pablo y Leyre, que tenían algo parecido. En menos de un mes desaparecieron los dos. La policía dijo que se habían escapado. Nora sabe que no. Desde entonces su madre se ha mudado cuatro veces con ella, siempre con la excusa del trabajo. Nora cree que su madre sabe algo y no se lo dice. Llega a Vera en octubre, al piso de enfrente de Edu.
+**Historia.** Nació en Zaragoza. A los nueve años descubrió que oía lo que sentían los demás: no pensamientos, sino emociones, como una radio mal sintonizada. Se lo contó a sus dos mejores amigos, Pablo y Leyre, que tenían algo parecido. En menos de un mes desaparecieron los dos. La policía dijo que se habían escapado. Nora sabe que no. Desde entonces su madre se ha mudado cuatro veces con ella, siempre con la excusa del trabajo. Nora cree que su madre sabe algo y no se lo dice. Cuando encuentra la foto de la geoda, convence a su madre para irse a vivir con su tía a Vera. Llega en octubre, al piso de enfrente de Edu.
 
 **Trauma.** La culpa. Cree que Pablo y Leyre desaparecieron porque ella les dijo lo que eran, y que nombrar las cosas las hace visibles para quien las busca.
 

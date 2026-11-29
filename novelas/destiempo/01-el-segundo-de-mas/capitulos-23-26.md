@@ -172,7 +172,7 @@ Se quedó mirando el reloj que andaba en mi mano.
 
 Tardó en contestar.
 
-«Nadie. No he dejado. Llevo cincuenta años decidiendo yo solito a quién le doy y a quién no, sin preguntarle a nadie y sin contárselo a nadie». Sonrió sin ganas. «No me mires así, que ya lo sé. Lo sé desde hace mucho y no he sabido hacerlo de otra manera. Tú no hagas como yo. Tú pide ayuda, aunque te dé vergüenza».
+«Nadie. No he dejado. Llevo más de cincuenta años decidiendo yo solito a quién le doy y a quién no, sin preguntarle a nadie y sin contárselo a nadie». Sonrió sin ganas. «No me mires así, que ya lo sé. Lo sé desde hace mucho y no he sabido hacerlo de otra manera. Tú no hagas como yo. Tú pide ayuda, aunque te dé vergüenza».
 
 Segundero bajó del respaldo, cogió con el pico el tornillo más pequeño de la caja y se fue volando hacia la ventana del patio.
 
@@ -323,7 +323,7 @@ Mamá
 
 **Domingo, 19:50**
 
-> otra cosa. tu abuelo me ha dado rosquillas por la ventana del taller cuando he pasado. me ha dicho que cuide de ti. tío tu abuelo tiene un aura. da un poco de miedo. buen miedo eh. pero miedo
+> otra cosa. tu abuelo me ha dado rosquillas por la ventana del taller cuando he pasado. me ha dicho que cuide de ti. tío tu abuelo tiene aura. da un poco de miedo. buen miedo eh. pero miedo
 
 ---
 
@@ -377,7 +377,7 @@ En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tama
 
 Bruno le dio vueltas una hora con las manos a la espalda, sin tocarlo. Al final acercó la linterna del móvil al cristal. La luz entró por un lado y salió por tres, partida.
 
-«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se subió las gafas con el nudillo. «Acho, tu padre estaba fatal. En el buen sentido».
+«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se quedó mirándolo con la boca abierta. «Acho, tu padre estaba fatal. En el buen sentido».
 
 Catorce veces había bajado mi padre a la geoda. No bajaba a mirar. Bajaba a buscar un trozo.
 
@@ -413,7 +413,7 @@ A las tres y diez, el puntito se movió.
 
 «Objetivo en marcha», dijo Bruno, con voz de navegador de coche. «Se salta un ceda el paso. Muy mal, doctora». Se le fue la voz de navegador. «Va hacia el polígono. Calle once».
 
-Echamos a correr. Al polígono hay quince minutos andando, y ocho si corres como tres idiotas con una mochila llena de cables.
+Echamos a correr. Yo estaba castigado y mi madre de guardia. Al salir había cogido el móvil del cuenco, y ya me caería lo que me cayera. Al polígono hay quince minutos andando, y ocho si corres como tres idiotas con una mochila llena de cables.
 
 En la calle cinco nos salió un perro sin collar de detrás de unos palés, ladrando a la altura de mis tobillos. Nora se paró en seco, se agachó delante de él y le miró a los ojos. El perro gimió y se tumbó panza arriba. Ella le rascó la tripa dos segundos y siguió andando.
 
@@ -431,7 +431,7 @@ Nos escondimos detrás de un contenedor. Bruno apretó dos veces el inhalador. L
 
 «Entre cuatro y veinte. ¡Es que no lo he probado nunca en un edificio de malos!».
 
-En mi muñeca, la pantalla parpadeó. SIN SEÑAL. En la de Nora, igual. En la de Bruno.
+En mi muñeca, la pantalla parpadeó. SIN SEÑAL. En la de Bruno, igual. Nora no llevaba.
 
 Cruzamos la calle. Acerqué la muñeca al lector. Luz verde. La puerta se abrió sin ruido.
 

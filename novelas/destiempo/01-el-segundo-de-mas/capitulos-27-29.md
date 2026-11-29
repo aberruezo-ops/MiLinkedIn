@@ -34,7 +34,7 @@ Y el del mono:
 
 Y otra vez el del chaleco:
 
-«Contigo no me salen las cuentas. Cuando abres, dejo de verte. No te puedo empujar. Solo te puedo esperar. Siéntate, por favor. Faltan tres días para el viernes».
+«Contigo no me salen las cuentas. Cuando abres, dejo de verte. No te puedo empujar. Solo te puedo esperar. Siéntate, por favor. No hay prisa».
 
 La canción de gimnasio seguía sonando. Pum, pum, pum.
 
@@ -426,7 +426,7 @@ No contesté.
 
 Tragó. Miró la libreta de colores que llevaba en el bolsillo del abrigo, como si allí tuviera apuntado lo que venía ahora.
 
-«Hay más. Lo de mis amigos de Zaragoza, los que te conté. Se llamaban Pablo y Leyre. No te dije que eran como nosotros. Sus padres dijeron que se habían mudado y la policía, que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso vinimos a Vera. Por eso me puse en la ventana. Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
+«Hay más. Lo de mis amigos de Zaragoza, los que te conté. Se llamaban Pablo y Leyre. No te dije que eran como nosotros. Sus padres dijeron que se habían mudado y la policía, que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso me vine a vivir con mi tía a Vera. Por eso me puse en la ventana. Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
 
 Me acordé de la geoda. De lo rápido que había bajado ella. De cómo miraba el suelo y no el cristal.
 
@@ -550,7 +550,7 @@ Aquel martes estábamos los tres. Bruno, en el suelo, con el portátil. Nora, se
 
 «¿El qué?».
 
-«Cuando tu pulsera pone SIN SEÑAL, la app no sabe qué pasa. Y hace lo que hacen las máquinas cuando no saben: grabarlo todo. Lo guarda en una carpeta escondida del móvil». Tragó saliva. «Tengo once archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero el primero...».
+«Cuando no sabe dónde estás, la app hace lo que hacen las máquinas cuando no saben: grabarlo todo. Desde el primer día que la instalaste en el móvil, antes de las pulseras. Lo guarda en una carpeta escondida». Tragó saliva. «Tengo once archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero el primero...».
 
 «El de la cocina».
 

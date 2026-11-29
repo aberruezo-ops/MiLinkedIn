@@ -23,7 +23,7 @@ Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarm
 
 «Tú tranqui, Edu», me susurró mientras se colocaba el inhalador en el bolsillo izquierdo, como hacía siempre, igual que otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
 
-Esa era mi táctica desde primero de ESO. Quedarme atrás, hacer como que corría y jugar con las matrículas.
+Esa era mi táctica desde cuarto de primaria. Quedarme atrás, hacer como que corría y jugar con las matrículas.
 
 Lo explico, porque si no parece una locura, y lo es, pero es mi locura. Las matrículas de los coches en España tienen cuatro números y tres letras, y las letras nunca son vocales. Cada mañana, de camino al instituto, me guardo cinco en la cabeza. Luego, cuando me pongo nervioso, saco una. Primero sumo los cuatro números: si sale múltiplo de cuatro, el día puede salir bien. Después le doy la vuelta al número y lo sumo con el de antes, y repito hasta que me sale un capicúa. Casi siempre sale en uno o dos pasos, y cuando tarda me pongo peor. Y a las tres letras les invento lo que significan, como si fueran siglas.
 
@@ -103,7 +103,7 @@ En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo 
 
 «Me he apartado, Bruno».
 
-«Eso no es apartarse. Eso es un glitch, bro. Un glitch de los gordos».
+«Eso no es apartarse, bro. Eso es un glitch de los gordos».
 
 Sacó el móvil a escondidas, porque en el instituto no se puede, y me puso la pantalla delante de la cara. Bruno tiene un canal de vídeos que se llama *Bruno Glitch*. Tiene cuarenta y tres suscriptores y la mitad son primos suyos. Esa mañana había dejado el móvil apoyado en una espaldera, grabando la clase por si pasaba algo gracioso.
 

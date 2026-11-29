@@ -424,7 +424,7 @@ Trece o catorce años. Rapado al cero, moreno de sol, con una cazadora roja de l
 
 «¿Cómo has...?».
 
-Pero ya se iba, andando normal hacia la lonja, metiéndose la medalla por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él levantó una mano sin girarse. Lo vi coger una caja de pescado de una furgoneta. La dejó en el suelo. Cogió otra. Y durante un segundo me pareció que lo hacía demasiado rápido. Cinco cajas en lo que un hombre normal tarda en coger una.
+Pero ya se iba, andando normal hacia la lonja, metiéndose la medalla por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él contestó «¡Voy!» sin girarse. Lo vi coger una caja de pescado de una furgoneta. La dejó en el suelo. Cogió otra. Y durante un segundo me pareció que lo hacía demasiado rápido. Cinco cajas en lo que un hombre normal tarda en coger una.
 
 Parpadeé. Era un chaval cogiendo cajas.
 
@@ -498,7 +498,7 @@ Dormí fatal.
 
 El lunes a las ocho y cuarto, el instituto entero había visto cómo me teletransportaba.
 
-Lo supe antes de cruzar la puerta. Había grupos de chicos agachados sobre un solo móvil, y todos levantaban la cabeza al verme llegar. Una chica de tercero me señaló con la barbilla. Un crío de primero que no me conocía de nada me dijo «¡flipante!» y salió corriendo.
+Lo supe antes de cruzar la puerta. Había grupos de chicos agachados sobre un solo móvil, y todos levantaban la cabeza al verme llegar. Una chica de tercero me señaló con la barbilla. Un crío de primero que no me conocía de nada me dijo «¡qué locura, tío!» y salió corriendo.
 
 El vídeo duraba seis segundos y tenía once mil cuatrocientas vistas. A media mañana tenía ochenta mil. Alguien le había puesto música épica por encima. Alguien lo había puesto a cámara lenta con un zoom a mi cara y un círculo rojo. Un streamer de Madrid lo había enseñado en un directo de madrugada y había dicho «esto es fake cien por cien, pero me encanta».
 
@@ -658,8 +658,8 @@ Y lo que me heló, más que verlo allí sin estar, fue su cara. Me miraba con lo
 **BIENESTAR+ · Notificación**
 **Lunes, 23:02**
 
-> Hola, Edu. Hoy tu frecuencia cardíaca ha superado los 140 pulsos durante 4 minutos y 12 segundos.
-> Esto puede ser normal después de hacer ejercicio. ¿Es tu caso?
+> Hola, Edu. Hoy tu pulsera no ha podido leerte durante 4 minutos y 12 segundos.
+> Puede pasar si te mueves mucho. ¿Es tu caso?
 > ○ Sí, he hecho ejercicio
 > ○ No, me he asustado
 > ○ Prefiero hablar con alguien

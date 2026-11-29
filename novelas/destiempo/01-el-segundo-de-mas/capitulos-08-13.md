@@ -95,7 +95,7 @@ La doctora escribía en la tableta y no había levantado la vista. Miré el Puls
 
 El resto de la hora hablamos de casi nada. Entre la pregunta de si tenía mascotas y la de si me gustaba leer, me preguntó por mi abuelo.
 
-«La relojería de al lado del mercado, ¿verdad? Una vez le llevé un reloj de niño, de plástico. Lo abrió con la lupa en el ojo, me dijo que no tenía arreglo y no me cobró. Le insistí y me dijo: "Señora, lo que no se puede arreglar no se cobra"».
+«La relojería de los bajos de tu bloque, ¿verdad? Una vez le llevé un reloj de niño, de plástico. Lo abrió con la lupa en el ojo, me dijo que no tenía arreglo y no me cobró. Le insistí y me dijo: "Señora, lo que no se puede arreglar no se cobra"».
 
 Era una frase de mi abuelo. La había oído cien veces. Me dio una rabia muy rara oírla en su boca, como cuando alguien se pone tu chaqueta sin pedírtela.
 
@@ -119,7 +119,7 @@ SIN SEÑAL.
 
 La doctora Ibarra la miró. Después me miró a mí y me puso una mano en el hombro, ligera, de despedida.
 
-«Gracias, Edu. Hasta el jueves».
+«Gracias, Edu. Hasta el viernes».
 
 Salí al pasillo. Había gente, timbres, taquillas. No oí nada.
 
@@ -195,7 +195,7 @@ Se me paró la respiración. «Doce minutos. ¿Cómo sabías que pierdo algo?».
 
 Nadie pregunta eso por preguntar. Pero yo tenía algo más urgente.
 
-«Ayer la psicóloga me dijo el nombre de mi padre. En el instituto nadie dice cómo se llama, en la ficha pone "padre: ausente". Y ella me dijo "Raúl". Y que contaba segundos, que es una cosa que hacía conmigo cuando yo era pequeño».
+«El martes la psicóloga me dijo el nombre de mi padre. En el instituto nadie dice cómo se llama, en la ficha pone "padre: ausente". Y ella me dijo "Raúl". Y que contaba segundos, que es una cosa que hacía conmigo cuando yo era pequeño».
 
 Nora no se movió, pero algo cambió en ella, como cuando en una foto alguien ha pestañeado justo en el disparo. Abrió la libreta y escribió algo rápido, con el lápiz muy apretado. Lo leí del revés, que es de las pocas cosas que se me dan bien. Dos palabras, subrayadas dos veces.
 
@@ -303,7 +303,7 @@ Nora se rio por la nariz, una risa corta que le salió sin permiso.
 
 Pero se lo hice.
 
-Bajamos juntos hasta la primera curva, sin hablar. Ella tiró hacia la carretera y yo hacia el centro. Levantó la mano sin girarse y se puso los auriculares, que no tenían música.
+Bajamos juntos hasta la primera curva, sin hablar. Ella tiró hacia la carretera y yo hacia el centro. No se giró. Se puso los auriculares, que no tenían música.
 
 Volví por la plaza. La iglesia ya tenía los focos encendidos y las torres parecían más de castillo que nunca. En los bancos de la fuente había chicas de cuarto con patinetes y una bolsa de pipas, grabándose un baile, repitiendo el mismo paso veinte veces hasta que salía. Una me reconoció del vídeo y le dio un codazo a la de al lado. No me dijeron nada. Me hicieron una foto. Seguí andando.
 
@@ -499,7 +499,7 @@ Hubo un silencio pequeño, de esos que solo se notan si eres hijo de alguien. La
 
 El martes por la tarde subió mi abuelo con un táper de caldo.
 
-Mi abuelo no sube nunca. Vive en el piso de abajo, el que compartía con mi padre, y la escalera que nos separa la sube solo en Nochebuena y en mi cumpleaños. Cuando le vi en la puerta de mi cuarto, con el táper envuelto en un paño de cocina y la boina en la otra mano, supe que mi madre se lo había contado.
+Mi abuelo no entra nunca en casa. Vive en el piso de abajo, el que compartía con mi padre, y aunque sube cada mañana a ver a la señora Pilar, en nuestra puerta solo llama en Nochebuena y en mi cumpleaños. Cuando le vi en la puerta de mi cuarto, con el táper envuelto en un paño de cocina y las gafas de lupa colgando del cuello, supe que mi madre se lo había contado.
 
 «Caldo de gallina. Lo ha hecho la señora Pilar. Yo solo lo he subido».
 
@@ -620,7 +620,7 @@ Hubo un segundo de silencio del normal.
 
 Y entonces se rio todo el comedor.
 
-No una mesa. Todo. Hugo el primero, que era de los suyos. Lucía, doblada. Los de segundo, de pie en las sillas para ver mejor. Hasta una de las cocineras se tapó la boca con el trapo. Alguien gritó «¡el Roca se ha meado lentejas!», y ya no hubo manera de parar. Dani miraba a todas partes buscando a quién pegar, y no había nadie, porque yo estaba en la otra punta, en la mesa del fondo, comiéndome las lentejas con el gorro puesto. Era la primera vez en tres años que toda mi clase se reía a la vez y no era de mí.
+No una mesa. Todo. Hugo el primero, que era de los suyos. Lucía, doblada. Los de segundo, de pie en las sillas para ver mejor. Hasta una de las cocineras se tapó la boca con el trapo. Alguien gritó «¡el Roca se ha meado lentejas!», y ya no hubo manera de parar. Dani miraba a todas partes buscando a quién pegar, y no había nadie, porque yo estaba en la otra punta, en la mesa del fondo, comiéndome las lentejas con el gorro puesto. Era la primera vez en cuatro años que toda mi clase se reía a la vez y no era de mí.
 
 Bueno, toda no. En la mesa de los de Tecnología, Bruno no se reía. Tenía el tenedor en el aire y no miraba a Dani. Me miraba a mí. Bajé la vista a mi plato antes de que me pillara mirándole.
 
@@ -915,7 +915,7 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 **Hugo:** jajajaja
 **Dani:** acho de q te ries
 **Hugo:** de nada tío
-**Lucía:** el moral va martes y jueves
+**Lucía:** el moral va martes y viernes
 **Lucía:** lo sé pq lo veo salir con cara de muerto
 **Bruno:** dejadlo ya
 **Lucía:** ??? qué dices, solo lo digo
@@ -931,7 +931,7 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 
 > Buenos días, Edu. Esta noche has dormido 0 horas y 0 minutos.
 > Hemos detectado actividad a las 03:04 en la planta baja de tu edificio.
-> Ayer, a las 14:12, tu frecuencia cardíaca bajó a 41 durante 9 minutos.
+> Ayer, a las 14:12, tu pulsera perdió la señal durante 9 minutos.
 > Dormir es importante para tu bienestar. ¿Quieres que te recordemos a qué hora acostarte?
 > ○ Sí, recuérdamelo
 > ○ No, gracias
