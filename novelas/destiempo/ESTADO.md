@@ -16,6 +16,7 @@ Trilogía juvenil de Alex Berr (firma de la saga; los libros de Lúa van como Al
 
 ## Pasada de estilo (dic. 2026)
 - Humanizador aplicado a todo el libro; jerga actual solo en diálogos de chavales (tío, bro, literal, en plan, NPC, qué fuerte, me raya... con toques de «illo» y «acho» en Dani, Hugo e Iván). Nora y los adultos, sin jerga. Narrador sin jerga.
+- Decisión del autor: se quedan los tacos de los chavales («mierda», «cabrón», «jodió») y los nombres reales (Bad Bunny, Ibai, Rosalía, Estopa, Mecano, Ana Torroja, «Hijo de la luna»).
 - Puntos y coma: 4 en todo el libro (máximo pedido: 10). Sin rayas. Puntos suspensivos con tres puntos, no con el carácter «…».
 
 ## Corregido de paso
