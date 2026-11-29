@@ -47,7 +47,7 @@ Primero se apagó el ruido. No es que bajara el volumen: se fue, de golpe, como 
 
 El balón venía hacia mi cara.
 
-Lo vi girar. Lo vi girar *despacio*, igual que gira un planeta pequeño y feo. Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Vi cómo el aire se curvaba delante de él. Vi las motas de polvo del gimnasio quietas en un rayo de sol que se había vuelto espeso y dorado, del color de la miel, cada una clavada en su sitio.
+Lo vi girar. Lo vi girar *despacio*, igual que gira un planeta pequeño y feo. Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Vi cómo el aire se curvaba delante de él. Vi las motas de polvo del gimnasio quietas en un rayo de sol que se había vuelto espeso y ámbar, caliente como el cristal de una botella al sol, cada una clavada en su sitio.
 
 Y pensé, con una calma que no era mía: *Me va a dar en la nariz. Y si me da en la nariz sangraré y todos me mirarán.*
 
@@ -103,7 +103,7 @@ En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo 
 
 «Me he apartado, Bruno».
 
-«Eso no es apartarse. Eso es... un glitch, bro. Como en los videojuegos cuando el personaje se bugea y hace respawn un poco más allá».
+«Eso no es apartarse. Eso es un glitch, bro. Un glitch de los gordos».
 
 Sacó el móvil a escondidas, porque en el instituto no se puede, y me puso la pantalla delante de la cara. Bruno tiene un canal de vídeos que se llama *Bruno Glitch*. Tiene cuarenta y tres suscriptores y la mitad son primos suyos. Esa mañana había dejado el móvil apoyado en una espaldera, grabando la clase por si pasaba algo gracioso.
 
@@ -197,7 +197,7 @@ Di un respingo. El vaso se me resbaló de los dedos.
 
 Y volvió.
 
-El ruido se fue. El aire se espesó. La luz del fluorescente se volvió de un color de resina, amarillo oscuro y espeso. Noté aquel latido enorme y lento, y vi el vaso caer, o no caer, más bien flotar, girando sobre sí mismo, con la leche formando una media luna blanca que salía por el borde. Podía contar las gotas. Eran once. Vi cómo la primera tocaba la baldosa de la cocina, abierta como una corona minúscula, y vi cómo se detenía a medio camino.
+El ruido se fue. El aire se espesó. La luz del fluorescente se volvió ámbar, caliente y espesa. Noté aquel latido enorme y lento, y vi el vaso caer, o no caer, más bien flotar, girando sobre sí mismo, con la leche formando una media luna blanca que salía por el borde. Podía contar las gotas. Eran once. Vi cómo la primera tocaba la baldosa de la cocina, abierta como una corona minúscula, y vi cómo se detenía a medio camino.
 
 Alargué la mano, cogí el vaso por la base, lo enderecé, y recogí las gotas con el fondo, una por una, con la ridícula delicadeza de un niño que no quiere que le descubran.
 
@@ -237,7 +237,7 @@ Y entonces, con el rabillo del ojo, vi algo que no era mío.
 
 En el otro lado del patio, tres pisos más arriba, en una ventana que hasta esa semana había estado a oscuras, había luz. Una chica de mi edad, o un poco mayor, con el pelo negro y largo, una camiseta enorme y unos auriculares grandes colgados al cuello, estaba apoyada en el alféizar. Me miraba.
 
-Me miraba a mí, de frente y sin disimular, como quien lleva doce minutos mirando.
+Me miraba a mí, de frente y sin disimular. Llevaba un rato mirando. A lo mejor, doce minutos.
 
 Levantó la mano. Dibujó un saludo pequeño en el aire.
 
@@ -267,7 +267,7 @@ No lo hizo adrede, me dije. Era el único sitio libre. Los auriculares estaban d
 
 «Te lo digo en serio. Mira cómo nos mira. Como si fuéramos NPC tarareando una canción que no le gusta».
 
-No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido, como quien oye un ruido que no puede apagar.
+No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido, igual que se aguanta un ruido que no se puede apagar.
 
 Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta, todo el rato, muy fino. Una vez me giré con la excusa de pasar unas fotocopias y la pillé dibujando círculos de colores, uno al lado de otro, con nombres debajo. Tapó la página con el brazo. No disimuló. Solo la tapó, y me miró como diciendo: tú también tienes cosas que tapar. En el recreo intenté perderme entre los de primero, que son muchos y no te miran, y me fui al fondo de la pista, junto a la valla, donde nadie va porque está llena de chicles pegados. Estaba contando las rejillas cuando una sombra se puso a mi lado.
 
@@ -353,7 +353,7 @@ Mientras hablaba, los dos técnicos del polo azul recorrieron las filas repartie
 
 Yo me abroché la mía. La pantalla marcó 78. Después 0. Después una palabra que no entendí: SIN SEÑAL.
 
-Detrás de mí, Nora no se puso la suya. La dejó encima de las rodillas, apagada, como quien guarda una serpiente.
+Detrás de mí, Nora no se puso la suya. La dejó encima de las rodillas, apagada, y no volvió a tocarla.
 
 La doctora Ibarra tenía una voz buena. Esa fue mi primera impresión, y por eso me asusté. Era una de esas voces que parecen un sillón calentito: te dan ganas de sentarte y contarle toda tu vida.
 

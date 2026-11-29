@@ -87,13 +87,13 @@ No contesté. Noté cómo el Pulso se me iba a 96, a 101, traidor de plástico.
 
 La doctora miró la tableta y no dijo nada sobre el número. Dijo otra cosa.
 
-«Antes de seguir, te voy a enseñar algo, porque te va a hacer falta, vengas o no vengas más. Cuando notes que te sube, ponle nombre. Por dentro, sin adornos: esto es miedo. Y luego cuenta. Cuatro para coger aire, cuatro para aguantarlo, cuatro para soltarlo, cuatro sin nada. Tú que cuentas matrículas, cuenta esto».
+«Antes de seguir, te voy a enseñar algo, porque te va a hacer falta, vengas o no vengas más. Cuando notes que te sube, ponle nombre. Por dentro, sin adornos: esto es miedo. Y luego respiras como el primer día, cuatro dentro y seis fuera».
 
 «¿Y ya está?».
 
-«Ya está. Al miedo le cuesta subir si tiene nombre y alguien le lleva el paso. No se va. Baja».
+«Ya está. Al miedo le cuesta subir si tiene nombre. No se va. Baja».
 
-Lo hice, porque me daba vergüenza no hacerlo. *Esto es miedo.* Uno, dos, tres, cuatro. Al tercer cuadrado el Pulso marcaba 84. Al quinto, 76.
+Lo hice, porque me daba vergüenza no hacerlo. *Esto es miedo.* A la tercera vez el Pulso marcaba 84. A la quinta, 76.
 
 Funcionaba. Eso fue lo que más me fastidió.
 
@@ -199,7 +199,7 @@ Tardó mucho en contestar.
 
 «¿Qué cosa les contaste?».
 
-«Paso», dijo. Y me sonrió un poco, triste.
+«Algo que ellos no sabían de sí mismos», dijo. Y me sonrió un poco, triste. «Más no».
 
 Le serví chocolate del termo, que era lo único que sabía hacer en ese banco.
 
@@ -308,11 +308,11 @@ Entonces se oyeron pasos en el pasillo.
 
 Unas botas de suela dura, sin prisa. Nora se apretó los auriculares contra las orejas con la cara torcida de dolor, como si los pasos le sonaran dentro de la cabeza. Los pasos llegaron a la puerta. Se pararon. Por la rendija de abajo se veían dos botas con barro seco de invernadero.
 
-Noté el picaporte, ahí, tibio, ofreciéndose. No lo toqué.
+Noté la puerta, ofreciéndose. No la toqué.
 
 Las botas siguieron hacia la fotocopiadora. La máquina arrancó con su zumbido de nevera vieja.
 
-Nora tenía las manos blancas, de cera. Se las metió en los bolsillos antes de que yo pudiera decir nada.
+A Nora le temblaban las manos. Se las metió en los bolsillos antes de que yo pudiera decir nada.
 
 «Seis», dijo, sin voz. Le salió solo aire.
 
@@ -326,7 +326,7 @@ Sonó el timbre y se fue con la cabeza gacha. Me quedé en mitad del patio con e
 
 Yo había abierto una carpeta con mi vida entera dentro, y casi me caigo redondo.
 
-Nora la había leído como quien ya se sabe el final.
+Nora la había leído sin pestañear.
 
 ---
 
@@ -378,13 +378,13 @@ A los cuarenta metros dejé de oír los pasos de Nora. Estaba parada junto a una
 
 «Los de antes. Los niños de los candiles». Tragó saliva. «Cien años de miedo pegado a las paredes».
 
-Le cogí la mano. Estaba helada. A dos metros, la doctora Ibarra nos miraba sin acercarse, como quien mira algo que ya ha visto antes en otra parte.
+Le cogí la mano. Estaba helada. A dos metros, la doctora Ibarra nos miraba sin acercarse. No parecía sorprendida.
 
-«Cuenta conmigo», le dije a Nora. «Cuatro dentro, cuatro aguantas, cuatro fuera».
+«Cuenta conmigo», le dije a Nora. «Cuatro dentro, seis fuera».
 
 «¿Eso de dónde lo has sacado?».
 
-No se lo dije. Contamos tres cuadrados, bajito, y en el cuarto ella pudo soltar la pared.
+No se lo dije. Contamos tres veces, bajito, y a la cuarta ella pudo soltar la pared.
 
 ---
 
@@ -422,11 +422,11 @@ En la iglesia había un reloj de sol. La sombra marcaba las cuatro y algo.
 
 Y en la plaza, de espaldas, había un hombre. Alto. Con una chaqueta que no era de aquella época. Mirando hacia la campana. Quieto como todo lo demás.
 
-Hasta que levantó una mano. Despacio. Sin girarse. Como quien saluda a alguien que sabe que está ahí detrás.
+Hasta que levantó una mano. Despacio. Sin girarse. Como si supiera que yo estaba ahí detrás.
 
 «Papá».
 
-No sé si lo dije en voz alta. Sé que Nora me clavó las uñas en el brazo, y que el reloj de bolsillo, dentro de la sudadera, dio un golpe que noté en las costillas, y que el picaporte apareció a un palmo de mi mano, más cerca que nunca, casi caliente, y que lo único que tenía que hacer era girarlo y...
+No sé si lo dije en voz alta. Sé que Nora me clavó las uñas en el brazo, y que el reloj de bolsillo, dentro de la sudadera, dio un golpe que noté en las costillas, y que la puerta apareció más cerca que nunca, casi caliente, y que lo único que tenía que hacer era abrirla y...
 
 Se apagó la luz.
 
@@ -446,7 +446,7 @@ Y entonces Bruno dijo:
 
 La geoda brillaba.
 
-No con la luz de los móviles. Con una luz suya, desde dentro, de color ámbar, como miel al trasluz. Cada cristal encendido con su momento quieto. Y todos a la vez, latiendo. Un latido largo, un silencio, otro latido. Igual que el reloj de mi sudadera. Exactamente igual.
+No con la luz de los móviles. Con una luz suya, desde dentro, fría y verdosa, como resina al trasluz. Cada cristal encendido con su momento quieto. Y todos a la vez, latiendo. Un latido largo, un silencio, otro latido. Igual que el reloj de mi sudadera. Exactamente igual.
 
 Quince chavales de doce años, una guía y una psicóloga, a sesenta metros bajo tierra, mirando cómo latía una cueva.
 

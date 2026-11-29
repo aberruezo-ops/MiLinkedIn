@@ -38,7 +38,7 @@ Se puso las gafas de lupa y miró el reloj tanto rato que empecé a oírme el pu
 
 «Estaba esperando».
 
-Lo dijo como quien dice «llueve». Pero le vi subir y bajar la nuez.
+Lo dijo con la misma voz con que dice que va a llover. Pero le vi subir y bajar la nuez.
 
 «No se lo enseñes a nadie. No lo abras delante de nadie. A tu madre, tampoco».
 
@@ -100,7 +100,7 @@ Puso el tornillo en su sitio, sopló y me contestó con la misma voz con que me 
 
 «Las cosas que llegan a destiempo no llegan mal, Edu. Llegan cuando les toca».
 
-No la entendí. Por eso se me quedó.
+No la entendí. Me la repetí por dentro dos veces, por si acaso.
 
 Me devolvió el reloj. El bolsillo me pesó más que antes.
 
@@ -150,15 +150,9 @@ Cuando me llama Eduardo es que va en serio. Pero no me soltó un sermón.
 
 «Ya lo sé. Por eso te lo digo».
 
-Llevaba prendido en el pecho del uniforme su reloj de enfermera, uno de esos pequeños que se cuelgan bocabajo para mirarlos sin soltar lo que tienes en las manos. No hacía ruido. El segundero estaba quieto en el nueve. Pensé que se le habría acabado la pila.
+Llevaba prendido en el pecho del uniforme su reloj de enfermera, uno de esos pequeños que se cuelgan bocabajo para mirarlos sin soltar lo que tienes en las manos. No hacía ruido. El segundero estaba quieto en el nueve.
 
-Le solté la mano para levantarme.
-
-El segundero echó a andar.
-
-Volví a cogerle la mano, solo con dos dedos, como un experimento. El segundero se paró. La solté. Siguió.
-
-No lo hice una tercera vez.
+Le solté la mano para levantarme, y me pareció que el segundero daba un salto. Uno. Pensé que sería la pila.
 
 «¿Qué miras?», dijo mi madre.
 
@@ -416,9 +410,9 @@ Y vi la ola.
 
 Venía de lado, más grande que las otras, verde por dentro y blanca por arriba. Iba a romper exactamente donde yo estaba, y yo estaba en una piedra mojada con una gorra en la mano y la espalda contra el mar.
 
-Noté el picaporte. Ahí, tibio. Lo tenía en la mano.
+Noté la puerta. La tenía a mano.
 
-No me dio tiempo a girarlo.
+No me dio tiempo a abrirla.
 
 Algo me agarró del brazo. Un tirón seco, tan fuerte que me hizo daño en el hombro, y de pronto ya no estaba en la piedra plana. Estaba arriba, en el camino de cemento, de rodillas, empapado de espuma hasta la cintura, con la gorra en la mano y el corazón reventándome las costillas. Abajo, la ola rompió contra la piedra donde yo había estado con un ruido de cañonazo.
 
@@ -460,7 +454,7 @@ En el coche de vuelta no puso Estopa. Puso la calefacción, que en Vera no se po
 
 Supe que no me iba a contar lo de la psicóloga. Ni ese día ni esa semana. Y que no era porque no me quisiera.
 
-Yo tampoco le conté lo de Iván. Ni lo del picaporte.
+Yo tampoco le conté lo de Iván. Ni lo de la puerta.
 
 Volvimos a casa los dos con un secreto más y dos kilos de gambas que acabaron en la basura.
 
@@ -488,7 +482,7 @@ Esa noche, a las once y veinte, me llegó un mensaje de Bruno. El primero desde 
 
 Solo eso. Me quedé mirándolo en la oscuridad sin saber de qué me pedía perdón, si de la cara del vestuario, del visto del jueves o de algo que todavía no había hecho.
 
-Lo supe diez minutos después.
+Le contesté *de qué*. Dos rayitas grises. No se pusieron azules.
 
 ---
 
@@ -630,11 +624,11 @@ La puerta, vacía.
 
 «¿Quién es?».
 
-«No lo sé». Me miró con los ojos enormes detrás de las gafas. «Pero llevo toda la noche mirándolo y no hay manera de dejar de verlo. Es como un NPC, como si hubiera estado ahí desde siempre y no lo hubiera visto nadie».
+«No lo sé». Me miró con los ojos enormes detrás de las gafas. «Pero llevo toda la noche mirándolo y no hay manera de dejar de verlo. Es como si hubiera estado ahí desde siempre y no lo hubiera visto nadie».
 
 Volví a mirar la pantalla. El chico de la puerta, con las manos en los bolsillos y el gesto quieto.
 
-Y lo que me heló, más que verlo allí sin estar, fue su cara. Me miraba con los ojos muy abiertos y con alivio, como quien lleva mucho tiempo esperando a que alguien llegue.
+Y lo que me heló, más que verlo allí sin estar, fue su cara. Me miraba con los ojos muy abiertos. Con alivio.
 
 ---
 

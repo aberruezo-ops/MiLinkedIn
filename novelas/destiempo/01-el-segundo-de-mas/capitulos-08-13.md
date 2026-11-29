@@ -35,7 +35,7 @@ Me pareció una frase ensayada en el coche, varias veces, para ver cómo sonaba.
 
 La tienda de mi abuelo está en los bajos de nuestro bloque, así que es lo primero que veo cada mañana al salir del portal. Ese martes la persiana estaba a medio subir y dentro había una bombilla encendida y una espalda encorvada sobre el mostrador. No me paré. Oí la tos desde la esquina.
 
-En la farola habían pegado una esquela nueva, la de un señor de la calle Mayor al que yo solo conocía de verlo sentado en la puerta del bar. En Vera las muertes se pegan en las farolas y en la puerta de la iglesia, en un papel blanco con borde negro, y la gente se para a leerlas como quien lee el tiempo. Yo las leía siempre por la hora. Todas dicen a qué hora se murió cada uno, y a mí siempre me ha parecido rarísimo que alguien apunte eso, como si fuera un tren.
+En la farola habían pegado una esquela nueva, la de un señor de la calle Mayor al que yo solo conocía de verlo sentado en la puerta del bar. En Vera las muertes se pegan en las farolas y en la puerta de la iglesia, en un papel blanco con borde negro, y la gente se para a leerlas igual que mira si va a llover. Yo las leía siempre por la hora. Todas dicen a qué hora se murió cada uno, y a mí siempre me ha parecido rarísimo que alguien apunte eso, como si fuera un tren.
 
 Dani me alcanzó en el pasillo de primero, al lado de las taquillas, con dos de su equipo, los tres oliendo a desodorante de bote.
 
@@ -55,55 +55,37 @@ Lo noté al segundo, porque yo miro dónde está la hora igual que otros miran d
 
 Era más pequeña de lo que esperaba, casi de mi altura. Tenía el pelo oscuro y rizado, con canas que no se molestaba en teñir, y unas gafas subidas encima de los rizos que no se bajó en toda la hora. Llevaba un jersey verde de punto, del mismo verde que el sofá, como si fueran a juego. Se sentó enfrente, en una butaca más baja que la mía, y esa fue la primera cosa que hizo bien: ponerse por debajo de mí.
 
-«Te explico cómo funciona esto y después me callo», dijo. Tenía la voz baja y muy clara, de las que no necesitan subir. «Lo que hablemos es tuyo. No se lo cuento a nadie sin que tú lo sepas, salvo si pensara que alguien corre peligro. Y si una pregunta no te gusta, dices "paso" y pasamos».
+«Lo que hablemos es tuyo», dijo. Tenía la voz baja y muy clara, de las que no necesitan subir. «Si una pregunta no te gusta, dices "paso" y pasamos».
 
-«¿Y si digo "paso" a todo?».
+En el bolsillo de la sudadera noté el reloj de mi abuelo, frío y callado, y repasé las órdenes de los últimos días: de mi abuelo, *no se lo enseñes a nadie*; de mi madre, *no contestes si te preguntan por tu padre*; de Nora, *no le cuentes nada*. Tres personas que me querían me habían dado la misma instrucción. Eso, por sí solo, ya era sospechoso.
 
-Sonrió con la boca cerrada. «Entonces habremos hablado del tiempo. Que hoy sopla levante y me tiene la cabeza como un bombo».
+Llevaba un anillo de plata en el pulgar y, mientras yo contestaba con dos palabras a lo del instituto, lo giraba despacio con el índice, una vuelta, otra.
 
-Me reí un poco, y me odié por reírme. En el bolsillo de la sudadera noté el reloj de mi abuelo, frío y callado, y repasé las órdenes de los últimos días: de mi abuelo, *no se lo enseñes a nadie*; de mi madre, *no contestes si te preguntan por tu padre*; de Nora, *no le cuentes nada*. Tres personas que me querían me habían dado la misma instrucción. Eso, por sí solo, ya era sospechoso.
-
-Empezó por lo fácil: el instituto, las asignaturas, con quién me juntaba. Yo contestaba con dos palabras y ella no se desesperaba. Llevaba un anillo de plata en el pulgar y, mientras yo hablaba, lo giraba despacio con el índice, una vuelta, otra, como si así me oyera mejor.
-
-«¿Cuentas, Edu?», preguntó de pronto.
-
-«¿Que si cuento qué?».
-
-«Cosas. Escalones, farolas, matrículas. Cuando estás nervioso».
-
-Debí de poner cara de piedra, porque levantó las manos.
-
-«No tienes que contestarme. Yo cuento los azulejos del baño de mi casa. Son noventa y seis. Los cuento cuando algo me sale mal».
+«¿Cuentas, Edu? Escalones, matrículas. Cuando estás nervioso». Levantó las manos antes de que yo pusiera cara de piedra. «Yo cuento los azulejos de mi baño. Noventa y seis».
 
 «Yo no cuento», mentí.
 
-«Vale», dijo, con tanta calma que me dieron ganas de confesarlo todo allí mismo. No empujaba nunca. Abría una puerta y se quedaba a un lado, y uno quería entrar solo para no dejarla ahí esperando.
+«Vale». No empujó. Se quedó esperando, y daban ganas de contárselo todo solo para no dejarla ahí.
 
 Giró la tableta hacia mí, sin disimulo. En la pantalla, una línea verde subía y bajaba: mi Pulso. 93.
 
 «Eso eres tú ahora mismo», dijo. «Y no te pasa nada malo. Tu cuerpo cree que sí, nada más. La ansiedad es una alarma, como la del humo. Está para salvarte la vida. Lo que pasa es que la tuya está muy sensible y salta también cuando alguien tuesta pan. No está rota. Está cansada de tanto avisar».
 
-No dije nada. Nadie me lo había explicado así. Los médicos decían «nervios», como quien dice «mala suerte».
+No dije nada. Los médicos decían «nervios» y ya está.
 
-«Contar te ayuda porque pone orden», siguió. «Eso está bien. Pero si cuentas para no sentir el miedo, el miedo se queda esperando en la puerta y vuelve. Te enseño otra cosa, y la pruebas si quieres. Coge aire contando cuatro. Suéltalo contando seis. Más largo fuera que dentro. Es lo que el cuerpo no hace nunca cuando cree que le persigue un lobo. Si lo haces tú, se entera de que no hay lobo».
+«Te enseño una cosa, y la pruebas si quieres», siguió. «Coge aire contando cuatro. Suéltalo contando seis. Más largo fuera que dentro. Es lo que el cuerpo no hace nunca cuando cree que le persigue un lobo. Si lo haces tú, se entera de que no hay lobo».
 
 Lo probé, por educación. Cuatro dentro. Seis fuera. Otra vez. La línea de la tableta fue bajando como una cuesta. 85. 79. 72.
 
-Me quedé mirándola. Había sumado cientos de matrículas y nunca me había bajado así, tan limpio, sin dejarme agotado.
+Había sumado cientos de matrículas y nunca me había bajado así, tan limpio, sin dejarme agotado.
 
 «Es tuyo», dijo ella. «Úsalo en el pasillo de primero, que me han dicho que es largo».
 
-No le pregunté quién se lo había dicho.
+No le pregunté quién se lo había dicho. Le conté lo del balón como se lo había contado a todos: un reflejo, Dani lanza fuerte. Ella giró el anillo.
 
-«Hablemos del jueves pasado. El balón».
+«No te creo, Edu. Y no te lo reprocho».
 
-Le conté lo que había contado a todos: que me aparté, que fue un reflejo, que Dani lanzaba fuerte. Ella escuchó sin interrumpir, girando el anillo. Cuando terminé, dijo muy bajito:
-
-«No te creo, Edu. Y no te lo reprocho, cualquiera en tu lugar diría lo mismo. Te ha pasado algo que no tiene nombre, y lo peor de lo que no tiene nombre es que cada uno cree que le pasa solo a él».
-
-Me dolía la garganta. Creo que nadie me había dicho antes algo tan cierto, y menos una desconocida.
-
-Entonces levanté los ojos y el reloj estaba allí.
+Me dolió la garganta. Entonces levanté los ojos y el reloj estaba allí.
 
 Un reloj redondo, de esfera blanca y marco de madera, colgado del clavo vacío, con su segundero dando la vuelta y su tic tac llenando el despacho. Marcaba las diez y veintitrés. Estaba un poco torcido y tenía una mancha de humedad en la esquina, con forma de nube.
 
@@ -111,15 +93,7 @@ Parpadeé. El clavo vacío. El cuadrado claro. Ni reloj, ni tic tac, ni mancha.
 
 La doctora escribía en la tableta y no había levantado la vista. Miré el Pulso: las diez y veintitrés. Exactas. Me metí la mano en el bolsillo y apreté el reloj de mi abuelo hasta que me dolieron los dedos.
 
-El resto de la hora hablamos de casi nada. Me preguntó si había contestado la pregunta de Bienestar+ de la noche anterior, la de los ciento cuarenta pulsos, y le dije que no.
-
-«¿Por qué no?».
-
-«Porque ninguna de las tres respuestas era la buena».
-
-Se le iluminó la cara de verdad. «La app la hizo gente que no ha tenido doce años nunca», dijo. «Si alguna vez quieres contestar algo que no está en la lista, me lo cuentas a mí. Yo no tengo casillas».
-
-Después, entre la pregunta de si tenía mascotas y la de si me gustaba leer, me preguntó por mi abuelo.
+El resto de la hora hablamos de casi nada. Entre la pregunta de si tenía mascotas y la de si me gustaba leer, me preguntó por mi abuelo.
 
 «La relojería de al lado del mercado, ¿verdad? Una vez le llevé un reloj de niño, de plástico. Lo abrió con la lupa en el ojo, me dijo que no tenía arreglo y no me cobró. Le insistí y me dijo: "Señora, lo que no se puede arreglar no se cobra"».
 
@@ -129,9 +103,9 @@ Cuando por fin me preguntó si echaba de menos a alguien, así, en general, sin 
 
 «Paso».
 
-Ella hizo un gesto con la mano, como quien abre una ventana para que salga una mosca, y pasamos. Ni un suspiro, ni una nota en la tableta.
+Pasamos. Ni un suspiro, ni una nota en la tableta.
 
-Me acompañó hasta la puerta. Con la mano en el pomo, como quien se acuerda de algo menor, dijo:
+Me acompañó hasta la puerta. Con la mano en el pomo, sin darle importancia, dijo:
 
 «Una última pregunta, y puedes no contestar».
 
@@ -151,7 +125,7 @@ Salí al pasillo. Había gente, timbres, taquillas. No oí nada.
 
 En el instituto todos sabían lo de mi padre, pero nadie decía su nombre. Decían «tu padre», o cosas peores. Yo no lo había dicho nunca. Y lo de contar segundos en voz baja, «uno, dos, tres», con los labios casi cerrados, era un truco que él me enseñó cuando yo era pequeño, y desde entonces era donde iba a parar todo mi miedo.
 
-No se lo había contado a nadie. Nunca.
+Me metí en el baño de chicos, me senté en la tapa del váter y conté hasta sesenta sin mover los labios.
 
 ---
 
@@ -169,7 +143,7 @@ Me senté a su lado. Él se movió dos dedos hacia la izquierda, que en idioma B
 
 «Lo del vídeo», dije. «Gracias por decir que era una app».
 
-«Ya. Me ha costado la mitad de los suscriptores, que lo sepas. La otra mitad son mis primos, que no se dan de baja ni aunque los mate». Por fin me miró, con la cara de cuando juega online y le matan con trampas. «Lo que me raya no es eso, tío. Es que tú sabes lo que pasó y yo sé lo que pasó, y tú me miras a la cara y me dices que no pasó nada. Como si fuera tonto. Como si fuera un NPC».
+«Ya. Me ha costado la mitad de los suscriptores, que lo sepas. La otra mitad son mis primos, que no se dan de baja ni aunque los mate». Por fin me miró, con la cara de cuando juega online y le matan con trampas. «Lo que me raya no es eso, tío. Es que tú sabes lo que pasó y yo sé lo que pasó, y tú me miras a la cara y me dices que no pasó nada. Como si fuera tonto».
 
 Abrí la boca. La cerré.
 
@@ -185,7 +159,7 @@ El primer mensaje me llegó al día siguiente, en Lengua, con el móvil bocabajo
 **Número desconocido:** *ni con la cara*
 **Número desconocido:** *banco del mirador, en el cerro, debajo de la estatua, a las cinco. ve solo*
 
-Dos filas más atrás, con los auriculares colgados del cuello, Nora escribía en un cuaderno con un lápiz muy fino, sin mirarme. Su perfil no tenía foto, solo un cuadrado gris, y el estado decía, en minúsculas: *no estoy*.
+Me giré un poco. Detrás de mí, con los auriculares colgados del cuello, Nora escribía en un cuaderno con un lápiz muy fino, sin mirarme. Su perfil no tenía foto, solo un cuadrado gris, y el estado decía, en minúsculas: *no estoy*.
 
 Le contesté con un pulgar. Lo dejó en visto en menos de un segundo.
 
@@ -201,7 +175,7 @@ Me senté. Se quedó mirando el mar un rato largo. Le costaba empezar. Y a mí t
 
 «Vale».
 
-Se lo conté. El balón, el aire espeso, el silencio, el latido. El vaso de leche. El reloj del abuelo, los doce minutos, la puerta con picaporte. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la cara de pena, o lo de «tienes que ir a un médico».
+Se lo conté. El balón, el aire espeso, el silencio, el latido. El vaso de leche. El reloj del abuelo, los doce minutos, la puerta que noto a un palmo. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la cara de pena, o lo de «tienes que ir a un médico».
 
 Nora escuchó con los ojos cerrados. Cuando terminé, abrió uno.
 
@@ -213,7 +187,7 @@ Fue todo. Y fue lo mejor que me han dicho nunca.
 
 Se me paró la respiración. «Doce minutos. ¿Cómo sabías que pierdo algo?».
 
-«Me lo imagino». Miró el mar. «Todo cuesta algo». Y luego, sin cambiar de tono, como quien pregunta la hora: «¿Tu padre bajó alguna vez a la geoda de Pulpí?».
+«Me lo imagino». Miró el mar. «Todo cuesta algo». Y luego, sin cambiar de tono: «¿Tu padre bajó alguna vez a la geoda de Pulpí?».
 
 «¿A la qué?».
 
@@ -221,7 +195,7 @@ Se me paró la respiración. «Doce minutos. ¿Cómo sabías que pierdo algo?».
 
 Nadie pregunta eso por preguntar. Pero yo tenía algo más urgente.
 
-«Ayer la psicóloga me dijo el nombre de mi padre. En el instituto nadie sabe cómo se llama, en la ficha pone "padre: ausente". Y ella me dijo "Raúl". Y que contaba segundos, que es una cosa que hacía conmigo cuando yo era pequeño».
+«Ayer la psicóloga me dijo el nombre de mi padre. En el instituto nadie dice cómo se llama, en la ficha pone "padre: ausente". Y ella me dijo "Raúl". Y que contaba segundos, que es una cosa que hacía conmigo cuando yo era pequeño».
 
 Nora no se movió, pero algo cambió en ella, como cuando en una foto alguien ha pestañeado justo en el disparo. Abrió la libreta y escribió algo rápido, con el lápiz muy apretado. Lo leí del revés, que es de las pocas cosas que se me dan bien. Dos palabras, subrayadas dos veces.
 
@@ -229,7 +203,7 @@ Nora no se movió, pero algo cambió en ella, como cuando en una foto alguien ha
 
 Al cerrarla se le escurrió algo de entre las hojas y cayó en el banco, entre los dos. Una foto impresa en casa, en papel normal, con los colores un poco corridos. Un sitio lleno de cristales enormes y blancos, como el interior de un huevo de hielo. Y en el suelo, entre dos cristales, algo pequeño y negro. Una pulsera. Como la mía.
 
-Nora la cogió antes de que yo pudiera tocarla, la metió en la libreta y se sentó encima de la libreta, como quien se sienta encima de una carta.
+Nora la cogió antes de que yo pudiera tocarla, la metió en la libreta y se sentó encima.
 
 «¿Qué era eso?».
 
@@ -375,15 +349,15 @@ A nadie, pensé. No le pasa a nadie.
 
 Lo que me decidió a probar fueron las campanas.
 
-La noche anterior, el viernes, yo estaba en la plaza con una bolsa de pipas, haciendo tiempo para no llegar a casa, cuando el reloj de la iglesia empezó a dar las doce. En Vera los viernes pasa una cosa que a los de fuera les cuesta creer, y que a los de dentro ni se nos ocurre contar porque nos parece de lo más normal: el reloj de la iglesia da trece campanadas. No a las doce. Trece. Siempre ha sido así, dice mi abuelo, desde antes de que él naciera. Los del ayuntamiento lo han mandado arreglar cuatro veces y las cuatro veces el relojero ha bajado de la torre diciendo que la máquina está perfecta. Los viejos dicen otra cosa. Dicen que la que sobra no la da esta torre. Que viene de arriba, del cerro, de una iglesia que ya no está. Lo dicen como quien dice que mañana va a llover, sin darle importancia, y siguen jugando al dominó.
+La noche anterior, el viernes, yo estaba en la plaza con una bolsa de pipas, haciendo tiempo para no llegar a casa, cuando el reloj de la iglesia empezó a dar las doce. En Vera los viernes pasa una cosa que a los de fuera les cuesta creer, y que a los de dentro ni se nos ocurre contar porque nos parece de lo más normal: el reloj de la iglesia da trece campanadas. No a las doce. Trece. Siempre ha sido así, dice mi abuelo, desde antes de que él naciera. Los del ayuntamiento lo han mandado arreglar cuatro veces y las cuatro veces el relojero ha bajado de la torre diciendo que la máquina está perfecta. Los viejos dicen otra cosa. Dicen que la que sobra no la da esta torre. Que viene de arriba, del cerro, de una iglesia que ya no está. Lo dicen sin levantar la vista, y siguen jugando al dominó.
 
 Lo que de verdad merece la pena ver es lo que hace la gente.
 
 A la duodécima, todo el mundo se calla. Los de las terrazas dejan el vaso en la mesa. La pareja que discute en la esquina deja de discutir. El de los kebabs apaga la plancha. Los chavales de los patinetes paran con un pie en el suelo. Y se quedan así, quietos, mirando a ninguna parte, esperando la que sobra.
 
-Esa noche, mientras esperaba con todos, noté el picaporte.
+Esa noche, mientras esperaba con todos, noté la puerta.
 
-Ahí, a un palmo de la mano, sin miedo, sin nada. Como si la decimotercera campanada fuera una puerta que el pueblo entero abría una vez por semana sin saberlo, y yo fuera el único que se daba cuenta de que estaba abierta.
+Sin miedo, sin nada. Como si la decimotercera campanada fuera una puerta que el pueblo entero abría una vez por semana sin saberlo, y yo fuera el único que se daba cuenta de que estaba abierta.
 
 ¡Dong!, sonó la trece, grave, muy larga.
 
@@ -395,9 +369,7 @@ Yo me quedé con la mano abierta y el corazón a mil. Esa noche, en la cama, esc
 
 Mi madre estaba de guardia. Mi abuelo, abajo, con la radio puesta. En el patio de luces, la señora Pilar regaba sus geranios, que florecían a la luz de la farola con ese rosa fosforito que tienen solo por la noche. Cerré la ventana.
 
-Me senté en el suelo, con la espalda contra la cama y el reloj de bolsillo sobre las rodillas. Respiré como me había enseñado la doctora Ibarra: cuatro dentro, seis fuera. Al tercer aire, entre un latido y otro, noté el picaporte.
-
-Seguía ahí. Tibio, redondo, a un palmo de la mano.
+Me senté en el suelo, con la espalda contra la cama y el reloj de bolsillo sobre las rodillas. Respiré como me había enseñado la doctora Ibarra: cuatro dentro, seis fuera. Al tercer aire, entre un latido y otro, noté el picaporte. Redondo, como el de la puerta de la tienda, y sin nadie al otro lado.
 
 Giré.
 
@@ -447,7 +419,7 @@ Y en el cristal de la ventana, que de noche hace de espejo, me vi a mí, sentado
 
 Y detrás de mí, de pie, había alguien.
 
-No lo vi bien. Era una forma alta, más alta que yo, de hombre, con la cara cortada por el reflejo de la farola. Tenía una mano levantada. No como quien va a pegar. Como quien dice *para*. Como quien quiere agarrarte del brazo antes de que cruces la calle.
+No lo vi bien. Era una forma alta, más alta que yo, de hombre, con la cara cortada por el reflejo de la farola. Tenía una mano levantada. No para pegar. Para decir *para*. Para agarrarte del brazo antes de que cruces la calle.
 
 Me giré.
 
@@ -537,7 +509,7 @@ El reloj de bolsillo estaba en mi mesilla, callado como siempre. En cuanto mi ab
 
 «Ese gorro», dijo, señalando con la barbilla el gorro de lana que llevaba puesto en la cama, a veinticinco grados. «Con este levante te vas a cocer».
 
-Me lo quitó despacio, como quien levanta la tapa de una caja que no sabe qué tiene dentro. Miró el pelo blanco. No dijo nada. Le temblaron un poco los dedos, pero a mi abuelo le tiemblan siempre los dedos cuando no está arreglando un reloj. Me volvió a poner el gorro y me lo ajustó bien, por encima de las orejas.
+Me lo quitó despacio, igual que levanta la tapa de un reloj que no conoce. Miró el pelo blanco. No dijo nada. Le temblaron un poco los dedos, pero a mi abuelo le tiemblan siempre los dedos cuando no está arreglando un reloj. Me volvió a poner el gorro y me lo ajustó bien, por encima de las orejas.
 
 «Mejor así. Hay cosas que no hace falta que vea todo el mundo».
 
@@ -560,7 +532,7 @@ El miércoles volví al instituto con el gorro hasta las cejas. En un instituto 
 
 «Estuve malo. Un virus».
 
-«Ya». Tenía los ojos un poco desenfocados, como quien escucha una canción que suena muy lejos. «Estás de otro color, Edu. Más gris. Como una foto que se ha quedado al sol». Bajó la voz. «¿Te lo has hecho tú? ¿Adrede?».
+«Ya». Tenía los ojos un poco desenfocados. «Estás de otro color, Edu. Más gris. Como una foto que se ha quedado al sol». Bajó la voz. «¿Te lo has hecho tú? ¿Adrede?».
 
 «No». Me salió muy rápido, y era verdad. «Estaba midiendo. Quería saber cuánto cuesta. Se me fue de las manos».
 
@@ -578,7 +550,7 @@ En el recreo me fui al rincón de la escalera de atrás, junto a la puerta del g
 
 Y allí estaba.
 
-Sentado en el último escalón, con las manos en los bolsillos de una sudadera gris que le quedaba corta de mangas. Muy alto y muy delgado, se notaba incluso sentado, con el pelo castaño claro, largo, recogido detrás de las orejas, y la piel pálida de alguien que no ha visto el sol en mucho tiempo. Dieciséis años, quizá. En la muñeca, un reloj de plástico azul. Era el chico del vídeo del balón, el que había visto Bruno, el que no veía nadie más.
+Sentado en el último escalón, con las rodillas casi a la altura de la barbilla, de lo largo que era, y las uñas mordidas como las mías. En la muñeca, un reloj de plástico azul. Era el chico del vídeo del balón, el que había visto Bruno, el que no veía nadie más.
 
 Giré la cabeza para verlo de frente. El escalón estaba vacío.
 
@@ -614,9 +586,7 @@ En el escalón, junto al polvo, alguien había dejado un papel doblado en cuatro
 
 Si estaba loco, al menos estaba loco acompañado. Pero lo que me quitaba el aliento era otra cosa: que la doctora Ibarra sabía cómo se llamaba un chico que, para el resto del mundo, no existía.
 
-Lo de Dani fue al día siguiente, en el comedor.
-
-Los jueves hay lentejas, y el comedor huele a lentejas desde el pasillo de arriba. Yo comía en la mesa del fondo, la de los que no tienen mesa, con el gorro puesto y la cabeza todavía en la escalera. Por la mañana había tenido sesión con la doctora Ibarra. No me preguntó por el pilar y yo no le pregunté por Marcos. Hicimos lo de respirar, cuatro dentro y seis fuera, y me dijo que lo hacía muy bien. Era verdad.
+Al día siguiente era jueves. Los jueves hay lentejas, y el comedor huele a lentejas desde el pasillo de arriba. Yo comía en la mesa del fondo, la de los que no tienen mesa, con el gorro puesto y la cabeza todavía en la escalera. Por la mañana había tenido sesión con la doctora Ibarra. No me preguntó por el pilar y yo no le pregunté por Marcos. Hicimos lo de respirar, cuatro dentro y seis fuera, y me dijo que lo hacía muy bien. Era verdad.
 
 Dani estaba de pie en el pasillo entre las mesas, con la bandeja en la mano, contando algo a los de su equipo en voz bien alta para que llegara a todas partes.
 
@@ -624,7 +594,7 @@ Dani estaba de pie en el pasillo entre las mesas, con la bandeja en la mano, con
 
 Se rio media mesa. Se rio la de al lado. Alguien grabó. Hugo dio una palmada en la mesa de la risa. Mi padre no hablaba así. Mi padre tenía la voz grave y se reía tan alto que la gente se giraba en los bares, y Dani lo estaba borrando delante de todo el comedor con dos pasitos y una muñeca floja.
 
-Noté el calor subirme por el cuello. Y noté, debajo, el picaporte.
+Noté el calor subirme por el cuello. Y noté, debajo, la puerta.
 
 No estaba asustado. Esa es la parte que menos me gusta contar. Estaba tranquilo, más que en toda la semana. Cogí aire contando cuatro. Lo solté contando seis. El picaporte estaba ahí, tibio, a un palmo de la mano, y esta vez sabía exactamente cuánto quería abrir.
 
@@ -632,7 +602,7 @@ Tres. Ni uno más. Me había costado una noche en el suelo del baño aprender cu
 
 Giré.
 
-El comedor se quedó parado en una luz de miel espesa, ámbar, como si alguien lo hubiera metido en un tarro. El chorro de una jarra colgaba entre el pico y el vaso como un hilo de vidrio. Hugo, con la boca abierta en mitad de la carcajada. Dani, a mitad de pasito, con una pierna en el aire y la bandeja sujeta solo con tres dedos.
+El comedor se quedó parado en una luz ámbar, caliente y espesa, como si alguien lo hubiera metido en un tarro. El chorro de una jarra colgaba entre el pico y el vaso como un hilo de vidrio. Hugo, con la boca abierta en mitad de la carcajada. Dani, a mitad de pasito, con una pierna en el aire y la bandeja sujeta solo con tres dedos.
 
 Me levanté. Uno.
 
@@ -746,7 +716,7 @@ Miró la silla, el reloj con la esfera torcida, mi sudadera abultada.
 
 «Porque no era mío».
 
-Se acercó con un silbido pequeño en la respiración, de fuelle viejo, y me puso una mano llena de callos en el tobillo, un segundo, como quien comprueba que algo sigue siendo de verdad.
+Se acercó con un silbido pequeño en la respiración, de fuelle viejo, y me puso una mano llena de callos en el tobillo, un segundo, para comprobar que yo era de verdad.
 
 «Abuelo. ¿Tú sabes dónde está?».
 
@@ -758,11 +728,9 @@ Tardó en contestar. Miró el reloj de estación.
 
 «Porque los relojes de esta tienda se habrían parado todos. Y no se han parado». Se pasó la mano por la cara. «Son cosas de viejo, Edu. No me hagas caso».
 
-Aquel otoño yo hacía caso, sobre todo, a lo que la gente me pedía que no le hiciera caso.
-
 «Vuelve a la cama, que es tarde», dijo. Tosió y se tapó con la manga. «Mañana te cuento lo que pueda».
 
-Pasé a su lado con el cuaderno ardiendo contra la barriga. Él se quedó de pie debajo del reloj de estación, con la lámpara colgando, mirando aquel minuto de más como quien mira a alguien que le debe algo.
+Pasé a su lado con el cuaderno ardiendo contra la barriga. Él se quedó de pie debajo del reloj de estación, con la lámpara colgando, mirando aquel minuto de más con cara de cobrador.
 
 En mi cuarto abrí el cuaderno por la tapa de atrás. Había un papel doblado en cuatro, pegado con celo al cuero.
 
@@ -820,7 +788,7 @@ El rellano estaba vacío. En la pared del portal había un reloj de los vecinos,
 
 Bajé corriendo los tres pisos, gritando «¡papá!», con el paraguas verde en la mano. La puerta del portal estaba abierta de par en par. Y fuera, la lluvia no caía.
 
-Estaba quieta. Cada gota en su sitio, colgada en el aire, miles y miles, de la acera hasta los tejados, como una cortina de cuentas. La calle tenía una luz rara, de miel, que no venía de ningún sitio. Una vecina que venía corriendo con una bolsa en la cabeza se había quedado a mitad de zancada, con un pie en el aire. Un perro sacudiéndose, con el agua saliéndole del lomo en abanico, parado.
+Estaba quieta. Cada gota en su sitio, colgada en el aire, miles y miles, de la acera hasta los tejados, como una cortina de cuentas. La calle tenía una luz rara, fría y verdosa, como de resina, que no venía de ningún sitio. Una vecina que venía corriendo con una bolsa en la cabeza se había quedado a mitad de zancada, con un pie en el aire. Un perro sacudiéndose, con el agua saliéndole del lomo en abanico, parado.
 
 Saqué la mano. Una gota se me quedó en la punta del dedo, fría, redonda, sin romperse.
 
@@ -886,7 +854,7 @@ Era mi frase. No sabía que la tuviéramos los dos.
 
 «¿Por qué?».
 
-«Porque cada vez que alguien te nombraba a tu padre te quedabas una semana sin hablar». Se le rompió la voz. «Y porque yo tampoco podía».
+«Porque cada vez que alguien te nombraba a tu padre te quedabas una semana sin hablar». Le tembló la boca. «Y porque yo tampoco podía».
 
 Se limpió la cara con la manga del jersey. Cuando siguió, fue mirando la foto y no a mí.
 
