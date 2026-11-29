@@ -5,6 +5,7 @@ import random
 import os
 
 INK, PAPER, AMBER, CIAN, INDIGO = '#0B0B10', '#F2EEE6', '#FFB000', '#5BD3E8', '#1A1B3A'
+ORO, RESINA = '#C9A24A', '#9DB38C'
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
 CSS = """
@@ -271,20 +272,21 @@ def board():
     for i, line in enumerate(('Tinta, tramas de puntos y una sola luz: el ámbar de las 4:17.',
                               'En cada ilustración se esconde un segundo de más.',
                               'Tiempo estirado: ecos. Tiempo perdido: glitch.',
-                              'Madrid de ladrillo y neón. El Destiempo, congelado en cian.')):
+                              'Vera, luz dura y cal blanca. Tres tiempos detenidos: ámbar, oro y resina.')):
         s += f'<text x="1560" y="{262 + i * 44}" font-family="Space Grotesk" font-weight="500" font-size="24" fill="{PAPER}">{line}</text>'
     # paleta
     y0 = 520
     s += f'<text x="70" y="{y0}" font-family="Space Grotesk" font-weight="700" font-size="20" letter-spacing="6" fill="{PAPER}" opacity=".6">PALETA</text>'
-    pal = [(INK, 'TINTA', '#0B0B10', '60 %'), (PAPER, 'PAPEL', '#F2EEE6', '25 %'), (AMBER, 'ÁMBAR 4:17', '#FFB000', '8 %'),
-           (CIAN, 'CIAN DESTIEMPO', '#5BD3E8', '4 %'), (INDIGO, 'ÍNDIGO NOCHE', '#1A1B3A', '3 %')]
+    pal = [(INK, 'TINTA', '#0B0B10', '58 %'), (PAPER, 'PAPEL', '#F2EEE6', '25 %'), (AMBER, 'ÁMBAR · EDU', '#FFB000', '7 %'),
+           (ORO, 'ORO · TOMÁS', '#C9A24A', '2 %'), (RESINA, 'RESINA · 1518', '#9DB38C', '3 %'),
+           (CIAN, 'CIAN · PANTALLAS', '#5BD3E8', '2 %'), (INDIGO, 'ÍNDIGO NOCHE', '#1A1B3A', '3 %')]
     for i, (c, n, hx, p) in enumerate(pal):
-        x = 70 + i * 300
-        s += f'<rect x="{x}" y="{y0 + 24}" width="270" height="150" rx="6" fill="{c}" stroke="{PAPER}" stroke-opacity=".4"/>'
-        tc = INK if c in (PAPER, AMBER, CIAN) else PAPER
-        s += f'<text x="{x + 16}" y="{y0 + 70}" font-family="Space Grotesk" font-weight="700" font-size="20" letter-spacing="2" fill="{tc}">{n}</text>'
-        s += f'<text x="{x + 16}" y="{y0 + 100}" font-family="Space Grotesk" font-weight="500" font-size="18" fill="{tc}">{hx}</text>'
-        s += f'<text x="{x + 16}" y="{y0 + 150}" font-family="Bebas Neue" font-size="46" fill="{tc}" opacity=".9">{p}</text>'
+        x = 70 + i * 212
+        s += f'<rect x="{x}" y="{y0 + 24}" width="192" height="150" rx="6" fill="{c}" stroke="{PAPER}" stroke-opacity=".4"/>'
+        tc = INK if c in (PAPER, AMBER, CIAN, ORO, RESINA) else PAPER
+        s += f'<text x="{x + 16}" y="{y0 + 70}" font-family="Space Grotesk" font-weight="700" font-size="15" letter-spacing="1" fill="{tc}">{n}</text>'
+        s += f'<text x="{x + 16}" y="{y0 + 100}" font-family="Space Grotesk" font-weight="500" font-size="16" fill="{tc}">{hx}</text>'
+        s += f'<text x="{x + 16}" y="{y0 + 150}" font-family="Bebas Neue" font-size="42" fill="{tc}" opacity=".9">{p}</text>'
     # tipografia
     s += f'<text x="1620" y="{y0}" font-family="Space Grotesk" font-weight="700" font-size="20" letter-spacing="6" fill="{PAPER}" opacity=".6">TIPOGRAFÍA</text>'
     s += f'<text x="1620" y="{y0 + 100}" font-family="Bebas Neue" font-size="104" letter-spacing="3" fill="{PAPER}">BEBAS NEUE</text>'
@@ -310,11 +312,12 @@ def board():
     s += tile(70 + 1800, y1, ts - 40, 360, 'EL SEGUNDO DE MÁS', 'una cosa fuera de hora en cada imagen', sg)
     # portadas
     y2 = 1170
-    s += f'<text x="70" y="{y2 - 24}" font-family="Space Grotesk" font-weight="700" font-size="20" letter-spacing="6" fill="{PAPER}" opacity=".6">LAS TRES PORTADAS (CONCEPTO)</text>'
-    for i in range(3):
+    s += f'<text x="70" y="{y2 - 24}" font-family="Space Grotesk" font-weight="700" font-size="20" letter-spacing="6" fill="{PAPER}" opacity=".6">LAS TRES PORTADAS (V5, SIN TÍTULO, PROPUESTA)</text>'
+    imgs = ['ilustraciones/portadas-v5/portada-1a-azoteas.png', 'ilustraciones/portadas-v5/portada-2b-corte-retocada.png', 'ilustraciones/portadas-v5/portada-3b-acequia.png']
+    for i, im in enumerate(imgs):
         x = 70 + i * 780
-        s += f'<g transform="translate({x},{y2}) scale(1.4)">{cover(i + 1, f"b{i}")}</g><rect x="{x}" y="{y2}" width="560" height="840" fill="none" stroke="{PAPER}" stroke-opacity=".3"/>'
-    s += f'<text x="{70 + 600}" y="{y2 + 880}" font-family="Space Grotesk" font-weight="500" font-size="22" fill="{PAPER}" opacity=".8">I · el balón que no llega · II · Madrid y su reflejo · III · dos Edus, una grieta</text>'
+        s += f'<image href="{im}" x="{x}" y="{y2}" width="560" height="843" preserveAspectRatio="xMidYMid slice"/><rect x="{x}" y="{y2}" width="560" height="843" fill="none" stroke="{PAPER}" stroke-opacity=".3"/>'
+    s += f'<text x="70" y="{y2 + 880}" font-family="Space Grotesk" font-weight="500" font-size="22" fill="{PAPER}" opacity=".8">I · las azoteas de Vera y lo que devuelve el levante · II · la geoda de Pulpí por dentro · III · la acequia del tiempo, de piezas de reloj</text>'
     return s + '</svg>'
 
 

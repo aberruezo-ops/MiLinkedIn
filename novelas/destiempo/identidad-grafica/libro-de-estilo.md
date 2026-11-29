@@ -5,6 +5,8 @@ Tinta negra, tramas de puntos y una sola luz, el ámbar de las 4:17. Un punto os
 
 Lema: **Hay personas que viven a otra hora.**
 
+> **Actualizado en noviembre de 2026** para que case con el libro I tal como está escrito: Vera y Almería (no Madrid), tres colores para el tiempo detenido, rasgos de los personajes tomados del texto y portadas v5. Lo que choque con versiones anteriores, manda esto.
+
 > Los dibujos de esta carpeta (`tablero-identidad.png`, portadas) son **conceptos vectoriales** que fijan el lenguaje visual. Las ilustraciones finales se harán con Higgsfield siguiendo este libro y los prompts del final.
 
 ---
@@ -13,13 +15,17 @@ Lema: **Hay personas que viven a otra hora.**
 
 | Color | Hex | Uso | Peso |
 |---|---|---|---|
-| **Tinta** | `#0B0B10` | Fondos, siluetas, sombras | 60 % |
+| **Tinta** | `#0B0B10` | Fondos, siluetas, sombras | 58 % |
 | **Papel** | `#F2EEE6` | Líneas, luces, tipografía | 25 % |
-| **Ámbar 4:17** | `#FFB000` | La luz del tiempo: grietas, agujas, el segundo de más | 8 % |
-| **Cian Destiempo** | `#5BD3E8` | El Destiempo y la tecnología (pantallas, glitch) | 4 % |
+| **Ámbar 4:17** | `#FFB000` | El tiempo que estira Edu: grietas, agujas, el segundo de más | 7 % |
+| **Oro viejo** | `#C9A24A` | El tiempo que regala Tomás: polvo dorado que sale de sus dedos | 2 % |
+| **Resina fría** | `#9DB38C` | El Destiempo: la Vera de 1518 parada bajo el cerro, la geoda, el mar de Garrucha quieto. Casi verdosa | 3 % |
+| **Cian pantallas** | `#5BD3E8` | Solo pantallas y glitch: Bienestar+, notificaciones, el corte del logotipo | 2 % |
 | **Índigo noche** | `#1A1B3A` | Cielos nocturnos y reflejos | 3 % |
 
-Regla: **máximo dos acentos por imagen.** El ámbar manda. El cian solo aparece cuando hay Destiempo o pantallas.
+**Los tres tiempos detenidos** (lo pidió el ilustrador del panel: el texto ya los distingue). Ámbar caliente, como miel al trasluz, cuando Edu estira el tiempo. Oro con polvo dorado cuando Tomás presta. Resina fría y verdosa en el Destiempo. Nunca azul de pecera: está muy visto.
+
+Regla: **máximo dos acentos por imagen.** El ámbar manda. La resina solo aparece cuando hay Destiempo y el cian solo en pantallas.
 
 ## 2. Tipografía
 
@@ -53,7 +59,7 @@ Archivos: `logo-destiempo.png` (fondo oscuro) y `logo-destiempo-transparente.png
 
 **Vera y su comarca.** Casas blancas y bajas, la iglesia fortaleza de la Encarnación, el cerro pelado con la estatua blanca, palmeras, pitas y chumberas, ramblas secas, el mar de plástico de los invernaderos, el puerto de Garrucha con su malecón de balaustres blancos. Luz dura de mediodía y sombras muy negras. El Indalo como marca discreta en muros y objetos.
 
-**El Destiempo.** La misma comarca reflejada y **congelada a las 4:17**. Cian, silencio, el mar parado a media ola con la espuma colgada en el aire, gaviotas clavadas, personas quietas a medio gesto, cada reloj en la misma hora. Sin sol: un ocaso ámbar fijo.
+**El Destiempo.** La Vera de 1518, parada bajo el cerro del Espíritu Santo en el minuto del terremoto, con su campana rota. Luz de resina fría, silencio, casas bajas y encaladas, personas quietas a medio gesto, cada reloj en la misma hora. El mar parado a media ola con la espuma colgada en el aire es el de Garrucha, cuando Edu lo ve. Sin sol: un ocaso ámbar fijo al fondo.
 
 En cada portada debe verse algo reconocible de la provincia de Almería.
 
@@ -61,19 +67,21 @@ En cada portada debe verse algo reconocible de la provincia de Almería.
 
 Estilo manga con una sensibilidad realista y original. Ropa de calle de hoy, nada de uniformes ni peinados imposibles.
 
-| Personaje | Diseño | Rasgo firma |
+| Personaje | Diseño (rasgos del texto del libro I) | Rasgo firma |
 |---|---|---|
-| **Edu** | 12 años, delgado, pelo castaño oscuro revuelto, sudadera gris oversize, mochila gastada, ojos grandes con ojeras | Un **mechón blanco** sobre la sien izquierda; el reloj de bolsillo con cadena |
-| **Nora** | 12-13 años, media melena negra con flequillo asimétrico, camiseta mostaza, auriculares grandes de diadema | En sus escenas, **las emociones de los demás son halos de color** sobre un mundo en blanco y negro |
-| **Bruno** | 12 años, rizos rubios, cara redonda, sudadera con pegatina de glitch, auriculares de gamer al cuello | Los **elementos de pantalla** (chat en directo, notificaciones) le acompañan; inhalador azul |
-| **Tomás** | 74 años, alto, espalda de grúa, rebeca verde, lupa de relojero en la frente, manos enormes y detalladas | **Partículas ámbar** cuando presta tiempo |
-| **Marta** | 38 años, pelo recogido con un lápiz, uniforme azul de urgencias | Ojeras y una sonrisa que se le escapa |
-| **Raúl** | 41 años, parecido a Edu, bata de laboratorio en el Destiempo | Medio rostro siempre en sombra |
-| **Doctora Ibarra** | 43 años, rizos recogidos, gafas sobre la cabeza, jersey verde salvia | Sin color: la única figura que en las escenas de Nora **no tiene halo** |
-| **Aurelio Quintana** | Aspecto de 50, traje impecable, pelo plateado | **Cara joven y manos de noventa años** |
-| **Marcos** | 16 años, sudadera gris, espigado | Sus bordes **se deshacen en trama** como si se disolviera |
-| **Segundero** | Paloma gris con una pata torcida | Un anillo ámbar en el ojo |
-| **Edu del futuro** | 30 años, mismo rostro, pelo totalmente blanco, abrigo largo | Una grieta de luz ámbar que le recorre la cara |
+| **Edu** | 12 años, flaco y bajo, flequillo castaño oscuro que se aparta con dos dedos, orejas de soplillo como su padre, uñas mordidas, sudadera gris oversize, mochila gastada, gorro de lana | **Mechón blanco** encima de la oreja izquierda que va creciendo; el reloj de bolsillo con cadena. Se ríe tapándose la boca |
+| **Nora** | 12 años, alta para su edad, pelo negro liso hasta media espalda con flequillo cortado por ella y sujeto tras la oreja izquierda, cejas gruesas y rectas, piel morena, cicatriz blanca en la barbilla, camiseta mostaza, auriculares sin música | **Cada uña de un color**, como los rotuladores de su libreta; las emociones de los demás como halos de color en sus escenas |
+| **Bruno** | 12 años, bajito y ancho, cara redonda con pecas en nariz y pómulos, pelo rubio rojizo de punta, gafas de pasta azul que se sube con el nudillo, sudadera dos tallas grande | Inhalador en el bolsillo izquierdo; los **elementos de pantalla** le acompañan |
+| **Tomás** | 74 años, bajo, espalda curvada de trabajar inclinado, calvo arriba con pelo blanco a los lados peinado hacia atrás, bigote blanco recortado, gafas de lupa colgadas de una cadenita, **rebeca gris**, ojos grises, manos grandes y finísimas | **Polvo dorado** cuando presta tiempo; huele a aceite de relojes y jabón Lagarto |
+| **Marta** | 38 años, delgada y alta, pelo castaño claro en coleta baja que se le deshace, ojeras, manos rojas y secas de gel, uniforme azul de urgencias | Un colmillo torcido que asoma cuando sonríe de verdad |
+| **Raúl** | 41 años, moreno, barba de tres días con gris en la barbilla, gafas redondas de metal, las orejas de Edu | Siempre un poco movido en las fotos; en el Destiempo, de espaldas o medio rostro en sombra |
+| **Doctora Ibarra** | 43 años, menuda, pelo oscuro rizado con mechas grises, gafas subidas encima de los rizos, jersey de punto verde salvia, anillo en el pulgar que gira al escuchar | Sin color: la única figura que en las escenas de Nora **no tiene halo** |
+| **Aurelio Quintana** | Aspecto de 50, alto y recto, pelo blanco espeso hacia atrás, traje gris de lana sin una arruga | **Cara joven y manos de noventa años**; sin reloj; no suda |
+| **Señora Pilar** | 112 años y aparenta 70, diminuta, encorvada, moño blanco con horquillas negras, ojos negros vivísimos, bata de flores | Reloj de señora colgado del cuello; geranios que florecen de noche |
+| **Íñigo** | 39 años, alto, pelo rizado y canoso, barba recortada, camisa de lino arremangada | Dedos manchados de tinta de delineante |
+| **Marcos** | 16 años, muy alto y delgado, pálido, pelo castaño claro largo tras las orejas, sudadera gris corta de mangas | Reloj de plástico azul con velcro parado en las 11:15; sus bordes **se deshacen en trama** |
+| **Segundero** | Paloma gris | Un anillo ámbar en el ojo |
+| **Edu del futuro** | 30 años, mismo rostro, pelo totalmente blanco, traje gris que le queda grande | Una grieta de luz ámbar que le recorre la cara |
 
 ## 8. Interludios y elementos de pantalla
 
@@ -98,7 +106,7 @@ Estructura fija: logotipo arriba, subtítulo del libro en ámbar, ilustración c
 
 **Prompt maestro** (pégalo al principio de todos):
 
-> *Dark manga-inspired editorial illustration for a young-adult mystery novel, bold black ink linework, screentone halftone dot shading, strong chiaroscuro, high contrast, mostly monochrome in ink black and warm off-white paper, with a single amber (#FFB000) accent light, cinematic framing, contemporary Madrid setting, subtle uncanny atmosphere, one small anomalous element glowing amber that is out of time (a suspended droplet, an extra clock hand, a late shadow). No text, no logos.*
+> *Dark manga-inspired editorial illustration for a young-adult mystery novel, bold black ink linework, screentone halftone dot shading, strong chiaroscuro, high contrast, mostly monochrome in ink black and warm off-white paper, with a single amber (#FFB000) accent light, cinematic framing, contemporary Spanish village setting in Almería, whitewashed low houses, dry riverbeds, plastic greenhouses, subtle uncanny atmosphere, one small anomalous element glowing amber that is out of time (a suspended droplet, an extra clock hand, a late shadow). No text, no logos.*
 
 **Negativo:**
 
@@ -106,43 +114,31 @@ Estructura fija: logotipo arriba, subtítulo del libro en ámbar, ilustración c
 
 **Edu (ficha de personaje):**
 
-> *Character sheet, 12-year-old boy, thin, messy dark brown hair with one white lock above the left temple, oversized grey hoodie, worn backpack, big attentive tired eyes with dark circles, bitten nails, brass pocket watch on a chain, front, three-quarter and back views, neutral background.*
+> *Character sheet, 12-year-old boy, thin and short for his age, dark brown fringe he pushes aside with two fingers, ears that stick out, one white lock above the left temple, oversized grey hoodie, wool hat, worn backpack, big attentive tired eyes with dark circles, bitten nails, brass pocket watch on a chain, front, three-quarter and back views, neutral background.*
 
 **Nora:**
 
-> *Character sheet, 12-year-old girl, black asymmetrical bob with long fringe, mustard oversized t-shirt, large over-ear headphones around the neck, serious tired eyes, a small notebook, front and three-quarter views.*
+> *Character sheet, 12-year-old girl, tall for her age, straight black hair to mid-back with a self-cut straight fringe tucked behind the left ear, thick straight eyebrows, small white scar on the chin, each fingernail painted a different colour, mustard oversized t-shirt, large over-ear headphones around the neck, serious tired eyes, a small notebook, front and three-quarter views.*
 
 **Bruno:**
 
-> *Character sheet, 12-year-old boy, curly blond hair, round friendly face, hoodie with a glitch sticker, gaming headset around the neck, blue inhaler in pocket, phone in hand, front and three-quarter views.*
+> *Character sheet, short and stocky 12-year-old boy, round friendly face with freckles across nose and cheeks, strawberry-blond spiky hair, blue plastic-frame glasses, hoodie two sizes too big with a glitch sticker, blue inhaler in the left pocket, phone in hand, front and three-quarter views.*
 
 **Tomás:**
 
-> *Character sheet, 74-year-old watchmaker, tall, broad crane-like shoulders, green wool cardigan, jeweller's loupe pushed up on the forehead, huge detailed calloused hands, kind tired eyes, amber dust particles drifting from his fingertips.*
+> *Character sheet, 74-year-old watchmaker, short with a curved back from leaning over a workbench, bald on top with white hair at the sides combed back, trimmed white moustache, grey wool cardigan, loupe glasses hanging on a thin chain around the neck, huge fine hands, kind tired grey eyes, old-gold dust particles drifting from his fingertips.*
 
 **Doctora Ibarra:**
 
-> *Character sheet, 43-year-old woman, curly hair pinned up, small glasses resting on her head, sage green sweater, warm smile that does not quite reach her eyes, soft lighting, in a room with no clocks.*
+> *Character sheet, petite 43-year-old woman, dark curly hair with grey streaks, small glasses pushed up onto her curls, sage green knit sweater, a ring on her thumb she turns while listening, warm closed-mouth smile, soft lighting, in a room with no clocks.*
 
 **Aurelio:**
 
-> *Character sheet, elegant man with the face of a fifty-year-old and the hands of a ninety-year-old, immaculate dark suit, silver hair, calm voice posture, unsettling stillness.*
+> *Character sheet, elegant tall man with the face of a fifty-year-old and the hands of a ninety-year-old, immaculate grey wool suit without a single crease, thick white hair combed back, no watch, no sweat, unsettling stillness.*
 
-**Portada I:**
+**Portadas v5 y Destiempo.** Los prompts exactos con los que se generaron las portadas v5 (azoteas de Vera con el vórtice de lo que devuelve el levante, la geoda de Pulpí en corte, la acequia de piezas de reloj, el cerro de la campana rota) están en `ilustraciones/registro-generaciones.md`. Receta común: 35 % superior negro liso para el título, tinta y trama, un solo acento ámbar, y algo reconocible de Almería. Para el escenario del Destiempo:
 
-> *Vertical book cover illustration, a 12-year-old boy seen from behind in a grey hoodie facing a huge cracked clock face showing 4:17, a foam ball frozen mid-air beside him with fading echo copies, suspended dust particles and one amber droplet floating, halftone texture, black background, amber cracks glowing through the clock, empty space at the top for a title, 2:3 ratio.*
-
-**Portada II:**
-
-> *Vertical book cover illustration, two young people (a boy in a hoodie and a girl with big headphones) seen from behind, standing on a thin amber line that splits Madrid skyline (with the two leaning Puerta de Europa towers) from its mirrored frozen reflection in cyan below, glitch slices, halftone, empty space at the top for a title, 2:3 ratio.*
-
-**Portada III:**
-
-> *Vertical book cover illustration, two figures facing each other across a vertical glowing amber crack of light: on the left a 12-year-old boy with a backpack and one white hair lock, on the right the same person aged thirty in a long dark coat with fully white hair, huge cracked clock behind them, halftone, empty space at the top for a title, 2:3 ratio.*
-
-**El Destiempo (escenario):**
-
-> *Frozen mirrored Madrid at 4:17, every clock showing the same time, a metro train stopped between stations, people frozen mid-gesture like statues, suspended dust, cyan palette, an amber dusk that never moves, eerie silence, halftone and ink, wide cinematic shot.*
+> *The frozen town of Vera in 1518 beneath a hill, low whitewashed houses and a church with a cracked bell, people frozen mid-gesture like statues, cold greenish resin-coloured light, suspended dust, an amber dusk that never moves, eerie silence, halftone and ink, wide cinematic shot.*
 
 ## 11. Cómo mantener la coherencia
 
@@ -172,14 +168,21 @@ Añadir a los prompts: *irises drawn as tiny watch dials with twelve minute tick
 Pruebas: `ilustraciones/caras/`. Jobs: 34fa3734-77a7-4623-9fda-5904d275da80 (Edu), 6dfb0e56-917a-42ee-b68f-238f82a9bef9 (reparto).
 
 ## 14. Personajes españoles (rige sobre la sección 7 en lo que choque)
-Estilo de novela gráfica española con un punto de manga, no manga puro. Proporciones europeas, ojos de tamaño real pero algo grandes para que se lea el iris. Rasgos mediterráneos: piel morena sugerida con rayado cálido, cejas oscuras marcadas, nariz con carácter, pecas. Ropa y detalles de barrio de Madrid: chándal, sudadera, cadenita, aros pequeños, camisa de cuadros abotonada, rebeca. Sin bufandas ni escudos de ningún equipo.
+Estilo de novela gráfica española con un punto de manga, no manga puro. Proporciones europeas, ojos de tamaño real pero algo grandes para que se lea el iris. Rasgos mediterráneos: piel morena sugerida con rayado cálido, cejas oscuras marcadas, nariz con carácter, pecas. Ropa y detalles de pueblo de Almería: sudadera, chándal, cadenita, rebeca, uniforme de enfermera, gorro de lana (Edu lo lleva sin excusa). Sin bufandas ni escudos de ningún equipo, y sin metro, torres ni calles de Madrid.
 Añadir a los prompts: *Spanish graphic-novel ink style with a light manga influence, natural European proportions, unmistakably Spanish, Mediterranean features, olive skin suggested with warm hatching, thick dark eyebrows.*
 
-## 15. Portadas vigentes (v4, Almería)
-| Libro | Escena | Lo que es de Almería |
-|---|---|---|
-| I | Edu corre por un salar entre flamencos congelados al despegar, seis exposiciones; un reloj de bolsillo medio hundido en el agua | El salar, los flamencos, una torre vigía en un cerro, sierras peladas |
-| II | Edu y Nora caminan por un malecón; debajo, el mismo puerto congelado y del revés | Puerto pesquero con faro, balaustrada blanca, sierra pelada con una fortaleza |
-| III | Cinco edades de Edu por la cresta del desierto, con el reloj como sol poniente | Desierto de Tabernas, pitas en flor, cúpulas del observatorio de Calar Alto en la sierra; bajo el hielo, la Alcazaba y el Cable Inglés |
+## 15. Portadas vigentes (v5, Vera y Almería)
+Las v5 sustituyen a las v4 (siguen en `ilustraciones/portadas-v4-almeria/` como alternativa). Asignación recomendada, pendiente de confirmar:
 
-Truco de composición que ha funcionado: pedir que el 35 % superior sea negro liso sin nada dibujado. Carpeta: `ilustraciones/portadas-v4-almeria/`.
+| Libro | Imagen | Lo que es de aquí |
+|---|---|---|
+| I | **1a azoteas** (`portadas-v5/portada-1a-azoteas.png`): las azoteas de Vera, el chico de espaldas con el reloj en la mano y, en el cielo, el vórtice de lo que devuelve el levante (globo, guante, carta, silla, paloma, reloj de bolsillo) alrededor de un balón ámbar | Torre con campana rota, aljibe, chumberas, ropa tendida, sierra con castillo |
+| II | **2b geoda en corte retocada**: el pozo de la mina de Pulpí con dos chicos asomados y, abajo, los cristales con un pueblo dentro | Castillete minero, pitas, geoda de Pulpí |
+| III | **3b la acequia del tiempo**: Edu a cinco edades caminando junto a una acequia llena de piezas de reloj, con la compuerta de la Junta | Acequia, compuerta, pueblo blanco con castillo |
+| Reserva | 1b calle (I, contraportada o redes), 2a geoda retocada (interior del I o contraportada del II), 3a cerro con la campana rota (póster de la trilogía o contraportada del III) | |
+
+Lo que corregir al maquetar: la portada I maquetada antigua (`cronofotografia/portada-1-maquetada.jpg`) lleva «Alex Berruezo»; la firma de la saga es **Alex Berr**. El tablero (`tablero-identidad.png`) se regenera con `generar_identidad.py` y muestra las v5.
+
+Truco de composición que ha funcionado: pedir que el 35 % superior sea negro liso sin nada dibujado. Códigos de las letras griegas de las portadas: `codigo-kairos.md`.
+
+**Pendiente de rehacer** con los rasgos de la sección 7: los retratos y fichas de `ilustraciones/caras/` y `ilustraciones/personajes/` son de la versión anterior (Tomás con rebeca verde, Bruno con rizos rubios, Nora con media melena). Los retratos de Edu, Nora, Bruno, Tomás e Ibarra se rehacen primero.
