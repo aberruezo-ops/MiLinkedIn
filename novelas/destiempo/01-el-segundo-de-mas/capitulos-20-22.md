@@ -2,7 +2,7 @@
 
 El lunes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
 
-No hacía como que no me miraba, que es lo que hace la gente normal. Me miraba. Con la cabeza un poco ladeada hacia la derecha, hacia un auricular blanco, pequeño, que llevaba en esa oreja. En Vera nadie espera sin mirar el móvil, y él no lo miraba. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, como si se le hubiera acabado el turno.
+No hacía como que no me miraba, que es lo que hace la gente normal. Me miraba. Con la cabeza un poco ladeada hacia la derecha, hacia un auricular blanco, pequeño, que llevaba en esa oreja. En Vera nadie espera sin mirar el móvil, y él no lo miraba. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, con aire de fin de turno.
 
 El martes, en la puerta del instituto, era una señora con un carrito de la compra. La misma cabeza ladeada. El mismo auricular blanco. El miércoles, en el banco de enfrente de la relojería, un chaval con el uniforme de la hamburguesería de la rotonda, que se pasó la tarde sentado sin comerse nada.
 
@@ -42,7 +42,7 @@ Garrucha está a diez kilómetros, tiene puerto y los jueves por la tarde tiene 
 
 Salimos por atrás, entre cajas de fruta. Corrimos hasta la marquesina. El autobús llegó con sus cinco minutos de retraso reglamentarios y subimos los últimos, detrás de una señora con un carrito. Nos fuimos al fondo. Conté los asientos hasta la puerta de delante. Cuarenta y cuatro.
 
-En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, de catorce o quince, con una trenza castaña tan larga que se le enroscaba en el regazo. Tenía una libreta apoyada en la rodilla y escribía sin levantar la vista, deprisa, como si se le fuera a olvidar algo. Me sonaba. La había visto en el mercado de Vera, un viernes, con la misma libreta apretada contra el pecho. No nos miró. No dijo nada en todo el viaje.
+En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, de catorce o quince, con una trenza castaña tan larga que se le enroscaba en el regazo. Tenía una libreta apoyada en la rodilla y escribía sin levantar la vista, deprisa, a punto de olvidar algo. Me sonaba. La había visto en el mercado de Vera, un viernes, con la misma libreta apretada contra el pecho. No nos miró. No dijo nada en todo el viaje.
 
 «Arranca», murmuraba Bruno. «Arranca, arranca, arranca».
 
@@ -90,7 +90,7 @@ El silencio cayó sobre el autobús como una manta. El pitido de las puertas se 
 
 Y Bruno y Nora también estaban quietos.
 
-No había funcionado. Tenía en cada mano una mano tibia y parada. Estaba solo, como siempre, con dos estatuas que pesaban cincuenta kilos cada una.
+No había funcionado. Tenía en cada mano una mano tibia y parada. Estaba solo, otra vez, con dos estatuas que pesaban cincuenta kilos cada una.
 
 *Un segundo.*
 
@@ -106,7 +106,7 @@ El del mono estaba ya en la acera, de perfil, con la mano yendo hacia mí. Pasé
 
 *Cinco. Seis.*
 
-Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. Me quedaba el del chaleco, que seguía dentro, pero no podía con él. Así que hice una cosa más sencilla: le desaté un zapato y le até el cordón a la barra del autobús.
+Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. Me quedaba el del chaleco, que seguía dentro, pero no podía con él. Así que hice una cosa más sencilla: le desaté un zapato (llevaba un calcetín con un agujero en el dedo gordo, y alguien le había ordenado ladear la cabeza pero no coserlo) y le até el cordón a la barra del autobús.
 
 Doble nudo. Uno más para el cordón, el séptimo.
 
@@ -132,7 +132,7 @@ Las otras veces era un corte: estoy, no estoy, estoy. Esta vez, entre el no esto
 
 Estaba de pie en el paseo de Garrucha.
 
-Era el mismo y no lo era. La luz era fría y verdosa, espesa, como si alguien hubiera echado resina por encima del pueblo. No había ruido, ni siquiera el viento en las palmeras. El aire estaba quieto, de habitación que lleva mucho tiempo cerrada.
+Era el mismo y no lo era. La luz era fría y verdosa, espesa, resina echada por encima del pueblo. No había ruido, ni siquiera el viento en las palmeras. El aire estaba quieto, de habitación que lleva mucho tiempo cerrada.
 
 El mar estaba parado.
 
@@ -172,7 +172,7 @@ Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de 
 
 «No he hecho nada», dijo Nora.
 
-«Ha hecho una cosa. No sé cuál. Se ha puesto así, con los ojos cerrados, y los dos tíos se han parado delante de la puerta y uno le ha dicho al otro "aquí no hay nadie, vámonos", y lo ha dicho como triste. Como si le hubiera dado pena de repente».
+«Ha hecho una cosa. No sé cuál. Se ha puesto así, con los ojos cerrados, y los dos tíos se han parado delante de la puerta y uno le ha dicho al otro "aquí no hay nadie, vámonos", y lo ha dicho como triste, con pena de repente».
 
 «Bruno, cállate».
 
@@ -220,8 +220,6 @@ Se lo conté. La luz verdosa. El mar duro. La ola colgada contra el espigón. La
 
 «Ya lo sé. Por eso da más miedo». Se rascó la nuca. «En los videojuegos, cuando encuentras un nivel oculto, es porque alguien lo ha puesto ahí para que lo encuentres».
 
-Yo todavía le doy vueltas a esa frase.
-
 Llamaron a la puerta del cuarto. Bruno cerró el armario con el cuerpo, en un movimiento tan rápido que pensé que el que tenía el don era él.
 
 Era su madre. Con una bandeja. Dos vasos de leche con cacao y un plato de galletas de las de la caja azul, como si tuviéramos seis años.
@@ -252,65 +250,29 @@ Se fue.
 
 «Esto es lo normal. Pulsaciones, pasos, horas de sueño. Lo manda todo el mundo, novecientos y pico chavales. Datos de NPC». Bajó con el dedo. «Y esto es lo tuyo».
 
-Mi nombre no salía. Salía un número: *sujeto_0412*. Y debajo, una tabla con fechas. La primera, el jueves del balón, 11:52. La segunda, esa misma noche, 23:14. Luego el sábado de la libreta roja, seis filas seguidas. Un jueves a las 14:12. El viernes de las taquillas. El jueves del autobús.
+Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una tabla de fechas. La del jueves del balón, 11:52. La de esa misma noche, 23:14. Seis filas seguidas el sábado de la libreta roja. Cada fila llevaba dos cifras y un código: lo que abres, en segundos, y lo que cuesta, en minutos.
 
-Cada fila tenía dos números y un código.
+«Es tu libreta roja», dijo Bruno, «pero escrita por ellos. Con decimales».
 
-«Lo que abres, en segundos», leyó Bruno. «Y lo que te cuesta, en minutos. Medio segundo el día del balón, quince segundos de factura. Eso ni lo notaste». Me miró. «Tío, esto es tu libreta roja, pero la han escrito ellos. Con decimales».
+Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A las dos y doce de los jueves estamos en el comedor, y ese jueves había lentejas. Ahí estaba mi risa, apuntada, y al lado un código que no era el mío: RM-0001. Alguien había pagado para que veinte chavales se rieran de un niño manchado de yogur. Me entraron ganas de vomitar el zumo.
 
-Yo me había quedado en una fila.
+«Todas las filas llevan el mismo», dijo Bruno. «Tú eres el 0412, el que se desmaya. Ese RM es otra persona. Alguien que paga lo tuyo».
 
-Jueves, 14:12. Tres segundos. Nueve minutos.
+La fila del vaso de leche decía un minuto. Fueron doce. «Los otros once no los ha cobrado nadie», dijo Bruno, «o los pasaste donde ellos no miran». Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza como se aparta la mano de un fuego.
 
-A las dos y doce, los jueves, estamos en el comedor. Ese jueves había lentejas.
+Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador rojo. *«El segundo no se pide. Se presta. Hay que saber a quién».* Más adelante había una tabla como la del servidor, a mano, con su letra de máquina de escribir. Tres columnas: *Apertura. Lo que cuesta. Quién lo paga.* Debajo ponía:
 
-Esa noche me había reído solo en la cama, antes de que dejara de hacerme gracia.
+*El que abre no paga el segundo. Paga lo que cuesta pedirlo: el apagón. El segundo en sí sale siempre de otra persona. Se le quita a alguien y se le queda debiendo. Si T. presta, sale de T. Si nadie presta...*
 
-Y ahí estaba la risa, apuntada. Nueve minutos. Y al lado, un código que no era el mío: RM-0001. Alguien que no estaba en el comedor, que no conocía a Dani ni sabía lo de las lentejas, había pagado para que veinte chavales se rieran de un niño manchado. Me entraron ganas de vomitar el zumo.
+La frase se acababa en una mancha de café, y luego, con otra tinta: *Si nadie presta, alguien tiene que dar la cara.*
 
-«Edu. ¿Estás bien?».
+«Es el fiado», dijo Bruno, muy bajito. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
 
-«El segundo también está mal», dije, por decir algo que no fuera eso. «El del vaso de leche. Ahí pone un minuto. Fueron doce. De las 23:14 a las 23:26».
+Miré las dos letras del código, RM, de lado, para no verlas, como miraba a Marcos en la escalera. Había una idea que cabía justo detrás de ellas, y decidí no tenerla todavía.
 
-Bruno hizo zoom con dos dedos, como si los números pudieran cambiar de cerca.
+Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que es mi amigo. Cerré el cuaderno y me senté encima de las manos para que no se notara que temblaban.
 
-«Pues aquí pone uno», dijo. «Entonces los otros once minutos no te los ha cobrado nadie. O los pasaste en algún sitio donde ellos no miran».
-
-Me acordé de la silla de mi padre, separada de la mesa, tibia. Y lo aparté de la cabeza, rápido, como se aparta la mano de un fuego.
-
-«¿Y el código?».
-
-«Esto es lo que me raya. En todas las filas pone el mismo. Yo pensaba que el que paga serías tú, que para eso te desmayas. Pero tú eres el 0412. Ese RM es otra persona. Alguien que paga lo tuyo».
-
-Saqué el cuaderno de mi padre de la mochila. Lo llevaba encima desde lo de Garrucha, envuelto en una bolsa del súper. Busqué la página del rotulador rojo.
-
-*«El segundo no se pide. Se presta. Hay que saber a quién».*
-
-Pasé páginas, mirando por primera vez los números en lugar de los dibujos. Mi padre había hecho una tabla igual. A mano, con su letra de máquina de escribir. Tres columnas. *Apertura. Lo que cuesta. Quién lo paga.*
-
-Debajo había escrito:
-
-*El que abre no paga el segundo. Paga lo que cuesta pedirlo: el apagón. El segundo en sí sale siempre de otra persona. No se crea tiempo. Se le quita a alguien y se le queda debiendo. Si T. presta, sale de T. Si nadie presta...*
-
-La frase se acababa ahí. Había una mancha de café, y luego, más abajo, con otra tinta:
-
-*Si nadie presta, alguien tiene que dar la cara.*
-
-«Es como en la tienda de mi abuela, la de ultramarinos que tenía en Cuevas», dijo Bruno, muy bajito. «La gente se llevaba el pan y lo apuntaba en una libreta: fiado. Tú salías con tu barra y te parecía gratis. No era gratis. Alguien lo pagaba a final de mes».
-
-«O sea, que mis segundos...».
-
-«Que no son tuyos. Se los quitas a alguien. El desmayo es solo lo que te cuesta pedirlos».
-
-Me quedé mirando las dos letras, del tamaño de una hormiga, de lado, para no verlas, igual que miraba a Marcos en la escalera.
-
-«Puede ser cualquier cosa», dije.
-
-Bruno no me miró. «Vale», dijo. Y no volvió a preguntar, que es una de las cosas por las que es mi amigo.
-
-Cerré el cuaderno. Me temblaban las manos, así que me senté encima de ellas.
-
-«Hay otra cosa», dijo Bruno, después de un rato. «Los mensajitos de las 23:14. "Hemos notado tantos minutos de tensión". Yo creía que la app medía y luego avisaba. Pero mira las horas. El mensaje sale a las 23:14:00. La subida de pulsaciones es a las 23:14:20. Primero el mensaje. Luego los nervios».
+«Hay otra cosa», dijo después de un rato. «Los mensajitos de las 23:14. "Hemos notado tantos minutos de tensión". Yo creía que la app medía y luego avisaba. Pero mira las horas. El mensaje sale a las 23:14:00. La subida de pulsaciones es a las 23:14:20. Primero el mensaje. Luego los nervios».
 
 «¿Y?».
 
@@ -324,7 +286,7 @@ Tres palabras en el centro.
 
 *Sabemos que lo sabes.*
 
-En el portátil de Bruno, las líneas de datos empezaron a correr hacia arriba muy deprisa, solas. Él soltó un taco, arrancó el cable del router de un tirón y cerró la tapa con las dos manos, apretando, como si fuera a escaparse algo.
+En el portátil de Bruno, las líneas de datos empezaron a correr hacia arriba muy deprisa, solas. Él soltó un taco, arrancó el cable del router de un tirón y cerró la tapa con las dos manos, apretando, por si se escapaba algo.
 
 La pantalla de mi móvil siguió encendida un rato largo. Luego, debajo de las tres palabras, apareció otra línea, más pequeña, con su puntito de escribiendo y todo.
 
@@ -336,7 +298,7 @@ La pantalla de mi móvil siguió encendida un rato largo. Luego, debajo de las t
 
 Llegué a casa a las nueve de la noche con el móvil apagado, metido en una bolsa de patatas vacía que Bruno había forrado con papel de aluminio.
 
-Mi madre estaba en la cocina. No tenía turno. Tenía a Estopa bajito en el móvil, que es lo que pone desde que yo nací cuando necesita valor. Había hecho tortilla, que es lo que hace cuando quiere hablar, y había puesto una servilleta doblada en triángulo, como cuando yo era pequeño.
+Mi madre estaba en la cocina. No tenía turno. Tenía a Estopa bajito en el móvil, que es lo que pone desde que yo nací cuando necesita valor. Había hecho tortilla, que es lo que hace cuando quiere hablar, y había puesto una servilleta doblada en triángulo, de cuando yo era pequeño.
 
 «Siéntate, anda. Que llevamos días cruzándonos por el pasillo como dos inquilinos».
 
@@ -354,7 +316,7 @@ No dejó caer el tenedor ni nada de eso. Mi madre lleva catorce años en Urgenci
 
 Se levantó. Fue al fregadero, abrió el grifo, lo cerró. Se quedó de espaldas, con las manos en el borde.
 
-En mi casa se podía hablar de todo. De que papá quería a un hombre, de por qué la abuela Julia murió joven, del dinero que no llegaba. Con seis años me senté en esa misma mesa y me explicaron con un bizcocho que una familia no se rompe por cambiar de forma. Yo presumía de esa mesa por dentro, cuando en otras casas veía a la gente callarse.
+En mi casa se podía hablar de todo: de que papá quería a un hombre, de por qué la abuela Julia murió joven, del dinero que no llegaba. Yo presumía de esa mesa por dentro, cuando en otras casas veía a la gente callarse.
 
 Por eso me dolió tanto ver a mi madre de espaldas, buscando cómo no decirme algo.
 
@@ -364,7 +326,7 @@ Por eso me dolió tanto ver a mi madre de espaldas, buscando cómo no decirme al
 
 Se volvió. Tenía la cara que pone cuando le toca dar una mala noticia en la sala de espera: serena por fuera.
 
-«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, pero me lo había pedido él la noche antes. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Lo sabía a medias, que es la peor forma de saber algo. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
+«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, pero me lo había pedido él la noche antes. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
 
 No dije nada. Ella siguió, ya sin frenar.
 
@@ -372,7 +334,7 @@ No dije nada. Ella siguió, ya sin frenar.
 
 «¿Lo borraste?».
 
-«Lo borré. Y luego vino el dinero. La primera vez fui al banco a devolverlo y no había a quién. La segunda lo dejé ahí. La tercera se rompió la caldera. Estaba sola, con un sueldo, un niño de nueve años y un suegro que no quería ir al médico. Me dije que si me lo habían quitado, que pagaran. Me dije que era por ti». Bajó la voz. «Y me prohibí pensar por qué una gente así le paga todos los meses a la mujer de un hombre que ha desaparecido».
+«Lo borré. Y luego vino el dinero. La primera vez fui al banco a devolverlo y no había a quién. La segunda lo dejé ahí. La tercera se rompió la caldera. Estaba sola, con un sueldo, un niño de nueve años y un suegro que no quería ir al médico. Me dije que era por ti». Bajó la voz. «Y me prohibí pensar por qué una gente así le paga todos los meses a la mujer de un hombre que ha desaparecido».
 
 «Sí lo sabes».
 
@@ -394,13 +356,13 @@ Cogí la mochila. Ella dijo mi nombre, una vez, sin fuerza. No se movió de dond
 
 Bajé las escaleras de dos en dos, contando, y en el segundo piso me di cuenta de que contaba como me enseñó mi padre. Paré. Había luz debajo de la puerta de mi abuelo y me dio igual. Él también lo sabía todo y también llevaba tres años diciendo *mañana*.
 
-En la calle soplaba levante, que aquí no es frío pero se te mete en los huesos igual, con esa humedad que huele a mar aunque el mar esté a nueve kilómetros.
+En la calle soplaba levante, con esa humedad que huele a mar aunque el mar esté a nueve kilómetros.
 
 ---
 
 No tenía adónde ir. Eso se piensa poco cuando uno da un portazo.
 
-Subí al cerro. Al banco del mirador. Y allí estaba Nora, a las diez de la noche, sentada en el respaldo con la capucha puesta, como si me hubiera oído venir desde su casa. A lo mejor me había oído.
+Subí al cerro. Al banco del mirador. Y allí estaba Nora, a las diez de la noche, sentada en el respaldo con la capucha puesta. Me había oído venir desde su casa, seguro.
 
 «Estás fatal», dijo.
 
@@ -480,7 +442,7 @@ A mi lado, en la madera, a un palmo de mi zapatilla, había algo que antes no es
 
 Un cronómetro. Plateado, redondo, con una correa de cordón negro y el botón de arriba gastado de tanto apretarlo. Lo conocí antes de cogerlo, como se conoce una voz por teléfono. Era el de mi padre. El de medir cuánto tarda una gota de miel en caer. El de los récords de la nevera.
 
-Lo cogí con las dos manos. Estaba frío y mojado de relente, como si llevara toda la noche ahí.
+Lo cogí con las dos manos. Estaba frío y mojado de relente, de haber pasado la noche ahí.
 
 En la pantallita, parada, había una cifra.
 
@@ -488,7 +450,7 @@ En la pantallita, parada, había una cifra.
 
 Ocho minutos y cuarenta y tres segundos.
 
-No tuve que pensarlo. Lo supe con todo el cuerpo a la vez. Lo que tardé en quedarme dormido con la cabeza en sus piernas la noche antes de la lluvia. El último récord. El que él no llegó a apuntar en la hoja de la nevera, porque al día siguiente ya no estaba.
+No tuve que pensarlo. Mi cuerpo lo reconoció antes que yo. Lo que tardé en quedarme dormido con la cabeza en sus piernas la noche antes de la lluvia. El último récord. El que él no llegó a apuntar en la hoja de la nevera, porque al día siguiente ya no estaba.
 
 Alguien lo había medido. Alguien había guardado ese número tres años. Y el levante, que no trae las cosas sino que las devuelve, me lo había dejado al lado mientras dormía, en el sitio más solo del mundo.
 

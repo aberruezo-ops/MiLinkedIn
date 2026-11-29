@@ -20,7 +20,7 @@ Del camino a la pasarela hay quinientos metros de arena blanda y matojos de sal.
 
 «Poder, he podido. Otra cosa es que me convenga». Desenroscó el termo. «Caldo. Bébetelo, que tienes las manos como dos merluzas».
 
-Quemaba. Era lo mejor que había probado en mi vida.
+Quemaba y sabía a pollo, a pan y a casa.
 
 Al inclinarme para devolverle el termo, el cordón del cronómetro se me salió por el cuello de la sudadera. Mi abuelo lo vio y la mano se le quedó a medio camino.
 
@@ -220,7 +220,7 @@ Probé con el día del martes de la lluvia: un reloj de señora sin pila. Con lo
 
 El cajoncito ochocientos cuarenta y tres estaba en la última fila, abajo del todo. Dentro había un sobre como los demás. En la línea de *Cliente*, mi abuelo había escrito: *Raúl*. En la de *Avería*: *Récord. 8 min 43 s*. Y dentro, una llave de hierro con una etiqueta de cartón.
 
-Mi padre no lo apuntó. Lo había apuntado él.
+El récord que mi padre no llegó a apuntar lo había apuntado mi abuelo.
 
 ---
 
@@ -395,9 +395,7 @@ Me guardé el papel al lado del cronómetro.
 
 ---
 
-No la seguimos. La miramos.
-
-La idea era de Bruno. Si las pulseras chivaban dónde estaba cada uno, la de la doctora también chivaba. A él.
+Seguirla a pie era una tontería, y Bruno tenía una idea mejor. Si las pulseras chivaban dónde estaba cada uno, la de la doctora también chivaba. A él.
 
 «Nos espían con un mapa», dijo, abriendo el portátil de las pegatinas en el banco de la plaza. «Pues yo también tengo mapa».
 
@@ -435,11 +433,11 @@ En mi muñeca, la pantalla parpadeó. SIN SEÑAL. En la de Bruno, igual. Nora no
 
 Cruzamos la calle. Acerqué la muñeca al lector. Luz verde. La puerta se abrió sin ruido.
 
-Dentro había un pasillo blanco y largo, con suelo de linóleo y luces que se encendían según avanzabas. Olía a hospital nuevo. La primera puerta daba a una sala de espera vacía, con sofás de colores, juguetes en un cesto y un mural con un arcoíris: *AQUÍ CADA UNO VA A SU RITMO*.
+Dentro hacía fresco. Nuestras zapatillas chirriaban sobre el linóleo con un sonido de goma que se oía demasiado, y Bruno, que respiraba por la boca, silbaba al final de cada aire, bajito, como una tetera lejos del fuego. Yo iba pegado a la pared y contaba pasos para no escucharlo. El pasillo era blanco y largo, con luces que se encendían según avanzabas. Olía a hospital nuevo. La primera puerta daba a una sala de espera vacía, con sofás de colores, juguetes en un cesto y un mural con un arcoíris: *AQUÍ CADA UNO VA A SU RITMO*.
 
 La segunda, a un almacén. Estanterías metálicas del suelo al techo, y en cada balda, cajas de plástico transparente con una etiqueta impresa. Un guante de niño, de lana roja: *Vera, balcón. Devuelto. No reclamado.* Una llave de buzón: *Garrucha. Devuelto. No reclamado.* Una dentadura postiza. Un chupete. Una carta sin abrir, con sellos de hace cuarenta años. Un zapato de bebé.
 
-Miles de cajas. Todo lo que el levante había devuelto a la comarca en años, recogido antes de que nadie lo encontrara.
+Miles de cajas. Todo lo que el levante había devuelto a la comarca en años, recogido antes de que nadie lo encontrara. Hacía un frío de nevera, y olía a plástico nuevo y a polvo viejo a la vez. En algún sitio goteaba algo que no conseguí contar.
 
 «El viento las devuelve», dije, con un hilo de voz. «Y estos las cogen antes».
 
@@ -451,7 +449,7 @@ En la última estantería, a la altura de mis ojos, había una caja con la etiqu
 
 *Para Edu. Cuando venga.*
 
-Estaba vacía.
+Estaba vacía. Pasé el dedo por el fondo: limpio, sin una mota, de caja que alguien ha abierto hace poco.
 
 Apreté el cronómetro en el bolsillo de la sudadera, con su 0:12 en la pantallita. Alguien lo había sacado de esa caja antes que ellos. Alguien había preferido que me llegara por el viento, en mitad de un salar, antes que dejarlo aquí con su etiqueta.
 
@@ -481,7 +479,7 @@ Bruno me miró con la boca abierta.
 
 «Luego».
 
-Bajamos.
+Bajamos. Veintidós escalones de hierro, que Bruno contaba por lo bajo para no tocar la barandilla. A cada escalón el tic de abajo crecía, hasta que lo tuve dentro del pecho, en el sitio exacto donde se tiene el corazón, y ya no supe cuál de los dos latía. Olía a aceite de relojero y a metal frío, el olor de la tienda de mi abuelo sin su calor, y me sudaban las manos y se me secaba la boca a la vez.
 
 El sótano era una nave entera, alta, con vigas de hierro. Las paredes estaban cubiertas de relojes del suelo al techo, de pared, de estación, de cocina, de cuco, colgados en filas como azulejos.
 
@@ -497,17 +495,17 @@ Yo miraba lo que había detrás.
 
 En la pared del fondo, colgado de una viga con cuatro cadenas, había un trozo de campana. Bronce verde, comido, del tamaño de una puerta de armario, con el borde roto en dientes y unas letras antiguas que no se podían leer. Del pedazo salían también cables. Todo el sótano estaba atado a aquel trozo de metal.
 
-No lo había visto nunca, y lo conocía igual que se conoce una voz. Lo había oído en el cerro, con la mano de Nora en la mía. Lo había oído cada viernes de mi vida, a las doce de la noche, en la plaza, después de la duodécima. La que sobra. La trece.
+No lo había visto nunca, y lo conocía como se conoce una voz. Lo había oído en el cerro, con la mano de Nora en la mía. Lo había oído cada viernes de mi vida, a las doce de la noche, en la plaza, después de la duodécima. La que sobra. La trece.
 
 El reloj de bolsillo me empezó a latir en la sudadera. Y el trozo de campana, sin que nadie lo tocara, empezó a vibrar con él, un zumbido grave que se notaba más en los dientes que en los oídos.
 
-«No la toques», dijo Nora, agarrándome del brazo.
+«No la toques», dijo Nora, agarrándome del brazo. Se había llevado el otro puño a la sien, y respiraba por la nariz, corto y duro, como quien carga un peso.
 
 «No iba a...».
 
 «Ibas».
 
-Las luces del techo se encendieron todas a la vez, blancas, de quirófano.
+Las luces del techo se encendieron todas a la vez, blancas, de quirófano, con un zumbido que me llegó a los dientes. Arriba sonaron unos zapatos en los escalones de hierro, uno, otro, sin prisa, y entre un paso y otro, tic.
 
 «Has tardado ocho minutos más de lo que calculé», dijo una voz desde lo alto de la escalera. «Y el código no lo tenía calculado».
 
@@ -523,35 +521,51 @@ Se paró en el último escalón.
 
 ### 26. Lo que Ibarra quería
 
-Nos quedamos. Ella se sentó en el último escalón y se giró el anillo del pulgar. Parecía la madre de alguien esperando en un ambulatorio.
+Nos quedamos. No sé por qué. Creo que porque ella no se había movido del último escalón y tenía cara de no tener fuerzas para ir a ninguna parte.
 
-«Los del auricular no son míos», empezó. «Son gente. Cronos les habla al oído y creen que se les ha ocurrido a ellos. Cronos es una herramienta, y la maneja la Junta». Se miró las manos. «Igual que a mí».
+Se sentó allí mismo, con la bata arrugada contra las rodillas, y sacó una mandarina del bolsillo. Debía de llevarlas siempre. Empezó a pelarla sin mirarla, con el pulgar, y la piel se le fue quedando en trocitos naranjas sobre el escalón, uno detrás de otro, en fila, hasta que de la mandarina ya no quedó nada que se pudiera comer y ella siguió pelando.
 
-«¿Qué Junta?».
+«Los del auricular no son míos», dijo. «No son de nadie. Cronos les habla al oído y ellos creen que se les ha ocurrido a ellos. Cronos es solo una voz. La que manda es la Junta».
 
-«Los que...». Se paró. Miró el bronce verde. «Tu padre lo apuntó, Edu. Las tandas».
+«¿Qué junta?», preguntó Bruno, con el inhalador ya en la mano.
 
-Me acordé de la página de las acequias. *Manda el que tiene la llave de la compuerta.*
+«Los que reparten». Miró los trocitos de piel. «Tu padre lo apuntó, Edu. Las tandas».
 
-«Ya no reparten agua», dije.
+Me acordé de la página de las acequias, con su compuerta dibujada en el margen. *Cada bancal tiene su turno y su hora. El agua no es de nadie, se reparte.*
 
-«Horas», dijo Nora, muy bajo.
+«Hubo una sequía», siguió ella, muy bajito y muy deprisa, como una lección que se había repetido muchas veces delante del espejo. «Hace mucho, la que se llevó media huerta. El pueblo se estaba acabando. Se mataban por el agua. Y entonces unas cuantas personas buenas, ¿me oyes?, buenas, se sentaron con un cuaderno y repartieron. Una hora para ti, una hora para ti, y el que no riega a su hora la pierde. Y el pueblo se salvó. Eso es verdad, Edu. Repartir salvó al pueblo».
 
-«Unos minutos de cada uno, de gente que no los usa. Y una señora de Antas llega a ver nacer a su nieta, o un niño de Huércal con el corazón mal...». Se le fue la frase. «Algunos días yo también creo que está bien».
+«Pero ahora no reparten agua», dije.
 
-«¿Y hoy?».
+«Horas», dijo Nora desde la pared, con los ojos cerrados.
 
-No contestó.
+«O sea», dijo Bruno despacio, «que es lo mismo que las acequias. Pero con minutos de gente en vez de agua».
 
-«Tu padre lo hizo para medir». Señaló la máquina con la barbilla. «Otros lo hicieron crecer. Cuando se enteró, vino aquí una tarde con su cuaderno y...».
+La doctora dio una vuelta al anillo del pulgar, y otra, y otra.
 
-No terminó. Yo ya lo había visto en la geoda.
+«Hay minutos que sobran. De gente que no los usa, que se pasa la tarde...». Se le partió la frase por la mitad y no fue a buscar la otra mitad. «Y una señora de Antas llega a ver nacer a su nieta. Y un niño de Huércal, con el corazón mal...». Recogió los trocitos de piel con la palma, uno a uno, y se los quedó en la mano sin saber dónde ponerlos. «Yo lo creí. Años. Algunos días todavía lo creo».
 
-«Usted me ha estado ablandando tres semanas con mandarinas», dije.
+«¿Y quién decide quién no los usa?», dijo Bruno.
 
-«Sí. Y también te enseñé a respirar y a ponerle nombre al miedo, y eso era verdad. Las dos cosas las hice yo».
+No contestó. Miró el trozo de campana verde y se tapó la boca con la mano libre, y por debajo de la mano le salió muy flojito:
 
-Fue a la mesita y volvió con el marco que había estado bocabajo en su estantería. Un chico de once o doce años sentado en un escalón, sonriendo a medias.
+«Se lo pregunté yo una vez. Una sola».
+
+Señaló el aparato con la barbilla. «Tu padre lo construyó para medir. Medir, nada más. Otros lo hicieron crecer. Cuando se dio cuenta, vino aquí una tarde con su cuaderno, y...».
+
+No terminó. Yo ya lo había visto en la geoda: la mano levantada, de espaldas, en un pueblo que se quedó quieto hace quinientos años.
+
+«Usted me ha estado ablandando tres semanas con mandarinas», dije. Me sorprendió lo tranquila que me salió la voz.
+
+«Sí». No levantó la cabeza. «Y también te enseñé a respirar y a ponerle nombre al miedo, y eso era verdad. Las dos cosas las hice yo. Ojalá pudiera quedarme con una».
+
+Dejó la piel de mandarina en el escalón, se limpió los dedos pegajosos en la bata, uno a uno, y se levantó con esfuerzo. Fue hasta la mesita de la silla, cogió el marco que había estado bocabajo en su estantería y volvió con él apretado contra el pecho. Me lo puso en las manos.
+
+Un chico de once o doce años, sentado en un escalón, con un reloj de plástico azul en la muñeca y media sonrisa, de las que se hacen cuando alguien dice «ya» y no quieres que se note que estás contento.
+
+«Esta es de la última vez que le vi», dijo. «Ahora tendría dieciséis».
+
+*Tendría.* Miré a Bruno. Bruno miró al suelo.
 
 «Marcos», dije.
 
@@ -559,27 +573,23 @@ Cerró los ojos. «Dilo otra vez».
 
 «Marcos».
 
-«Nadie lo dice. Ni mi hermano se acuerda de que tuve un hijo». Le temblaba la boca. «Una noche de tormenta le grité. Por un cuatro en Matemáticas. Vi cómo se le iban los bordes, como una foto que se quema por las esquinas, y seguí gritando porque no entendía. Cuando paré, quedaba la silla». Señaló la silla de cocina, delante del aparato. «Me la traje de casa».
+«Nadie lo dice. Ni mi hermano se acuerda de que tuve un hijo». Le temblaba la boca. «Una noche de tormenta le grité. Por un cuatro en Matemáticas, Edu, por un cuatro. Vi cómo se le iban los bordes, como una foto que se quema por las esquinas, y seguí gritando porque no entendía lo que veía. Cuando paré, quedaba la silla». Señaló la silla de cocina, delante del aparato. «La traje yo. Para tenerla cerca».
 
-La silla, el cuenco de mandarinas. Alguien iba a pasar mucho rato ahí.
+«Y alguien muy educado le dijo que aquí se lo devolverían», dije, y pensé en mi madre, en una llamada de número oculto. *Os lo devolveremos.*
 
-«Y un señor muy educado le dijo que aquí se lo devolvían», dije.
+Asintió sin mirarme. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
 
-Asintió sin mirarme. «Está en el filo de ese minuto. Y tú lo ves».
+«El viernes», dijo Bruno de pronto. «A las doce. La trece».
 
-Bruno movía los labios sin voz. «El viernes», dijo de pronto. «A las doce. La trece».
+Tardó en contestar.
 
-La doctora tardó en contestar. «La máquina sujeta la campanada. Sesenta segundos en vez de uno. Lo que está en el filo puede salir, y lo que está abajo...».
+«La máquina sujeta la campanada. En vez de un segundo, la mantiene abierta un minuto entero, y por esa rendija puede salir lo que está en el filo. Pero tiene que abrir alguien desde este lado». Me miró por fin. «Eso fue lo que me ofrecieron. Tu padre y mi hijo, a cambio de que abras tú. Y dije que sí. Dije que sí antes de conocerte, Edu. Y luego te conocí, y ya no supe cómo dar marcha atrás».
 
-«Mi padre».
+«Seis segundos me dejaron en el suelo del baño», dije. «Y me costaron media hora. ¿Un minuto entero?».
 
-«Tu padre y mi hijo».
+Bruno ya movía los dedos en el aire, contando. Se paró. «Son días», dijo. «Edu, son días».
 
-No dijo «a cambio de ti». No le hizo falta. Sesenta al cuadrado. Tres mil seiscientos minutos. Dos días y medio de apagón.
-
-«¿Cuántas posibilidades?».
-
-«Una de tres». Y porque no sabía mentir del todo: «De despertar. Cómo, no lo sabe nadie».
+«Dos y medio, dormido. Y una posibilidad entre tres de que despiertes». Y como no sabía mentir del todo: «Después de eso, cómo, no lo sabe nadie».
 
 «Ni de coña», dijo Bruno. «Edu. Vámonos».
 
@@ -591,7 +601,7 @@ La doctora la miró. «Tú eres la niña de la mudanza. La de Zaragoza. Creíamo
 
 La doctora cerró la boca.
 
-*¿Esto lo hago por él o porque yo no aguanto?* Las dos cosas, abuelo. Y al otro lado, a lo mejor, un hombre con la chaqueta mojada que me decía que ya podía dejar de contar.
+*¿Esto lo hago por él o porque yo no aguanto?* Las dos cosas, abuelo. Y al otro lado, a lo mejor, un hombre con la chaqueta mojada que por fin podía dejar de contar.
 
 «¿Y si digo que no?».
 
@@ -601,7 +611,7 @@ La doctora cerró la boca.
 
 «Ya lo sé. No tengo otra cosa».
 
-Junto a la máquina, en la sombra, estaba Marcos. Lo vi de frente por primera vez. El velcro del reloj azul le apretaba una muñeca que ya no era de niño. Estaba a dos metros de su madre y ella no lo veía. Me miró. Negó con la cabeza, una vez. Señaló la escalera y dijo con la boca, sin voz:
+Junto a la máquina, en la sombra, estaba Marcos. Lo vi de frente por primera vez. El velcro del reloj azul le apretaba una muñeca que ya no era de niño. Estaba a dos metros de su madre y ella no lo veía. Me miró, negó con la cabeza una vez y señaló la escalera. Dijo con la boca, sin voz:
 
 *Corred.*
 

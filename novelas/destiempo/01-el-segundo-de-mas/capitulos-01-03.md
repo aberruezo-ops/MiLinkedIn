@@ -21,13 +21,13 @@ Y en el grupo de clase, que vibraba en treinta bolsillos a la vez, alguien habí
 
 Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Por cómo juego, me tocaba ir el último. Bruno es bajito y ancho, con pecas hasta en los pómulos, el pelo rubio rojizo de punta aunque se lo moje cada mañana y unas gafas de pasta azul que se sube con el nudillo.
 
-«Tú tranqui, Edu», me susurró mientras se colocaba el inhalador en el bolsillo izquierdo, como hacía siempre, igual que otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
+«Tú tranqui, Edu», me susurró mientras se colocaba el inhalador en el bolsillo izquierdo, como hacía siempre, como otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
 
 Esa era mi táctica desde cuarto de primaria. Quedarme atrás, hacer como que corría y jugar con las matrículas.
 
-Lo explico, porque si no parece una locura, y lo es, pero es mi locura. Las matrículas de los coches en España tienen cuatro números y tres letras, y las letras nunca son vocales. Cada mañana, de camino al instituto, me guardo cinco en la cabeza. Luego, cuando me pongo nervioso, saco una. Primero sumo los cuatro números: si sale múltiplo de cuatro, el día puede salir bien. Después le doy la vuelta al número y lo sumo con el de antes, y repito hasta que me sale un capicúa. Casi siempre sale en uno o dos pasos, y cuando tarda me pongo peor. Y a las tres letras les invento lo que significan, como si fueran siglas.
+Lo explico, porque si no parece una locura, y lo es, pero es mi locura. Las matrículas de los coches en España tienen cuatro números y tres letras, y las letras nunca son vocales. Cada mañana, de camino al instituto, me guardo cinco en la cabeza. Luego, cuando me pongo nervioso, saco una. Primero sumo los cuatro números: si sale múltiplo de cuatro, el día puede salir bien. Después le doy la vuelta al número y lo sumo con el de antes, y repito hasta que me sale un capicúa. Casi siempre sale en uno o dos pasos, y cuando tarda me pongo peor. Y a las tres letras les invento lo que significan, siglas de mentira.
 
-Aquel jueves llevaba en la cabeza la del coche del conserje: 2316 DNR. Dos más tres más uno más seis, doce: múltiplo de cuatro. Dos mil trescientos dieciséis más seis mil ciento treinta y dos, ocho mil cuatrocientos cuarenta y ocho: capicúa a la primera. DNR: *Dani No Respira*. Era una buena matrícula. Me tranquilizaba igual que a mi abuelo le tranquiliza limpiar un reloj, y por motivos parecidos: si hay números, nada puede salir demasiado mal.
+Aquel jueves llevaba en la cabeza la del coche del conserje: 2316 DNR. Dos más tres más uno más seis, doce: múltiplo de cuatro. Dos mil trescientos dieciséis más seis mil ciento treinta y dos, ocho mil cuatrocientos cuarenta y ocho: capicúa a la primera. DNR: *Dani No Respira*. Era una buena matrícula. Me tranquilizaba como a mi abuelo le tranquiliza limpiar un reloj, y por motivos parecidos: si hay números, nada puede salir demasiado mal.
 
 Solo hay una matrícula que no quiero encontrarme nunca. Cualquiera que lleve un 417. Cuando veo una, cruzo la calle.
 
@@ -47,7 +47,7 @@ Primero se apagó el ruido. No es que bajara el volumen: se fue, de golpe, como 
 
 El balón venía hacia mi cara.
 
-Lo vi girar. Lo vi girar *despacio*, igual que gira un planeta pequeño y feo. Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Vi cómo el aire se curvaba delante de él. Vi las motas de polvo del gimnasio quietas en un rayo de sol que se había vuelto espeso y ámbar, caliente como el cristal de una botella al sol, cada una clavada en su sitio.
+Lo vi girar. Lo vi girar *despacio*, como gira un planeta pequeño y feo. Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Vi cómo el aire se curvaba delante de él. Vi las motas de polvo del gimnasio quietas en un rayo de sol que se había vuelto espeso y ámbar, caliente como el cristal de una botella al sol, cada una clavada en su sitio.
 
 Y pensé, con una calma que no era mía: *Me va a dar en la nariz. Y si me da en la nariz sangraré y todos me mirarán.*
 
@@ -57,7 +57,7 @@ Fue el paso más fácil de mi vida. Quizá porque no tuve que apresurarme: tuve 
 
 Entonces miré alrededor.
 
-Dani estaba con la boca abierta en medio de una palabra que no llegó a decir. De su labio colgaba una gota de saliva que brillaba. Me dio asco y me dio la risa a la vez, y fue horrible, porque aquella risa sonó dentro de mi cabeza y no fuera. Bruno estaba a mi lado con la cara torcida de preocupación. Le puse la mano delante de los ojos. No parpadeó. Le toqué la mejilla con un dedo. Estaba caliente y quieta, igual que una estatua que alguien hubiera sacado un segundo antes del horno.
+Dani estaba con la boca abierta en medio de una palabra que no llegó a decir. De su labio colgaba una gota de saliva que brillaba. Me dio asco y me dio la risa a la vez, y fue horrible, porque aquella risa sonó dentro de mi cabeza y no fuera. Bruno estaba a mi lado con la cara torcida de preocupación. Le puse la mano delante de los ojos. No parpadeó. Le toqué la mejilla con un dedo. Estaba caliente y quieta, una estatua recién sacada del horno.
 
 Lucía estaba en el aire. En el aire de verdad. Había saltado para su baile justo en ese momento y se había quedado a un palmo del suelo, con el pelo abierto en abanico y las zapatillas colgando, y en la pantalla de su móvil, apoyado en la zapatilla, la cuenta de grabación no avanzaba: 0:04, 0:04, 0:04. El balón de los de fútbol flotaba a la altura de una rodilla. El reguetón se había convertido en una sola nota grave, larguísima, como un barco a lo lejos.
 
@@ -71,7 +71,7 @@ Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solitario. 
 
 Algo hizo clic.
 
-No sé decirlo mejor. Hizo clic, como cuando se suelta el pedal de un freno. El ruido volvió de golpe, con un estallido que me atravesó los oídos, y el balón dio contra la pared del fondo con un «PAM» seco que rebotó por todo el gimnasio.
+No sé decirlo mejor. Hizo clic: un freno que se suelta. El ruido volvió de golpe, con un estallido que me atravesó los oídos, y el balón dio contra la pared del fondo con un «PAM» seco que rebotó por todo el gimnasio.
 
 Silencio.
 
@@ -109,7 +109,7 @@ Sacó el móvil a escondidas, porque en el instituto no se puede, y me puso la p
 
 Pasó.
 
-En la pantalla me vi a mí, quieto, con el balón a medio metro de la cara. Un fotograma después estaba tres metros más allá. Entre los dos fotogramas, la imagen se deshacía en cuadraditos, como cuando un vídeo se comprime mal y el mundo se convierte en un mosaico.
+En la pantalla me vi a mí, quieto, con el balón a medio metro de la cara. Un fotograma después estaba tres metros más allá. Entre los dos fotogramas, la imagen se deshacía en cuadraditos y el mundo era un mosaico.
 
 «No lo subas», dije.
 
@@ -125,7 +125,7 @@ No contesté. Tenía la boca seca. Y en el bolsillo del pantalón, junto al luga
 
 Saqué el reloj de mi abuelo.
 
-Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes, igual que Bruno su inhalador. No lo había abierto ni una vez. No hacía falta: estaba parado, y yo lo sabía.
+Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes, como Bruno su inhalador. No lo había abierto ni una vez. No hacía falta: estaba parado, y yo lo sabía.
 
 Lo abrí.
 
@@ -141,7 +141,7 @@ Bruno me miraba. Yo miraba el reloj. En el vestuario olía a calcetines y a desi
 
 «Edu», dijo Bruno, muy bajito. «¿Qué es eso?».
 
-No supe contestarle.
+Cerré la tapa y apreté el reloj en el puño. Seguía tibio, y yo no tenía fiebre.
 
 ---
 
@@ -153,7 +153,7 @@ Pero antes pasó la tarde, y la tarde fue larga.
 
 Volví a casa solo. Bruno tenía robótica los jueves, o eso dijo, y se fue por la otra acera con la mochila colgada de un hombro y el móvil en la mano, mirando la pantalla con una cara que yo conocía: la de cuando edita. Le conocía desde los cuatro años. Sabía perfectamente que estaba viendo mi vídeo.
 
-Corté por detrás de la plaza de toros, como siempre. Pasé por delante del escaparate de la tienda de mi abuelo, que ocupa el bajo de nuestro bloque y tiene la puerta de atrás en el patio, sin pararme, que también es como siempre, pero esta vez lo hice a propósito. Tenía el reloj de bolsillo apretado en el puño, dentro del bolsillo, y no quería que mi abuelo me viera la cara. A mi abuelo no se le escapa nada que haga tic.
+Corté por detrás de la plaza de toros, por mi camino de siempre. Pasé por delante del escaparate de la tienda de mi abuelo, que ocupa el bajo de nuestro bloque y tiene la puerta de atrás en el patio, sin pararme, que también es de siempre, pero esta vez lo hice a propósito. Tenía el reloj de bolsillo apretado en el puño, dentro del bolsillo, y no quería que mi abuelo me viera la cara. A mi abuelo no se le escapa nada que haga tic.
 
 Desde la acera de enfrente lo vi a través del cristal, inclinado sobre el mostrador con la lupa en el ojo. En el dintel de la puerta, por dentro, estaba Segundero, como cada tarde a las cinco menos diez. Me fui rápido a casa.
 
@@ -165,11 +165,11 @@ A las ocho empezaron los mensajes.
 **Bruno:** no hay corte. NO HAY CORTE EDU
 **Bruno:** el vídeo está bien. eres tú el que se corta
 
-Le contesté que sería un fallo de la cámara, que el móvil se había quedado pillado. Me mandó un audio de un minuto y medio que no escuché entero, porque a los veinte segundos dijo «esto es de locos, es lo más fuerte que me ha pasado en la vida» con una voz que no le había oído nunca, y me dio miedo. Le puse un pulgar. Me dejó en visto.
+Le contesté que sería un fallo de la cámara, que el móvil se había quedado pillado. Me mandó un audio de un minuto y medio que no escuché entero, porque a los veinte segundos dijo «esto es de locos, esto es enorme» con una voz que no le había oído nunca, y me dio miedo. Le puse un pulgar. Me dejó en visto.
 
 Mi madre trabajaba de enfermera en el turno de noche del hospital de Huércal-Overa, así que a las nueve y media ya se había ido, dejándome una cena en el microondas, una nota con tres corazones y la orden de siempre: «Si te asustas, llama al abuelo». El abuelo vive en el piso de abajo y nunca ha oído un teléfono desde su sillón, pero la intención era buena.
 
-Cené de pie, mirando el patio de luces. Nuestro bloque es de los pocos de Vera construidos alrededor de un patio así, un pozo cuadrado de ventanas donde ves las vidas de los vecinos en pequeño: una televisión azul, una señora, la señora Pilar, que riega geranios a las diez de la noche (florecen de noche, y en el pueblo nadie lo comenta), un hombre que discute con alguien que no está. Esa noche el viento silbaba por el pozo igual que por el cuello de una botella.
+Cené de pie, mirando el patio de luces. Nuestro bloque es de los pocos de Vera construidos alrededor de un patio así, un pozo cuadrado de ventanas donde ves las vidas de los vecinos en pequeño: una televisión azul, una señora, la señora Pilar, que riega geranios a las diez de la noche (florecen de noche, y en el pueblo nadie lo comenta), un hombre que discute con alguien que no está. Esa noche el viento silbaba por el pozo como por el cuello de una botella.
 
 Fui a mi cuarto y me planté en medio.
 
@@ -219,7 +219,7 @@ Y entonces me fijé en la silla.
 
 En mi cocina hay cuatro sillas. Una es la mía, otra la de mi madre, otra es donde se deja la ropa para planchar. La cuarta no la usa nadie. Está siempre metida debajo de la mesa, pegada, con el respaldo contra el tablero, desde hace casi tres años. Era la de mi padre cuando subía a cenar.
 
-Estaba separada de la mesa. Medio metro. Girada un poco hacia la mía, como cuando alguien se sienta para hablar contigo de cerca.
+Estaba separada de la mesa. Medio metro. Girada un poco hacia la mía, en postura de hablar de cerca.
 
 Yo no la había tocado.
 
@@ -241,7 +241,7 @@ Me miraba a mí, de frente y sin disimular. Llevaba un rato mirando. A lo mejor,
 
 Levantó la mano. Dibujó un saludo pequeño en el aire.
 
-Y yo, que me muero de vergüenza ante cualquier persona que no sea Bruno, mi madre o mi abuelo, que sumo matrículas para no hablar con nadie, me quedé quieto con el vaso en la mano, helado de arriba abajo, comprendiendo una cosa que no sabía explicar: que aquella chica sabía *exactamente* qué acababa de pasar en mi cocina.
+Y yo, que me muero de vergüenza ante cualquier persona que no sea Bruno, mi madre o mi abuelo, que sumo matrículas para no hablar con nadie, me quedé quieto con el vaso en la mano, helado de arriba abajo, con una idea que no sabía explicar y que no me gustaba nada: que aquella chica sabía *exactamente* qué acababa de pasar en mi cocina.
 
 ---
 
@@ -267,7 +267,7 @@ No lo hizo adrede, me dije. Era el único sitio libre. Los auriculares estaban d
 
 «Te lo digo en serio. Mira cómo nos mira. Como si fuéramos NPC tarareando una canción que no le gusta».
 
-No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido, igual que se aguanta un ruido que no se puede apagar.
+No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido, como quien aguanta un ruido que no se puede apagar.
 
 Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta, todo el rato, muy fino. Una vez me giré con la excusa de pasar unas fotocopias y la pillé dibujando círculos de colores, uno al lado de otro, con nombres debajo. Tapó la página con el brazo. No disimuló. Solo la tapó, y me miró como diciendo: tú también tienes cosas que tapar. En el recreo intenté perderme entre los de primero, que son muchos y no te miran, y me fui al fondo de la pista, junto a la valla, donde nadie va porque está llena de chicles pegados. Estaba contando las rejillas cuando una sombra se puso a mi lado.
 
@@ -281,7 +281,7 @@ Nora estaba a un metro. Se había quitado los auriculares y los llevaba en la ma
 
 «Fue un reflejo».
 
-«Claro». No lo dijo con retintín, pero se le bajaron un poco los hombros, como si hubiera venido a por otra respuesta y no la hubiera encontrado. «Me he mudado cuatro veces en tres años. He aprendido a mirar quién se queda solo en los recreos. Casi siempre es el que más ve».
+«Claro». No lo dijo con retintín, pero se le bajaron un poco los hombros: había venido a por otra respuesta y no la había encontrado. «Me he mudado cuatro veces en tres años. He aprendido a mirar quién se queda solo en los recreos. Casi siempre es el que más ve».
 
 No supe qué decir. Era la frase más amable y más rara que me habían dicho en mucho tiempo.
 
@@ -317,17 +317,17 @@ Sonó la sirena del fin del recreo. Los chicos corrían hacia las puertas. A lo 
 
 «¿La conoces?».
 
-«No. Pero conozco a las psicólogas que son tan amables. En el otro colegio vino una con el mismo jersey verde». Hizo una pausa. «Si te habla, no le cuentes nada».
+«No. Pero conozco a las psicólogas que son tan amables. En el otro colegio vino una con el mismo jersey verde». Hizo una pausa. «Yo fui a una psicóloga y me vino bien, que conste. No le cuentes lo del salto. Todo lo demás, cuéntaselo, que a mí me han ayudado».
 
-«¿Por qué?».
+«¿Por qué lo del salto?».
 
 «No lo sé explicar». Se colocó los auriculares. «Ya te lo he dicho: a veces me suena todo demasiado».
 
-Se fue sin esperar respuesta, con la cabeza gacha. Pensé que era la persona más rara que había conocido en mi vida, y que me había caído bien.
+Se fue sin esperar respuesta, con la cabeza gacha. Pensé que era muy rara, y que me había caído bien.
 
 ---
 
-Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al hombro como hacía antes de todo, como si no me hubiera dejado en visto la noche anterior.
+Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al hombro como hacía antes de todo, sin mencionar el visto de la noche anterior.
 
 «¿Qué te ha dicho la espía?».
 
@@ -337,7 +337,7 @@ Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al 
 
 «Ya lo he visto».
 
-«Pero lo he pensado mucho, ¿eh? Mucho». Se aplastó el pelo de punta con la mano y se le volvió a levantar. «Tío, es que es el mejor vídeo que voy a grabar en mi vida. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe. ¿Tú sabes lo injusto que es eso? Me raya muchísimo».
+«Pero lo he pensado mucho, ¿eh? Mucho». Se aplastó el pelo de punta con la mano y se le volvió a levantar. «Tío, es que es un vídeo que no se repite. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe. ¿Tú sabes lo injusto que es eso? Me raya muchísimo».
 
 Se rio. Yo también, un poco. Era la primera vez que nos reíamos desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. Bruno y yo siempre hemos funcionado así: nos ponemos de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
 
@@ -361,7 +361,7 @@ Recorrió la sala con los ojos mientras hablaba. Pasó por los de primero, los d
 
 Y se detuvo en mí.
 
-No fue una mirada larga. Ni rara. Fue una mirada de las que se quedan un segundo de más, justo un segundo, ni uno menos: la mirada de quien acaba de encontrar lo que buscaba.
+Fue una mirada de las que se quedan un segundo de más, justo un segundo: la mirada de quien acaba de encontrar lo que buscaba.
 
 Sonrió con la boca cerrada.
 

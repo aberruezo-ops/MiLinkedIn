@@ -4,7 +4,7 @@ La relojería de mi abuelo no tiene cartel. Tiene una persiana verde con una man
 
 Entré con mi llave a las cinco menos diez del viernes. Venía de la asamblea con el Pulso en la muñeca y la voz de la doctora Ibarra todavía metida en la cabeza, diciendo mi nombre por un micrófono que no debía saberlo. El jueves había pasado por delante sin entrar. El viernes necesitaba un sitio donde todo hiciera tic y nada hiciera preguntas.
 
-Doscientos y pico relojes. Péndulos, cucos, despertadores de latón, relojes de pared con flores pintadas en la esfera, uno de estación enorme que mi abuelo salvó de un derribo. Cada uno marcaba su hora y hacía tic a su aire, y todo junto sonaba como un campo de grillos de metal. Era lo mejor que me había pasado en todo el día.
+Doscientos y pico relojes. Péndulos, cucos, despertadores de latón, relojes de pared con flores pintadas en la esfera, uno de estación enorme que mi abuelo salvó de un derribo. Cada uno marcaba su hora y hacía tic a su aire, y todo junto sonaba como un campo de grillos de metal. Era lo único del día que no me daba miedo.
 
 En el dintel de la puerta interior estaba Segundero, la paloma gris de la pata torcida, que llega todos los días a las cinco menos diez aunque los relojes de la tienda marquen las tres o las nueve. Mi abuelo dice que no es suya. Le deja migas de todas formas.
 
@@ -40,11 +40,11 @@ Se puso las gafas de lupa y miró el reloj tanto rato que empecé a oírme el pu
 
 Lo dijo con la misma voz con que dice que va a llover. Pero le vi subir y bajar la nuez.
 
-«No se lo enseñes a nadie. No lo abras delante de nadie. A tu madre, tampoco».
+«No se lo enseñes a nadie. No lo abras delante de nadie».
 
-«¿Por qué a mamá no?».
+«¿Ni a mamá?».
 
-«Porque tu madre tiene más miedo que tú».
+«A tu madre se lo contaré yo mismo, cuando sea el momento. Tú no tienes por qué cargar con eso. Ya tiene bastante miedo ella sola».
 
 Me mordí una uña hasta que salió sangre. Él me pasó un pañuelo sin mirarme.
 
@@ -56,7 +56,7 @@ Entró un hombre grande, más viejo que mi abuelo, con la barriga por encima del
 
 «Tomás».
 
-No se dieron la mano. Don Ernesto me vio y se le cambió la cara, como cuando alguien reconoce a quien sale en una foto antigua.
+No se dieron la mano. Don Ernesto me vio y se le cambió la cara: me miró como se mira a alguien de una foto antigua.
 
 «Este es el nieto».
 
@@ -74,7 +74,7 @@ Y el despertador echó a andar.
 
 Delante de los tres, encima del mostrador. La aguja de los segundos, que llevaba cuarenta años quieta, dio un salto. Otro. Otro. Tic, tic, tic, seco y fuerte, más fuerte que los doscientos relojes de la tienda juntos, como si los demás se hubieran apartado para dejarle hablar. Conté once. Al undécimo se paró, y la campana de arriba vibró sola, muy bajito, sin que nadie la tocara.
 
-Don Ernesto apartó las manos del mostrador como si quemara.
+Don Ernesto apartó las manos del mostrador de golpe.
 
 Mi abuelo miró el despertador. Luego me miró a mí. Fue una mirada corta, y no me gustó nada, porque era la primera vez que le veía miedo.
 
@@ -182,7 +182,7 @@ Yo no le había dicho nada. Ni de la asamblea, ni de la doctora Ibarra, ni de la
 
 «Una que viene por ahí. Lo han dicho en el hospital». Se levantó, rebuscó en la bolsa y sacó un pantalón del uniforme con la cremallera reventada. «Anda, bájate a la mercería de Rosa antes de que cierre y tráeme una como esta. Dile que es para mí, que ya sabe».
 
-Me estaba echando de casa con una cremallera. Lo supe y fui igual.
+Me estaba echando de casa con una cremallera. Me guardé el pantalón bajo el brazo y fui igual.
 
 ---
 
@@ -206,7 +206,7 @@ Se le paró la mano encima del cajón. Se puso las gafas, aunque no tenía nada 
 
 «No sé. Es mi abuelo. Siempre está igual».
 
-«Ya». Se quitó las gafas. Dejó la cremallera en el mostrador y se miró la muñeca, un reloj pequeñito de correa roja, como si tuviera prisa por algo que no era cerrar. «Pues dile que pase un día. Que hace mucho que no le veo. Dile que se lo digo yo».
+«Ya». Se quitó las gafas. Dejó la cremallera en el mostrador y se miró la muñeca, un reloj pequeñito de correa roja, con prisa por algo que no era cerrar. «Pues dile que pase un día. Que hace mucho que no le veo. Dile que se lo digo yo».
 
 No me cobró. Dijo que ya se lo apuntaba a mi madre. Desde la puerta me giré a decir adiós, y ella seguía mirando su reloj.
 
@@ -268,8 +268,6 @@ Se fue casi corriendo, con la bolsa golpeándole las piernas. Comprendí con muc
 
 *Se puede*, pensé. *La puerta se puede dejar cerrada.*
 
-Era la primera buena noticia en dos días.
-
 ---
 
 Cuando volví, mi madre ya se había ido al turno. Había dejado la cena en el microondas, una nota con tres corazones y el pantalón roto encima de una silla, esperando una cremallera que no le corría ninguna prisa.
@@ -280,7 +278,7 @@ Cené solo, mirando el patio de luces. Arriba, la señora Pilar regaba sus geran
 
 Levantó la vista. Me vio.
 
-No saludó. Se puso la mano abierta en el pecho y respiró hondo, exagerando, para que yo lo viera. Una vez. Dos. Tres.
+Nora no saludó: se puso la mano abierta en el pecho y respiró hondo, exagerando, para que yo lo viera. Una vez. Dos. Tres.
 
 Lo hice con ella. Desde mi cocina, con el tenedor en la otra mano, respiré tres veces a la vez que una chica a la que conocía desde hacía doce horas.
 
@@ -294,33 +292,25 @@ El sábado mi madre volvió del turno y, en vez de acostarse, dijo que nos íbam
 
 Mi madre no compra pescado. Le da asco limpiarlo y dice que los ojos la miran. Cuando dice «vamos a comprar pescado» quiere decir «vamos a estar juntos en un sitio donde no podamos escaparnos», que es el coche. En el coche hay que mirar hacia delante, que es la mejor postura para decir cosas difíciles sin verse la cara.
 
-Yo también le escondía cosas. Una psicóloga que decía mi nombre por un micrófono. Un reloj que se movía. Un despertador de Bédar. Y su mentira del viernes, «lo han dicho en el hospital», que se me había quedado pegada como un chicle en la suela.
+Yo también le escondía cosas: una psicóloga que decía mi nombre por un micrófono, un reloj que se movía. Y su mentira del viernes, «lo han dicho en el hospital», pegada como un chicle en la suela.
 
-Durante cinco minutos no habló nadie. Pasamos la rotonda, el polígono, los primeros invernaderos, que a esa hora brillaban tanto que mi madre tuvo que bajar la visera. Luego conectó el móvil y puso Estopa.
+Durante cinco minutos no habló nadie. Pasamos la rotonda, el polígono, los primeros invernaderos, que brillaban tanto que mi madre tuvo que bajar la visera. Luego puso Estopa.
 
 Y cantó.
 
 Mi madre canta Estopa como si le fuera la vida. Con los ojos medio cerrados en los semáforos, golpeando el volante, haciendo las dos voces de los hermanos a la vez, la grave y la aguda, y fallando las dos. Yo me hundí en el asiento. En la rotonda de entrada a Garrucha paramos al lado de un coche con cuatro chavales de Bachillerato que nos miraron con la boca abierta. Mi madre bajó la ventanilla y les cantó el estribillo a ellos.
 
-«Mamá».
-
-«¿Qué?».
-
-«Que nos están grabando».
+«Mamá. Que nos están grabando».
 
 «Pues que nos graben. Que se vea que en esta familia se canta bien».
-
-«En esta familia se canta fatal».
-
-«Eso también se puede grabar».
 
 Me reí. No quería, pero me reí, con la mano en la boca, como hago cuando me río de verdad. Ella me miró de reojo y sonrió con toda la cara, con el colmillo torcido al aire, ese que tapa en las fotos. Durante un momento se nos olvidó a los dos que íbamos a comprar pescado.
 
 ---
 
-Garrucha un sábado de octubre no tiene nada que ver con Garrucha en verano. Hay viejos en los bancos del paseo con la gorra calada, gatos en la escollera y el olor a pescado y a gasoil que sale del puerto y que a mí me gusta aunque no lo diga. Soplaba levante.
+Garrucha un sábado de octubre no tiene nada que ver con Garrucha en verano: viejos en los bancos con la gorra calada, gatos en la escollera y el olor a pescado y a gasoil que sale del puerto y que a mí me gusta aunque no lo diga. Soplaba levante.
 
-Mi madre compró dos kilos de gambas que no íbamos a saber pelar y una bolsa de churros que sí. Nos sentamos en la baranda del malecón, la de los balaustres blancos, de cara al mar.
+Mi madre compró dos kilos de gambas que no íbamos a saber pelar y una bolsa de churros que sí, y nos sentamos en la baranda del malecón, de cara al mar.
 
 Fue ahí donde se me cerró la garganta.
 
@@ -374,7 +364,7 @@ Ya estaba. Tres años, y cabía en cuatro frases.
 
 No contesté.
 
-No me dijo que era una tontería. Se quedó callada tanto rato que me dio miedo haberla roto.
+Tardó tanto en contestar, sin decirme que era una tontería, que me dio miedo haberla roto.
 
 «Esa mañana me llamó», dijo por fin. «Yo entraba de guardia. Me dijo: el niño no quiere ir a Garrucha. Y me dijo que tenías razón, que te lo estaban haciendo pasar fatal y que la culpa era de los que miraban, no tuya». Se apartó de la cara el pelo que se le había soltado. «Estaba enfadado, Edu. Pero no contigo. Yo le conozco la voz de enfadarse contigo y no era esa».
 
@@ -396,7 +386,7 @@ Y fue a por más churros.
 
 Mientras ella hacía cola, me fui hasta el final del espigón, que es lo que hago cuando me duele algo: andar en línea recta hasta que se acaba el suelo.
 
-El espigón de Garrucha es un brazo largo de piedras grandes que se mete en el mar, con un camino de cemento por encima y una luz verde al final para los barcos. A un lado, el puerto, con el agua quieta. Al otro, el mar de verdad, el que pega contra las rocas. Con levante, las olas venían con ganas.
+El espigón de Garrucha es un brazo de piedras grandes metido en el mar, con un camino de cemento por encima y una luz verde al final. A un lado, el puerto quieto. Al otro, el mar de verdad. Con levante, las olas venían con ganas.
 
 Y el levante me quitó la gorra.
 
@@ -424,7 +414,7 @@ Trece o catorce años. Rapado al cero, moreno de sol, con una cazadora roja de l
 
 «¿Cómo has...?».
 
-Pero ya se iba, andando normal hacia la lonja, metiéndose la medalla por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él contestó «¡Voy!» sin girarse. Lo vi coger una caja de pescado de una furgoneta. La dejó en el suelo. Cogió otra. Y durante un segundo me pareció que lo hacía demasiado rápido. Cinco cajas en lo que un hombre normal tarda en coger una.
+Pero ya se iba, andando normal hacia la lonja, metiéndose la medalla por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él contestó «¡Voy!» de espaldas. Lo vi coger una caja de pescado de una furgoneta. La dejó en el suelo. Cogió otra. Y durante un segundo me pareció que lo hacía demasiado rápido. Cinco cajas en lo que un hombre normal tarda en coger una.
 
 Parpadeé. Era un chaval cogiendo cajas.
 
@@ -438,17 +428,9 @@ Volví por el espigón. Mi madre venía corriendo hacia mí con una bolsa de chu
 
 «Era una ola grande».
 
-Me olió, como hacen las madres, como si el peligro tuviera olor. Luego me puso la bolsa de churros en la mano y me quitó la gorra.
+Me olió, como hacen las madres, buscando el peligro por el olor. Luego me puso la bolsa de churros en la mano y me quitó la gorra.
 
-«Te has jugado la vida por mi gorra del hospital».
-
-«Un poco».
-
-«Que sepas que es la más fea que tengo».
-
-«Ya lo sé».
-
-«Pues eso». Me la puso en la cabeza, mojada y todo. «Vámonos antes de que te salpique otra».
+«Te has jugado la vida por mi gorra del hospital. Que sepas que es la más fea que tengo». Me la puso en la cabeza, mojada y todo. «Vámonos antes de que te salpique otra».
 
 En el coche de vuelta no puso Estopa. Puso la calefacción, que en Vera no se pone nunca, y me dejó secar las zapatillas en el salpicadero, que no me deja nunca. A la altura de los invernaderos me cogió la mano por encima de la palanca de cambios y me la apretó sin mirarme.
 
@@ -462,7 +444,7 @@ Volvimos a casa los dos con un secreto más y dos kilos de gambas que acabaron e
 
 El domingo por la tarde bajé a la tienda. Mi abuelo tenía puesta la radio, un partido que no escuchaba, y me dio las pinzas sin preguntar nada.
 
-Antes de cerrar entró la señora Pilar, la del piso de arriba, con una maceta pequeña envuelta en papel de periódico. Es muy pequeña y muy encorvada, con un moño blanco sujeto con horquillas negras, unos ojos negros vivísimos y un relojito de señora colgado del cuello. Siempre lleva bata de flores y zapatillas de felpa, y huele a colonia y a tierra de maceta. Dejó la maceta en el mostrador, entre dos despertadores destripados. Era un esqueje de geranio.
+Antes de cerrar entró la señora Pilar, la del piso de arriba, con una maceta pequeña envuelta en papel de periódico. Es muy pequeña y muy encorvada, con un moño blanco sujeto con horquillas negras, unos ojos negros vivísimos y un relojito de señora colgado del cuello. Huele a colonia y a tierra de maceta. Dejó la maceta en el mostrador, entre dos despertadores destripados. Era un esqueje de geranio.
 
 «Para la ventana de la trastienda», dijo. «Que esto está muy triste, Tomás. Tanto reloj y ni una flor».
 
@@ -498,7 +480,7 @@ Dormí fatal.
 
 El lunes a las ocho y cuarto, el instituto entero había visto cómo me teletransportaba.
 
-Lo supe antes de cruzar la puerta. Había grupos de chicos agachados sobre un solo móvil, y todos levantaban la cabeza al verme llegar. Una chica de tercero me señaló con la barbilla. Un crío de primero que no me conocía de nada me dijo «¡qué locura, tío!» y salió corriendo.
+Se notaba antes de cruzar la puerta. Había grupos de chicos agachados sobre un solo móvil, y todos levantaban la cabeza al verme llegar. Una chica de tercero me señaló con la barbilla. Un crío de primero que no me conocía de nada me dijo «¡qué locura, tío!» y salió corriendo.
 
 El vídeo duraba seis segundos y tenía once mil cuatrocientas vistas. A media mañana tenía ochenta mil. Alguien le había puesto música épica por encima. Alguien lo había puesto a cámara lenta con un zoom a mi cara y un círculo rojo. Un streamer de Madrid lo había enseñado en un directo de madrugada y había dicho «esto es fake cien por cien, pero me encanta».
 
@@ -524,7 +506,7 @@ Se subió las gafas con el nudillo. Le vi abrir la boca para decir lo que traía
 
 No supe qué contestar.
 
-«Estaba en mi cuarto», siguió, mirando el inhalador. «En el salón mis padres no se hablaban, como siempre, y yo tenía en el móvil el mejor vídeo que voy a grabar en mi vida. Te mandé el perdón antes de darle. Antes, ¿entiendes? Ya sabía que estaba mal y le di igual». Se le quebró la voz. «Porque por una vez alguien me iba a mirar a mí».
+«Estaba en mi cuarto», siguió, mirando el inhalador. «En el salón mis padres no se hablaban, que era lo de siempre, y yo tenía en el móvil un vídeo que sabía que se iba a ver. Te mandé el perdón antes de darle. Antes, ¿entiendes? Ya sabía que estaba mal y le di igual». Se le quebró la voz. «Porque por una vez alguien me iba a mirar a mí».
 
 Quise gritarle. Noté la rabia subir desde el estómago, y supe que si abría la boca le iba a decir cosas que no se pueden recoger después. Pero vi sus ojos. Y en los ojos de Bruno, debajo del susto, había algo que reconocí de golpe, porque lo veo en el espejo todas las mañanas: una vergüenza enorme de querer que alguien te mire.
 
