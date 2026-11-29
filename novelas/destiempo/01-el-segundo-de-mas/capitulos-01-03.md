@@ -19,9 +19,9 @@ Antes de que llegara el profesor, el gimnasio era otro sitio. Lucía y dos de su
 
 Y en el grupo de clase, que vibraba en treinta bolsillos a la vez, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Diecisiete votos. Yo no había votado. Lo había visto, que es peor.
 
-Bruno me eligió el quinto. No porque fuera bueno, sino porque era mi mejor amigo y le daba vergüenza dejarme para el final.
+Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Por cómo juego, me tocaba ir el último.
 
-«Tú tranquilo, Edu», me susurró mientras se colocaba el inhalador en el bolsillo de los pantalones, como hacía siempre, igual que otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
+«Tú tranqui, Edu», me susurró mientras se colocaba el inhalador en el bolsillo de los pantalones, como hacía siempre, igual que otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
 
 Esa era mi táctica desde primero de ESO. Quedarme atrás, hacer como que corría y contar. Contaba las baldosas del suelo del gimnasio, que son trescientas doce en la mitad en que jugábamos. Contaba los pasos hasta la pared, que son nueve. Contaba cualquier cosa. Contar me tranquilizaba, igual que a mi abuelo le tranquiliza limpiar un reloj, y por motivos parecidos: si hay números, nada puede salir demasiado mal.
 
@@ -53,7 +53,7 @@ Entonces miré alrededor.
 
 Dani estaba con la boca abierta en medio de una palabra que no llegó a decir. De su labio colgaba una gota de saliva que brillaba como una perla. Me dio asco y me dio la risa a la vez, y fue horrible, porque aquella risa sonó dentro de mi cabeza y no fuera. Bruno estaba a mi lado con la cara torcida de preocupación. Le puse la mano delante de los ojos. No parpadeó. Le toqué la mejilla con un dedo. Estaba caliente y quieta, igual que una estatua que alguien hubiera sacado un segundo antes del horno.
 
-Lucía estaba en el aire. Literal. Había saltado para su baile justo en ese momento y se había quedado a un palmo del suelo, con el pelo abierto en abanico y las zapatillas colgando, y en la pantalla de su móvil, apoyado en la zapatilla, la cuenta de grabación no avanzaba: 0:04, 0:04, 0:04. El balón de los de fútbol flotaba a la altura de una rodilla. El reguetón se había convertido en una sola nota grave, larguísima, como un barco a lo lejos.
+Lucía estaba en el aire. En el aire de verdad. Había saltado para su baile justo en ese momento y se había quedado a un palmo del suelo, con el pelo abierto en abanico y las zapatillas colgando, y en la pantalla de su móvil, apoyado en la zapatilla, la cuenta de grabación no avanzaba: 0:04, 0:04, 0:04. El balón de los de fútbol flotaba a la altura de una rodilla. El reguetón se había convertido en una sola nota grave, larguísima, como un barco a lo lejos.
 
 Por los ventanales altos del gimnasio se veía el patio, y el patio también estaba parado. Una bolsa de plástico, quieta en el aire, inflada por el levante. Un profesor con el café a medio camino de la boca. Una bandada de palomas encima de la canasta, cada una clavada en su aleteo, como un móvil de los que se cuelgan encima de las cunas.
 
@@ -61,7 +61,7 @@ Todas menos una.
 
 Una paloma gris, con una pata torcida, andaba por el alféizar de fuera, de lado a lado, con la cabeza adelantada y sin prisa. Como si para ella fuera un jueves cualquiera. Llegó al final del alféizar, se dio la vuelta y me miró a través del cristal. A mí. Con un ojo naranja, redondo, que no parpadeaba. Se parecía muchísimo a Segundero, la paloma de mi abuelo. Pero Segundero, a esa hora, está siempre en la tienda, en su dintel.
 
-Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solitario. Y tuve miedo de verdad, no del balón, sino de aquello: de ser el único que se movía en un mundo que se había parado. Bueno. Yo y una paloma coja. Y eso, no sé por qué, me dio todavía más miedo.
+Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solitario. Y tuve miedo de verdad. Del balón ya no: de ser el único que se movía en un mundo que se había parado. Bueno. Yo y una paloma coja. Y eso, no sé por qué, me dio todavía más miedo.
 
 Algo hizo clic.
 
@@ -71,11 +71,11 @@ Silencio.
 
 Después, lo contrario del silencio: todos hablando a la vez.
 
-«¡¿Cómo ha hecho eso?!».
+«¡Tío! ¿Cómo ha hecho eso?».
 
 «¡Estaba ahí y de repente estaba ahí!».
 
-«¡Se ha movido a lo tonto, como un vídeo cortado!».
+«¡Se ha movido raro, en plan vídeo con lag!».
 
 Yo seguía de pie. Pero ya no estaba donde había estado. Había tres metros de baldosas entre el sitio donde me había quedado y el sitio donde estaba ahora. Eso, ya lo he dicho, se me da bien: contar baldosas. Eran tres metros y ocho baldosas.
 
@@ -87,7 +87,7 @@ El profesor Salcedo se acercó con el ceño fruncido.
 
 «Nadie se aparta así».
 
-«Buenos reflejos», dijo Dani, que tenía la cara de quien acaba de ver pasar un tren por su salón. Después se rio, alto, demasiado alto, y le dio un codazo a otro. «¡Buenos reflejos, Moral!».
+«Buenos reflejos», dijo Dani, que tenía la cara de quien acaba de ver pasar un tren por su salón. Después se rio, alto, demasiado alto, y le dio un codazo a otro. «¡Illo, buenos reflejos, Moral!».
 
 Todos se rieron, y la clase continuó. En la esquina, Lucía miraba su móvil con la frente arrugada: el vídeo de su baile tenía un salto en medio, decía, como si la hubieran cortado, y en el corte se la veía a ella en el aire durante un fotograma muy largo, con la boca abierta. Lo borró. Lo volvió a grabar. A la media hora nadie hablaba de ello porque los chicos tienen una capacidad enorme para dejar de hablar de lo que no entienden. Y porque en el grupo ya estaban con otra encuesta. Pero Bruno no se rio. Bruno me cogió del brazo, con fuerza, en el vestuario, mientras yo intentaba que las manos dejaran de temblarme y me mordía las uñas, que es lo que hago cuando no puedo contar.
 
@@ -95,7 +95,7 @@ Todos se rieron, y la clase continuó. En la esquina, Lucía miraba su móvil co
 
 «Me he apartado, Bruno».
 
-«Eso no es apartarse. Eso es… un glitch. Como en los videojuegos cuando el personaje se queda pillado».
+«Eso no es apartarse. Eso es... un glitch, bro. Como en los videojuegos cuando el personaje se bugea y hace respawn un poco más allá».
 
 Sacó el móvil a escondidas, porque en el instituto no se puede, y me puso la pantalla delante de la cara. Bruno tiene un canal de vídeos que se llama *Bruno Glitch*. Tiene cuarenta y tres suscriptores y la mitad son primos suyos. Esa mañana había dejado el móvil apoyado en una espaldera, grabando la clase por si pasaba algo gracioso.
 
@@ -105,7 +105,7 @@ En la pantalla me vi a mí, quieto, con el balón a medio metro de la cara. Un f
 
 «No lo subas», dije.
 
-«¿Cómo que no lo suba? Esto es oro, Edu».
+«¿Cómo que no lo suba? Esto es oro, Edu. Esto lo peta».
 
 «Bruno».
 
@@ -158,12 +158,12 @@ Me fui rápido a casa. No quise pensar en eso.
 A las ocho empezaron los mensajes.
 
 **Bruno:** tío
-**Bruno:** lo he visto 40 veces
+**Bruno:** lo he visto 40 veces. literal
 **Bruno:** a 0.25x
 **Bruno:** no hay corte. NO HAY CORTE EDU
 **Bruno:** el vídeo está bien. eres tú el que se corta
 
-Le contesté que sería un fallo de la cámara, que el móvil se había quedado pillado. Me mandó un audio de un minuto y medio que no escuché entero, porque a los veinte segundos dijo «esto es lo más fuerte que me ha pasado en la vida» con una voz que no le había oído nunca, y me dio miedo. Le puse un pulgar. Me dejó en visto.
+Le contesté que sería un fallo de la cámara, que el móvil se había quedado pillado. Me mandó un audio de un minuto y medio que no escuché entero, porque a los veinte segundos dijo «esto es de locos, es lo más fuerte que me ha pasado en la vida» con una voz que no le había oído nunca, y me dio miedo. Le puse un pulgar. Me dejó en visto.
 
 Mi madre trabajaba de enfermera en el turno de noche del hospital de Huércal-Overa, así que a las nueve y media ya se había ido, dejándome una cena en el microondas, una nota con tres corazones y la orden de siempre: «Si te asustas, llama al abuelo». El abuelo vive en el piso de abajo y nunca ha oído un teléfono desde su sillón, pero la intención era buena.
 
@@ -243,7 +243,7 @@ Y entonces, con el rabillo del ojo, vi algo que no era mío.
 
 En el otro lado del patio, tres pisos más arriba, en una ventana que hasta esa semana había estado a oscuras, había luz. Una chica de mi edad, o un poco mayor, con una camiseta enorme y unos auriculares grandes colgados al cuello, estaba apoyada en el alféizar. Me miraba.
 
-No de reojo ni por casualidad. Me miraba a mí, directamente, como quien lleva doce minutos mirando.
+Me miraba a mí, de frente y sin disimular, como quien lleva doce minutos mirando.
 
 Levantó la mano. Dibujó un saludo pequeño en el aire.
 
@@ -267,13 +267,13 @@ Nora cruzó la clase por el pasillo de en medio. Al pasar por debajo del reloj d
 
 Nora se sentó justo detrás de mí.
 
-No lo hizo adrede, me dije. Era el único sitio libre. Pero llevaba los auriculares puestos, aunque estaban desconectados: lo vi cuando se inclinó para dejar la mochila. El cable colgaba suelto. No sonaba nada. Ella los llevaba igual que otros llevan una armadura.
+No lo hizo adrede, me dije. Era el único sitio libre. Pero llevaba los auriculares puestos, aunque estaban desconectados: lo vi cuando se inclinó para dejar la mochila. El cable colgaba suelto. No sonaba nada. Los llevaba como un casco de moto con la visera bajada.
 
-«¿Has visto eso?», me susurró Bruno desde el pupitre de al lado. «La nueva tiene pinta de espía. Seguro que es hija de un agente del CNI».
+«Bro, ¿has visto eso?», me susurró Bruno desde el pupitre de al lado. «La nueva tiene aura de espía. Seguro que es hija de un agente del CNI».
 
 «Bruno, por favor».
 
-«Te lo digo en serio. Mira cómo nos mira. Como si estuviéramos todos tarareando una canción que no le gusta».
+«Te lo digo en serio. Mira cómo nos mira. Como si fuéramos NPC tarareando una canción que no le gusta».
 
 No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido, como quien oye un ruido que no puede apagar.
 
@@ -339,9 +339,9 @@ Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al 
 
 «Ya lo he visto».
 
-«Pero lo he pensado mucho, ¿eh? Mucho». Se rascó los rizos. «Tío, es que es el mejor vídeo que voy a grabar en mi vida. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe. ¿Tú sabes lo injusto que es eso?».
+«Pero lo he pensado mucho, ¿eh? Mucho». Se rascó los rizos. «Tío, es que es el mejor vídeo que voy a grabar en mi vida. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe. ¿Tú sabes lo injusto que es eso? Me raya muchísimo».
 
-Se rio. Yo también, un poco. Era la primera vez que nos reíamos desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. A veces la amistad es eso: dos personas que se ponen de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
+Se rio. Yo también, un poco. Era la primera vez que nos reíamos desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. Bruno y yo siempre hemos funcionado así: nos ponemos de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
 
 No duró mucho. Pero eso es del lunes.
 

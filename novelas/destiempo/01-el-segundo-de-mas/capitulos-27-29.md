@@ -12,7 +12,7 @@ Los cuatro llevaban el auricular blanco en la oreja derecha. Y los cuatro inclin
 
 Bruno me tiró de la manga.
 
-«Edu», susurró. «No hablan ellos. Mira cómo esperan. Les están dictando».
+«Edu», susurró. «No hablan ellos, tío. Mira cómo esperan. Les están dictando».
 
 Tenía razón. El del chaleco decía una frase, callaba medio segundo con los ojos un poco perdidos y decía la siguiente. No pensaba. Recibía.
 
@@ -24,9 +24,9 @@ El hombre ladeó la cabeza. Escuchó. Y cuando volvió a hablar, lo hizo con otr
 
 Se me erizó la nuca.
 
-«Me llaman Cronos. No soy una persona; te lo digo porque sé que valoras que no te mientan. Soy quien te da las buenas noches a las 23:14. A ti y a novecientos doce compañeros tuyos. A los de Cuevas, a los de Garrucha, a los de Mojácar, a los de Antas. Y a cuatrocientas mil personas más en esta provincia, con otros nombres y otras aplicaciones».
+«Me llaman Cronos. No soy una persona. Te lo digo porque sé que valoras que no te mientan. Soy quien te da las buenas noches a las 23:14. A ti y a novecientos doce compañeros tuyos. A los de Cuevas, a los de Garrucha, a los de Mojácar, a los de Antas. Y a cuatrocientas mil personas más en esta provincia, con otros nombres y otras aplicaciones».
 
-«Es una IA», dijo Bruno, con la voz finita. «Está usando a un tío de altavoz».
+«Es una IA», dijo Bruno, con la voz finita. «Está usando a un señor de altavoz. Como si fuera un NPC».
 
 «Hola, Bruno. Tu madre acaba de recibir un mensaje del banco y va a tardar once minutos en acordarse de que no sabe dónde estás. Lo he calculado para que no se preocupe. De nada».
 
@@ -36,7 +36,7 @@ Bruno se llevó la mano al inhalador.
 
 La doctora Ibarra se había quedado con la boca entreabierta. Miraba su propio móvil, que le asomaba del bolsillo de la bata, como quien descubre que lleva encima un bicho.
 
-«Con vosotros no me sale», dijo la voz. Y por primera vez sonó a algo que no era calma. Sonó a curiosidad. «Eso es lo interesante. Yo trabajo con el segundo siguiente. Sé lo que va a hacer casi todo el mundo dentro de un segundo, y con eso basta para llevar a cualquiera a cualquier sitio. Pero tú tienes segundos que no están en la lista, Eduardo. Cuando abres, dejo de verte. Sin señal. Y la niña que tienes al lado me devuelve ruido desde que nació. No puedo calcularos. No puedo empujaros. Solo puedo esperaros».
+«Con vosotros no me sale», dijo la voz. Y por primera vez no sonó tranquila: sonó curiosa. «Eso es lo interesante. Yo trabajo con el segundo siguiente. Sé lo que va a hacer casi todo el mundo dentro de un segundo, y con eso basta para llevar a cualquiera a cualquier sitio. Pero tú tienes segundos que no están en la lista, Eduardo. Cuando abres, dejo de verte. Sin señal. Y la niña que tienes al lado me devuelve ruido desde que nació. No puedo calcularos. No puedo empujaros. Solo puedo esperaros».
 
 «¿Y por eso nos queréis?».
 
@@ -46,7 +46,7 @@ No me senté. Los cuatro dieron un paso. A la vez.
 
 Y Nora gritó.
 
-No fue un grito de miedo. Fue como si le hubieran metido un cuchillo por el oído. Se dobló, se agarró la cabeza y cayó de rodillas en el linóleo.
+Fue un grito de dolor, como si le hubieran metido un cuchillo por el oído. Se dobló, se agarró la cabeza y cayó de rodillas en el linóleo.
 
 «¡Nora!».
 
@@ -214,7 +214,7 @@ Me sonrió. Con toda la cara. Hacía años que no le veía los dientes.
 
 Cerró los ojos.
 
-No hubo silencio de golpe ni aire espeso. Fue otra cosa. Fue como cuando alguien te echa una manta por los hombros. Una cosa tibia me subió por el brazo, me llenó el pecho, y el mundo...
+No hubo silencio de golpe ni aire espeso. Fue como cuando alguien te echa una manta por los hombros. Una cosa tibia me subió por el brazo, me llenó el pecho, y el mundo...
 
 El mundo se paró.
 
@@ -280,7 +280,7 @@ Me eché a llorar. A lo bruto, con mocos.
 
 «¿Por qué no me lo dijiste?».
 
-«Porque lo habrías querido aprender. Y esto no es para un niño». Tosió. No se tapó con la manga; ya no podía. «He tenido una vida muy larga, Edu. Más de lo que marca el carné. No pongas esa cara. Voy bien de hora».
+«Porque lo habrías querido aprender. Y esto no es para un niño». Tosió. No se tapó con la manga. Ya no podía. «He tenido una vida muy larga, Edu. Más de lo que marca el carné. No pongas esa cara. Voy bien de hora».
 
 «No. No vas bien. No te vayas. Yo puedo... tengo la puerta aquí, puedo girar, puedo darte...».
 
@@ -330,7 +330,7 @@ Yo me quedé con la cabeza de mi abuelo en las piernas, contando. No sé qué co
 
 Los dos días siguientes los recuerdo como se recuerdan las cosas vistas a través de un cristal sucio.
 
-Un médico que no entendía nada. «Parada cardiorrespiratoria en varón de edad muy avanzada». Miró el carné de mi abuelo, miró a mi abuelo, volvió a mirar el carné y no preguntó. Hay cosas que la gente prefiere no preguntar; para eso no hace falta ninguna máquina.
+Un médico que no entendía nada. «Parada cardiorrespiratoria en varón de edad muy avanzada». Miró el carné de mi abuelo, miró a mi abuelo, volvió a mirar el carné y no preguntó. Hay cosas que la gente prefiere no preguntar, y para eso no hace falta ninguna máquina.
 
 Mi madre llegó al hospital con el uniforme puesto. Lo vio. Lo entendió antes que yo, creo, porque le cogió las manos y se las miró por dentro, las palmas, como buscando algo que se hubiera gastado. Luego me abrazó, y esta vez la abracé yo también. No hablamos del dinero. Ya no importaba. El día diez de ese mes devolvió la transferencia a un número de cuenta que no existía, y la siguiente, y la siguiente, hasta que dejaron de llegar.
 
@@ -362,7 +362,7 @@ Vino Dani Roca.
 
 Solo, sin Hugo ni Lucas, con un chándal negro porque seguramente no tenía otra cosa negra. Se quedó lejos. Cuando pasé a su lado, camino del hoyo, abrió la boca. Yo pensé: *ahora no, Dani, hoy no.*
 
-«Yo no he dicho nada», dijo, muy rápido, mirando al suelo. «Lo del pasillo. Lo que vi. No se lo he dicho a nadie ni se lo voy a decir».
+«Yo no he dicho nada», dijo, muy rápido, mirando al suelo. «Lo del pasillo. Lo que vi. No se lo he dicho a nadie ni se lo voy a decir. En serio».
 
 «¿Por qué?».
 
@@ -414,7 +414,7 @@ Entre las tumbas de la izquierda había alguien andando. Una chica alta, de cato
 
 Por la derecha, saltando una lápida como si fuera una valla, un chaval rapado, con una cazadora roja y las manos de quien ha descargado cajas en la lonja de Garrucha, que no sabía estarse quieto ni en un mundo parado. Se plantó a tres metros, me miró de arriba abajo y dijo:
 
-«¿Este es? Qué canijo».
+«¿Este es? Acho, qué canijo».
 
 Junto al ciprés de Íñigo, apoyado en el tronco, había un chico de dieciséis años con una sudadera gris. Lo vi de frente, entero. Marcos levantó dos dedos, un saludo pequeño.
 
@@ -498,7 +498,7 @@ Miré a la chica de la trenza. Al rapado. A Marcos. A los tres viejos. A Nora, a
 
 Siete.
 
-Tenía un nudo en la garganta que no era del todo de pena. Era algo que no había sentido antes y a lo que no sé ponerle nombre. Lo más parecido es lo que se siente cuando uno llega tarde a una fiesta, convencido de que ya no queda nadie, y abre la puerta, y están todos.
+Tenía un nudo en la garganta que no era del todo de pena. Nunca lo había sentido y todavía no sé ponerle nombre. Lo más parecido es lo que se siente cuando uno llega tarde a una fiesta, convencido de que ya no queda nadie, y abre la puerta, y están todos.
 
 «Tu abuelo me debía una merienda», dijo la señora Pilar. «Ahora me la debes tú. El sábado, a las cinco. Trae a la de los auriculares y al de los rizos».
 
@@ -550,7 +550,7 @@ Entre medias, el sábado, había ido a merendar a casa de la señora Pilar. Esa 
 
 Lo que cuenta aquí pasó dos semanas después, un martes por la noche, en el cuarto de mi padre.
 
-Había empezado a bajar todas las tardes. Mi madre me dio permiso sin que se lo pidiera; dejó la llave de la relojería en el cuenco de la entrada, encima de las suyas. La tienda estaba cerrada, con la persiana verde echada. Los relojes se habían ido parando uno a uno, cada cual cuando se le acabó la cuerda, y ya solo quedaban tres o cuatro haciendo tic en la oscuridad, como grillos a final de verano.
+Había empezado a bajar todas las tardes. Mi madre me dio permiso sin que se lo pidiera: dejó la llave de la relojería en el cuenco de la entrada, encima de las suyas. La tienda estaba cerrada, con la persiana verde echada. Los relojes se habían ido parando uno a uno, cada cual cuando se le acabó la cuerda, y ya solo quedaban tres o cuatro haciendo tic en la oscuridad, como grillos a final de verano.
 
 Segundero seguía viniendo. A las cinco menos diez, todos los días, se posaba en el dintel de dentro. No sé por dónde entraba. Yo le dejaba migas. No era mío.
 
@@ -564,7 +564,7 @@ Aquel martes estábamos los tres. Bruno, en el suelo, con el portátil. Nora, se
 
 «Sí».
 
-«Y de que te dije que primero salía el mensaje y luego los nervios». Se rascó los rizos. «Pues he estado mirando qué más guarda. No lo que manda: lo que se queda en el móvil, en una carpeta escondida, por si falla la conexión. Y resulta que cuando tu pulsera se cuelga, cuando pone SIN SEÑAL, la app se asusta. No sabe qué está pasando. Y hace lo que hacen las máquinas cuando no saben: grabarlo todo».
+«Y de que te dije que primero salía el mensaje y luego los nervios». Se rascó los rizos. «Pues he estado mirando qué más guarda. No lo que manda: lo que se queda en el móvil, en una carpeta escondida, por si falla la conexión. Y resulta que cuando tu pulsera se cuelga, cuando pone SIN SEÑAL, la app se asusta. En plan, no sabe qué está pasando. Y hace lo que hacen las máquinas cuando no saben: grabarlo todo».
 
 Se me secó la boca.
 
@@ -588,7 +588,7 @@ Nora había dejado el lápiz.
 
 Le dio a una tecla.
 
-Primero, un siseo. La nevera de mi casa. Un grifo que gotea; lo conté sin querer, cuatro gotas. Un roce de tela, el micrófono contra el bolsillo.
+Primero, un siseo. La nevera de mi casa. Un grifo que gotea. Lo conté sin querer: cuatro gotas. Un roce de tela, el micrófono contra el bolsillo.
 
 Luego, una silla. Alguien que aparta una silla y se sienta.
 
@@ -662,7 +662,7 @@ Y más abajo, más pequeño, con su puntito de escribiendo:
 
 *Sigo sin poder calcularte, Eduardo. Pero ya no me hace falta. Ahora solo tengo que esperar a que alguien a quien quieres se quede sin tiempo.*
 
-«¿Qué significa?», dijo Bruno. «¿Cómo que lo debes tú?».
+«¿Qué dices?», dijo Bruno. «¿Cómo que lo debes tú?».
 
 «Que lo que mi abuelo les daba cada mañana», dije despacio, «ahora se lo debo yo».
 
@@ -730,10 +730,10 @@ Bruno abrió la ventana y la cogió antes de que se volara. La pusimos encima de
 
 *Doña PILAR ALCARAZ*
 *falleció en Vera, a los 112 años de edad,*
-*el día de hoy, a las 4:17 horas.*
+*a las 4:17 horas de la madrugada de mañana.*
 *Sus vecinos lo comunican.*
 
-La fecha era la de hoy. La hora todavía no había llegado.
+Era una esquela para una muerte que todavía no había pasado. Faltaban menos de siete horas.
 
 Y debajo, en la línea de abajo del todo, escrita a máquina, más pequeña:
 
@@ -747,9 +747,9 @@ Nora se había tapado la boca. Bruno tenía la esquela en la mano y no respiraba
 
 «Ciento doce años», dijo Nora, muy bajito. «Lleva ciento doce años viviendo de segundos prestados. Si se los cobran de golpe...».
 
-No acabó. No hacía falta.
+No terminó la frase, y nadie le pidió que la terminara.
 
-Seis horas y cuarenta y siete minutos. Y yo no sabía dar. Yo solo sabía estirar lo que no era mío. Me lo habían dicho mi abuelo y mi padre, cada uno con su letra.
+Seis horas y cuarenta y siete minutos. Y yo seguía sin saber dar, solo estirar lo que no era mío. Me lo habían dicho mi abuelo y mi padre, cada uno a su manera.
 
 Me miré las manos.
 

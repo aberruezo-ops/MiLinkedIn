@@ -6,7 +6,7 @@ Entré con mi llave a las cinco menos diez del viernes, que es la hora a la que 
 
 Venía de la asamblea con el Pulso en la muñeca y la voz de la doctora Ibarra todavía metida en la cabeza, diciendo mi nombre. Había tardado un día entero en atreverme a ir a la tienda. El jueves pasé por delante sin entrar. El viernes, después de oír mi nombre en un micrófono que no debía saberlo, necesitaba un sitio donde todo hiciera tic y nada hiciera preguntas.
 
-Doscientos relojes. Quizá trescientos: nunca los he contado, y eso que contarlos habría sido lo más natural del mundo para mí. Péndulos, cucos, despertadores de latón, relojes de pared con la esfera pintada de flores, uno de estación enorme que mi abuelo salvó de un derribo. Todos marcaban una hora distinta y todos hacían tic a su aire. Aquello no sonaba como un reloj. Sonaba como un campo de grillos de metal, y era lo mejor que me había pasado en todo el día.
+Doscientos relojes. Quizá trescientos: nunca los he contado, y eso que contarlos habría sido lo más natural del mundo para mí. Péndulos, cucos, despertadores de latón, relojes de pared con la esfera pintada de flores, uno de estación enorme que mi abuelo salvó de un derribo. Todos marcaban una hora distinta y todos hacían tic a su aire. Todo junto sonaba como un campo de grillos de metal, y era lo mejor que me había pasado en todo el día.
 
 En el dintel de la puerta interior estaba Segundero.
 
@@ -40,7 +40,7 @@ Y entonces pasó algo, y pasó en todas partes a la vez.
 
 Todos los relojes de la tienda se saltaron un tic.
 
-No se pararon. No hicieron nada espectacular. Doscientos, trescientos relojes, cada uno a su hora y a su ritmo, dudaron exactamente en el mismo instante y siguieron como si nada. Segundero ladeó la cabeza.
+No se pararon ni hicieron nada espectacular. Doscientos, trescientos relojes, cada uno a su hora y a su ritmo, dudaron exactamente en el mismo instante y siguieron como si nada. Segundero ladeó la cabeza.
 
 Yo me quedé helado. Mi abuelo ni parpadeó.
 
@@ -60,7 +60,7 @@ En la cara interior de la tapa había algo grabado. Una K pequeña, hecha a mano
 
 «El movimiento. No está roto. No lo ha estado nunca». Levantó los ojos. «Tres años, y nunca estuvo roto, Edu».
 
-«Entonces, ¿por qué…?».
+«Entonces, ¿por qué...?».
 
 «Estaba esperando».
 
@@ -120,7 +120,7 @@ Y se fue. La campanilla sonó. Segundero lo siguió con la cabeza hasta que dobl
 
 «Un cliente muy antiguo». Volvió a bajarse la lupa. «Baja de Bédar en un coche más viejo que él, a cuarenta por hora, y sube igual. Siempre ha sido un poco teatrero». Pero tenía las manos quietas sobre el banco, sin coger ninguna herramienta, y mi abuelo no tiene nunca las manos quietas.
 
-Quise preguntarle por mi padre. Me subió a la garganta como un hipo. «Abuelo, papá…». Pero él ya había vuelto a bajar la lupa, ya estaba moviendo con la uña un tornillo, y dijo sin levantar la vista:
+Quise preguntarle por mi padre. Me subió a la garganta como un hipo. «Abuelo, papá...». Pero él ya había vuelto a bajar la lupa, ya estaba moviendo con la uña un tornillo, y dijo sin levantar la vista:
 
 «Tu padre cambiaba de tema con el mismo gesto que tú. Os parecéis más de lo que os conviene».
 
@@ -242,9 +242,9 @@ No fue una paliza ni nada parecido. Dani no pega. Se acerca demasiado, que es pe
 
 «No hay truco».
 
-«Anda ya. Ayer parecías un teleportador de esos». Me apoyó una mano en el hombro. Pesaba. «Dime cómo se hace y no digo nada».
+«Anda ya, illo. Ayer parecías un teleportador de esos». Me apoyó una mano en el hombro. Pesaba. «Dime cómo se hace y no digo nada».
 
-«No sé de qué…».
+«No sé de qué...».
 
 «¡Edu!». Más cerca. «Que no te voy a hacer nada. Es que me flipó».
 
@@ -280,13 +280,13 @@ No sé explicarlo mejor. En ese momento de calma, justo detrás del miedo, lo no
 
 No lo giré.
 
-No porque fuera valiente. Porque ya sabía lo que costaba, y con Dani delante me pareció un precio absurdo.
+Valiente no fue. Ya sabía lo que costaba, y con Dani delante me pareció un precio absurdo.
 
-«…¿me estás escuchando?», dijo Dani.
+«...¿me estás escuchando?», dijo Dani.
 
 «Sí».
 
-«Pues…». Se le había apagado la voz. Miró el móvil, que vibraba en su mano. En la pantalla ponía PAPÁ. Y vi cómo la cara de Dani se cerraba como una persiana.
+«Pues...». Se le había apagado la voz. Miró el móvil, que vibraba en su mano. En la pantalla ponía PAPÁ. Y vi cómo la cara de Dani se cerraba como una persiana.
 
 Contestó. No se apartó, no le dio tiempo. Desde donde yo estaba se oía la voz del otro lado, metálica, alta, de alguien acostumbrado a gritar desde una grada: que dónde estaba, que el entrenamiento de la tarde se adelantaba, que como volviera a llegar tarde se iba a enterar, que si se creía que él estaba para perder el tiempo con un vago.
 
@@ -330,7 +330,7 @@ En mi casa se podía hablar de todo. Por eso me quedé clavado: era la primera v
 
 «¿Qué?».
 
-«Que si te preguntan. Los de la Consejería, la gente nueva, la psicóloga esa que ha venido… No contestes. Di que no sabes nada. Y si insisten, me llamas».
+«Que si te preguntan. Los de la Consejería, la gente nueva, la psicóloga esa que ha venido... No contestes. Di que no sabes nada. Y si insisten, me llamas».
 
 Hay frases que se quedan colgadas en el aire como ropa tendida. La miré, y ella se dio cuenta antes de que a mí se me ocurriera qué decir. Se le quedó la boca un poco abierta.
 
@@ -354,7 +354,7 @@ No saludó esta vez. Se quedó mirándome un momento, muy seria, y luego hizo al
 
 Lo hice con ella. Desde mi cocina, con el tenedor en la otra mano, respiré tres veces a la vez que una chica a la que conocía desde hacía doce horas.
 
-Después ella asintió, como un médico que da el visto bueno, y volvió a su libreta. Yo me quedé con la mano en el pecho un rato más. No sabía que una persona podía calmarte desde tres pisos de distancia sin decir una palabra. Ni que eso pudiera dar tanta vergüenza y tanto alivio a la vez.
+Después ella asintió, como un médico que da el visto bueno, y volvió a su libreta. Yo me quedé con la mano en el pecho un rato más. No sabía que alguien pudiera calmarte desde tres pisos de distancia sin decir una palabra, ni que eso diera tanta vergüenza y tanto alivio a la vez.
 
 ---
 
@@ -480,7 +480,7 @@ Delante de mí había un chaval.
 
 Quince años, quizá. Rapado al cero, con una cazadora roja de las de trabajo y unas botas de goma blancas, de las de la lonja. Tenía las manos llenas de escamas y respiraba tranquilo. No jadeaba. Como si subir a un crío por tres metros de roca mojada en lo que dura un parpadeo fuera lo mismo que subir una caja.
 
-«Qué canijo», dijo. Me miró de arriba abajo. «Mira por dónde pisas, ¿no?».
+«Acho, qué canijo», dijo. Me miró de arriba abajo. «Mira por dónde pisas, ¿no?».
 
 «¿Cómo has...?».
 
@@ -618,11 +618,11 @@ Me temblaban los dedos. Me los metí en los bolsillos. Cerré la mano alrededor 
 
 Bruno estaba en la puerta del instituto, apoyado en la pared, gris. No de la cara, que también: gris de ropa, de gesto, de gente que no ha dormido. Llevaba el inhalador en la mano en vez de en el bolsillo. Lo apretaba como una piedra.
 
-«Edu, déjame…».
+«Edu, déjame...».
 
 «¿Lo has subido?».
 
-«Lo subí a mis mejores amigos. A mis primos y a gente así. Veintitrés personas. Iba a borrarlo en diez minutos, te lo juro por…». Se le quebró la voz. «Alguien lo capturó. Y alguien lo capturó a ese. Y…».
+«Lo subí a mis mejores amigos. A mis primos y a gente así. Veintitrés personas. Literal, iba a borrarlo en diez minutos, te lo juro por...». Se le quebró la voz. «Alguien lo capturó. Y alguien lo capturó a ese. Y...».
 
 «¿Cuánta gente lo ha visto?».
 
@@ -644,7 +644,7 @@ En el patio me acorralaron como pájaros.
 
 Eran quince o veinte, con Dani delante, con el móvil en la mano. Las caras brillaban de esa curiosidad que da miedo porque no es mala: solo quiere saber.
 
-«Moral. ¿Eso es verdad?».
+«Moral, tío, ¿eso es verdad?».
 
 «¿Cómo lo has hecho?».
 
@@ -666,7 +666,7 @@ Y Bruno, que tiene un canal con cuarenta y tres suscriptores, que graba cosas ra
 
 Después sonrió. Le salió una sonrisa enorme, como la de un payaso al que le han dicho que sonría.
 
-«Sí», dijo. «Un montaje. ¿A que quedó guay?».
+«Sí», dijo. «Un montaje. ¿A que quedó de locos?».
 
 Todos se rieron. Dani soltó un «¡qué cabrón!» con admiración. Alguien le dio una palmada en la espalda.
 
@@ -682,7 +682,7 @@ Yo me miré mi Pulso. No me había llegado nada. La pantalla decía, solo, SIN S
 
 Y yo me quedé allí, con mi mentira, con el reloj, con las manos heladas.
 
-Fue la primera vez que le mentí a mi mejor amigo. No porque le dijera nada falso a él. Fue peor: dejé que todos creyeran que era un fraude, y que lo creyeran a su costa. Y él me lo permitió. Sonrió y me lo permitió. Y eso me dolió más que si me hubiera dado una bofetada.
+Fue la primera vez que le mentí a mi mejor amigo, aunque a él no le dije nada falso. Hice algo peor: dejé que todos creyeran que era un fraude, y que lo creyeran a su costa. Y él me lo permitió. Sonrió y me lo permitió. Y eso me dolió más que si me hubiera dado una bofetada.
 
 ---
 
@@ -704,7 +704,7 @@ Se quedó callado un rato. Con el pulgar iba pasando las notificaciones de su ca
 
 «Lo siento, Bruno».
 
-«Ya lo has dicho». Bloqueó el móvil. «Para de decirlo, que me pongo triste».
+«Ya lo has dicho». Bloqueó el móvil. «Para de decirlo, bro, que me pongo triste».
 
 En la valla de enfrente alguien había escrito con rotulador *4:17*, y no supe por qué me dio un escalofrío. La pintada no estaba el viernes. Lo sé porque el viernes conté los barrotes de esa valla, ciento ocho, y no había nada escrito. La tinta estaba fresca, brillante, como recién puesta. Y no había nadie cerca.
 
@@ -730,11 +730,11 @@ La puerta, vacía.
 
 «¿Quién es?».
 
-«No lo sé». Me miró con los ojos enormes. «Pero llevo todo el fin de semana mirándolo, Edu, y no hay manera de dejar de verlo. Es como si… como si estuviera ahí desde siempre y no lo hubiera visto nadie».
+«No lo sé». Me miró con los ojos enormes. «Pero llevo todo el fin de semana mirándolo, Edu, y no hay manera de dejar de verlo. Es como si... como si fuera un NPC, como si estuviera ahí desde siempre y no lo hubiera visto nadie».
 
 Volví a mirar la pantalla. El chico de la puerta, con las manos en los bolsillos, el pelo oscuro, la sudadera gris, el gesto quieto.
 
-Y lo que me heló no fue que estuviera allí sin estar. Fue su cara.
+Y lo que me heló, más que verlo allí sin estar, fue su cara.
 
 Me miraba con los ojos muy abiertos. No con curiosidad. No con miedo.
 
@@ -754,12 +754,12 @@ Como quien lleva mucho tiempo esperando a que alguien llegue.
 **GRUPO DE CLASE «1ºB LOS SUPERVIVIENTES» (31 participantes)**
 **Lunes, 21:47**
 
-**Dani:** jajaja el vídeo del moral
+**Dani:** jajaja el vídeo del moral qué fuerte
 **Lucía:** pero es falso no?? dijo bruno q era una app
 **Bruno:** era un montaje!! 3 euros la app 😎
 **Dani:** ya clarooo
 **Sergio:** mi hermano dice q en el vídeo sale alguien más
-**Lucía:** dónde??
+**Lucía:** en serio?? dónde
 **Sergio:** nada, olvídalo
 **Sergio:** *Este mensaje se eliminó*
 **Lucía:** sergio??

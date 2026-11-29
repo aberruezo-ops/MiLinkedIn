@@ -28,7 +28,7 @@ El jueves quedamos los tres por primera vez: Bruno, Nora y yo. Bruno había pedi
 
 Tenía una mano en el auricular izquierdo y miraba la cristalera. Fuera, en la acera de enfrente, un señor con mono de trabajo y el repartidor del chaleco naranja leían el mismo cartel de la farmacia. Los dos con la cabeza ladeada hacia la derecha. Los dos a la vez.
 
-«Vale», dijo Bruno, tragando. «Esos no son padres recogiendo a nadie».
+«Vale. Qué mal rollo», dijo Bruno, tragando. «Esos no son padres recogiendo a nadie».
 
 «Por la puerta de atrás», dije. «Sale a la calle del mercado. De ahí a la parada hay cuatro minutos, y el de Garrucha pasa a y media».
 
@@ -60,7 +60,7 @@ El autobús salió del pueblo. Pasó El Palmeral, la rotonda de la autovía, el 
 
 «En la primera parada bajamos y cogemos el de vuelta», dije.
 
-«Eso lo han visto en las mismas películas que tú», dijo Bruno.
+«Eso lo han visto en las mismas películas que tú, tío», dijo Bruno.
 
 Vera Playa. No bajamos. A la altura de las primeras casas de Garrucha, el del chaleco se levantó, vino por el pasillo agarrándose a las barras y se quedó a tres metros. Me miró. No a los tres: a mí. Y sonrió con muchísima educación, como un camarero que viene a decirte que la cocina ya ha cerrado.
 
@@ -176,11 +176,11 @@ Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de 
 
 «No he hecho nada», dijo Nora.
 
-«Ha hecho una cosa. No sé cuál. Se ha puesto así, con los ojos cerrados, y los dos tíos se han parado delante de la puerta y uno le ha dicho al otro "aquí no hay nadie, vámonos", y lo ha dicho como triste. Como si le hubiera dado pena de repente».
+«Ha hecho una cosa. No sé cuál. En plan, se ha puesto así, con los ojos cerrados, y los dos tíos se han parado delante de la puerta y uno le ha dicho al otro "aquí no hay nadie, vámonos", y lo ha dicho como triste. Como si le hubiera dado pena de repente».
 
 «Bruno, cállate».
 
-«¡Que me calle! ¡Mi amigo me ha teletransportado a un quiosco de helados y tú has hipnotizado a un repartidor y a un señor del invernadero desde un cuarto de redes, y que me calle!».
+«¡Que me calle! ¡Mi amigo me ha teletransportado a un quiosco de helados y tú has hipnotizado a un repartidor y a un señor del invernadero desde un cuarto de redes, y que me calle! ¡Esto es de locos!».
 
 Nora no contestó. Me estaba mirando. Tenía las pestañas mojadas.
 
@@ -190,7 +190,7 @@ Nora no contestó. Me estaba mirando. Tenía las pestañas mojadas.
 
 «Estaba el paseo. El mismo. Pero parado. El mar parado. Y un reloj que marcaba...».
 
-Me puso los dedos en la boca. Los tenía helados y le temblaban.
+Me puso los dedos en la boca. Seguían helados.
 
 «Luego», dijo. «Luego me lo cuentas. Ahora respira».
 
@@ -212,13 +212,13 @@ Ya no era un mechoncito. Era un mechón entero, ancho como un dedo, blanco de ar
 
 Bruno vive en un tercero sin ascensor de la calle del Mar, y su habitación es exactamente lo que uno espera, hasta que abre el armario.
 
-Antes de la habitación está la cocina, y en la cocina está la nevera, y la nevera de casa de Bruno es lo más triste que he visto en mi vida. No porque esté vacía. Porque está llena de notas. Pósits amarillos, uno encima de otro, con dos letras distintas. *Bruno tiene dentista el martes. M.* *El martes no puedo, que lo lleve ella. P.* *Hay lentejas. M.* *Dile a tu madre que la caldera hace un ruido. P.* *Dile a tu padre que lo llame él.*
+Antes de la habitación está la cocina, y en la cocina está la nevera, y la nevera de casa de Bruno es lo más triste que he visto en mi vida. Está llena de notas. Pósits amarillos, uno encima de otro, con dos letras distintas. *Bruno tiene dentista el martes. M.* *El martes no puedo, que lo lleve ella. P.* *Hay lentejas. M.* *Dile a tu madre que la caldera hace un ruido. P.* *Dile a tu padre que lo llame él.*
 
 «Se escriben a través de mí», dijo Bruno, viendo que lo miraba. Abrió la nevera, sacó dos zumos y la cerró, y los pósits temblaron. «Llevan así desde verano. Yo soy el grupo de mensajes».
 
 Lo dijo con su voz de chiste, pero no se rio. Yo pensé en mi cocina, en la hoja de récords con la casilla en blanco, en mi madre y mi padre llamándose «mi persona». Y me dio una vergüenza rara, por haber tenido tanta suerte sin darme cuenta.
 
-Fuera: un aro de luz para el canal, una silla de gamer que le queda grande, un póster de Ibai y otro de Rosalía que él jura que es de su hermana. Bruno no tiene hermana. Dentro del armario, donde otros tienen abrigos: un portátil viejo con la tapa llena de pegatinas, una Raspberry con los cables fuera, un router que no era el de su casa y un cartel escrito a mano que decía NO TOCAR, MAMÁ, ES PARA CLASE.
+Fuera: un aro de luz para el canal, una silla de gamer que le queda grande, un póster de Ibai y otro de Rosalía que él jura que es de su hermana. Bruno no tiene hermana. Dentro del armario, donde otros tienen abrigos: un portátil viejo con la tapa llena de pegatinas, un ordenador del tamaño de una galleta con los cables fuera, un router que no era el de su casa y un cartel escrito a mano que decía NO TOCAR, MAMÁ, ES PARA CLASE.
 
 «No es para clase», aclaró.
 
@@ -238,7 +238,7 @@ Bruno escuchó sin moverse. Cuando terminé, se quedó mirando el suelo un rato.
 
 «Ya lo sé. Por eso da más miedo». Se rascó los rizos. «En los videojuegos, cuando encuentras un nivel oculto, es porque alguien lo ha puesto ahí para que lo encuentres».
 
-Lo dijo sin darle importancia, y se puso a enchufar cables. Yo me quedé con la frase. Me ha acompañado mucho tiempo desde entonces.
+Lo dijo sin darle importancia, y se puso a enchufar cables. Yo me quedé con la frase. Todavía le doy vueltas.
 
 Llamaron a la puerta del cuarto. Bruno cerró el armario de un portazo, con el cuerpo, en un movimiento tan rápido que pensé que el que tenía el don era él.
 
@@ -280,7 +280,7 @@ Se fue. Cerró la puerta. Bruno se dejó caer contra el armario y resopló.
 
 Había líneas y líneas de letras pequeñas. Reconocí pocas palabras. *device_id. bpm. timestamp. event.*
 
-«Esto es lo normal. Pulsaciones, pasos, horas de sueño. Lo manda todo el mundo, el instituto entero, novecientos y pico chavales. Aburrido». Bajó con el dedo. «Y esto es lo tuyo».
+«Esto es lo normal. Pulsaciones, pasos, horas de sueño. Lo manda todo el mundo, el instituto entero, novecientos y pico chavales. Datos de NPC». Bajó con el dedo. «Y esto es lo tuyo».
 
 Mi nombre no salía. Salía un número: *sujeto_0412*. Y debajo, una tabla.
 
@@ -306,11 +306,11 @@ Bruno volvió a mirar la fila. Hizo zoom con dos dedos, como si los números pud
 
 No dije nada. Me acordé de la silla de mi padre, separada de la mesa, tibia. Y lo aparté de la cabeza, rápido, como se aparta la mano de un fuego.
 
-Me acordé de la voz de la doctora en la puerta. *Cada vez que lo haces, alguien lo anota.*
+Me vino también la voz de la doctora en la puerta. *Cada vez que lo haces, alguien lo anota.*
 
 «¿Y la tercera columna?».
 
-«Ahí es donde me pierdo». Se rascó los rizos. «"Paga". En todas pone el mismo código. RM-0001. Yo pensaba que el que paga serías tú, que los minutos te los cobran a ti, que para eso te desmayas. Pero tú eres el 0412. Ese RM es otra cosa. Otra persona... no sé. Alguien que paga lo tuyo».
+«Esto es lo que me raya». Se rascó los rizos. «"Paga". En todas pone el mismo código. RM-0001. Yo pensaba que el que paga serías tú, que los minutos te los cobran a ti, que para eso te desmayas. Pero tú eres el 0412. Ese RM es otra cosa. Otra persona... no sé. Alguien que paga lo tuyo».
 
 RM.
 
@@ -360,8 +360,6 @@ Cerré el cuaderno. Me temblaban las manos, así que me senté encima de ellas.
 
 «Que no te avisa de que estás nervioso. Te lo...». Se calló. Negó con la cabeza. «No lo sé todavía. Necesito el código de la app, no solo lo que manda. Dame tiempo».
 
-Era la segunda vez en diez minutos que alguien usaba esa frase delante de mí, y me dio un escalofrío tonto.
-
 Entonces vibró mi móvil. Estaba en el suelo, entre los dos, conectado a la wifi del armario.
 
 No era la campanita de spa. No sonó nada. Solo se encendió la pantalla, en blanco, con el logo de Bienestar+ arriba, pequeño. Sin caritas. Sin «Hola, Edu».
@@ -394,7 +392,7 @@ Comimos un rato en silencio. La tortilla estaba buena. Eso lo hacía todo más d
 
 «Mamá. ¿Quién es RM?».
 
-No dejó caer el tenedor ni nada de eso. Mi madre lleva catorce años en Urgencias, en el hospital de Huércal-Overa, con media hora de autovía a la ida y media a la vuelta; no se le caen las cosas. Lo dejó en el plato con mucho cuidado, alineado con el cuchillo.
+No dejó caer el tenedor ni nada de eso. Mi madre lleva catorce años en Urgencias, en el hospital de Huércal-Overa, con media hora de autovía a la ida y media a la vuelta: no se le caen las cosas. Lo dejó en el plato con mucho cuidado, alineado con el cuchillo.
 
 «¿De dónde has sacado eso?».
 
@@ -478,7 +476,7 @@ Se lo conté de pie, andando de un lado a otro. Ella escuchaba con los ojos cerr
 
 «Eso no se lo tenías que haber dicho».
 
-«¿Perdona?».
+«¿Qué dices?».
 
 «Tu madre está muerta de miedo y de culpa. Lleva así tres años. Se le nota desde la calle, Edu, es como pasar junto a una casa con el gas abierto. Y tú has ido y has encendido una cerilla».
 
@@ -528,7 +526,7 @@ Tenía el picaporte a un palmo. Lo notaba mejor que nunca, tibio, casi amable. P
 
 No giré.
 
-No fue por valentía. Fue por una frase escrita con la letra de otro al final de una libreta roja, con un temblor enorme.
+Lo que me frenó fue una frase escrita con la letra de otro al final de una libreta roja, con un temblor enorme.
 
 *NO MÁS.*
 
