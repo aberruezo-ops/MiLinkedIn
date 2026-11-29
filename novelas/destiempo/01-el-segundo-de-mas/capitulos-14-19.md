@@ -450,11 +450,11 @@ No con la luz de los móviles. Con una luz suya, desde dentro, fría y verdosa, 
 
 Quince chavales de doce años, una guía y una psicóloga, a sesenta metros bajo tierra, mirando cómo latía una cueva.
 
-Y entendí lo que era. La geoda no era un sitio donde mirar el pueblo parado. Era lo que lo tenía parado. Latía como el reloj de una torre, y lo que marcaba era aquel minuto, siempre el mismo. Era el reloj de aquella Vera. Y estaba latiendo conmigo, y el picaporte seguía ahí, y la geoda esperaba a ver si lo giraba.
+Y entendí lo que era. La geoda no era un sitio donde mirar el pueblo parado. Era lo que lo tenía parado. Latía como el reloj de una torre, y lo que marcaba era aquel minuto, siempre el mismo. Era el reloj de aquella Vera. Y estaba latiendo conmigo, y la puerta seguía ahí, y la geoda esperaba a ver si la abría.
 
 Cinco cosas que veas.
 
-Los cristales. Las linternas. La cara de Nora. La cara de Bruno, que me miraba a mí y no a la geoda. La cara de la doctora Ibarra, al fondo, dorada por la luz de los cristales, con lágrimas cayéndole sin hacer ruido.
+Los cristales. Las linternas. La cara de Nora. La cara de Bruno, que me miraba a mí y no a la geoda. La cara de la doctora Ibarra, al fondo, verde por la luz de los cristales, con lágrimas cayéndole sin hacer ruido.
 
 Cuatro que toques. La mano helada de Nora. Mi casco. La correa de la mochila. El reloj, a través de la tela.
 
@@ -468,11 +468,11 @@ Sal. Me estaba cayendo una lágrima y no me había dado cuenta.
 
 Solté el picaporte.
 
-La geoda dejó de latir. La luz ámbar se fue apagando cristal a cristal, como las ventanas de un pueblo cuando la gente se va a dormir. En el mismo segundo en que se apagó el último, arrancó el generador, se encendieron las bombillas y todo el mundo gritó de alivio. Dani dijo «yo no he llorado, eh, que conste», y Hugo dijo «sí que has llorado, tío, te he oído», y todos se rieron demasiado fuerte, como se ríe la gente que acaba de pasar mucho miedo.
+La geoda dejó de latir. La luz verdosa se fue apagando cristal a cristal, como las ventanas de un pueblo cuando la gente se va a dormir. En el mismo segundo en que se apagó el último, arrancó el generador, se encendieron las bombillas y todo el mundo gritó de alivio. Dani dijo «yo no he llorado, eh, que conste», y Hugo dijo «sí que has llorado, tío, te he oído», y todos se rieron demasiado fuerte, como se ríe la gente que acaba de pasar mucho miedo.
 
 La guía, temblando, dijo que era la primera vez en cinco años que fallaba el generador. Que lo de la luz sería fosforescencia, que algunos minerales la tienen. Lo dijo dos veces. La segunda, más bajito, para ella.
 
-Mientras los demás se arremolinaban a su alrededor, busqué a Nora y no estaba a mi lado. Estaba agachada al otro lado de la abertura, junto a un cristal que asomaba de la pared de la galería, mirando el suelo de tierra. Tenía el móvil en la mano, con una foto abierta. Miraba la foto y miraba el suelo, la foto y el suelo, como quien compara dos dibujos para encontrar las diferencias.
+Mientras los demás se arremolinaban a su alrededor, busqué a Nora y no estaba a mi lado. Estaba agachada al otro lado de la abertura, junto a un cristal que asomaba de la pared de la galería, mirando el suelo de tierra. Tenía el móvil en la mano, con una foto abierta. Miraba la foto y miraba el suelo, la foto y el suelo, buscando las diferencias.
 
 Me acerqué. Cuando me oyó, bloqueó la pantalla y se guardó el móvil en el bolsillo de la sudadera.
 
@@ -514,15 +514,13 @@ Tardó en contestar. Los invernaderos pasaban brillando.
 
 Le apreté la mano. Ella me la apretó a mí. Con la otra, dentro del bolsillo, seguía agarrando el móvil.
 
-Esa misma tarde, a la salida, en el pasillo de las taquillas, Dani Roca me estaba esperando.
-
 ---
 
 ### 17. Bruno
 
 A Bruno lo perdí por una mentira y lo recuperé por una pelea. Si lo pienso, es bastante nuestro.
 
-Dani venía con Hugo y con Lucas, los del paseo de Garrucha. Yo iba con el gorro calado y las fotos del expediente quemándome en el bolsillo.
+Esa misma tarde, a la salida, Dani me esperaba en el pasillo de las taquillas, con Hugo y con Lucas. Yo iba con el gorro calado y las fotos del expediente quemándome en el bolsillo.
 
 «Acho, Moral. El mago».
 
@@ -546,7 +544,7 @@ A Dani se le fue el color de la cara.
 
 Dani dio un paso. No hacia Bruno. Hacia mí, que era lo fácil. Me empujó con las dos manos en el pecho y di con la espalda en las taquillas. Sonó a lata. Alguien dijo «uuuh». Y Hugo, que quería su parte, me quitó el gorro de un tirón.
 
-No pensé. Sentí el aire en la cabeza, *el pelo, van a ver el pelo*, y el picaporte estaba ahí, tibio, redondo.
+No pensé. Sentí el aire en la cabeza, *el pelo, van a ver el pelo*, y tenía la puerta a mano.
 
 Giré.
 
@@ -612,7 +610,7 @@ Lo dejé en un rincón de la cabeza, para más tarde.
 
 Cuando salimos, Dani estaba en la verja de la calle. Solo, con la mochila del fútbol a los pies. Bruno se me puso delante sin pensarlo, medio palmo más bajo que él, con el inhalador en el puño.
 
-Dani me miró por encima del hombro de Bruno, con la cara de quien ha visto un accidente y todavía no ha decidido si lo ha visto.
+Dani me miró por encima del hombro de Bruno. Tenía cara de haber visto un accidente y no haber decidido todavía si lo había visto.
 
 «Se te ha caído esto».
 
@@ -640,7 +638,7 @@ Bruno me pasó el pan.
 
 Le pasé el pan. Estaba a veinte centímetros de la madre.
 
-Así toda la cena. La sal, el agua, la noticia de que había subido la gasolina. Todo pasaba por Bruno o por mí, como si la mesa tuviera un río en medio y nosotros fuéramos el puente. Bruno no paraba de hablar. Del canal, de un profe que tiene un tic, de que las croquetas estaban de récord. Hablaba para tapar el silencio, como quien pone la radio.
+Así toda la cena. La sal, el agua, la noticia de que había subido la gasolina. Todo pasaba por Bruno o por mí, como si la mesa tuviera un río en medio y nosotros fuéramos el puente. Bruno no paraba de hablar. Del canal, de un profe que tiene un tic, de que las croquetas estaban de récord. Hablaba para tapar el silencio.
 
 «Muy ricas», le dije a su madre.
 
@@ -650,7 +648,7 @@ El padre se miró el plato.
 
 Después, en su habitación, Bruno cerró la puerta y se quedó un momento con la espalda apoyada en ella.
 
-«Ya lo has visto», dijo. «Yo soy el grupo de mensajes».
+«Ya lo has visto», dijo. «Yo paso el pan».
 
 No supe qué decir. Pensé en mi casa, en mis padres llamándose «mi persona», y me dio vergüenza haber tenido tanta suerte sin darme cuenta.
 
@@ -774,17 +772,17 @@ Nora se tapó la cara con las manos. Le temblaban los hombros de una risa que no
 
 ---
 
-En el portal de casa estaba mi abuelo, con su rebeca gris y una bolsa de papel en la mano.
+Nora se bajó en la parada de la gasolinera con la mano levantada, sin girarse. Yo seguí a pie, con el caramelo de menta deshaciéndose en la boca y la frase de Íñigo dando vueltas. *Que contando se llega.* Conté los pasos hasta casa por si acaso. Cuatrocientos doce. No llegué a ninguna parte, solo al portal.
+
+Y en el portal estaba mi abuelo, con su rebeca gris y una bolsa de papel en la mano.
 
 «Llegas a tiempo», dijo. «Sube conmigo. La señora Pilar ha hecho torta y dice que sola no se la come».
 
-La señora Pilar vivía en el piso de arriba desde antes de que yo naciera, y yo nunca había entrado en su casa. Desde el patio le veía los geranios, los que se abren de noche, y la oía toser.
+La señora Pilar vivía en el piso de arriba desde antes de que yo naciera, y yo nunca había entrado en su casa.
 
-Nos abrió una mujer tan pequeña que tuve que bajar la vista. Tenía el pelo blanco recogido en un moño bajo, sujeto con horquillas negras, una bata de flores, zapatillas de felpa y un reloj de señora colgado del cuello con una cadenita. Y unos ojos negros vivísimos, que me miraron de arriba abajo en un segundo.
+«Así que este es», dijo al abrir. «Pasa, hijo, que no muerdo. Ya no tengo con qué». Y se rio enseñando las encías, con toda la cara, como una niña a la que se le han caído los dientes de leche.
 
-«Así que este es», dijo. «Pasa, hijo, que no muerdo. Ya no tengo con qué».
-
-La casa olía a agua de colonia y a tierra de maceta. Sacó la torta de aceite en una bandeja de lata, con azúcar por encima, y tres vasos de leche. Mi abuelo, sin que nadie se lo dijera, fue al armario de la izquierda y sacó el azucarero. Sabía cuál era el armario.
+La casa olía a café de puchero. Sacó la torta de aceite en una bandeja de lata, con azúcar por encima, y tres vasos de leche. Mi abuelo, sin que nadie se lo dijera, fue al armario de la izquierda y sacó el azucarero. Sabía cuál era el armario.
 
 «Cuando yo llegué a Vera», dijo Pilar, partiendo la torta con las manos, «esto era todo huerta. El agua se repartía por horas, y el que tenía la tanda a las tres de la madrugada se levantaba a las tres de la madrugada, aunque nevara, que no nevaba nunca. Los viernes por la noche las mujeres decíamos que se oía una campana de más, debajo del cerro. La del pueblo viejo, el que se tragó el terremoto». Me miró. «Tú la oyes, ¿verdad?».
 
@@ -854,7 +852,7 @@ Y en el silencio se oyó al padre de Dani.
 
 No voy a poner lo que dijo. Me acuerdo de cada palabra. No lo pongo porque era el mote. El mío. El de mi padre. La misma palabra que llevaba cuatro años oyendo en el pasillo de las taquillas, dicha con la misma voz grande, desde una grada, a un niño de doce años sentado en un césped falso.
 
-Así que era de ahí. Así de fácil se aprende.
+Así que era de ahí.
 
 Y noté el aire. Se me espesó de golpe, con el zumbido de piscina y el latido largo. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó a medio camino de su boca.
 
@@ -868,11 +866,11 @@ De la bandeja de lentejas. De los tres segundos que estiré a propósito para vo
 
 Me pesó tanto que me encorvé en el cemento.
 
-El picaporte estaba ahí. Tibio.
+La puerta estaba ahí.
 
 *No.*
 
-*Esto es miedo*, pensé. *Y vergüenza. Las dos cosas.* Cuatro para coger aire. Cuatro para aguantarlo. Cuatro para soltarlo. Cuatro sin nada. Otra vez. Y otra.
+*Esto es miedo*, pensé. *Y vergüenza. Las dos cosas.* Cuatro dentro. Seis fuera. Otra vez. Y otra.
 
 El aire volvió a ser aire. La señora terminó de meterse la pipa en la boca y me miró.
 
@@ -928,7 +926,7 @@ Se la comió en dos bocados. Yo me di la vuelta para irme, porque me daba miedo 
 
 «Moral».
 
-Me giré. Dani tenía la frente arrugada, como quien intenta leer un cartel muy lejano.
+Me giré. Dani tenía la frente arrugada, la misma cara que pone cuando lee la pizarra desde la última fila.
 
 «El viernes, cuando desapareciste. Detrás de ti, en la esquina del pasillo, había un chaval. Mayor. Con una sudadera gris. Mirándote. Y luego tú apareciste ahí, en la esquina, y él ya no estaba». Se rascó la cabeza. «Y no me acuerdo de su cara. Lo he intentado todo el fin de semana. Es como si se me borrara cada vez que lo pienso. Igual son los balonazos».
 
@@ -957,8 +955,6 @@ Esa noche, a las once y catorce, me llegó la pregunta de Bienestar+.
 > ¿Quieres que te avisemos de los próximos partidos de tus compañeros?
 > ○ Sí, avisadme
 > ○ No, gracias
-
-Yo no le había dicho a nadie dónde iba.
 
 Miré la pulsera. Brillaba en la oscuridad con su lucecita verde, latiendo a mi ritmo. Por primera vez pensé en quitármela. Y me di cuenta de que no sabía qué pasaría si lo hacía, y de que ellos tampoco querían que lo averiguara.
 

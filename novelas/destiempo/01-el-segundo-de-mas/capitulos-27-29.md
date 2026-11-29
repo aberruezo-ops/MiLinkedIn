@@ -48,7 +48,7 @@ Se dobló, se agarró la cabeza y cayó de rodillas en el linóleo.
 
 «¡Nora!».
 
-«Es la calle», jadeaba. «Arriba. Fuera. Cien, doscientos. Les acaba de llegar algo a todos a la vez. Tienen todos el mismo miedo, igual, la misma nota...». Se le iba la voz en trozos. Tenía las manos blancas, de cera, y los labios se le estaban poniendo morados. «No puedo. Apágalo».
+«Es la calle», jadeaba. «Arriba. Fuera. Cien, doscientos. Les acaba de llegar algo a todos a la vez. Tienen todos el mismo miedo, igual, la misma nota...». Se le iba la voz en trozos. Los labios se le estaban poniendo morados. «No puedo. Apágalo».
 
 «He pedido un poco de ayuda», dijo la mujer de las zapatillas. «A uno le he dicho que su hijo no contesta. A otra, que hay un escape de gas. Nadie les manda venir. Vienen solos. Y vosotros no sois de empujar a una señora de setenta años».
 
@@ -160,11 +160,11 @@ Apretó otra vez. Lo agitó. Me miró con los labios de un color que no era el s
 
 Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y un calcetín, porque al repartidor se le había salido un zapato.
 
-Bruno se ahogaba. Nora no se tenía en pie. Y yo tenía el picaporte a un palmo y una cuenta hecha: quince segundos para llevarlos a rastras hasta una farmacia. Doscientos veinticinco minutos. No iba a despertar.
+Bruno se ahogaba. Nora no se tenía en pie. Y yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta una farmacia. Doscientos veinticinco minutos. No iba a despertar.
 
 La mano se me fue sola al bolsillo.
 
-Y la saqué. Me la saqué yo, con la otra, como quien aparta a un perro de un plato. Me había dicho nada.
+Y la saqué. Me la saqué yo, con la otra, de un tirón. Me había dicho nada.
 
 Conté. Dos, tres, cuatro.
 
@@ -210,7 +210,7 @@ Me sonrió con toda la cara. Hacía años que no le veía los dientes.
 
 Cerró los ojos.
 
-No hubo zumbido ni aire espeso. Fue como si alguien me echara una manta por los hombros. Una cosa tibia me subió por el brazo y me llenó el pecho, y la luz del callejón se volvió amarilla y densa, de miel, de resina vieja.
+No hubo zumbido ni aire espeso. Fue como si alguien me echara una manta por los hombros. Una cosa tibia me subió por el brazo y me llenó el pecho, y la luz del callejón se volvió de oro, densa, con un polvo dorado flotando en ella.
 
 Y el mundo se paró.
 
@@ -228,7 +228,7 @@ Mi abuelo seguía de rodillas, con las manos extendidas y los ojos cerrados. Seg
 
 Y mi abuelo se estaba gastando.
 
-El pelo de los lados, que se peinaba hacia atrás con agua, se le iba poniendo fino como el de un bebé. La piel de la cara se le pegaba a los huesos. Los hombros se le hundían dentro de la rebeca. De las puntas de los dedos le salía un polvo dorado, muy despacio, que se quedaba flotando en la luz ámbar sin caer. Envejecía un año por cada segundo que nos daba, y nos estaba dando treinta.
+El pelo de los lados, que se peinaba hacia atrás con agua, se le iba poniendo fino como el de un bebé. La piel de la cara se le pegaba a los huesos. Los hombros se le hundían dentro de la rebeca. De las puntas de los dedos le salía un polvo dorado, muy despacio, que se quedaba flotando en la luz de oro sin caer. Envejecía un año por cada segundo que nos daba, y nos estaba dando treinta.
 
 «¡Para!», grité. «¡Abuelo, para!».
 
@@ -240,7 +240,7 @@ Ya le habíamos soltado. No hacía falta tocarle. Ya estaba dado.
 
 «¡Pues cógele!».
 
-Lo cogimos entre los tres. No pesaba nada, como un abrigo vacío. Corrimos por el callejón con él en brazos y la paloma volando delante, entre gente quieta, un hombre con una caja, una señora con un carro, y yo contaba porque no sé no contar. Ocho. Nueve.
+Lo cogimos entre los tres. No pesaba nada, como un abrigo vacío. Corrimos por el callejón con él en brazos y la paloma volando delante, entre gente quieta, un hombre con una caja, una señora con un carro, y yo contaba. Ocho. Nueve.
 
 Diez.
 
@@ -364,7 +364,7 @@ La caja tocó fondo. La aguja de la torre saltó.
 
 Y se calló todo.
 
-No lo hice yo. Tenía las manos en los bolsillos y el picaporte más lejos que nunca. Fue lo del callejón: la manta tibia por los hombros. Y la luz, que se puso del color de la miel y dejó los cipreses dorados por un lado.
+No lo hice yo. Tenía las manos en los bolsillos y la puerta más lejos que nunca. Fue lo del callejón: la manta tibia por los hombros. Y la luz, que se puso de oro, con aquel polvo flotando, y encendió los cipreses por un lado.
 
 La panadera, con el pañuelo a medio camino de la nariz. Los operarios, con las cuerdas tensas. Mi madre, con una lágrima quieta en mitad de la mejilla. Íñigo. Bruno. Un gorrión clavado en el aire encima de una lápida.
 
@@ -374,25 +374,31 @@ Me quedé solo entre doscientas personas quietas, como en el gimnasio. Solo que 
 
 Me di la vuelta tan rápido que me crujió el cuello.
 
-La señora Pilar se estaba sonando con un pañuelo de tela. Tan pequeña y tan encorvada que casi no asomaba entre las coronas, con el moño blanco lleno de horquillas negras y su relojito colgado del cuello. Se movía. Se guardó el pañuelo en la manga y me miró con aquellos ojos negros.
+La señora Pilar se estaba sonando con un pañuelo de tela, tan pequeña que casi no asomaba entre las coronas. Se movía. Se guardó el pañuelo en la manga y me miró con aquellos ojos negros.
 
 «No pongas esa cara, criatura, que parece que has visto un muerto».
 
-Detrás de ella, don Ernesto se quitaba la boina y se rascaba la calva, con la barriga apretada contra el botón de la chaqueta. Se movía. Y Rosa, la de la mercería, con su rubio teñido y la raíz oscura, lloraba a moco tendido. Se movía.
+Detrás de ella, don Ernesto se quitaba la boina y se rascaba la calva. Se movía. Y Rosa, la de la mercería, lloraba a moco tendido. Se movía.
 
 «¿Qué...?». No me salía más.
 
 «Espera», dijo don Ernesto. «Que faltan los chicos».
 
-Entre las tumbas de la izquierda venía andando una chica alta, de catorce o así, con una trenza castaña hasta la cintura y una libreta apretada contra el pecho. La conocía. Era la del fondo del autobús de Garrucha, la que escribía. La del mercado. Miraba todo muy despacio, como quien apunta.
+Entre las tumbas de la izquierda venía andando una chica alta, de catorce o así, con una trenza castaña hasta la cintura y una libreta apretada contra el pecho. La conocía. Era la del fondo del autobús de Garrucha, la que escribía. La del escalón del mercado. Se paró delante de mí, abrió la libreta y apuntó algo sin dejar de mirarme.
 
-Por la derecha, saltando una lápida como si fuera una valla, llegó un chaval rapado al cero, moreno de sol, con una medalla de la Virgen del Carmen colgando por fuera de la camiseta. El de la lonja. El que me había sacado de la ola. Se plantó a tres metros y me miró de arriba abajo.
+«Tú eres el de la plaza», dijo. «El que se dio cuenta de la trece».
 
-«¿Este es? Acho, qué canijo».
+«Lía, hija, deja de apuntar un rato», dijo Pilar. «Que esto es un entierro».
 
-Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con su sudadera gris de mangas cortas. Levantó dos dedos. Un saludo pequeño.
+Lía cerró la libreta. La volvió a abrir y apuntó otra cosa, más corta.
 
-Me faltaba el aire. En la libreta roja tenía escrita una pregunta, la número tres. *¿A quién más le pasa?* Dos meses creyendo que la respuesta era a nadie.
+Por la derecha, saltando una lápida como si fuera una valla, llegó un chaval rapado al cero, moreno de sol, con la medalla de la Virgen del Carmen por fuera de la camiseta. Iván. El de la lonja. Se plantó a tres metros y me miró de arriba abajo.
+
+«¿Este es? Acho, qué canijo». Luego miró la caja, se besó la medalla y se santiguó deprisa, al revés, de un hombro al otro, como si le diera vergüenza que lo viera alguien. «Y la próxima vez que bajes por las rocas, avisa, que me pillaste con las cajas a medias».
+
+Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo tapándole un ojo. Levantó dos dedos. Un saludo pequeño.
+
+Me faltaba el aire. En la libreta roja tenía escrita una pregunta, la número tres. *¿A quién más le pasa?* Semanas creyendo que la respuesta era a nadie.
 
 «Edu».
 
@@ -400,7 +406,7 @@ Una voz ronca, de usarla poco. A mi lado.
 
 Me volví despacio. Creo que ya lo sabía, y que girarme despacio era la última manera de no saberlo.
 
-Nora se estaba quitando los auriculares. Se los bajó al cuello y me miró. Tenía la cara mojada y la cicatriz blanca de la barbilla le temblaba.
+Nora se estaba quitando los auriculares. Se los bajó al cuello con las uñas pintadas cada una de un color, como el primer día, aunque ya medio descascarilladas. Tenía la cara mojada y la cicatriz blanca de la barbilla le temblaba.
 
 «Soy como tú».
 
@@ -466,7 +472,7 @@ Miró a los chicos uno por uno, a la trenza, al rapado, a Marcos, a Nora, y lueg
 
 «Este rato es lo último que le quedaba. Se lo guardó para hoy, para que nos viéramos las caras». Se ajustó el pañuelo en la manga. «Cuando se me murió mi hermana, tu abuelo me subió un reloj arreglado y me dijo una cosa que no se me ha olvidado. Que el tiempo es como un libro. Que la página en la que estás no borra las que ya has leído. Que mi hermana seguía en la suya, y que yo podía volver a leerla cuando quisiera».
 
-Miré la caja, allí abajo, con la luz ámbar encima.
+Miré la caja, allí abajo, con la luz de oro encima.
 
 Él seguía en la suya. En la del termo de cuadros y la rebeca gris. En la de la tienda a las cinco menos diez. Esas páginas ya estaban leídas y no se iban a ir a ningún sitio.
 
@@ -593,7 +599,7 @@ No lo había escrito yo dormido. Lo había escrito él, en treinta y seis minuto
 
 *No uses el segundo de más. No es tuyo.*
 
-«Bruno», dije. «El código de la columna de quién paga».
+«Bruno», dije. «El código. El de quién paga».
 
 Bruno bajó la vista. Ya había hecho la cuenta hacía semanas. Esperaba a que se la pidiera yo.
 
@@ -603,7 +609,7 @@ No hacía falta que me la dijera. Lo dije yo, en voz alta, por primera vez.
 
 Nora cerró la libreta despacio.
 
-Y entonces me vino lo otro, de golpe, como cuando te acuerdas en mitad de la calle de que te has dejado el fuego encendido. La tabla de Bruno. Un jueves, a las 14:12. Tres segundos. Nueve minutos. Las lentejas por la cabeza de Dani y toda la clase riéndose. Esos nueve minutos también los había pagado él. Mi padre, desde donde estuviera, había pagado que yo me vengara.
+Y las lentejas. Los nueve minutos del comedor llevaban el mismo código. Mi padre había pagado mi venganza.
 
 Me senté en el suelo.
 
@@ -703,10 +709,6 @@ Me miré las manos.
 Manos de futbolista, me había dicho mi abuelo, que no sabían dar cuerda. Pero el domingo, en su salón, con un reloj de cliente que llevaba años muerto, a la quinta vez había notado el muelle apretarse entre los dedos como una respiración que se aguanta. Y había soltado. Y el reloj había echado a andar.
 
 *Le das un poco de tu fuerza a una cosa parada, y la cosa anda. Y tú te quedas con un poco menos.*
-
-No me estaba enseñando a arreglar relojes.
-
-Nunca me había enseñado a arreglar relojes.
 
 Abrí la puerta del cuartucho. El patio estaba oscuro y olía a flores muertas. Arriba, la ventana de la señora Pilar era un cuadrado negro.
 

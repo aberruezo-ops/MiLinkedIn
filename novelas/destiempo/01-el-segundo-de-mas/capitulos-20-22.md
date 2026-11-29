@@ -2,7 +2,7 @@
 
 El lunes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
 
-No hacía como que no me miraba, que es lo que hace la gente normal. Me miraba. Con la cabeza un poco ladeada hacia la derecha, como quien escucha algo que le dicen al oído, y un auricular blanco, pequeño, en esa oreja. En Vera nadie espera sin mirar el móvil, y él no lo miraba. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, como si se le hubiera acabado el turno.
+No hacía como que no me miraba, que es lo que hace la gente normal. Me miraba. Con la cabeza un poco ladeada hacia la derecha, hacia un auricular blanco, pequeño, que llevaba en esa oreja. En Vera nadie espera sin mirar el móvil, y él no lo miraba. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, como si se le hubiera acabado el turno.
 
 El martes, en la puerta del instituto, era una señora con un carrito de la compra. La misma cabeza ladeada. El mismo auricular blanco. El miércoles, en el banco de enfrente de la relojería, un chaval con el uniforme de la hamburguesería de la rotonda, que se pasó la tarde sentado sin comerse nada.
 
@@ -132,7 +132,7 @@ Las otras veces era un corte: estoy, no estoy, estoy. Esta vez, entre el no esto
 
 Estaba de pie en el paseo de Garrucha.
 
-Era el mismo y no lo era. La luz era de color miel, espesa, como si alguien hubiera echado resina por encima del pueblo. No había ruido, ni siquiera el viento en las palmeras. El aire estaba tibio, de habitación que lleva mucho tiempo cerrada.
+Era el mismo y no lo era. La luz era fría y verdosa, espesa, como si alguien hubiera echado resina por encima del pueblo. No había ruido, ni siquiera el viento en las palmeras. El aire estaba quieto, de habitación que lleva mucho tiempo cerrada.
 
 El mar estaba parado.
 
@@ -164,7 +164,7 @@ Olía a pescado y a gasoil. Tenía la cabeza sobre algo blando, que resultó ser
 
 «Cuarenta y nueve», dije.
 
-«Te faltan tres». Se le rompió la voz. «No vuelvas a hacerme esto nunca».
+«Te faltan tres». Le temblaba la barbilla. «No vuelvas a hacerme esto nunca».
 
 Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de cera, y le temblaban. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. Había atrancado la puerta con dos cajas de pescado. Los del auricular habían vuelto al puerto a los diez minutos, con un tercero, un pescador con botas de agua, y habían pasado dos veces por delante.
 
@@ -212,7 +212,7 @@ Era sábado. Yo llevaba dos días con un dolor de cabeza que no se iba y un mech
 
 «Antes de nada», dijo Bruno, «cuéntame lo del puerto. Nora no me deja preguntarte, dice que te cansa, pero Nora no está».
 
-Se lo conté. La luz de miel. El mar duro. La ola colgada contra el espigón. La niña con el helado. El reloj de la lonja parado en esa hora. Y la figura al final del espigón, con la mano levantada.
+Se lo conté. La luz verdosa. El mar duro. La ola colgada contra el espigón. La niña con el helado. El reloj de la lonja parado en esa hora. Y la figura al final del espigón, con la mano levantada.
 
 «O sea, que hay otro sitio», dijo. «Como el nuestro, pero parado. Un nivel oculto».
 
@@ -228,7 +228,7 @@ Era su madre. Con una bandeja. Dos vasos de leche con cacao y un plato de gallet
 
 «Para que merendéis», dijo. Se le quedaron los ojos en mi mechón un buen rato. «Edu, hijo. ¿Y ese pelo?».
 
-«Es tinte», dijo Bruno, antes de que yo abriera la boca. «Es tendencia, mamá. Lo lleva todo el mundo en los vídeos. Hasta los futbolistas».
+«Es tinte», dijo Bruno, antes de que yo abriera la boca. «Lo lleva todo el mundo en los vídeos. Hasta los futbolistas».
 
 Su madre me miró a mí. Luego a Bruno. Luego otra vez al mechón.
 
@@ -240,7 +240,7 @@ Se fue.
 
 «Gracias».
 
-«De nada. Tu móvil y tu pulsera hablan con un servidor. Cada noche, a las 23:14, y cada vez que te pasa algo. Va cifrado. Yo no sé descifrarlo, pero puedo ponerme en medio». Señaló el router del armario. «Tu móvil se conecta a esa wifi. Esa wifi soy yo. Le digo a tu móvil que yo soy el servidor, y al servidor que yo soy tu móvil. Se llama hombre en el medio. Es más viejo que mi abuela».
+«De nada. Tu móvil y tu pulsera hablan con un servidor cada noche, a las 23:14, y cada vez que te pasa algo. Yo me meto en medio». Señaló el router del armario. «Esa wifi soy yo».
 
 «¿Y eso es legal?».
 
@@ -254,13 +254,9 @@ Se fue.
 
 Mi nombre no salía. Salía un número: *sujeto_0412*. Y debajo, una tabla con fechas. La primera, el jueves del balón, 11:52. La segunda, esa misma noche, 23:14. Luego el sábado de la libreta roja, seis filas seguidas. Un jueves a las 14:12. El viernes de las taquillas. El jueves del autobús.
 
-Cada fila tenía tres columnas: *apertura_s*, *deuda_min* y *paga*.
+Cada fila tenía dos números y un código.
 
-«Apertura en segundos», leyó Bruno. «Cero coma cinco. Uno. Luego uno, dos, tres, cuatro, cinco, seis. Tres. Uno coma cuatro. Y el del autobús, que es el gordo».
-
-«Y deuda en minutos».
-
-«Cero coma veinticinco, uno, uno, cuatro, nueve, dieciséis, veinticinco, treinta y seis. Nueve. Dos. Cuarenta y nueve». Me miró. «Quince segundos el día del balón. Eso ni lo notaste. Tío, esto es tu libreta roja, pero la han escrito ellos. Con decimales».
+«Lo que abres, en segundos», leyó Bruno. «Y lo que te cuesta, en minutos. Medio segundo el día del balón, quince segundos de factura. Eso ni lo notaste». Me miró. «Tío, esto es tu libreta roja, pero la han escrito ellos. Con decimales».
 
 Yo me había quedado en una fila.
 
@@ -270,7 +266,7 @@ A las dos y doce, los jueves, estamos en el comedor. Ese jueves había lentejas.
 
 Esa noche me había reído solo en la cama, antes de que dejara de hacerme gracia.
 
-Y ahí estaba la risa, apuntada. Nueve minutos. Y en la columna de *paga*, un código que no era el mío: RM-0001. Alguien que no estaba en el comedor, que no conocía a Dani ni sabía lo de las lentejas, había pagado para que veinte chavales se rieran de un niño manchado. Me entraron ganas de vomitar el zumo.
+Y ahí estaba la risa, apuntada. Nueve minutos. Y al lado, un código que no era el mío: RM-0001. Alguien que no estaba en el comedor, que no conocía a Dani ni sabía lo de las lentejas, había pagado para que veinte chavales se rieran de un niño manchado. Me entraron ganas de vomitar el zumo.
 
 «Edu. ¿Estás bien?».
 
@@ -282,9 +278,9 @@ Bruno hizo zoom con dos dedos, como si los números pudieran cambiar de cerca.
 
 Me acordé de la silla de mi padre, separada de la mesa, tibia. Y lo aparté de la cabeza, rápido, como se aparta la mano de un fuego.
 
-«¿Y la tercera columna?».
+«¿Y el código?».
 
-«Esto es lo que me raya. En todas pone el mismo código. Yo pensaba que el que paga serías tú, que para eso te desmayas. Pero tú eres el 0412. Ese RM es otra persona. Alguien que paga lo tuyo».
+«Esto es lo que me raya. En todas las filas pone el mismo. Yo pensaba que el que paga serías tú, que para eso te desmayas. Pero tú eres el 0412. Ese RM es otra persona. Alguien que paga lo tuyo».
 
 Saqué el cuaderno de mi padre de la mochila. Lo llevaba encima desde lo de Garrucha, envuelto en una bolsa del súper. Busqué la página del rotulador rojo.
 
@@ -306,9 +302,9 @@ La frase se acababa ahí. Había una mancha de café, y luego, más abajo, con o
 
 «Que no son tuyos. Se los quitas a alguien. El desmayo es solo lo que te cuesta pedirlos».
 
-Me quedé mirando el código. Las dos letras estaban ahí, del tamaño de una hormiga, y mi cabeza daba vueltas alrededor sin posarse, mirando de lado para no ver, igual que hacía con Marcos en la escalera. Creo que lo supe en ese momento. Y decidí no saberlo.
+Me quedé mirando las dos letras, del tamaño de una hormiga, de lado, para no verlas, igual que miraba a Marcos en la escalera.
 
-«Puede ser cualquier cosa», dije. «Registro Mercantil. Reserva de memoria. Lo que sea».
+«Puede ser cualquier cosa», dije.
 
 Bruno no me miró. «Vale», dijo. Y no volvió a preguntar, que es una de las cosas por las que es mi amigo.
 
@@ -328,7 +324,7 @@ Tres palabras en el centro.
 
 *Sabemos que lo sabes.*
 
-En el portátil de Bruno, las líneas de datos empezaron a correr hacia arriba muy deprisa, solas. Él soltó un taco, arrancó el cable del router de un tirón y cerró la tapa con las dos manos, como quien cierra una caja con algo vivo dentro.
+En el portátil de Bruno, las líneas de datos empezaron a correr hacia arriba muy deprisa, solas. Él soltó un taco, arrancó el cable del router de un tirón y cerró la tapa con las dos manos, apretando, como si fuera a escaparse algo.
 
 La pantalla de mi móvil siguió encendida un rato largo. Luego, debajo de las tres palabras, apareció otra línea, más pequeña, con su puntito de escribiendo y todo.
 
@@ -370,7 +366,7 @@ Se volvió. Tenía la cara que pone cuando le toca dar una mala noticia en la sa
 
 «El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, pero me lo había pedido él la noche antes. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Lo sabía a medias, que es la peor forma de saber algo. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
 
-No dije nada. Ella siguió, como quien ya ha empezado a bajar una cuesta y no puede frenar.
+No dije nada. Ella siguió, ya sin frenar.
 
 «Aquella tarde me llamó. A las cuatro y diez. Yo estaba con un paciente y no lo cogí. Me dejó un mensaje de voz». Tragó. «Esa noche, con la Guardia Civil en el salón, lo borré. Sin oírlo. Me daba tanto miedo lo que dijera que lo borré».
 
@@ -456,7 +452,7 @@ En una noche me había quedado sin madre, sin abuelo, sin Nora, sin teléfono y 
 
 Tardé casi dos horas en llegar al Salar de los Canos. Es una laguna salada detrás de la playa de Vera, donde de noche no va nadie, con una orilla de costra blanca que cruje como pisar galletas y una pasarela de madera hasta una caseta para mirar pájaros. Me senté al final, con la espalda en la barandilla. Saqué el reloj de bolsillo. Andaba, tan tranquilo.
 
-Tenía el picaporte a un palmo. Pensé en mi padre al otro lado, levantando la mano. Y luego pensé en mi madre en la cocina, con el teléfono en la mano y sin saber dónde estaba yo.
+Noté la puerta, muy cerca. Pensé en mi padre al otro lado, levantando la mano. Y luego pensé en mi madre en la cocina, con el teléfono en la mano y sin saber dónde estaba yo.
 
 No giré.
 
