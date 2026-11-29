@@ -1050,7 +1050,7 @@ Yo sabía que era mentira por una razón muy sencilla. A los quince días, Íñi
 
 ---
 
-No volví a dormir esa noche. Leí el cuaderno entero, de la primera página a la última, sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M. que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo.
+No volví a dormir esa noche. Leí el cuaderno entero, de la primera página a la última, sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M. que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo. En una esquina, con la letra más apretada que el resto, había dos frases sueltas. *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.*
 
 A las seis y media empezó a clarear. Me acerqué a la ventana. El cielo, sobre el cerro, se ponía de un color melocotón muy flojo, y la estatua del Sagrado Corazón se recortaba negra contra él. Abajo, los primeros coches iban hacia la autovía con los faros encendidos.
 

@@ -60,6 +60,22 @@ Y detrás de todo, un hombre de más de noventa años que parece de cincuenta.
 
 ---
 
+## 2 bis. La física de verdad debajo de la magia (noviembre de 2026)
+
+Base real, comprobada: el mecanismo de Page y Wootters (1983) propone que el tiempo no es una propiedad básica del universo, sino algo que aparece cuando una parte está entrelazada con otra que hace de reloj; un sistema sin reloj vería el universo congelado. Ares, Huber y su equipo (Physical Review X, 2021) midieron que todo reloj paga un coste en calor y desorden, y que cuanto más preciso es, más paga. Verrucchi (CNR) propone que los relojes perfectos son los que están aislados y a la vez conectados. Es hipótesis, no ciencia cerrada: en los libros se usa como intuición de personajes, nunca como clase.
+
+Lo que ya está en el libro I: dos frases en el margen del cuaderno de Raúl (cap. 12): *Todo reloj paga. Cuanto más exacto, más paga* y *Sin reloj, el mundo está quieto.*
+
+Cómo se convierte en fantasía en la saga:
+
+1. **El levante es el calor de las horas prestadas.** Si cada tic cuesta calor, todo el tiempo que la Junta reparte en Vera tiene que soltarlo por algún sitio. Sale por el cerro en forma de viento caliente. Por eso el levante trae cosas perdidas: arrastra lo que se quedó a destiempo. Revelación del libro II, contada por Pilar o descubierta por Bruno con datos de temperatura de las pulseras.
+2. **La Vera de 1518 se quedó sin reloj.** El terremoto rajó la campana y el pueblo antiguo se desató del tiempo: por eso está quieto. La campanada trece es la Vera antigua intentando dar la hora. Quien vuelva a hacer sonar la campana entera la ata otra vez al tiempo (opción de clímax del libro III, con coste).
+3. **Prestar solo funciona entre personas atadas.** Para dar tiempo a alguien hay que estar unido a él como un reloj a lo que mide. Tomás estaba atado a sus siete; Raúl a Edu por el cronógrafo y el reloj de bolsillo. Explica sin teoría por qué RM-0001 paga lo de Edu y por qué los intervalos nacen un poco desatados.
+4. **La geoda es el reloj perfecto del pueblo.** Sesenta metros bajo tierra, aislada de todo y latiendo con el reloj de Edu. Por eso la Junta la quiere y por eso es la puerta en el libro II.
+5. **Aurelio no paga.** El hombre que no cumple años es alguien sin reloj propio: no gasta su calor, hace que otros paguen sus tics. Su debilidad: si alguien lo ata a un reloj, empieza a envejecer de golpe.
+6. **El tiempo como las páginas de un libro.** Imagen para Tomás, reescrita con su voz (no copiar la de prensa): las páginas no corren, están todas a la vez, y que tú estés en la 200 no borra la 40. En el libro III es el consuelo de Edu ante la muerte del abuelo: Tomás sigue en su página. Da la red emocional que pidió el panel (Carmen) para lectores en duelo.
+7. **Bruno lo encuentra en internet.** En el libro II lee un artículo sobre el tiempo como espejismo cuántico y lo resume en dos frases con su jerga. Nunca más de un párrafo.
+
 ## 3. Las verdades ocultas (quién sabe qué)
 
 | Verdad | Quién la sabe al empezar |
