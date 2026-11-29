@@ -284,6 +284,8 @@ Lo hice con ella. Desde mi cocina, con el tenedor en la otra mano, respiré tres
 
 Después asintió, como un médico que da el visto bueno, y volvió a su libreta. Yo no sabía que alguien pudiera calmarte desde tres pisos de distancia sin decir una palabra, ni que eso diera tanta vergüenza y tanto alivio a la vez.
 
+Cuando bajé la vista para cerrar la ventana, había un hombre parado en la acera de enfrente, con un auricular blanco en la oreja y la cabeza ladeada a la derecha. Miraba nuestro portal. No miraba el piso: miraba la puerta. Cuando volví a mirar, ya no estaba.
+
 ---
 
 ### 6. El malecón
@@ -647,6 +649,8 @@ Y lo que me heló, más que verlo allí sin estar, fue su cara. Me miraba con lo
 > ○ Prefiero hablar con alguien
 >
 > *La doctora Ibarra te espera mañana a las 10:00 en su despacho. No hace falta traer nada.*
+>
+> *Recuerda: tu cita de bienestar es el 25 de noviembre, a las 16:17. Faltan 36 días. No hace falta que hagas nada.*
 
 ---
 

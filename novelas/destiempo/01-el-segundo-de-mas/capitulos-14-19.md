@@ -153,7 +153,7 @@ Nadie le había hablado a aquella mujer de mi libreta roja.
 
 En el móvil vibró Bienestar+, con su campanita de spa:
 
-*Hola, Edu. Hemos notado 6 minutos de tensión esta mañana. ¿Quieres contarnos cómo te sientes?*
+*Hola, Edu. Hemos notado 6 minutos de tensión esta mañana. ¿Quieres contarnos cómo te sientes? Recuerda tu cita de bienestar: faltan 25 días.*
 
 Tres caritas esperaban en la pantalla. Las dejé sonreír solas.
 
@@ -259,7 +259,7 @@ Dentro había diez o doce carpetas gruesas, de cartón azul, con el dibujo de un
 
 MORAL, EDUARDO.
 
-La abrí encima de la moqueta, de rodillas.
+La abrí encima de la moqueta, de rodillas. El reloj de bolsillo, abierto en el suelo, marcaba un minuto y cuarenta.
 
 La primera hoja era una foto. Yo, con nueve años, con un paraguas verde, saliendo del colegio. Sacada desde lejos, desde un coche.
 
@@ -300,7 +300,7 @@ Había otra pegada a esa, y el cajón se cerró antes de que pudiera leerla. *El
 
 Fotografié el formulario, la foto del paraguas, la gráfica. Me temblaba tanto el móvil que tuve que repetir dos.
 
-Entonces se oyeron pasos en el pasillo.
+Cuatro minutos y medio. Entonces se oyeron pasos en el pasillo.
 
 Unas botas de suela dura, sin prisa. Nora se apretó los auriculares contra las orejas con la cara torcida de dolor: los pasos le sonaban dentro de la cabeza. Los pasos llegaron a la puerta. Se pararon. Por la rendija de abajo se veían dos botas con barro seco de invernadero.
 
@@ -656,6 +656,8 @@ Bruno se sentó en la cama y sacó el móvil. Se quedó un rato con el pulgar en
 
 «Soy un tío con miedo que ha aprendido a abrir cerraduras porque no sabía hacer otra cosa». Me tendió la mano para que le diera el cuaderno. «Y la próxima vez que desaparezcas, avisa. Que casi me da algo, y el que tiene asma soy yo».
 
+Se le encendió el móvil encima de la mesa. *Acceso no reconocido. Dispositivo registrado: GLITCH_0.* Lo giró boca abajo y siguió comiendo como si nada. Pero se le veía el pulso en el cuello.
+
 ---
 
 ### 18. El Indalo
@@ -677,6 +679,28 @@ El autobús de Mojácar salía a las diez y cuarto. Nora ya estaba en la parada.
 En el autobús viajaba una señora con una gallina viva en una caja de cartón. Lo juro. La carretera tiene curvas y yo me mareo, y a mitad de camino me puse verde. Nora me pasó una bolsa sin decir nada. La señora se giró y me dio un caramelo de menta.
 
 «Si vomitas encima de mí», dijo Nora, mirando por la ventana, «te borro de mi libreta».
+
+En una parada de la carretera se subió un hombre. Unos cuarenta años, vaqueros, mochila pequeña, un auricular blanco en la oreja derecha y la cabeza ladeada hacia ese lado. Pagó sin mirar a nadie y se sentó dos filas detrás de nosotros. Nora dejó de mirar por la ventana.
+
+«No te des la vuelta», dijo sin mover los labios.
+
+En la muñeca, el Pulso vibró. Lo tapé con la manga. *Hemos notado un aumento en tu pulso. ¿Necesitas un respiro?* La pantalla se iluminó dentro de la manga como una linterna debajo de una sábana.
+
+El hombre ladeó más la cabeza. No me miraba a mí. Escuchaba algo.
+
+Entendí lo que pasaba cuando lo entendió él: yo tenía miedo, y el miedo se me veía desde fuera. Cuanto más me asustaba, más fácil era seguirme. Me puse a contar curvas y a sumar la matrícula del coche que nos adelantaba: 6280 HGP, seis, dos, ocho, cero, dieciséis, múltiplo de cuatro. Veintiuna curvas. Veintidós. Respiré largo, más largo fuera que dentro. La señora de la gallina suspiró. Veintitrés. El Pulso parpadeó, marcó 0 y puso su palabra: SIN SEÑAL.
+
+Detrás de nosotros no se oyó nada. Luego, un clic muy pequeño, de alguien que se toca el auricular. «Repite», dijo el hombre, bajito. Y esperó una respuesta que supongo que no llegó.
+
+En la siguiente parada se bajó, con el dedo en la oreja, hablando con nadie, y se quedó en la acera mirando el autobús hasta que se perdió en la curva.
+
+«Se te da bien», murmuró Nora.
+
+«¿El qué?».
+
+«Esconderte. Cuando no te asustas, no te ve nadie».
+
+Lo apunté en la cabeza, junto a las matrículas.
 
 ---
 

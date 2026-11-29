@@ -353,7 +353,7 @@ Mamá
 ```
 sujeto_0412  · estado: INESTABLE · claridad: ALTA
               · recomendación: aumentar presión ambiental
-              · no aplicar contacto físico antes de 25/12
+              · cita: martes 25/11 · 16:17 · faltan 2 días
 
 sujeto_0388  · estado: activo (receptor) · no intervenir
 
@@ -619,6 +619,6 @@ Junto a la máquina, en la sombra, estaba Marcos. Lo vi de frente por primera ve
 
 Arriba se abrió una puerta de metal. Pasos. No corrían.
 
-A la doctora se le fue la sangre de la cara. «No. Me dieron hasta Navidad. Edu, te juro que yo no he avisado».
+A la doctora se le fue la sangre de la cara. «No. Era para esta tarde, no ahora. Edu, te juro que yo no he avisado».
 
 «Mi pulsera», dijo Bruno. «Dos doctoras Ibarra. Catorce minutos».

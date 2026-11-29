@@ -37,6 +37,8 @@ La tienda de mi abuelo está en los bajos de nuestro bloque, así que es lo prim
 
 En la farola habían pegado una esquela nueva, la de un señor de la calle Mayor al que yo solo conocía de verlo sentado en la puerta del bar. En Vera las muertes se pegan en las farolas y en la puerta de la iglesia, en un papel blanco con borde negro, y la gente se para a leerlas como se mira el cielo antes de salir. Yo las leía siempre por la hora. Todas dicen a qué hora se murió cada uno, y a mí siempre me ha parecido rarísimo que alguien apunte eso, como en un horario de trenes.
 
+Debajo de esa había otra, más nueva, pegada con cinta de embalar. No llevaba cruz ni borde negro. Decía: *NICANOR GIL, 79. Hoy, 17:22.* Nada más. Eso sí que no lo había visto nunca: las esquelas dicen a qué hora se murió alguien, no a qué hora va a pasar algo.
+
 Dani me alcanzó en el pasillo de primero, al lado de las taquillas, con dos de su equipo, los tres oliendo a desodorante de bote.
 
 «Eh, Moral. Dicen que hoy vas al loquero».
@@ -126,6 +128,14 @@ Salí al pasillo. Había gente, timbres, taquillas. No oí nada.
 En el instituto todos sabían lo de mi padre, pero nadie decía su nombre. Decían «tu padre», o cosas peores. Yo no lo había dicho nunca. Y lo de contar segundos en voz baja, «uno, dos, tres», con los labios casi cerrados, era un truco que él me enseñó cuando yo era pequeño, y desde entonces era donde iba a parar todo mi miedo.
 
 Me metí en el baño de chicos, me senté en la tapa del váter y conté hasta sesenta sin mover los labios.
+
+A las cinco y veinte pasé por la calle Mayor, camino de casa, sin decidirlo. Don Nicanor estaba en su silla, a la puerta del estanco, con la camiseta del Almería y el periódico doblado en la rodilla, riéndose de algo con un vecino. Tenía sesenta y tantos años, o lo parecía, porque a don Nicanor se le veía fuerte y se le oía desde la esquina. Saqué el reloj de bolsillo. Las 17:21.
+
+Me quedé parado en la acera de enfrente. Conté. Cuando la aguja marcó las 17:22, don Nicanor dejó de reírse a mitad de frase.
+
+No se cayó. Fue peor. El pelo se le puso blanco de raíz a punta, la piel de la cara se le pegó a los huesos, las manos se le llenaron de manchas, y se quedó sentado con la boca abierta y el periódico resbalándole de la rodilla, como un hombre de cien años al que acaban de despertar. El vecino gritó. Salió gente de la farmacia. Alguien llamó a una ambulancia.
+
+Yo no me moví. Miré la farola de la esquina. La hoja de cinta de embalar ya no estaba.
 
 ---
 
@@ -307,6 +317,20 @@ Bajamos juntos hasta la primera curva, sin hablar. Ella tiró hacia la carretera
 
 Volví por la plaza. La iglesia ya tenía los focos encendidos y las torres parecían más de castillo que nunca. En los bancos de la fuente había chicas de cuarto con patinetes y una bolsa de pipas, grabándose un baile, repitiendo el mismo paso veinte veces hasta que salía. Una me reconoció del vídeo y le dio un codazo a la de al lado. No me dijeron nada. Me hicieron una foto. Seguí andando.
 
+En la esquina de la calle Mayor, el Pulso vibró contra mi muñeca: *¿Necesitas un respiro?* Y al mirar el escaparate de la farmacia vi, reflejado, a un hombre que venía por detrás. Unos cuarenta años, vaqueros, un auricular blanco en la oreja derecha y la cabeza ladeada hacia ese mismo lado, igual que el del portal. A unos veinte metros. Cuando yo aceleraba, aceleraba. Cuando me paraba, miraba un móvil que no estaba mirando.
+
+Me sudaban las manos. El Pulso vibró otra vez: *Tu pulso es alto.* Y entendí cómo sabían dónde estaba. Se lo estaba diciendo yo mismo, latido a latido.
+
+No corrí. Hice lo único que se me da bien. Miré matrículas. Un Seat gris, 5127 KDL: cinco, uno, dos, siete, quince. Un furgón, 0841 FHB: cero, ocho, cuatro, uno, trece. KDL: *Kilos De Lentejas*. Respiré largo, más largo fuera que dentro, y seguí con las matrículas, una tras otra, hasta que las siglas me ocuparon la cabeza entera.
+
+A la tercera calle el Pulso parpadeó, marcó 0 y puso su palabra de pantalla barata: SIN SEÑAL.
+
+El hombre se paró en mitad de la acera. Ladeó la cabeza hacia el otro lado, como un perro al que han quitado el olor. Se tocó el auricular. «Repite», dijo, bajito, a nadie. Se quedó mirando a su alrededor, buscando a alguien que ya no estaba.
+
+Yo doblé la esquina y me apoyé en una pared, temblando, con la cabeza por fin vacía. Había ganado una carrera sin correr.
+
+Cuando se me pasó el temblor, me acerqué a la tienda por la calle de atrás.
+
 La persiana de la tienda estaba bajada, pero por la rendija de abajo salía una raya de luz amarilla. Dentro se oía la radio, una copla vieja que mi abuelo pone cuando está solo, y por encima de la copla, cada poco, la tos. Una tos honda, de esas que parece que suben desde los zapatos.
 
 Puse la mano en la persiana. Estaba fría. No llamé. Si llamaba, él me abriría con su cara de siempre, diría que era el polvo de la tienda y me daría un caramelo del frasco, y yo tendría que hacer como que me lo creía. No tenía fuerzas.
@@ -319,7 +343,7 @@ Uno. Dos. Tres. Cuatro. Cinco.
 
 Y arrancaron otra vez, todos juntos, como una orquesta que se ha perdido y vuelve a entrar en el mismo compás. Dentro, mi abuelo carraspeó y subió el volumen, sin darse por enterado. A lo mejor le pasaba todas las noches.
 
-Subí a casa. Mi madre se había ido a la guardia y me había dejado una tortilla en el microondas y un pósit con un corazón mal dibujado. En el grupo de clase seguían pasándose el vídeo del pasillo con stickers nuevos. Bruno no había reaccionado. Lo comprobé tres veces.
+Subí a casa. Mi madre se había ido a la guardia y me había dejado una tortilla en el microondas y un pósit con un corazón mal dibujado. Debajo, con otra letra y más deprisa: *Sigue ingresado don Nicanor, el del estanco. Tiene los huesos de uno de cien años y las analíticas de uno de ochenta. Nadie entiende nada. Besos.* En el grupo de clase seguían pasándose el vídeo del pasillo con stickers nuevos. Bruno no había reaccionado. Lo comprobé tres veces.
 
 Esa noche me quedé despierto pensando en la vela.
 
@@ -383,7 +407,7 @@ Miré la pantalla. Eran las 23:40. Anoté en la libreta: *Prueba 1. 1 segundo. H
 
 Y entonces el suelo se acercó muy deprisa.
 
-Me desperté con la mejilla contra la baldosa y un zumbido en los oídos. En el móvil, 23:41. Un minuto. Un minuto exacto sin acordarme de nada. Me levanté mareado, con un sabor metálico en la boca. Me miré las manos. Tenía las yemas de los dedos arrugadas, blancas, de pasar una hora en la bañera. De viejo.
+Me desperté con la mejilla contra la baldosa y un zumbido en los oídos. En el móvil, 23:41. Un minuto. Un minuto exacto sin acordarme de nada. Me levanté mareado, con un sabor metálico en la boca. Me miré las manos. Tenía las yemas de los dedos arrugadas, blancas, de pasar una hora en la bañera. De viejo. El despertador de la mesilla se había parado. Sería la pila.
 
 Escribí: *Prueba 1: 1 segundo, 1 minuto de apagón. Dedos arrugados (¿?). Se pasa en 5 min.*
 
@@ -395,7 +419,7 @@ Esperé las 23:50. Giré. Conté: «Un... dos...». Cerré. Apagón.
 
 Volví en mí con los dientes apretados y el suelo en la cara. Miré el móvil: 23:54. Cuatro minutos.
 
-Escribí con una mano temblorosa: *Prueba 2: 2 segundos, 4 minutos.*
+Escribí con una mano temblorosa: *Prueba 2: 2 segundos, 4 minutos.* El despertador, el que se había parado, marcaba ahora las 4:18. Estaba seguro de que no lo había tocado.
 
 Me quedé mirando los números. 1, 2. 1, 4.
 
@@ -425,7 +449,7 @@ La habitación estaba vacía. Mi cama, mi silla, mi mochila tirada.
 
 Apagón. Desperté a las 00:14. Nueve minutos, justo. Me pitaban los oídos con un pitido agudo, de tele vieja, y tenía las yemas de los diez dedos arrugadas hasta la segunda falange, y me temblaban las piernas. En el cristal de la ventana solo estaba yo, con cara de muerto. Me dije que había sido el reflejo de la puerta del armario. Me lo dije varias veces. La puerta del armario estaba cerrada.
 
-*Prueba 4. Cuatro segundos. 00:20.* Apagón. A las 00:36. Dieciséis minutos. Vomité en la papelera.
+*Prueba 4. Cuatro segundos. 00:20.* Apagón. A las 00:36. Dieciséis minutos. Vomité en la papelera. Cuando me lavé la cara, en el espejo empañado había dos letras marcadas con un dedo: *NO*. Las borré con la manga. Me dije que las habría escrito yo, sin darme cuenta.
 
 Lo que quiero decir es que una persona normal habría parado. Mi problema es que a los cuatro segundos ya se me había olvidado por qué lo hacía, y solo veía el patrón: una raya, una cuenta, una cosa que se podía medir. Contar me tranquiliza. Y para mí, aquello era contar. Me dije que la siguiente era solo para confirmar, y que después lo dejaba.
 
@@ -702,6 +726,8 @@ Más adelante había un plano de las acequias viejas de Vera, con flechas, horas
 
 Había también una lista de nombres, cinco o seis, con fechas al lado. Uno era *Marcos I.*, con una fecha de hacía cuatro años.
 
+Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.* Pensé en la hoja de cinta de embalar que había visto pegada en la farola, la de don Nicanor, y en que había desaparecido a las 17:22 en punto.
+
 Y entonces crujió la escalera.
 
 Cerré el cuaderno, me lo metí en la sudadera, apagué la linterna y me quedé de pie sobre la silla, sin aire.
@@ -939,6 +965,8 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 > ○ No, gracias
 >
 > *Tu próxima sesión con la doctora Ibarra es el viernes a las 10:00.*
+>
+> *Cita de bienestar: faltan 32 días.*
 
 ---
 

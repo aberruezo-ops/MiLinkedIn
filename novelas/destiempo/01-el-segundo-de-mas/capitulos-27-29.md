@@ -34,7 +34,7 @@ Lo dijo con tanto cariño que me subió un escalofrío por la espalda.
 
 Y otra vez el del chaleco:
 
-«Contigo no me salen las cuentas. Cuando abres, dejo de verte, y eso me pone nervioso, no te voy a mentir. Siéntate, por favor. No hay prisa».
+«Contigo no me salen las cuentas. Cuando abres, dejo de verte, y eso me pone nervioso, no te voy a mentir. Siéntate, por favor. Hoy es tu cita, y has llegado antes. No hay prisa».
 
 La canción de gimnasio seguía sonando. Pum, pum, pum.
 

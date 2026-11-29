@@ -69,7 +69,9 @@ Interludio III.
 
 ---
 
-## Plan de tensión (propuesta de noviembre de 2026, pendiente de aprobar)
+## Plan de tensión (noviembre de 2026)
+
+**Estado: niveles A y B aplicados** a los capítulos. Lo que ha quedado distinto del plan: lo de don Nicanor lo cuenta Marta en un pósit (cap. 9) y no en una cena; don Nicanor envejece de golpe pero no muere; la cita es el martes 25 de noviembre a las 16:17 y la cuenta atrás es 36 días (Interludio I), 32 (II), 25 (cap. 14), 11 (cap. 21) y 2 (III); en el capítulo 15 la carrera ya tenía reloj y solo se le han puesto marcas de tiempo. El nivel C (reordenar la Parte III) queda sin hacer.
 
 **Diagnóstico.** La idea engancha, pero el motor arranca tarde: no hay reloj contra el que corra Edu hasta el último capítulo, el peligro directo llega en el 20, el coste del don no se ve hasta el 21, hay una escena de acción cada nueve capítulos y la Parte III (19.000 palabras) es casi toda conversación. Además, el pulido de estilo quitó la mayoría de los ganchos de cierre.
 

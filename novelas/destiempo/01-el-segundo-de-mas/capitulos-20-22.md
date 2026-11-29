@@ -260,6 +260,8 @@ Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A
 
 La fila del vaso de leche decía un minuto. Fueron doce. «Los otros once no los ha cobrado nadie», dijo Bruno, «o los pasaste donde ellos no miran». Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza.
 
+En la última fila no había cobro. Había una fecha: *CITA · 25/11 · 16:17.* Faltaban once días.
+
 Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador rojo. *«El segundo no se pide. Se presta. Hay que saber a quién».* Más adelante había una tabla como la del servidor, a mano, con su letra de máquina de escribir. Tres columnas: *Apertura. Lo que cuesta. Quién lo paga.* Debajo ponía:
 
 *El que abre no paga el segundo. Paga lo que cuesta pedirlo: el apagón. El segundo en sí sale siempre de otra persona. Se le quita a alguien y se le queda debiendo. Si T. presta, sale de T. Si nadie presta...*
