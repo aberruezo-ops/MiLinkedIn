@@ -796,7 +796,11 @@ Me quedé con la torta a medio camino. Mi abuelo carraspeó.
 
 Hablaron de una riada, de un maestro que les pegaba con una vara de olivo, del invierno en que se heló la balsa. Hablaban pisándose las frases, terminando cada uno las del otro, riéndose de cosas que yo no entendía, y en algún momento ella dijo «como aquel año que me diste por muerta» y él la cortó con una mirada. Me puse a contar. Si mi abuelo tenía setenta y cuatro y ella hablaba de cuando él era joven como si ella ya fuera mayor entonces, a ella no le salían las cuentas. Se conocían desde hacía demasiado. Mucho más de lo que se conocen dos vecinos.
 
-Cuando nos íbamos, Pilar me envolvió en una servilleta el último trozo de torta y me lo puso en las manos.
+Cuando nos íbamos, Pilar me quitó el gorro sin pedir permiso y se quedó mirando el mechón blanco que yo escondía debajo.
+
+«La ocasión la pintan calva», dijo. No supe si me lo decía a mí o a mi abuelo. «Y a ti te está saliendo el pelo por delante».
+
+Mi abuelo me volvió a poner el gorro, hasta las cejas, y no dijo nada. Pilar me envolvió en una servilleta el último trozo de torta y me lo puso en las manos.
 
 «Tu abuelo me ha regalado muchas tardes», dijo. «Esta te la regalo yo».
 

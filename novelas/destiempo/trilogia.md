@@ -76,6 +76,25 @@ Cómo se convierte en fantasía en la saga:
 6. **El tiempo como las páginas de un libro.** Imagen para Tomás, reescrita con su voz (no copiar la de prensa): las páginas no corren, están todas a la vez, y que tú estés en la 200 no borra la 40. En el libro III es el consuelo de Edu ante la muerte del abuelo: Tomás sigue en su página. Da la red emocional que pidió el panel (Carmen) para lectores en duelo.
 7. **Bruno lo encuentra en internet.** En el libro II lee un artículo sobre el tiempo como espejismo cuántico y lo resume en dos frases con su jerga. Nunca más de un párrafo.
 
+## 2 ter. Chronos y Kairós: el clavo del que cuelga todo (noviembre de 2026)
+
+Los griegos tenían dos palabras para el tiempo. *Chronos* es el que se mide. *Kairós* es el momento justo, el que se vive. La saga entera cuelga de esa oposición, y la física del apartado 2 bis y la Vera de 1518 cuelgan del mismo clavo.
+
+**La regla en una frase.** La Junta y Cronos viven de chronos: miden, reparten y cobran. Edu tiene kairós. Su arco va de estirar segundos a estar presente, y renunciar al don en el libro III no es perder: es quedarse con el tiempo que no se mide.
+
+**Con la física.** Page-Wootters dice que el tiempo medible no existe por sí solo y aparece en la relación con un reloj, y que sin reloj el universo está quieto. Parménides ya sostenía que el cambio es una ilusión. Zenón, con la paradoja de la flecha, decía que en cada instante la flecha en vuelo está inmóvil: es lo que vive Edu cuando estira medio segundo. Nada de esto se explica en el texto; es la lógica interna.
+
+**Con la Vera antigua.** La Vera del cerro tenía su reloj, la campana que daba las horas de agua. El terremoto de 1518 la tiró y el pueblo se quedó parado en un instante, como la flecha de Zenón. Abajo siguió corriendo chronos. Arriba quedó un kairós congelado, y la campanada trece es aquel pueblo intentando dar su hora.
+
+**El mechón.** La iconografía griega de Kairós (la estatua de Lisipo es la más conocida) es un joven con un mechón delante y la nuca calva: a la ocasión hay que agarrarla por el mechón porque, cuando pasa, ya no hay de dónde. De ahí el refrán «la ocasión la pintan calva». El mechón blanco de Edu deja de ser un tópico y pasa a ser kairós.
+
+**Lo que ya estaba y encaja.** La IA se llama Cronos. El código de las ilustraciones forma ΚΑΙΡΟΣ (`identidad-grafica/codigo-kairos.md`). La letra reservada para Edu es la Κ. El libro III se titula *A tiempo*. La frase de Tomás, «llegan cuando les toca», es kairós.
+
+**Dosis (para no cargar la historia).**
+- **Libro I:** cero teoría. Dos semillas: Pilar dice «la ocasión la pintan calva» mirando el mechón de Edu (capítulo 18, escrito) y la Κ del reloj (capítulo 4).
+- **Libro II:** Pilar, que fue maestra, le cuenta a Edu lo de Chronos y Kairós en una escena corta, como un cuento de vieja. Bruno lo cruza con el artículo de física en dos frases de jerga. Nada de dioses en escena.
+- **Libro III:** la palabra kairós aparece una sola vez, al final, cuando se abre el reloj de Tomás.
+
 ## 3. Las verdades ocultas (quién sabe qué)
 
 | Verdad | Quién la sabe al empezar |

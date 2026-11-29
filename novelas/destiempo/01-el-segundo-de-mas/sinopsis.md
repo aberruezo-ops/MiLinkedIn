@@ -5,6 +5,18 @@ Un chico que puede estirar el tiempo descubre que cada segundo de más lo paga a
 
 ## Contraportada
 
+Edu Moral tiene doce años, suma matrículas para no oír lo que dicen de su padre y lleva en la muñeca la pulsera que el instituto reparte «por su bienestar». Cada noche, a las 23:14, la app le pregunta cómo está. Sabe más de lo que debería.
+
+Un balonazo, medio segundo detenido, y Edu descubre que puede estirar el tiempo. Pero en Vera las horas se reparten como el agua de las acequias: por tandas, y alguien cobra cada gota.
+
+Su padre desapareció a las 4:17 de una tarde de lluvia. Quizá no se fue. Quizá está pagando.
+
+*Hay personas que viven a otra hora.*
+
+(Propuesta de Marta Soler en el segundo panel, noviembre de 2026.)
+
+## Contraportada anterior
+
 Edu Moral tiene doce años, vive en Vera y para no pensar suma las matrículas de los coches. En el instituto dicen cosas de su padre, que desapareció hace casi tres años a las 4:17 de una tarde de lluvia. Edu no contesta. Edu no quiere que nadie lo mire.
 
 Hasta que un balón le vuela a la cara y el mundo se para. Medio segundo. Lo justo para apartarse. En el bolsillo, el reloj parado de su abuelo hace tic.
