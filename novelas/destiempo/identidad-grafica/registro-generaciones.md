@@ -20,3 +20,7 @@ I 36d61b3f-b390-45a8-be6d-4eaeb7e56271 · II b6917552-fb3c-4171-9a35-7106082c0d6
 
 ## Portadas v4 Almería (2k, vigentes)
 I 4c99133e-d5f7-43a7-a97a-0be8d2d97b30 · II 8c627c9f-5709-4c74-bff6-7ec9aed25d30 · III f92d8b60-57fe-42fc-b0ce-383dc0ac8d1c
+
+## Portadas v5 (2k, GPT Image 2.6 high, 2 créditos cada una, en prueba)
+I-a azoteas y levante parado bdc528f3-139d-47c6-9ce8-fd94e3f3cd40 · I-b calle con escalones 37c5914c-92b1-4ac0-84a0-1d6c7a981b59 · II-a dentro de la geoda 6ecfe67e-0ff2-4bca-8689-0d54aaf595a9 · II-b corte del cerro con la geoda e9336232-0e57-48b6-8d73-e62377b9dc59
+Carpeta: `ilustraciones/portadas-v5/`. Sin caras, solo figuras de espaldas.

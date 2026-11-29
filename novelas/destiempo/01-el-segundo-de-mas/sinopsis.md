@@ -5,16 +5,14 @@ Un chico que puede estirar el tiempo descubre que cada segundo de más lo paga a
 
 ## Contraportada
 
-En Vera, un pueblo de Almería donde todo el mundo se conoce, el levante devuelve a los balcones cosas que se perdieron hace años y el reloj de la iglesia da trece campanadas los viernes. Nadie le da importancia. Edu Moral tiene doce años y una sola estrategia: que nadie lo mire. Para calmarse suma los números de las matrículas, busca capicúas e inventa qué quieren decir sus letras. Y aguanta callado lo que en el instituto dicen de su padre, que desapareció hace tres años, un martes de lluvia, a las 4:17 de la tarde. El reloj de bolsillo que le dio su abuelo lleva parado en esa hora desde entonces.
+Edu Moral tiene doce años, vive en Vera y para no pensar suma las matrículas de los coches. En el instituto dicen cosas de su padre, que desapareció hace casi tres años a las 4:17 de una tarde de lluvia. Edu no contesta. Edu no quiere que nadie lo mire.
 
-Hasta que un balón vuela hacia su cara y el mundo se detiene. Medio segundo. Lo justo para apartarse.
+Hasta que un balón le vuela a la cara y el mundo se para. Medio segundo. Lo justo para apartarse. En el bolsillo, el reloj parado de su abuelo hace tic.
 
-Esa noche, el reloj vuelve a andar.
+Edu puede estirar el tiempo. Con Nora, la nueva, que lleva auriculares sin música, y con Bruno, que lo graba todo, descubre que en Vera las horas se reparten como antes se repartía el agua de las acequias. Por tandas. Y que alguien lleva la cuenta.
 
-Edu puede estirar el tiempo. Lo que no sabe es que cada segundo de más se cobra, y que no siempre lo paga él. Hay una psicóloga demasiado amable y una aplicación que da las buenas noches a todos los chavales de la comarca y sabe exactamente qué decirle a cada uno. Hay gente corriente que un día le sigue por la calle y al siguiente no le reconoce. Hay una cueva de cristal a sesenta metros bajo tierra donde cada cristal guarda una hora. Y hay un abuelo relojero que tose, sonríe y no cuenta nada.
+Cada segundo que Edu estira lo paga otra persona.
 
-Edu cree que es el único al que le pasa esto.
-
-Se equivoca.
+Todavía no sabe quién.
 
 *Hay personas que viven a otra hora.*
