@@ -24,3 +24,6 @@ I 4c99133e-d5f7-43a7-a97a-0be8d2d97b30 · II 8c627c9f-5709-4c74-bff6-7ec9aed25d3
 ## Portadas v5 (2k, GPT Image 2.6 high, 2 créditos cada una, en prueba)
 I-a azoteas y levante parado bdc528f3-139d-47c6-9ce8-fd94e3f3cd40 · I-b calle con escalones 37c5914c-92b1-4ac0-84a0-1d6c7a981b59 · II-a dentro de la geoda 6ecfe67e-0ff2-4bca-8689-0d54aaf595a9 · II-b corte del cerro con la geoda e9336232-0e57-48b6-8d73-e62377b9dc59
 Carpeta: `ilustraciones/portadas-v5/`. Sin caras, solo figuras de espaldas.
+Retoques: II-b con los chavales asomados 00e0f674-48bd-44d4-9238-8306f06a7e12 · II-a con pueblo andaluz b8f0b665-c489-4c1e-9e25-3997d3cead87
+Libro III: III-a cinco edades subiendo al cerro con la campana rajada 4d0ea78e-4f25-4d0d-ae4b-99e89e6ae46f · III-b acequia de piezas de reloj 9c47211b-4de1-4c63-bc4e-b79ee93b25ff
+Reparto propuesto: I portada 1a, contra o redes 1b · II portada 2b retocada, interior cap. 16 del I o contra del II 2a retocada · III a elegir.
