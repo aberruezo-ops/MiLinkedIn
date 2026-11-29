@@ -349,6 +349,44 @@ Esa noche me quedé despierto pensando en la vela.
 
 ---
 
+El viernes, en Matemáticas, la profesora dejó caer en su mesa un atlas que alguien se había olvidado, y sonó como un disparo.
+
+Di un bote en la silla. El ruido se fue y el aire se puso espeso y ámbar, de botella al sol. Detrás de mí, el estuche de Nora resbalaba del pupitre con la cremallera abierta, y los rotuladores salían en abanico, doce colores colgados en el aire, girando despacísimo.
+
+Me levanté y los fui cogiendo. El rojo. El verde. Uno morado que había llegado hasta la rodilla de Sergio. Los metí en el estuche, cerré la cremallera, lo dejé encima de su libreta y volví a mi silla.
+
+Clic.
+
+Nora tenía la mano estirada hacia donde se le caía el estuche, y el estuche estaba debajo de su mano. Lo miró. Luego me miró a mí. Me dolían las mejillas de aguantarme.
+
+El susto se fue, pero el picaporte no. Se quedó ahí, tibio, a un palmo de la mano, igual que en la plaza con Dani, esperando a ver qué hacía yo con él.
+
+Hugo tiró una bola de papel a la papelera desde la segunda fila y falló por un metro. Yo arrugué un problema que no me salía y lo lancé desde la última fila, sin mirar.
+
+Giré. Fui andando por el pasillo hasta la bola, que flotaba a medio camino, la empujé con la punta del dedo un poco a la izquierda y un poco hacia arriba, y volví a sentarme con los brazos cruzados.
+
+Clic. La bola entró sin rozar el borde.
+
+«¡TOMA!», gritó Hugo, que era de los de Dani y se le olvidó. «¡El Moral, sin mirar!».
+
+Alguien aplaudió. La profesora dijo «Eduardo, haz el favor», pero se le escapaba la risa. Y yo me reí de verdad, con la mano en la boca, con un ataque de los que suben por la tripa, mientras detrás Nora decía entre dientes: «Para».
+
+En el recreo me llevó a la valla de los chicles. Yo no podía dejar de sonreír. Los de segundo, que nunca dejan el balón a los de primero, jugaban a tres metros, y el balón vino rodando. Giré, se lo quité de los pies al más grande y se lo dejé a Nora en los suyos. Clic. El de segundo le dio una patada al aire y se cayó de culo. A Nora se le escapó la risa por la nariz, la corta, y se la tapó con la mano. Luego se le quitó.
+
+«Delante de la gente no, Edu». Me cogió la muñeca del Pulso. «La gente mira. Y luego alguien apunta lo que ha mirado».
+
+«Ha sido increíble».
+
+«Ya lo sé. Lo he visto». Me miró con los ojos un poco desenfocados. «Estás naranja. Naranja entero, sin borde». Y eso, en vez de alegrarla, le arrugó la frente.
+
+El picaporte se fue a la hora de comer, sin avisar.
+
+Esa noche, cenando solo, se me apagó todo. No me enteré de irme. Me desperté con la mejilla en la mesa, al lado del plato y con un pitido en los oídos. En el microondas habían pasado tres minutos. La lámpara del techo parpadeó dos veces sin que nadie tocara el interruptor.
+
+Me dije que era cansancio. Me había levantado a las siete y me había reído más que en todo el mes, y la gente cansada se duerme encima de la tortilla. No quise quedarme en casa. Cogí una bolsa de pipas para bajar a la plaza, y al cerrar la puerta vi por la rendija que la lámpara de la cocina parpadeaba otra vez, dos golpes cortos, de nudillos.
+
+---
+
 ### 10. Dos al cuadrado
 
 El sábado por la noche, solo en mi habitación, con un cronómetro de móvil y una libreta de pastas rojas, me puse a averiguar cuánto cuesta lo que hacía. Se me ocurrió que nadie me había dicho que lo hiciera, y también que nadie me iba a decir que parase.
@@ -356,6 +394,8 @@ El sábado por la noche, solo en mi habitación, con un cronómetro de móvil y 
 Mi libreta se llamaba CUADERNO DE LABORATORIO (nº 1), con letras de rotulador, y en la primera página había escrito: *Hipótesis: la puerta se puede abrir sin miedo.* Debajo, con otra letra: *Preguntas: 1) ¿cuánto cuesta? 2) ¿se puede controlar? 3) ¿a quién más le pasa?*
 
 La tercera no tenía respuesta. Era la que más me dolía. En todo el mundo, hasta donde yo sabía, no había una sola persona a la que le pasara lo mismo que a mí.
+
+Había una cuarta que no escribí, porque la llevaba encima desde el lunes por la noche. Si iba a buscar a mi padre, tenía que saber cuánto me costaba cada paso.
 
 Y lo había buscado. Toda la tarde.
 
@@ -393,7 +433,7 @@ Me senté en el suelo, con la espalda contra la cama y el reloj de bolsillo sobr
 
 Giré.
 
-El ruido se fue, el aire se hizo espeso, el latido me llenó los oídos. Pero esta vez era distinto, porque no había miedo. Era un silencio limpio, como entrar en una habitación recién barrida. Miré el cronómetro del móvil: los números cambiaban despacísimo. Vi la décima de segundo estirarse como un chicle. Me levanté sin esfuerzo, anduve hasta la ventana, volví. Conté en voz alta, y mi voz salió lenta, grave, como la de un disco puesto a una velocidad equivocada:
+El ruido se fue, el aire se hizo espeso, el latido me llenó los oídos. Pero esta vez era distinto, porque no había miedo, ni un susto antes, ni nadie mirando. Era un silencio limpio, como entrar en una habitación recién barrida. Miré el cronómetro del móvil: los números cambiaban despacísimo. Vi la décima de segundo estirarse como un chicle. Me levanté sin esfuerzo, anduve hasta la ventana, volví. Conté en voz alta, y mi voz salió lenta, grave, como la de un disco puesto a una velocidad equivocada:
 
 «Un...».
 
@@ -622,7 +662,7 @@ Se rio media mesa. Se rio la de al lado. Alguien grabó. Hugo dio una palmada en
 
 Noté el calor subirme por el cuello. Y noté, debajo, la puerta.
 
-No estaba asustado. Esa es la parte que menos me gusta contar. Estaba tranquilo, más que en toda la semana. Cogí aire contando cuatro. Lo solté contando seis. El picaporte estaba ahí, tibio, a un palmo de la mano, y esta vez sabía exactamente cuánto quería abrir.
+No estaba asustado. Esa es la parte que menos me gusta contar. Estaba tranquilo, más que en toda la semana. Cogí aire contando cuatro. Lo solté contando seis. El picaporte estaba ahí, tibio, a un palmo de la mano, y esta vez sabía exactamente cuánto quería abrir. Lo había abierto por un estuche, por una papelera y por un balón. Era la primera vez que lo abría contra alguien.
 
 Tres. Ni uno más. Me había costado una noche en el suelo del baño aprender cuánto cuesta un tres.
 
@@ -656,6 +696,54 @@ Terminé el plato despacio. Dejé la bandeja en su sitio, salí andando y, en cu
 
 Nueve minutos. Me desperté con un pitido en los oídos y las yemas de los dedos arrugadas, blancas, de viejo. Había perdido el principio de Ciencias. La profesora ni levantó la vista cuando entré. Todos miraban el móvil por debajo de la mesa, donde el vídeo de Dani ya tenía un montaje con música de circo.
 
+A la salida, Bruno estaba en el banco de cemento del fondo, con los pies en el aire. Me esperaba. Se notaba porque no tenía el móvil en la mano.
+
+Me senté. Esta vez no se movió dos dedos a la izquierda.
+
+«Has sido tú», dijo.
+
+No era una pregunta. Tenía la mentira de siempre a mano, «se le ha resbalado», y me di cuenta de lo cansado que estaba de ella. Una mentira pesa lo suyo cuando la llevas en la mochila desde el día del balón.
+
+«Sí».
+
+Bruno soltó el aire despacio.
+
+«No sé cómo. Estabas en la otra punta y no te has levantado. Y no me lo cuentes, ¿eh? Hoy no. No me lo voy a creer hasta que lo vea con mis ojos y a sesenta fotogramas». Se subió las gafas con el nudillo. «Pero eras el único del comedor que no miraba a Dani. Nadie se come las lentejas tan tranquilo mientras se ríe todo el mundo. Solo el que ya sabía que iba a pasar».
+
+«Lo que decía de mi padre...».
+
+«Ya. Lo de Dani es asqueroso. Lleva cuatro años siendo asqueroso». Se miró las manos. «Y lo tuyo ha sido feo, Edu. Y te ha gustado. Te he visto la cara».
+
+No lo negué. Por una vez, la verdad me salía más barata que lo otro.
+
+«Me ha gustado», dije.
+
+«Por lo menos esta vez no me dices que es un montaje».
+
+Se me cerró la garganta. «Perdona. Lo del patio. Lo de la app de tres euros».
+
+«Sigo enfadado, ¿eh?». Se encogió de hombros. «Pero contigo. Llevo una semana y pico enfadado yo solo en mi cuarto y es un rollo. Enfadado contigo, por lo menos, tengo con quién hablar».
+
+Una sombra se nos puso delante. Nora, con los auriculares al cuello y la mochila colgando de un hombro.
+
+«Delante de todo el comedor», me dijo. «Te dije que delante de la gente no».
+
+«Y yo te dije vale».
+
+«Y yo te dije que eso no era prometer. Mira tú». Se sentó al otro lado sin pedir permiso. Bruno la miró de arriba abajo.
+
+«¿Tú también lo sabes? ¿Lo que sea?».
+
+«Sé que no se lo tiene que hacer a nadie más», dijo Nora. «Y que llevas las gafas sucias».
+
+Bruno se las quitó, las miró a contraluz y se las limpió con la sudadera, con mucha dignidad.
+
+«La espía del CNI», me dijo por encima de ella, sin bajar la voz.
+
+«La espía tiene nombre», dijo Nora.
+
+Antes de llegar a la plaza, Bruno ya había hecho un grupo de tres y le había puesto *LOS DEL GLITCH*. Nora le cambió el nombre por *grupo*, en minúsculas. Bruno se lo volvió a cambiar. Nora lo dejó estar y escribió el primer mensaje: *mañana a la entrada. los tres.* Bruno contestó con un pulgar, Nora le contestó *un pulgar no es una respuesta*, y yo me reí andando por la acera, con el gorro hasta las cejas y los dos discutiendo por escrito a un metro de mí.
+
 Esa noche, en la cama, me reí solo dos veces, con la cara en la almohada.
 
 Después me acordé de la cara de Dani cuando buscaba a quién pegar. Tenía algo que no era rabia, y no quise saber qué. Me di la vuelta. Me di otra. Pasada la medianoche seguía con los ojos abiertos, mirando el techo, y lo de la tarde ya no me hacía ninguna gracia.
@@ -668,9 +756,11 @@ Esa noche no pude dormir, y no era solo por Dani. Me daban vueltas dos frases. U
 
 Mi padre había tenido un taller en el patio de abajo, junto a la relojería, un cuartucho con una mesa de trabajo, sensores, cables, un osciloscopio viejo y una pizarra llena de fórmulas. Cuando se fue, mi abuelo cerró la puerta con llave. Yo no había vuelto a entrar. Nunca me atreví a pedirle la llave.
 
-En el móvil, arriba del todo de mis chats, estaba Nora, con su cuadrado gris y mis dos vistos que pesaban como piedras. Más abajo, Bruno. *En línea.* A las dos y cuarenta y siete de la madrugada, Bruno estaba despierto igual que yo, cada uno en su cama, a cuatrocientos metros. Escribí *perdona*. Me quedé mirando la palabra un rato largo, con el pulgar encima de enviar.
+En el móvil, arriba del todo de mis chats, estaba el grupo, que se volvía a llamar *grupo*. El último mensaje era de Nora, de las doce: *dormid.* Debajo, Bruno. *En línea.* A las dos y cuarenta y siete de la madrugada, Bruno estaba despierto igual que yo, cada uno en su cama, a cuatrocientos metros. Le escribí aparte, a él solo: *perdona*. Me quedé mirando la palabra un rato largo, con el pulgar encima de enviar, y le di.
 
-Bruno se desconectó. Borré *perdona*. Me levanté.
+Contestó en cuatro segundos. *ya me lo has dicho. sigo enfadado. duérmete.* Y luego otro: *contigo.*
+
+No me dormí. Me levanté. Si mi padre había dejado algo en alguna parte, estaba detrás de una puerta a la que yo no me había atrevido a llamar.
 
 A las tres bajé de puntillas por la escalera del bloque, en calcetines, con el móvil de linterna y la llave de repuesto de la tienda, la que mi abuelo guarda en el cajón de la entrada desde que yo era pequeño. La relojería tiene una puerta de atrás que da al patio, al lado de la del taller.
 

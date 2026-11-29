@@ -2,7 +2,7 @@
 
 La relojería de mi abuelo no tiene cartel. Tiene una persiana verde con una mancha de óxido en forma de Sudamérica y una puerta de cristal donde, con letras doradas medio comidas, pone MORAL E HIJO. El hijo hace tres años que no pasa por allí. Mi abuelo no ha cambiado el cristal. Es la única relojería que queda en la comarca: le traen relojes de Antas, de Turre, de Los Gallardos, y una vez al año baja un señor de Bédar con un despertador que no tiene arreglo, solo para que mi abuelo le diga que no tiene arreglo.
 
-Entré con mi llave a las cinco menos diez del viernes. Venía de la asamblea con el Pulso en la muñeca y la voz de la doctora Ibarra todavía metida en la cabeza, diciendo mi nombre por un micrófono que no debía saberlo. El jueves había pasado por delante sin entrar. El viernes necesitaba un sitio donde todo hiciera tic y nada hiciera preguntas.
+Entré con mi llave a las cinco menos diez del viernes. Venía de la asamblea con la voz de la doctora Ibarra todavía metida en la cabeza. El jueves había pasado por delante sin entrar. El viernes necesitaba un sitio donde todo hiciera tic y nada hiciera preguntas.
 
 Doscientos y pico relojes. Péndulos, cucos, despertadores de latón, relojes de pared con flores pintadas en la esfera, uno de estación enorme que mi abuelo salvó de un derribo. Cada uno marcaba su hora y hacía tic a su aire, y todo junto sonaba como un campo de grillos de metal. Era lo único del día que no me daba miedo.
 
@@ -90,13 +90,39 @@ Sonó la campanilla y se fue. Segundero lo siguió con la cabeza hasta que dobl�
 
 «Que es muy viejo». Mi abuelo volvió a ponerse las gafas de lupa. Pero tenía las manos quietas encima del banco, sin coger ninguna herramienta, y mi abuelo no tiene nunca las manos quietas.
 
+Sonó otra vez la campanilla.
+
+El hombre que entró no era de por aquí. En Vera eso se nota antes de que nadie abra la boca. Parecía de cincuenta y pocos, alto y muy recto, con el pelo blanco y espeso peinado hacia atrás y un traje gris de lana sin una arruga. En la calle hacía veinticinco grados y él no tenía ni una gota de sudor, ni en la frente ni en el cuello de la camisa. Yo llevaba la camiseta pegada a la espalda.
+
+«Buenas tardes». Tenía la voz suave, de las que no necesitan subir. Me miró a mí primero y me tendió la mano. A mí no me da la mano nadie. «Tú debes de ser Eduardo. Encantado».
+
+Tenía las manos lisas, sin un callo, más frías que la tienda.
+
+«Venía a que me miraran un reloj», le dijo a mi abuelo. Se tocó la muñeca izquierda con dos dedos, buscando. No llevaba nada. Sonrió y se quedó mirando la muñeca vacía, sin ninguna prisa. «Qué despiste. No tengo».
+
+Mi abuelo se había puesto blanco. No de susto. Blanco de rabia aguantada, que es otro blanco.
+
+«Lo suyo aquí no se arregla, Aurelio».
+
+«Nunca se sabe, Tomás». El hombre recorrió las paredes con la vista, los doscientos y pico relojes, cada uno a su hora. «Tienes la tienda preciosa. Igual que siempre».
+
+Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza, de camarero de hotel, y se fue. Segundero no le siguió con la cabeza. Se le había ahuecado todo el plumaje.
+
+Por el cristal le vi subirse a un coche gris, limpio de concesionario. Le saqué la matrícula sin querer, que es lo que hago con todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. Mil quinientos dieciocho más ocho mil ciento cincuenta y uno, nueve mil seiscientos sesenta y nueve: capicúa a la primera, que no compensaba. JTV: *Jamás Tuvo Verano*.
+
+«¿Quién era?».
+
+«Un cliente». Mi abuelo cogió por fin una pinza. «De los que no pagan».
+
+No entendí nada, y tampoco le di más vueltas. Bastante tenía con el despertador.
+
 Me quedé a ayudarle, que es lo que hacemos juntos desde que mi padre se fue. Él arregla relojes que nadie le ha pedido y yo le paso las pinzas: la de punta fina, la de punta curva, la que lleva cinta aislante en el mango desde que se le rompió en 1987. No hablamos de mi padre. Es lo más parecido a un abrazo que sabemos darnos.
 
 Tenía una pregunta que llevaba tres años sin hacer, sobre lo que le dije a mi padre aquella mañana en el desayuno. Me subió hasta los dientes y se quedó allí. En vez de eso dije otra cosa.
 
 «Abuelo, siempre llego tarde a todo. A las cosas que importan. No llego bien a nada».
 
-Puso el tornillo en su sitio, sopló y me contestó con la misma voz con que me enseñó a atarme los zapatos:
+Puso el tornillo en su sitio, sopló y me contestó:
 
 «Las cosas que llegan a destiempo no llegan mal, Edu. Llegan cuando les toca».
 
@@ -613,6 +639,26 @@ La puerta, vacía.
 Volví a mirar la pantalla. El chico de la puerta, con las manos en los bolsillos y el gesto quieto.
 
 Y lo que me heló, más que verlo allí sin estar, fue su cara. Me miraba con los ojos muy abiertos. Con alivio.
+
+---
+
+Esa noche no encendí el móvil. Me senté en la cama a oscuras, con el Pulso latiendo verde en la muñeca, y me puse a hacer cuentas, que es lo que hago cuando no me puedo dormir.
+
+Un vídeo con ochenta mil visitas. Un amigo desde los cuatro años al que había dejado por mentiroso delante de veinte personas, y que había sonreído para que me saliera bien. Y un chico en una puerta, mirándome, al que no recordaba nadie aunque había estado allí todo el rato.
+
+Eso era lo que no me dejaba tumbarme. Nadie se acordaba de él porque nadie había mirado. Con mi padre había pasado lo mismo. El pueblo dijo que se había ido con otro, lo dijo en una frase y dejó de mirar. Mi madre dejó de preguntar. Mi abuelo decía «cuando sea el momento». Y yo llevaba tres años sumando matrículas para no acordarme de la escalera.
+
+Lo de Garrucha me lo había quitado mi madre de encima el sábado, en el malecón, con azúcar en los dedos. La cabeza se lo había creído. El estómago no. El estómago seguía en aquel desayuno, con la boca llena de galletas, diciéndole a mi padre que no.
+
+Y por la tarde, en el rellano, mi padre me había pedido que no le buscara. Tres años obedeciendo la última cosa que me pidió, por si obedecer era una manera de quererle. A lo mejor no lo era. A lo mejor era la manera más cómoda de no hacer nada.
+
+Me levanté y fui a la ventana. En el patio de luces, la señora Pilar regaba sus geranios. Tres pisos más arriba, la ventana de Nora estaba a oscuras. Saqué el reloj de mi abuelo y lo abrí. Seguía en esa hora, con el segundero quieto.
+
+No había nadie para oírlo. Lo dije igual, en voz alta y bajito, para que fuera una cosa dicha y no solo una idea:
+
+«Voy a encontrar a mi padre».
+
+El reloj no hizo tic. Era un reloj, y no tenía por qué hacerlo. Pero me metí en la cama con los pies helados y la sensación de que alguien, en algún sitio, se acababa de enterar.
 
 ---
 

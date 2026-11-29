@@ -3,7 +3,7 @@
 
 **Regla de oro del libro I: Edu cree que es el único.** No conoce a nadie con un don como el suyo y se lo cuestiona todo: ¿estoy enfermo, estoy loco? Esa soledad es el motor emocional. Solo en el funeral descubre que hay más, y ese descubrimiento desencadena el golpe que abre el libro II.
 
-Narrador: Edu Moral, 12 años. Lugar: Vera (Almería), con Garrucha, el mar y los invernaderos de fondo. Extensión: unas 54.800 palabras. Partes: I (1-7), II (8-13), III (14-24), IV (25-29). Archivos: `capitulos-01-03`, `04-07`, `08-13`, `14-19`, `20-22`, `23-26`, `27-29`.
+Narrador: Edu Moral, 12 años. Lugar: Vera (Almería), con Garrucha, el mar y los invernaderos de fondo. Extensión: unas 58.600 palabras. Partes: I (1-7), II (8-13), III (14-24), IV (25-29). Archivos: `capitulos-01-03`, `04-07`, `08-13`, `14-19`, `20-22`, `23-26`, `27-29`.
 
 **Numeración.** Este esquema usa la numeración actual de 29 capítulos, igual que `personajes.md` (versión 3), `biblia-de-serie.md` y los paneles. Los documentos anteriores a noviembre de 2026 (y algunas notas de `trilogia.md`) usan la antigua de 24. Equivalencias: antiguos 1-5 son 1-5; 6 es 7; 7-14 son 8-15; 15 es 17; 16-19 son 20-23; 20-24 son 25-29. Son nuevos el 6, el 16, el 18, el 19 y el 24.
 
@@ -56,7 +56,7 @@ Interludio III.
 26. **Mi hijo, a cambio de ti.** Corto, a trozos: la Junta reparte horas de vida y cree que es justo; Marcos se borró una noche en que ella le gritaba; el trato, su padre y su hijo a cambio de él. Ibarra reconoce que lo que le enseñó era verdad.
 27. **Hoy es tu cita.** Cronos habla por cuatro bocas con la música de gimnasio de fondo: «Tu abuelo eligió a quién salvar. La Junta no elige. Reparte». Edu no gira el picaporte y calma a Nora con los cinco sentidos. Encuentra la salida y guía a su abuelo por teléfono hasta el callejón. Tomás les presta diez segundos a cada uno, envejece en oro y muere en sus brazos a las 4:17. «Ya voy, mujer. Qué prisa».
 28. **Deja siete.** «Deja siete». El mundo se para sin que Edu haga nada y se mueven siete: Pilar, don Ernesto, Rosa, Marcos, Lía, Iván y Nora. Nora confiesa que es como él y que vino a Vera buscando a Pablo y Leyre, y que se acercó a él por eso. Duele y no se arregla. La idea de Tomás: la página en la que estás no borra las que ya leíste.
-29. **4:18.** Marta: contarle lo que te pasa a quien te cuida está bien. Once archivos y la grabación de los doce minutos: «Hola, campeón. Hoy tenemos doce minutos». Edu dice «RM. Raúl Moral. Mi padre» y entiende que su padre también pagó lo de Dani. Cronos: lo que Tomás daba lo debe ahora Edu, una tanda, veintiún días. Mueren los geranios de Pilar y llega su esquela: 4:17 de esa madrugada. Quedan seis horas y cuarenta y siete minutos. Edu sube sin contar los escalones.
+29. **4:18.** Marta: contarle lo que te pasa a quien te cuida está bien. Catorce archivos y la grabación de los doce minutos: «Hola, campeón. Hoy tenemos doce minutos». Edu dice «RM. Raúl Moral. Mi padre» y entiende que su padre también pagó lo de Dani. Cronos: lo que Tomás daba lo debe ahora Edu, una tanda, veintiún días. Mueren los geranios de Pilar y llega su esquela: 4:17 de esa madrugada. Quedan seis horas y cuarenta y siete minutos. Edu sube sin contar los escalones.
 
 ## Cabos para el libro II
 
@@ -124,3 +124,10 @@ Interludio III.
 - **Nivel A, barato (unas 8 ediciones, unas 1.200 palabras):** la cuenta atrás en los tres interludios y en la tabla del 21, la esquela de don Nicanor (8, 11 y 12), las señales del padre en el 10, y los pequeños ganchos del 5, el 14 y el 17.
 - **Nivel B, medio (tres escenas nuevas, unas 1.300 palabras):** la persecución del 9, la tensión del autobús en el 18 y la cuenta atrás en el 15.
 - **Nivel C, caro:** reordenar la Parte III. Solo si tras A y B sigue flojo.
+
+## Cambios tras comparar con best sellers, noviembre de 2026
+
+- **Misión elegida (7):** al final del capítulo, Edu decide desobedecer el «no me busques» y dice en voz alta, solo en su cuarto: «Voy a encontrar a mi padre». Ecos de una línea en 10, 12, 16 y 18.
+- **Jugar con el don (9):** escena nueva el viernes (estuche de Nora, bola de papel en la papelera, balón robado a los de segundo), con Nora riéndose por la nariz y avisando «delante de la gente no». Apagón de tres minutos esa noche y la lámpara que parpadea. En 11, las lentejas son «la primera vez contra alguien». En 21 la tabla añade las tres filas del viernes, pagadas por RM-0001, y en 29 los archivos pasan de once a catorce.
+- **La pandilla desde el 11:** Bruno ve lo de las lentejas, Edu no lo niega, reconciliación a medias («sigo enfadado, pero contigo»), Nora se suma y nace el grupo de tres. Bruno no quiere explicaciones hasta verlo: en 17 pasa de dudar a creer. Ajustados 12, 14, 15, 16, 17, 18 y 20.
+- **Aurelio con cara (4 y 28):** entra en la relojería sin reloj («Qué despiste. No tengo»), Tomás le despacha («Lo suyo aquí no se arregla, Aurelio»), matrícula 1518 JTV. Reaparece al fondo del funeral, junto a un coche gris, y desaparece.

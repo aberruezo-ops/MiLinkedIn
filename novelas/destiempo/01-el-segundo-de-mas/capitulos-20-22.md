@@ -18,7 +18,7 @@ Cada día alguien distinto. Cada día la misma postura.
 
 Yo ya tenía un nombre para ese alguien, leído en un membrete con una compuerta de acequia: Cronos. La aplicación que nos contaba los pasos tenía también una voz para dictarle gestos a un repartidor.
 
-El jueves quedamos los tres por primera vez: Bruno, Nora y yo. Bruno había pedido «un sitio con wifi que no sea de nadie», así que fuimos a la biblioteca municipal, y fue raro verlos juntos. Bruno hablaba por los dos. Nora lo miraba como se mira un petardo.
+El jueves quedamos los tres después de clase. Bruno había pedido «un sitio con wifi que no sea de nadie», así que fuimos a la biblioteca municipal. Desde las lentejas íbamos juntos a casi todas partes, y desde la noche de las croquetas Bruno ya no era un técnico sin manual. Bruno hablaba por los dos. Nora lo miraba como se mira un petardo.
 
 «Necesito el cuaderno de tu padre», dijo Bruno. «El de verdad, no fotos. Hay páginas con hexadecimal».
 
@@ -250,7 +250,7 @@ Se fue.
 
 «Esto es lo normal. Pulsaciones, pasos, horas de sueño. Lo manda todo el mundo, novecientos y pico chavales. Datos normales». Bajó con el dedo. «Y esto es lo tuyo».
 
-Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una tabla de fechas. La del jueves del balón, 11:52. La de esa misma noche, 23:14. Seis filas seguidas el sábado de la libreta roja. Cada fila llevaba dos cifras y un código: lo que abres, en segundos, y lo que cuesta, en minutos.
+Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una tabla de fechas. La del jueves del balón, 11:52. La de esa misma noche, 23:14. Tres filas de un viernes por la mañana, un segundo cada una, el estuche, la papelera y el balón de los de segundo, con una sola factura apuntada a las nueve y media de la noche: tres minutos. Yo lo había llamado cansancio. Seis filas seguidas el sábado de la libreta roja. Cada fila llevaba dos cifras y un código: lo que abres, en segundos, y lo que cuesta, en minutos.
 
 «Es tu libreta roja», dijo Bruno, «pero escrita por ellos. Con decimales».
 

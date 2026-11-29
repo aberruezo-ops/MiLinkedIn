@@ -45,7 +45,7 @@ Me puso el gorro otra vez, un poco torcido, y se le quedó la mano encima un mom
 
 Se quedó mirándome entre el orgullo y el susto. Creo que era la primera vez que me oía razonar como alguien a quien le pasan cosas.
 
-Me guardé la servilleta en el bolsillo, me calé el gorro y fui.
+Me guardé la servilleta en el bolsillo, me calé el gorro y fui. En el grupo, Bruno había escrito *suerte con la psico*. Debajo, Nora: *no le cuentes nada*. Y Bruno otra vez: *eso no hace falta decírselo. no contar nada es su personalidad*.
 
 ---
 
@@ -179,9 +179,9 @@ Era una respuesta tan razonable que no se me ocurrió seguir preguntando.
 
 Abajo empezaban a encenderse las farolas de la carretera de Garrucha, en fila. El levante movía el tomillo con un ruido de papel.
 
-«En el otro instituto tenía dos amigos», dijo Nora de pronto, sin mirarme. «Un chico y una chica. Hacíamos todo juntos. Un poco como Bruno y tú antes de que dejarais de hablaros».
+«En el otro instituto tenía dos amigos», dijo Nora de pronto, sin mirarme. «Un chico y una chica. Hacíamos todo juntos. Un poco como Bruno y tú, pero sin un vídeo de por medio».
 
-No le había contado nada de Bruno.
+Eso tampoco se lo había contado yo. Se lo habría contado Bruno, que en una semana le había contado a Nora más cosas que a mí en un año.
 
 «¿Y qué pasó?».
 
@@ -206,6 +206,12 @@ Le conté el plan. Lo llamo plan por educación. Los jueves a quinta hora la doc
 «Me fijo en las matrículas. Las puertas vienen de regalo».
 
 Casi se rio. Con Nora, un casi era una fiesta.
+
+«¿Y Bruno?».
+
+«Bruno tiene examen de Tecnología a quinta. Y dice que en un despacho no se mete hasta que no me vea hacerlo con sus propios ojos. Que si no, es allanamiento por fe».
+
+«Muy de técnico».
 
 «Voy contigo», dijo, y ya se estaba colgando la mochila del hombro.
 
@@ -338,9 +344,9 @@ El autobús salió a las ocho y media. Tres clases de primero, la tutora, Salced
 
 Me sonrió. Yo me fui al fondo.
 
-Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz. Bruno con los de Tecnología, sin mirarme. Lucía y sus amigas grabándose un baile en el pasillo. Y Nora, sola, junto a la ventanilla, con el asiento de al lado guardado con la mochila.
+Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz. Bruno con los de Tecnología, que llevaban un dron en una caja y le habían guardado sitio para que lo viera, girándose cada dos minutos a hacerme muecas por encima del respaldo hasta que Salcedo le pitó. Lucía y sus amigas grabándose un baile en el pasillo. Y Nora, sola, junto a la ventanilla, con el asiento de al lado guardado con la mochila.
 
-Cuando llegué a su fila, quitó la mochila sin mirarme. Llevábamos sin hablar desde el patio del jueves. A la altura de Cuevas me pasó un auricular, el que no tenía música, y así hicimos los cuarenta minutos de carretera, entre invernaderos y montes pelados del color del cartón. Con Nora eso era casi una conversación.
+Cuando llegué a su fila, quitó la mochila sin mirarme. Llevábamos sin hablar desde el patio del jueves, ni siquiera en el grupo, donde Bruno se había pasado la noche preguntando *q os pasa* y *hola??* y al final *vale, me hablo yo solo*. A la altura de Cuevas me pasó un auricular, el que no tenía música, y así hicimos los cuarenta minutos de carretera, entre invernaderos y montes pelados del color del cartón. Con Nora eso era casi una conversación.
 
 En la última fila, Dani ponía reguetón, Salcedo pitaba, Dani lo bajaba y lo volvía a subir. Así todo el viaje.
 
@@ -364,7 +370,7 @@ La galería es un túnel excavado a mano hace más de un siglo, con el techo tan
 
 La guía contaba que de aquí sacaban plata y hierro y plomo, que los mineros bajaban con candiles de aceite, que algunos eran niños de nuestra edad. Nadie se rio de eso.
 
-Yo contaba escalones. Ciento ochenta y siete. Doscientos doce. Doscientos cuarenta.
+Yo contaba escalones. Ciento ochenta y siete. Doscientos doce. Doscientos cuarenta. Mi padre había escrito *60 m* en una esquina de su cuaderno. Si él había bajado hasta aquí, yo podía bajar contando.
 
 A los cuarenta metros dejé de oír los pasos de Nora. Estaba parada junto a una bombilla, con una mano en la pared, aunque estaba prohibido, y la otra en el auricular. Tenía la cara blanca.
 
@@ -514,9 +520,9 @@ Le apreté la mano. Ella me la apretó a mí. Con la otra, dentro del bolsillo, 
 
 ### 17. Yo paso el pan
 
-A Bruno lo perdí por una mentira y lo recuperé por una pelea.
+A Bruno lo perdí por una mentira, lo recuperé a medias por unas lentejas y entero por una pelea.
 
-Esa misma tarde, a la salida, Dani me esperaba en el pasillo de las taquillas, con Hugo y con Lucas. Yo iba con el gorro calado y las fotos del expediente quemándome en el bolsillo.
+Esa misma tarde, a la salida, Bruno se había quedado atrás recogiendo el dron de los de Tecnología, y Dani me esperaba en el pasillo de las taquillas, con Hugo y con Lucas. Yo iba con el gorro calado y las fotos del expediente quemándome en el bolsillo.
 
 «Acho, Moral. El mago».
 
@@ -562,7 +568,7 @@ Abrí. Bruno entró, echó el pestillo él mismo y se quedó mirándome, con ese
 
 «Lo he visto. Y esta vez hablo yo, que la otra vez hablaste tú y me contaste una película». Se dio un toque del inhalador. «Te estaba mirando la cara, tío. Y entre un fotograma y otro ya no había cara».
 
-«Fue un reflejo».
+«Fue un reflejo», dije, por costumbre.
 
 «¡NO ME DIGAS REFLEJO!». Le salió un gallo. Bajó la voz. «Me dijiste que el vídeo estaba mal comprimido. Yo edito vídeo, Edu. Me estuve tres noches mirando esos cuarenta fotogramas, pensando que el tonto era yo. Y lo de esta mañana en la mina. Yo no miraba la geoda. Te miraba a ti. Latía cuando tú respirabas».
 
@@ -572,7 +578,11 @@ Abrí. Bruno entró, echó el pestillo él mismo y se quedó mirándome, con ese
 
 Goteaba un grifo. Lo conté: once gotas.
 
-«Llevas tres semanas sin hablarme», dijo, ya sin gritar. «En mi casa no me habla nadie. Que tú también me hicieras eso...». Se encogió de hombros, para quitarle importancia, y le salió al revés.
+«Llevas una semana contándome la mitad», dijo, ya sin gritar. «Te sientas conmigo, te ríes conmigo, y cuando pregunto algo de verdad te pones a mirar matrículas».
+
+«Me dijiste que no te lo contara hasta que lo vieras».
+
+«¡Y me hiciste caso! ¿Desde cuándo me haces caso tú?». Se le fue la rabia de golpe. «En mi casa no me cuenta nadie nada. Que tú también me hicieras eso...». Se encogió de hombros, para quitarle importancia, y le salió al revés.
 
 Y ahí se me acabó la mentira. No me quedaba.
 
@@ -588,7 +598,7 @@ Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
 «El segundo. La primera fue Nora».
 
-«¿La de los cascos? ¿Una que conoces de hace tres semanas?».
+«¿Nora lo sabe todo? ¿Desde antes de las lentejas?». Se quedó con la boca abierta. «¿Una que conoces de hace tres semanas? ¿Y en el grupo hacíais como que nada?».
 
 «Es que ella no se iba a reír».
 
@@ -596,7 +606,7 @@ Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
 «Perdón. De verdad».
 
-«Que vale, pesado». Me dio un puñetazo flojo en el hombro. Luego otro, menos flojo. «Ese por las tres semanas».
+«Que vale, pesado». Me dio un puñetazo flojo en el hombro. Luego otro, menos flojo. «Ese por la mitad que no me contabas».
 
 Me reí. Me dolía el labio.
 
@@ -666,7 +676,7 @@ Cuando volví de casa de Bruno, le pedí a mi madre el número de Íñigo. Estab
 
 «Le va a hacer ilusión», dijo. Y ya de espaldas: «Y le va a doler».
 
-*Hola, soy Edu.* Tardé veinte minutos en escribir eso. La respuesta llegó en catorce segundos.
+*Hola, soy Edu.* Tardé veinte minutos en escribir eso. Un paso más, pensé, y le di a enviar. La respuesta llegó en catorce segundos.
 
 *Edu. Hola. Sí. Claro que sí. ¿Quieres que nos veamos? Puedo ir yo. O vienes. Perdona, escribo mucho. Estoy nervioso.*
 
@@ -674,7 +684,7 @@ Lo leí con la voz de Íñigo, rápida y sin puntos, y se me hizo un nudo.
 
 ---
 
-El autobús de Mojácar salía a las diez y cuarto. Nora ya estaba en la parada. Le había dicho por mensaje que iba, ella había contestado *a qué hora*, y ahí estaba: no preguntaba si podía, aparecía.
+El autobús de Mojácar salía a las diez y cuarto. Nora ya estaba en la parada. Lo había dicho en el grupo. Bruno contestó que los sábados le tocaban sus primos de Cuevas, que eran la mitad de sus suscriptores y no perdonaban. Nora había contestado *a qué hora*, y ahí estaba: no preguntaba si podía, aparecía.
 
 En el autobús viajaba una señora con una gallina viva en una caja de cartón. Lo juro. La carretera tiene curvas y yo me mareo, y a mitad de camino me puse verde. Nora me pasó una bolsa sin decir nada. La señora se giró y me dio un caramelo de menta.
 

@@ -354,6 +354,8 @@ Se encogió de hombros. Tenía los ojos rojos.
 
 Se fue antes de que yo pudiera contestar. Mejor. No habría sabido.
 
+Por encima de su hombro, al fondo del cementerio, junto a la verja, había un coche gris aparcado a la sombra de un ciprés, y al lado un hombre alto y muy recto, de traje gris, con el pelo blanco peinado hacia atrás. Con aquel sol a mí se me pegaba la camisa, y él no tenía ni una gota de sudor en la frente. Le conocí de la tienda. El señor sin reloj. Aurelio. No miraba la caja. Me miraba a mí. Parpadeé, y junto al coche gris ya no había nadie.
+
 Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el banco del polígono casi no nos habíamos hablado.
 
 Bajaron la caja con cuerdas. Yo miraba la madera y pensaba una tontería: que dentro no cabía. Que unas manos como las suyas no podían caber en algo tan estrecho.
@@ -552,7 +554,7 @@ Aquel martes estábamos los tres. Bruno, en el suelo, con el portátil. Nora, se
 
 «¿El qué?».
 
-«Cuando no sabe dónde estás, la app hace lo que hacen las máquinas cuando no saben: grabarlo todo. Desde el primer día que la instalaste en el móvil, antes de las pulseras. Lo guarda en una carpeta escondida». Tragó saliva. «Tengo once archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero el primero...».
+«Cuando no sabe dónde estás, la app hace lo que hacen las máquinas cuando no saben: grabarlo todo. Desde el primer día que la instalaste en el móvil, antes de las pulseras. Lo guarda en una carpeta escondida». Tragó saliva. «Tengo catorce archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero el primero...».
 
 «El de la cocina».
 
@@ -623,7 +625,7 @@ Bruno bajó la vista. Ya había hecho la cuenta hacía semanas y esperaba a que 
 
 Nora cerró la libreta despacio.
 
-Y las lentejas. Los nueve minutos del comedor llevaban el mismo código. Mi padre había pagado mi venganza.
+Mi padre había pagado el estuche de Nora y la bola de papel en la papelera. Y las lentejas. Los nueve minutos del comedor llevaban el mismo código. Mi padre había pagado mi venganza.
 
 Me senté en el suelo.
 
