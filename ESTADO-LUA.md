@@ -25,6 +25,11 @@ Cuentos para colorear de 4 a 8 años, firmados como Alex Berruezo. Descripción 
 - Personaje nuevo: Robin (`kind='robin'` en `animales.py`). Bicho escondido: Tato, el caracol.
 - Pendiente: que el autor lea y apruebe el cuento; confirmar que Robin es de pelo corto (se supuso); volúmenes V y VI, todavía sin escribir.
 
+## Volumen V · «Lúa y la Navidad» (`libro-lua5/`)
+- Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
+- Bicho escondido: Rojillo, el petirrojo. Tilo aparece dormido (los erizos hibernan; la guía lo explica).
+- Pendiente: que el autor lea y apruebe el cuento. Para una Navidad es mejor publicarlo antes de mediados de noviembre, así que si no entra este año, dejarlo para el siguiente. Volumen VI, todavía sin escribir.
+
 ## Personajes
 Lúa, gatita gris. Raspi, gata parda atigrada. Neu, gata blanca de pelo corto. Hera, labradora color chocolate con el hocico canoso y collar rojo. Tilo, erizo (volumen III). Robin, gatita blanca y negra muy menuda, de pelo corto, mancha negra en el ojo y la oreja izquierdos y en el lomo, sin colmillos de arriba (volumen IV). Tato, caracol escondido (IV).
 

@@ -29,5 +29,9 @@ Trata: el miedo a lo nuevo y a lo diferente, los rumores, los motes, pedir perd�
 Llega al jardín Robin, una gatita blanca y negra, muy menuda, sin colmillos de arriba, independiente y monísima. Lo hace todo ella sola, hasta que las bellotas de Nuez ruedan bajo el cobertizo, por una rendija donde solo cabe alguien muy pequeña. Robin entra con un hilo atado a Lúa y con la ayuda del olfato de Tilo, y descubre que ser independiente no es hacerlo todo sola.
 Trata: ser pequeño sin ser menos, la autonomía, ayudar sin quitar y dejarse querer. 21 escenas, un caracol escondido en cada una y 20 páginas de pasatiempos. 80 páginas.
 
+**Volumen V. Lúa y la Navidad**
+Lúa quiere regalar algo a cada amigo, pero no tiene dinero ni tienda. Recorta una estrella de papel para cada uno con algo bonito escrito, se compara con los regalos enormes de las casas y se siente pequeña, hasta que llega Trébol, que esta Nochebuena está sola. Tilo, el erizo, duerme todo el invierno y nadie lo despierta: lo abrigan con hojas y le dejan una estrella en la puerta.
+Trata: regalar con cariño, no compararse, no dejar a nadie solo y cuidar a quien duerme. 21 escenas, un petirrojo escondido en cada una, actividades navideñas y 20 páginas de pasatiempos. 80 páginas.
+
 ## Texto corto para redes o tienda
 Lúa es gris, y por eso nadie la deja jugar. Hasta que descubre todo lo que vale. Una serie de cuentos para colorear sobre ser distintos, esperar, equivocarse y crecer juntos. Para leer y pintar en familia, de 4 a 8 años.
