@@ -121,7 +121,7 @@ Se le iluminó la cara de verdad. «La app la hizo gente que no ha tenido doce a
 
 Después, entre la pregunta de si tenía mascotas y la de si me gustaba leer, me preguntó por mi abuelo.
 
-«La relojería de al lado del mercado, ¿verdad? Una vez le llevé un reloj de mi madre. Lo abrió con la lupa en el ojo, me dijo que no tenía arreglo y no me cobró. Le insistí y me dijo: "Señora, lo que no se puede arreglar no se cobra"».
+«La relojería de al lado del mercado, ¿verdad? Una vez le llevé un reloj de niño, de plástico. Lo abrió con la lupa en el ojo, me dijo que no tenía arreglo y no me cobró. Le insistí y me dijo: "Señora, lo que no se puede arreglar no se cobra"».
 
 Era una frase de mi abuelo. La había oído cien veces. Me dio una rabia muy rara oírla en su boca, como cuando alguien se pone tu chaqueta sin pedírtela.
 
@@ -149,7 +149,7 @@ La doctora Ibarra la miró. Después me miró a mí y me puso una mano en el hom
 
 Salí al pasillo. Había gente, timbres, taquillas. No oí nada.
 
-Nadie en aquel instituto sabía cómo se llamaba mi padre. Yo no lo había dicho nunca. Y lo de contar segundos en voz baja, «uno, dos, tres», con los labios casi cerrados, era un truco que él me enseñó cuando yo era pequeño, y desde entonces era donde iba a parar todo mi miedo.
+En el instituto todos sabían lo de mi padre, pero nadie decía su nombre. Decían «tu padre», o cosas peores. Yo no lo había dicho nunca. Y lo de contar segundos en voz baja, «uno, dos, tres», con los labios casi cerrados, era un truco que él me enseñó cuando yo era pequeño, y desde entonces era donde iba a parar todo mi miedo.
 
 No se lo había contado a nadie. Nunca.
 
@@ -311,7 +311,7 @@ Contó con los dedos, sin prisa. «Cuatro. En tres años. Cuatro grupos de clase
 
 «Por trabajo». Y después de un silencio tan largo que pensé que ya no iba a decir nada más: «Y porque a veces es mejor irse antes de que te echen de menos».
 
-No entendí la frase. La entendí meses después, en un cementerio.
+No entendí la frase. La entendí semanas después, en un cementerio.
 
 «Pues aquí no te vayas», le dije, y me puse rojo hasta el cuello.
 
@@ -499,7 +499,7 @@ Se le quedó la mano en el aire.
 
 «Mamá».
 
-«Nada, cariño. Es... estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, igual que quien dice una mentira que repite desde hace mucho. «Duerme. Hoy no vas al instituto. Voy a pedir una cita con el médico».
+«Nada, cariño. Es... estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, igual que quien dice una mentira que repite desde hace mucho. «Duerme. Mañana no vas al instituto. Voy a pedir una cita con el médico».
 
 Me llevó a la cama. Me tapó. Salió dejando la puerta entreabierta, y oí cómo cerraba el pestillo del baño y abría el grifo para que yo no oyera que lloraba.
 
@@ -517,7 +517,7 @@ Blanco como el de una persona de setenta años.
 
 Estuve dos días sin ir.
 
-El lunes mi madre me llevó al centro de salud. La médica, una mujer joven que escribía en el ordenador sin mirar el teclado, me tomó el pulso: sesenta y ocho. Normal. Mi madre dijo «el sábado tenía cuarenta y dos» y la médica la miró por encima de las gafas.
+El lunes mi madre me llevó al centro de salud. La médica, una mujer joven que escribía en el ordenador sin mirar el teclado, me tomó el pulso: sesenta y ocho. Normal. Mi madre dijo «el otro día tenía cuarenta y dos» y la médica la miró por encima de las gafas.
 
 «Lo habrá cogido mal, con los nervios».
 
@@ -668,7 +668,7 @@ Después me acordé de la cara de Dani cuando buscaba a quién pegar. No era de 
 
 ### 12. Lo que escondía la relojería
 
-Esa noche no pude dormir, y no era solo por Dani. Me daban vueltas dos frases. Una de mi abuelo, del día del reloj: *Tu padre cambiaba de tema con el mismo gesto que tú.* Y otra de la doctora: *Raúl contaba segundos.*
+Esa noche no pude dormir, y no era solo por Dani. Me daban vueltas dos frases. Una que me decía mi madre cuando yo era pequeño: *Cambias de tema con el mismo gesto que tu padre.* Y otra de la doctora: *Raúl contaba segundos.*
 
 Mi padre había tenido un taller en el patio de abajo, junto a la relojería, un cuartucho con una mesa de trabajo, sensores, cables, un osciloscopio viejo y una pizarra llena de fórmulas. Cuando se fue, mi abuelo cerró la puerta con llave. Yo no había vuelto a entrar. Nunca me atreví a pedirle la llave.
 
@@ -688,7 +688,7 @@ Di otro paso. Tac. Otro. Tac.
 
 Me entró una risa nerviosa que tuve que tragarme. Era como andar por dentro de un corazón, como si la tienda me hubiera reconocido y me acompañara por el pasillo de puntillas para no despertar a nadie.
 
-Probé la llave en la puerta del taller. No giraba. Miré por el ojo de la cerradura: la mesa de trabajo tapada con una sábana, la silla de ruedas de mi padre girada hacia la puerta, como si alguien acabara de levantarse, y la pizarra borrada, gris de tiza vieja.
+Probé la llave en la puerta del taller. No giraba. Miré por el ojo de la cerradura: la mesa de trabajo tapada con una sábana, la silla de escritorio de mi padre, la de ruedas, girada hacia la puerta, como si alguien acabara de levantarse, y la pizarra borrada, gris de tiza vieja.
 
 «Detrás del grande», dijo una voz muy bajita, que sonó por dentro, como un pensamiento que no era mío.
 
@@ -968,7 +968,7 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 > ○ Sí, recuérdamelo
 > ○ No, gracias
 >
-> *Tu próxima sesión con la doctora Ibarra es el martes a las 10:00.*
+> *Tu próxima sesión con la doctora Ibarra es el viernes a las 10:00.*
 
 ---
 

@@ -60,7 +60,7 @@ Segundero se le había subido al hombro.
 
 Me dolió la garganta.
 
-«Lo supe al segundo. Lo que no sabía era decirlo. En mi casa, de chico, no se decía nada. Así que acabé el reloj, que era el suyo, uno de pulsera que le regalé cuando hizo la mili y que llevaba años parado. Se lo puse en la mano y le dije: "A mí me da igual la hora que marques, con tal de que andes"».
+«Lo supe al segundo. Lo que no sabía era decirlo. En mi casa, de chico, no se decía nada. Así que acabé el reloj, que era el suyo, uno de pulsera que le regalé cuando acabó la carrera y que llevaba años parado. Se lo puse en la mano y le dije: "A mí me da igual la hora que marques, con tal de que andes"».
 
 «Eso es bastante bonito».
 
@@ -134,7 +134,7 @@ Se quedó quieta mirándome. Luego vino hacia mí muy deprisa, y por un segundo 
 
 Y entonces me abrazó tan fuerte que me hizo daño en las costillas, y se echó a llorar contra mi pelo, y me besó el mechón blanco.
 
-Ya en casa, con las torrijas en la mesa, me dijo cómo iba a ser. Un mes sin salir, salvo al instituto y a casa del abuelo. El móvil, en el cuenco de las llaves, y yo sabía que el cuenco era suyo. Y el domingo, una conversación de verdad, los dos, sin que ninguno se levantara de la mesa.
+Ya en casa, con las torrijas en la mesa, me dijo cómo iba a ser. Un mes sin salir, salvo al instituto y a casa del abuelo. El móvil, en el cuenco de las llaves, y yo sabía que el cuenco era suyo. Y el domingo que viene, una conversación de verdad, los dos, sin que ninguno se levantara de la mesa.
 
 «No te castigo por enfadarte conmigo», dijo. «Tenías motivos. Te castigo por desaparecer. En esta casa ya no desaparece nadie más».
 
@@ -184,11 +184,11 @@ Segundero bajó del respaldo, cogió con el pico el tornillo más pequeño de la
 
 Cuando ya me iba, me agarró de la muñeca.
 
-«La llave del cuarto de tu padre. Ya has entrado por la esfera del reloj, que es la puerta de atrás. La de delante la guardé la noche que se fue, en la tienda, en uno de los sobres de reparación. No te voy a decir en cuál. Si sabes cuál es, es que te toca entrar. Si no, mejor». Me apretó un poco. «Ahí dentro hay un aparato que hizo él solo. No lo enciendas tú. Que lo mire ese amigo tuyo, el de los rizos».
+«La llave del cuarto de tu padre. Ya has entrado por la esfera del reloj, que es la puerta de atrás. La de delante la guardé la noche que se fue, en la tienda, en uno de los sobres de reparación. No te voy a decir en cuál. Si sabes cuál es, es que te toca entrar. Si no, mejor». Me apretó un poco. «Ahí dentro hay un aparato que hizo él solo. No lo enciendas tú. Que lo mire ese amigo tuyo, el de las gafas azules».
 
 «¿Conoces a Bruno?».
 
-«Lleva seis años comiéndose mis rosquillas. Conozco a Bruno». Me miró con sus ojos grises, muy claros y muy cansados. «Y otra cosa, que no la voy a repetir. Si me pasa algo, sube a ver a Pilar».
+«Lleva ocho años comiéndose mis rosquillas. Conozco a Bruno». Me miró con sus ojos grises, muy claros y muy cansados. «Y otra cosa, que no la voy a repetir. Si me pasa algo, sube a ver a Pilar».
 
 «¿A Pilar? Si la vi el otro día. Si te llama Tomasico».
 
@@ -381,7 +381,7 @@ En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tama
 
 Bruno le dio vueltas una hora con las manos a la espalda, sin tocarlo. Al final acercó la linterna del móvil al cristal. La luz entró por un lado y salió por tres, partida.
 
-«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se rascó los rizos. «Acho, tu padre estaba fatal. En el buen sentido».
+«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se subió las gafas con el nudillo. «Acho, tu padre estaba fatal. En el buen sentido».
 
 Catorce veces había bajado mi padre a la geoda. No bajaba a mirar. Bajaba a buscar un trozo.
 
@@ -561,7 +561,7 @@ No contestó.
 
 «¿Y la máquina?», dijo Bruno. Le podía la curiosidad más que el miedo.
 
-«La diseñó el padre de Edu, para medir. Otros la hicieron crecer para otra cosa. Cuando él se enteró, vino aquí una tarde con un cuaderno y ya no salió». Señaló el trozo de campana. «Está debajo de eso. En la Vera de arriba».
+«La diseñó el padre de Edu, para medir. Otros la hicieron crecer para otra cosa. Cuando él se enteró, vino aquí una tarde con un cuaderno y ya no salió». Señaló el trozo de campana. «Está debajo de eso. En la Vera de antes».
 
 Lo sabía. La había visto en el cristal de la geoda.
 

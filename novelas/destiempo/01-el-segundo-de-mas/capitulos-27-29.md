@@ -62,7 +62,7 @@ En la muñeca, la pulsera muerta marcó de pronto 141.
 
 «Eso es», dijo el del chaleco, muy bajito. «Así. Asústate un poco más».
 
-Y lo entendí. Los cuatro, la calle, el dolor de Nora, todo era para mí. No me podían empujar, pero sabían lo mismo que yo: que con miedo la puerta se abre sola.
+Y lo entendí. Los cuatro, la calle, el dolor de Nora, todo era para mí. No me podían empujar, pero sabían lo mismo que yo: que cuando el miedo me saca de mí, cuando dejo de estar aquí, la puerta se abre sola.
 
 Solté el picaporte.
 
@@ -106,7 +106,7 @@ Cerró los ojos. Yo cerré los míos y respiré con ella, y noté que mi corazó
 
 Abrió los ojos, rojos y enormes.
 
-«Chocolate. El del termo de tu abuelo».
+«Chocolate. El del termo de mi tía».
 
 Y se le fue. Lo vi retirarse como aquella tarde en el cerro. Se quedó sentada en el suelo, temblando, con la cara llena de lágrimas, y las manos le fueron cogiendo color.
 
@@ -420,7 +420,7 @@ No contesté.
 
 Tragó. Miró la libreta de colores que llevaba en el bolsillo del abrigo, como si allí tuviera apuntado lo que venía ahora.
 
-«Hay más. Tenía dos amigos en Zaragoza. Pablo y Leyre. Les dije lo que éramos y en menos de un mes ya no estaban. La policía dijo que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso vinimos a Vera. Por eso me puse en la ventana. Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
+«Hay más. Lo de mis amigos de Zaragoza, los que te conté. Se llamaban Pablo y Leyre. No te dije que eran como nosotros. Sus padres dijeron que se habían mudado y la policía, que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso vinimos a Vera. Por eso me puse en la ventana. Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
 
 Me acordé de la geoda. De lo rápido que había bajado ella. De cómo miraba el suelo y no el cristal.
 
@@ -468,7 +468,7 @@ Miró a los chicos uno por uno, a la trenza, al rapado, a Marcos, a Nora, y lueg
 
 Miré la caja, allí abajo, con la luz ámbar encima.
 
-Él seguía en la suya. En la del termo de cuadros y la rebeca verde. En la de la tienda a las cinco menos diez. Esas páginas ya estaban leídas y no se iban a ir a ningún sitio.
+Él seguía en la suya. En la del termo de cuadros y la rebeca gris. En la de la tienda a las cinco menos diez. Esas páginas ya estaban leídas y no se iban a ir a ningún sitio.
 
 Miré a la chica de la trenza. Al rapado. A Marcos. A los tres viejos. A Nora, con los auriculares colgando.
 
@@ -544,7 +544,7 @@ Aquel martes estábamos los tres. Bruno, en el suelo, con el portátil. Nora, se
 
 «¿El qué?».
 
-«Cuando tu pulsera pone SIN SEÑAL, la app no sabe qué pasa. Y hace lo que hacen las máquinas cuando no saben: grabarlo todo. Lo guarda en una carpeta escondida del móvil». Tragó saliva. «Tengo nueve archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero el primero...».
+«Cuando tu pulsera pone SIN SEÑAL, la app no sabe qué pasa. Y hace lo que hacen las máquinas cuando no saben: grabarlo todo. Lo guarda en una carpeta escondida del móvil». Tragó saliva. «Tengo once archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero el primero...».
 
 «El de la cocina».
 

@@ -218,7 +218,7 @@ Se lo conté. La luz de miel. El mar duro. La ola colgada contra el espigón. La
 
 «No es un videojuego, Bruno».
 
-«Ya lo sé. Por eso da más miedo». Se rascó los rizos. «En los videojuegos, cuando encuentras un nivel oculto, es porque alguien lo ha puesto ahí para que lo encuentres».
+«Ya lo sé. Por eso da más miedo». Se subió las gafas con el nudillo. «En los videojuegos, cuando encuentras un nivel oculto, es porque alguien lo ha puesto ahí para que lo encuentres».
 
 Yo todavía le doy vueltas a esa frase.
 
@@ -268,7 +268,7 @@ Jueves, 14:12. Tres segundos. Nueve minutos.
 
 A las dos y doce, los jueves, estamos en el comedor. Ese jueves había lentejas. Dani acababa de ponerse de pie con la bandeja para imitar a mi padre delante de todos, con la mano floja y la voz aguda, y yo había estirado tres segundos a propósito, por primera vez en mi vida a propósito, y le había volcado la bandeja encima. Se rio toda la clase. Por una vez no se reían de mí.
 
-Esa noche me dormí contento.
+Esa noche me había reído solo en la cama, antes de que dejara de hacerme gracia.
 
 Y ahí estaba la risa, apuntada. Nueve minutos. Y en la columna de *paga*, un código que no era el mío: RM-0001. Alguien que no estaba en el comedor, que no conocía a Dani ni sabía lo de las lentejas, había pagado para que veinte chavales se rieran de un niño manchado. Me entraron ganas de vomitar el zumo.
 
@@ -368,7 +368,7 @@ Por eso me dolió tanto ver a mi madre de espaldas, buscando cómo no decirme al
 
 Se volvió. Tenía la cara que pone cuando le toca dar una mala noticia en la sala de espera: serena por fuera.
 
-«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo él. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Lo sabía a medias, que es la peor forma de saber algo. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
+«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, pero me lo había pedido él la noche antes. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Lo sabía a medias, que es la peor forma de saber algo. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
 
 No dije nada. Ella siguió, como quien ya ha empezado a bajar una cuesta y no puede frenar.
 
@@ -456,7 +456,7 @@ En una noche me había quedado sin madre, sin abuelo, sin Nora, sin teléfono y 
 
 Tardé casi dos horas en llegar al Salar de los Canos. Es una laguna salada detrás de la playa de Vera, donde de noche no va nadie, con una orilla de costra blanca que cruje como pisar galletas y una pasarela de madera hasta una caseta para mirar pájaros. Me senté al final, con la espalda en la barandilla. Saqué el reloj de bolsillo. Andaba, tan tranquilo.
 
-Tenía el picaporte a un palmo. Lo notaba mejor que nunca, tibio, casi amable. Pensé: *si giro y no cierro. Si giro y me quedo. Allí al menos hay alguien que levanta la mano.*
+Tenía el picaporte a un palmo. Pensé en mi padre al otro lado, levantando la mano. Y luego pensé en mi madre en la cocina, con el teléfono en la mano y sin saber dónde estaba yo.
 
 No giré.
 

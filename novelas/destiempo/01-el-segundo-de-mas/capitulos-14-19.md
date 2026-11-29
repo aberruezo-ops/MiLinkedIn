@@ -63,7 +63,7 @@ No sé por qué se lo dije. Sí lo sé: con ella las verdades pequeñas se escap
 
 «Vale». Peló una mandarina. «Entonces pregunto yo y tú me dices si es una pregunta buena o mala. Una buena te hace pensar algo que no habías pensado. Una mala solo quiere sacarte una respuesta. Yo hago de las dos. Es mi trabajo. Pero prefiero que sepas distinguirlas».
 
-Eso era lo peor de la doctora Ibarra. Te enseñaba el truco y el truco seguía funcionando.
+Eso era lo que me desconcertaba de la doctora Ibarra. Lo que te enseñaba funcionaba de verdad.
 
 «Primera. ¿Qué te asusta más de lo que te pasa: que te pase, o que te pase a ti solo?».
 
@@ -195,7 +195,7 @@ No le había contado nada de Bruno.
 
 Tardó mucho en contestar.
 
-«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. En el grupo de clase pusieron un mensaje y luego nadie se acordó de poner otro. A las dos semanas era como si no hubieran existido». Me miró por fin. «Lo de la psicóloga te lo digo. Eso no me lo vuelvo a callar».
+«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. En el grupo de clase pusieron un mensaje y luego nadie se acordó de poner otro. A las dos semanas era como si no hubieran existido». Me miró por fin. «Lo de la psicóloga te lo digo. Eso no me lo vuelvo a callar». Se mordió el labio. «Y no es por ser psicóloga, ¿eh? En Zaragoza, después, mi madre me llevó a otra y me ayudó un montón. Es por esta. Por la del jersey verde».
 
 «¿Qué cosa les contaste?».
 
@@ -740,7 +740,7 @@ Nora se puso blanca. Íñigo la borró con el pulgar, apagó el móvil del todo 
 
 «La última vez que lo vi», dijo, «fue la semana antes. Vino un domingo y me dejó esto».
 
-Sacó del bolsillo de la camisa un pañuelo doblado y lo abrió entre las tostadas. Era un reloj de pulsera de hombre, antiguo, de acero, con la correa de cuero gastada y la esfera blanca. Mi abuelo me había hablado alguna vez del reloj de la mili de mi padre. Era ese. No hacía falta que nadie me lo dijera.
+Sacó del bolsillo de la camisa un pañuelo doblado y lo abrió entre las tostadas. Era un reloj de pulsera de hombre, antiguo, de acero, con la correa de cuero gastada y la esfera blanca. Mi abuelo me había hablado alguna vez del reloj que le regaló a mi padre cuando acabó la carrera. Era ese. No hacía falta que nadie me lo dijera.
 
 Estaba parado. A la misma hora que el del abuelo, que llevaba yo en el bolsillo.
 

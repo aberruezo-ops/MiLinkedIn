@@ -352,7 +352,7 @@ Los siete son: la señora Pilar, don Ernesto, Rosa, Marcos, Lía, Iván y Nora. 
 
 **Cara.** Alto, con el pelo rizado y canoso, barba bien recortada, camisas de lino arremangadas, manos manchadas de tinta.
 
-**Papel.** En el libro I guarda el reloj de la mili de Raúl. En el libro II es un adulto más buscando a Raúl, y la prueba para Edu de que su padre no dejó a nadie por nadie.
+**Papel.** En el libro I guarda el reloj que Tomás le regaló a Raúl al acabar la carrera. En el libro II es un adulto más buscando a Raúl, y la prueba para Edu de que su padre no dejó a nadie por nadie.
 
 ---
 
