@@ -66,3 +66,57 @@ Interludio III.
 - La K del reloj, la pared de letras del taller y Chronos y Kairós (ver `trilogia.md`, 2 ter).
 - La geoda como puerta.
 - Pistas sin salida en el libro I, que deben tenerla en el II: el señor de la Junta, el 0388, Marcos «en el filo», el pescador del capítulo 20.
+
+---
+
+## Plan de tensión (propuesta de noviembre de 2026, pendiente de aprobar)
+
+**Diagnóstico.** La idea engancha, pero el motor arranca tarde: no hay reloj contra el que corra Edu hasta el último capítulo, el peligro directo llega en el 20, el coste del don no se ve hasta el 21, hay una escena de acción cada nueve capítulos y la Parte III (19.000 palabras) es casi toda conversación. Además, el pulido de estilo quitó la mayoría de los ganchos de cierre.
+
+**Cinco piezas nuevas, todas pequeñas y apoyadas en lo ya escrito**
+1. **La cita (cuenta atrás visible).** Desde el Interludio I, Bienestar+ marca una «cita de bienestar» para Edu con una cuenta atrás en días (orientativo: 40 en el Interludio I, 27 en el II, 6 en el III). La cita es el día del polígono (cap. 27), cuando Cronos dice «hoy es el día». Se ve en los interludios, que ya son piezas gráficas. Es distinta del plazo de veintiún días del final, que abre el libro II.
+2. **La esquela escalonada.** Primera esquela, en el 8, con el nombre de un vecino que Edu conoce de vista, don Nicanor, el del estanco, y una hora. A esa hora Edu lo ve sentarse en un banco y envejecer de golpe. Marta lo cuenta en la cena porque llegó a Urgencias. La esquela de Tomás («Deja siete») y la de Pilar ya no sorprenden por inocentes: el lector sabe que anuncian un cobro.
+3. **La persecución con la mecánica del Pulso.** Hacia el final del 9, un hombre con auricular blanco les sigue desde el cerro. El Pulso delata el pulso de Edu, así que el miedo le hace visible y calmarse (cuatro dentro, seis fuera) le esconde: SIN SEÑAL. Se repite, más grande, en el 18, el 20 y el 25. Es el efecto Zenón de `trilogia.md` 2 quater.
+4. **La señal del padre en cada estirón.** Cada vez que Edu estira el tiempo aparece algo pequeño que no entiende: una lámpara que parpadea, un reloj que se para, un número en un cristal empañado. En las pruebas del 10 se hace en escalera hasta el «NO MÁS». Cuando en el 29 se entiende, se entiende todo el recorrido.
+5. **Un gancho por capítulo, variado.** No la fórmula «Lo supe diez minutos después», sino una pregunta, una imagen, una amenaza o una frase cortada, distinta cada vez.
+
+**Capítulo a capítulo**
+
+| Cap. | Qué amenaza | Gancho de cierre | Cambio |
+|---|---|---|---|
+| 1 | La encuesta, el balón | El tic del reloj | Ninguno |
+| 2 | Doce minutos perdidos, la silla tibia | Nora en la ventana | Ninguno |
+| 3 | Ibarra sabe su nombre | Su nombre por el micrófono | Ninguno |
+| 4 | Ernesto asustado, Tomás oculta algo | «¿Cuántos minutos?» | Ninguno |
+| 5 | Dani, la ansiedad | Un hombre con auricular, parado en la calle, mirando su ventana | Una línea final |
+| 6 | La ola, Iván | Lo del «no me busques» | Ninguno |
+| 7 | El vídeo, la amistad rota | El chico en el fondo | Cuenta atrás en el Interludio I |
+| 8 | Ibarra | Esquela de don Nicanor con hora y la caída que Edu ve | Escena nueva corta (unas 300 palabras) |
+| 9 | La geoda como pregunta de Nora | Persecución desde el cerro, SIN SEÑAL | Escena nueva (unas 450 palabras) |
+| 10 | Las pruebas, el reflejo | «NO MÁS», con una señal del padre tras cada prueba | Ajuste (unas 150 palabras) |
+| 11 | Las lentejas, Marcos | Edu se ríe y luego no | Marta cuenta en la cena lo de don Nicanor (unas 150 palabras) |
+| 12 | El cuaderno | Marta firma | La tabla de esquelas incluye a don Nicanor y una fila sin nombre |
+| 13 | El desayuno, la lluvia parada | «No se fue nunca» | Cuenta atrás en el Interludio II |
+| 14 | Ibarra y su hijo | La cita pendiente en la tableta | Una línea |
+| 15 | El expediente | Edu paga tres segundos | Convertir los cincuenta minutos de la charla en cuenta atrás visible, con casi pillados |
+| 16 | La geoda, el pánico | La geoda late | Ninguno |
+| 17 | La cena de Bruno, el hackeo | Una alerta: alguien ha visto a Bruno | Una línea |
+| 18 | Mojácar | Si va bien: huir de alguien en el autobús | La merienda queda como remanso tras una persecución breve (unas 350 palabras) y se recorta lo demás |
+| 19 | Dani y su padre | Empiezan a seguirle | Ninguno |
+| 20 | El autobús de Garrucha | Mechón blanco | Ninguno |
+| 21 | RM y la cita | «Saluda a Bruno» | La tabla de Bruno muestra la cita y la cuenta atrás |
+| 22 | La huida, el Salar | El cronómetro, 8:43 | Ninguno |
+| 23 | El abuelo, el castigo | Tomás: «Esta semana» | Ninguno |
+| 24 | La llave | Tomás llama a Ernesto | Ninguno |
+| 25 | La nave | La campana | Ninguno (ya tiene cuerpo) |
+| 26 | Ibarra y el trato | La puerta golpeada desde fuera | Ya reescrito |
+| 27 | La cita | «Ya voy, mujer» | Ninguno |
+| 28 | El funeral | Los siete | Ya reescrito |
+| 29 | La grabación | La esquela de Pilar | Ninguno |
+
+**Mapa de escenas de acción (una cada cuatro o cinco capítulos).** Hoy: 1 (balón), 6 (ola), 10 (reflejo), 13 (lluvia), 16 (geoda), 20 (autobús), 25 a 27. Con el plan: 5 (hombre en la calle), 8 (la caída de don Nicanor), 9 (persecución), 15 (carrera), 18 (autobús a Mojácar), además de las ya existentes.
+
+**Coste y orden**
+- **Nivel A, barato (unas 8 ediciones, unas 1.200 palabras):** la cuenta atrás en los tres interludios y en la tabla del 21, la esquela de don Nicanor (8, 11 y 12), las señales del padre en el 10, y los pequeños ganchos del 5, el 14 y el 17.
+- **Nivel B, medio (tres escenas nuevas, unas 1.300 palabras):** la persecución del 9, la tensión del autobús en el 18 y la cuenta atrás en el 15.
+- **Nivel C, caro:** reordenar la Parte III. Solo si tras A y B sigue flojo.
