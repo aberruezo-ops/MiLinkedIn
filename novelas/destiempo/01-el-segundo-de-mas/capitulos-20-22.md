@@ -248,7 +248,7 @@ Se fue.
 
 «Solo miré. No toqué nada». Giró la pantalla. «Mira».
 
-«Esto es lo normal. Pulsaciones, pasos, horas de sueño. Lo manda todo el mundo, novecientos y pico chavales. Datos de NPC». Bajó con el dedo. «Y esto es lo tuyo».
+«Esto es lo normal. Pulsaciones, pasos, horas de sueño. Lo manda todo el mundo, novecientos y pico chavales. Datos normales». Bajó con el dedo. «Y esto es lo tuyo».
 
 Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una tabla de fechas. La del jueves del balón, 11:52. La de esa misma noche, 23:14. Seis filas seguidas el sábado de la libreta roja. Cada fila llevaba dos cifras y un código: lo que abres, en segundos, y lo que cuesta, en minutos.
 
@@ -258,7 +258,7 @@ Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A
 
 «Todas las filas llevan el mismo», dijo Bruno. «Tú eres el 0412, el que se desmaya. Ese RM es otra persona. Alguien que paga lo tuyo».
 
-La fila del vaso de leche decía un minuto. Fueron doce. «Los otros once no los ha cobrado nadie», dijo Bruno, «o los pasaste donde ellos no miran». Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza como se aparta la mano de un fuego.
+La fila del vaso de leche decía un minuto. Fueron doce. «Los otros once no los ha cobrado nadie», dijo Bruno, «o los pasaste donde ellos no miran». Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza.
 
 Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador rojo. *«El segundo no se pide. Se presta. Hay que saber a quién».* Más adelante había una tabla como la del servidor, a mano, con su letra de máquina de escribir. Tres columnas: *Apertura. Lo que cuesta. Quién lo paga.* Debajo ponía:
 
@@ -326,7 +326,7 @@ Por eso me dolió tanto ver a mi madre de espaldas, buscando cómo no decirme al
 
 Se volvió. Tenía la cara que pone cuando le toca dar una mala noticia en la sala de espera: serena por fuera.
 
-«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, pero me lo había pedido él la noche antes. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
+«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, pero me lo había pedido él la noche antes. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti. Y la señora de las gafas me dijo lo otro, lo de que iban a cuidarlo mejor. Me quedé con lo que me convenía creer». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
 
 No dije nada. Ella siguió, ya sin frenar.
 

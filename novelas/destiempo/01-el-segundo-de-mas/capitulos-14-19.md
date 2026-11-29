@@ -123,7 +123,7 @@ Estaba parado en las once y cuarto. Y entonces, sin que nadie lo tocara, hizo ti
 
 Uno solo. Tan bajito que, si no llega a ser porque en el despacho no había más relojes, no lo habría oído nadie.
 
-La doctora Ibarra se quedó blanca como el papel. Le temblaba la barbilla. Cogió el reloj con dos dedos, como se coge algo que quema, lo metió en su cajita y cerró el cajón.
+La doctora Ibarra se quedó blanca como el papel. Le temblaba la barbilla. Cogió el reloj con dos dedos, lo metió en su cajita y cerró el cajón.
 
 «Cuatro años», dijo, muy bajo, para ella. «Cuatro años sin un tic».
 
@@ -446,11 +446,11 @@ Brillaba con una luz suya, desde dentro, fría y verdosa, como resina al trasluz
 
 Quince chavales de doce años, una guía y una psicóloga, a sesenta metros bajo tierra, mirando cómo latía una cueva.
 
-La geoda latía como el reloj de una torre, y cada latido caía a la vez que el de mi sudadera. La puerta seguía ahí, a un palmo, y tuve la certeza de que la cueva esperaba a ver si la abría.
+La geoda latía como el reloj de una torre, y cada latido caía a la vez que el de mi sudadera. La puerta seguía ahí, y tuve la certeza de que la cueva esperaba a ver si la abría.
 
 Cinco cosas que veas.
 
-Los cristales. Las linternas. La cara de Nora. La cara de Bruno, que me miraba a mí y no a la geoda. La cara de la doctora Ibarra, al fondo, verde por la luz de los cristales, con lágrimas cayéndole sin hacer ruido.
+Los cristales. Las linternas. La cara de Nora. La cara de Bruno, que me miraba a mí y no a la geoda. La cara de la doctora Ibarra, al fondo, verde por la luz de los cristales, con lágrimas cayéndole despacio.
 
 Cuatro que toques. La mano helada de Nora. Mi casco. La correa de la mochila. El reloj, a través de la tela.
 
@@ -686,7 +686,7 @@ Nos esperaba en la plaza, al lado de la iglesia. Era más alto de lo que yo reco
 
 Lo di yo.
 
-Olía igual, a la colonia de lavanda que a mi padre le parecía «de señora mayor». Me apretó fuerte y tardó en soltarme, y cuando me soltó se secó los ojos con el dorso de la mano, rápido, como se aparta una luz fuerte.
+Olía igual, a la colonia de lavanda que a mi padre le parecía «de señora mayor». Me apretó fuerte y tardó en soltarme, y cuando me soltó se secó los ojos con el dorso de la mano, rápido, rápido.
 
 «Has crecido. Qué tontería. Claro que has crecido». Me miró el gorro. No preguntó. Miró a Nora. «¿Y tú eres...?».
 
@@ -718,7 +718,7 @@ La pantalla de su móvil, encima de la mesa, se encendió sola. Una notificació
 
 *¿Echas de menos a alguien? Hablar ayuda. Descarga Bienestar+ Adultos. Tu primera sesión, gratis.*
 
-Nora se puso blanca. Íñigo la borró con el pulgar, apagó el móvil del todo y lo dejó bocabajo, como se aparta a un perro que te ha gruñido.
+Nora se puso blanca. Íñigo la borró con el pulgar, apagó el móvil del todo y lo dejó bocabajo.
 
 «La última vez que lo vi», dijo, «fue la semana antes. Vino un domingo y me dejó esto».
 
@@ -732,7 +732,7 @@ Lo empujó hacia mí.
 
 «Es tuyo. Yo solo lo he guardado».
 
-Tenía la mano a un palmo del reloj de mi padre. No lo cogí.
+Tenía la mano casi encima del reloj de mi padre. No lo cogí.
 
 «Guárdalo tú. A ti te lo dejó, porque se fiaba de ti. Si me lo das, es que ya no va a volver a por él».
 
@@ -770,7 +770,7 @@ La casa olía a café de puchero. Sacó una torta de aceite y tres vasos de lech
 
 «Cuando yo llegué a Vera», dijo Pilar, partiendo la torta con las manos, «esto era todo huerta. El agua se repartía por horas, y el que tenía la tanda a las tres de la madrugada se levantaba a las tres. Los viernes por la noche las mujeres decíamos que se oía una campana de más, debajo del cerro. La del pueblo viejo, el que se tragó el terremoto». Me miró. «Tú la oyes, ¿verdad?».
 
-Me quedé con la torta a medio camino. Mi abuelo carraspeó.
+Me quedé con la torta en la mano. Mi abuelo carraspeó.
 
 «Pilar».
 
@@ -842,7 +842,7 @@ No voy a poner lo que dijo. Me acuerdo de cada palabra. No lo pongo porque era e
 
 Así que era de ahí.
 
-Y noté el aire. Se me espesó de golpe, con el zumbido de piscina y el latido largo. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó a medio camino de su boca.
+Y noté el aire. Se me espesó de golpe, con el zumbido de piscina y el latido largo. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó junto a su boca.
 
 En ese segundo estirado vi la cara de Dani.
 

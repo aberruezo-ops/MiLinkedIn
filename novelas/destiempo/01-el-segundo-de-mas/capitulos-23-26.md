@@ -22,9 +22,9 @@ Del camino a la pasarela hay quinientos metros de arena blanda y matojos de sal.
 
 Quemaba y sabía a pollo, a pan y a casa.
 
-Al inclinarme para devolverle el termo, el cordón del cronómetro se me salió por el cuello de la sudadera. Mi abuelo lo vio y la mano se le quedó a medio camino.
+Al inclinarme para devolverle el termo, el cordón del cronómetro se me salió por el cuello de la sudadera. Mi abuelo lo vio y la mano se le quedó en el aire.
 
-Se lo di. Lo sostuvo en la palma abierta, sin cerrar los dedos, como se sostiene un pájaro que no sabes si está vivo. 8:43.
+Se lo di. Lo sostuvo en la palma abierta, sin cerrar los dedos. 8:43.
 
 «Esa noche bajó a mi casa con esto», dijo, con una voz que le salía de otro sitio. «A las once y pico. Tú ya dormías arriba. Entró en la cocina en calcetines, contento como un crío, y me lo puso delante de la cara: "Papá, ocho cuarenta y tres. Se ha quedado frito en mis piernas en ocho cuarenta y tres. Mañana lo apunto en la nevera"».
 
@@ -134,6 +134,8 @@ Se quedó quieta mirándome. Luego vino hacia mí muy deprisa, y por un segundo 
 
 Y entonces me abrazó tan fuerte que me hizo daño en las costillas, y se echó a llorar contra mi pelo, y me besó el mechón blanco.
 
+«Perdona lo del alquiler», dije contra su hombro. «Era mentira. Y lo sabía mientras lo decía».
+
 Ya en casa, con las torrijas en la mesa, me dijo cómo iba a ser. Un mes sin salir, salvo al instituto y a casa del abuelo. El móvil, en el cuenco de las llaves, y yo sabía que el cuenco era suyo. Y el domingo que viene, una conversación de verdad, los dos, sin que ninguno se levantara de la mesa.
 
 «No te castigo por enfadarte conmigo», dijo. «Tenías motivos. Te castigo por desaparecer. En esta casa ya no desaparece nadie más».
@@ -234,7 +236,7 @@ Había un caramelo de eucalipto, de los de mi abuelo. Y un ticket de la panader�
 
 El cruasán era para mí. Me lo dio en la puerta del colegio.
 
-Me senté en la cama con el ticket en la mano y lloré mucho rato, sin ruido, para que mi abuelo no me oyera. Mi abuelo, en el salón, subió el volumen de la radio para que yo supiera que no me oía.
+Me senté en la cama con el ticket en la mano y lloré mucho rato, bajito, para que mi abuelo no me oyera. Mi abuelo, en el salón, subió el volumen de la radio para que yo supiera que no me oía.
 
 ---
 
@@ -323,7 +325,7 @@ Mamá
 
 **Domingo, 19:50**
 
-> otra cosa. tu abuelo me ha dado rosquillas por la ventana del taller cuando he pasado. me ha dicho que cuide de ti. tío tu abuelo tiene aura. da un poco de miedo. buen miedo eh. pero miedo
+> otra cosa. tu abuelo me ha dado rosquillas por la ventana del taller cuando he pasado. me ha dicho que cuide de ti. tío tu abuelo da cosa. da un poco de miedo. buen miedo eh. pero miedo
 
 ---
 
@@ -555,7 +557,7 @@ Señaló el aparato con la barbilla. «Tu padre lo construyó para medir. Medir,
 
 No terminó. Yo ya lo había visto en la geoda: la mano levantada, de espaldas, en un pueblo que se quedó quieto hace quinientos años.
 
-«Usted me ha estado ablandando tres semanas con mandarinas», dije. Me sorprendió lo tranquila que me salió la voz.
+«Llevo tres semanas comiéndome sus mandarinas», dije. Me sorprendió lo tranquila que me salió la voz.
 
 «Sí». No levantó la cabeza. «Y también te enseñé a respirar y a ponerle nombre al miedo, y eso era verdad. Las dos cosas las hice yo. Ojalá pudiera quedarme con una».
 

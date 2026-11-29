@@ -17,7 +17,7 @@ Aquel jueves de octubre jugábamos a balón prisionero, que es un deporte invent
 
 Antes de que llegara el profesor, el gimnasio era otro sitio. Lucía y dos de su grupo se habían puesto en la esquina de las colchonetas a grabarse un baile para subirlo, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos una y otra vez hasta que salía perfecto o hasta que una se reía y había que empezar. Sergio, sentado en el banco, dibujaba zapatillas en el margen de una libreta. Los de fútbol se pasaban un balón con el empeine, sin dejarlo caer, contando en voz alta para que se oyera bien quién llegaba a cien. En el altavoz de alguien sonaba un reguetón que había sido el éxito del verano y que en octubre ya nadie soportaba y todos cantaban.
 
-Y en el grupo de clase, que vibraba en treinta bolsillos a la vez, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Dieciocho votos. Yo no había votado. Lo había visto, que es peor.
+Y en el grupo de clase, que vibraba en treinta bolsillos a la vez, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Dieciocho votos. Yo no había votado. Lo había visto, que es peor. La tutora ya había pedido dos veces por el grupo que lo dejaran. Lo dejaron, y abrieron otro grupo sin ella.
 
 Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Por cómo juego, me tocaba ir el último. Bruno es bajito y ancho, con pecas hasta en los pómulos, el pelo rubio rojizo de punta aunque se lo moje cada mañana y unas gafas de pasta azul que se sube con el nudillo.
 
@@ -61,7 +61,7 @@ Dani estaba con la boca abierta en medio de una palabra que no llegó a decir. D
 
 Lucía estaba en el aire. En el aire de verdad. Había saltado para su baile justo en ese momento y se había quedado a un palmo del suelo, con el pelo abierto en abanico y las zapatillas colgando, y en la pantalla de su móvil, apoyado en la zapatilla, la cuenta de grabación no avanzaba: 0:04, 0:04, 0:04. El balón de los de fútbol flotaba a la altura de una rodilla. El reguetón se había convertido en una sola nota grave, larguísima, como un barco a lo lejos.
 
-Por los ventanales altos del gimnasio se veía el patio, y el patio también estaba parado. Una bolsa de plástico, quieta en el aire, inflada por el levante. Un profesor con el café a medio camino de la boca. Una bandada de palomas encima de la canasta, cada una clavada en su aleteo, como un móvil de los que se cuelgan encima de las cunas.
+Por los ventanales altos del gimnasio se veía el patio, y el patio también estaba parado. Una bolsa de plástico, quieta en el aire, inflada por el levante. Un profesor con el vaso de café ya en los labios. Una bandada de palomas encima de la canasta, cada una clavada en su aleteo, como un móvil de los que se cuelgan encima de las cunas.
 
 Todas menos una.
 

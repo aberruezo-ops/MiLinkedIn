@@ -175,13 +175,13 @@ Me senté. Se quedó mirando el mar un rato largo. Le costaba empezar. Y a mí t
 
 «Vale».
 
-Se lo conté. El balón, el aire espeso, el silencio, el latido. El vaso de leche. El reloj del abuelo, los doce minutos, la puerta que noto a un palmo. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la cara de pena, o lo de «tienes que ir a un médico».
+Se lo conté. El balón, el aire espeso, el silencio, el latido. El vaso de leche. El reloj del abuelo, los doce minutos, la puerta que noto. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la cara de pena, o lo de «tienes que ir a un médico».
 
 Nora escuchó con los ojos cerrados. Cuando terminé, abrió uno.
 
 «Gracias por contármelo», dijo.
 
-Fue todo. No hubo más preguntas, y se me aflojaron los hombros sin que me diera cuenta.
+No hubo más preguntas, y se me aflojaron los hombros sin que me diera cuenta.
 
 «¿Y después pierdes algo? Cuando lo haces».
 
@@ -223,13 +223,13 @@ Me hizo reír sin querer. Tenía un humor seco que te pillaba de lado. Y lo dej�
 
 Entonces cambió el aire.
 
-Nora se quedó muy quieta, con la tapa del termo a medio camino. Se llevó las dos manos a las orejas y se dobló sobre sí misma.
+Nora se quedó muy quieta, con la tapa del termo en el aire. Se llevó las dos manos a las orejas y se dobló sobre sí misma.
 
 «Nora».
 
 «Espera...». Jadeaba. «Allí. En aquel banco. Una señora...».
 
-A unos cien metros, en el otro banco del mirador, una mujer mayor con un abrigo oscuro lloraba sin hacer ruido, con un pañuelo en la boca. Gente que sube a llorar a un cerro hay siempre.
+A unos cien metros, en el otro banco del mirador, una mujer mayor con un abrigo oscuro lloraba bajito, con un pañuelo en la boca. Gente que sube a llorar a un cerro hay siempre.
 
 «Me pasa a veces con la gente», dijo Nora, con los ojos llenos de lágrimas. Se miró las manos: blancas, de cera, sin sangre en los dedos. «Cuando hay mucho de algo, me duele aquí». Se tocó la frente. «Es como estar en un sitio donde todos gritan y nadie se entera».
 
@@ -327,7 +327,7 @@ Esa noche me quedé despierto pensando en la vela.
 
 ### 10. La deuda
 
-A los científicos de verdad no los fotografían nunca el sábado por la noche, solos en su habitación, con un cronómetro de móvil y una libreta de pastas rojas, intentando averiguar cuánto cuesta una cosa que no deberían estar haciendo. Pero la ciencia es así de ingrata.
+El sábado por la noche, solo en mi habitación, con un cronómetro de móvil y una libreta de pastas rojas, me puse a averiguar cuánto cuesta lo que hacía. Se me ocurrió que nadie me había dicho que lo hiciera, y también que nadie me iba a decir que parase.
 
 Mi libreta se llamaba CUADERNO DE LABORATORIO (nº 1), con letras de rotulador, y en la primera página había escrito: *Hipótesis: la puerta se puede abrir sin miedo.* Debajo, con otra letra: *Preguntas: 1) ¿cuánto cuesta? 2) ¿se puede controlar? 3) ¿a quién más le pasa?*
 
@@ -532,7 +532,7 @@ El miércoles volví al instituto con el gorro hasta las cejas. En un instituto 
 
 «No». Me salió muy rápido, y era verdad. «Estaba midiendo. Quería saber cuánto cuesta. Se me fue de las manos».
 
-Alargó la mano hacia mi gorro, y a medio camino se arrepintió.
+Alargó la mano hacia mi gorro y se arrepintió.
 
 «No lo vuelvas a hacer», dijo, muy bajo. No estaba enfadada. Lo dijo como alguien que ya ha visto lo que pasa después. «Prométemelo».
 
@@ -588,7 +588,7 @@ En el escalón, junto al polvo, alguien había dejado un papel doblado en cuatro
 
 Si estaba loco, al menos estaba loco acompañado. Pero lo que me quitaba el aliento era otra cosa: que la doctora Ibarra sabía cómo se llamaba un chico que, para el resto del mundo, no existía.
 
-Al día siguiente era jueves. Los jueves hay lentejas, y el comedor huele a lentejas desde el pasillo de arriba. Yo comía en la mesa del fondo, la de los que no tienen mesa, con el gorro puesto y la cabeza todavía en la escalera. Por la mañana había tenido sesión con la doctora Ibarra. No me preguntó por el pilar y yo no le pregunté por Marcos. Hicimos lo de respirar, y me dijo que lo hacía muy bien. Era verdad.
+Al día siguiente era jueves. Los jueves hay lentejas, y el comedor huele a lentejas desde el pasillo de arriba. Yo comía en la mesa del fondo, la de los que no tienen mesa, con el gorro puesto y la cabeza todavía en la escalera. Por la mañana la doctora Ibarra me había llamado a su despacho, fuera de sesión, «para ver qué tal». No me preguntó por el pilar y yo no le pregunté por Marcos. Hicimos lo de respirar, y me dijo que lo hacía muy bien. Era verdad.
 
 Dani estaba de pie en el pasillo entre las mesas, con la bandeja en la mano, contando algo a los de su equipo en voz bien alta para que llegara a todas partes.
 
@@ -764,7 +764,7 @@ A la mañana siguiente, en el desayuno, mi padre me propuso ir el sábado a Garr
 
 Era un martes de octubre, y por la tarde llovía, que aquí es noticia. Yo volvía del cole con un paraguas verde que me había prestado una niña que se llamaba Sofía. Mi madre estaba de guardia. Mi padre me esperaba en la puerta del portal con la chaqueta empapada y el cuaderno negro en el bolsillo.
 
-No me dijo nada. Me cogió de la mano y subimos las escaleras muy despacio, contando. Él contaba bajito y yo lo copiaba. «Uno. Dos. Tres». En el tercer piso se arrodilló delante de mí, con las rodillas mojadas, y me miró de cerca, con los ojos muy abiertos, como se mira algo que se quiere aprender de memoria.
+No me dijo nada. Me cogió de la mano y subimos las escaleras muy despacio, contando. Él contaba bajito y yo lo copiaba. «Uno. Dos. Tres». En el tercer piso se arrodilló delante de mí, con las rodillas mojadas, y me miró de cerca, con los ojos muy abiertos, aprendiéndome.
 
 «Edu. Escucha. Pase lo que pase, no me busques».
 
@@ -814,13 +814,13 @@ A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recorta
 
 Y entonces me acordé de la fecha.
 
-Ayer. Ayer había hecho tres años exactos desde el martes de la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de las lentejas de Dani. Yo mismo me había pasado el día pensando en Marcos y en el comedor y en mí, y no me había acordado.
+El martes. El martes había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en la libreta roja y en mí, y no me había acordado.
 
 Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj de estación se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
 
 Esperé a mi madre sentado en la cocina, con el cuaderno de mi padre y el papel doblado encima de la mesa.
 
-Llegó a las ocho menos cuarto, sin hacer ruido. Dejó las llaves en el cuenco y la bolsa en la silla. Y se quedó clavada en la puerta, con el uniforme y los ojos hundidos, mirando lo que había encima de la mesa.
+Llegó a las ocho menos cuarto, de puntillas. Dejó las llaves en el cuenco y la bolsa en la silla. Y se quedó clavada en la puerta, con el uniforme y los ojos hundidos, mirando lo que había encima de la mesa.
 
 No dijo nada durante un rato muy largo.
 
@@ -840,7 +840,7 @@ Le di un minuto. Le di muchos. El reloj de la cocina, uno de plástico blanco co
 
 Saqué del bolsillo del pijama la tira del fotomatón y la dejé encima del cuaderno, con la cara de mi padre hacia ella.
 
-A mi madre se le soltó algo en la cara, como un nudo que no aguanta más. Cogió la foto por el borde, con dos dedos, como se cogen las cosas que se pueden romper.
+A mi madre se le soltó algo en la cara, como un nudo que no aguanta más. Cogió la foto por el borde, con dos dedos.
 
 «La feria de Mojácar», dijo. «Tú querías montar en la noria y te dio miedo arriba y lloraste todo el rato. Íñigo te compró un algodón de azúcar más grande que tu cabeza para que te callaras».
 

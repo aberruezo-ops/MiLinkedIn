@@ -62,7 +62,7 @@ En la muñeca, la pulsera muerta marcó de pronto 141.
 
 «Eso es», dijo el del chaleco, muy bajito. «Así. Asústate un poco más».
 
-Y lo entendí. Los cuatro, la calle, el dolor de Nora, todo era para mí. Cronos no podía abrirme la puerta, pero empujaba: me ponía el miedo delante, entero, para que yo no tuviera otra cosa que hacer que girar. Y al otro lado, lo noté, alguien golpeaba la madera con los nudillos, con insistencia. Mi padre. Me llamaba. Era la oferta más mala del mundo, porque parecía verdad.
+Y lo entendí. Los cuatro, la calle, el dolor de Nora, todo era para mí. Cronos no podía abrirme la puerta, pero empujaba: me ponía el miedo delante, entero, para que yo no tuviera otra cosa que hacer que girar. Y al otro lado, lo noté, alguien golpeaba la madera con los nudillos, con insistencia. Mi padre. Me llamaba. Y parecía de verdad.
 
 Solté el picaporte.
 
@@ -250,7 +250,7 @@ Estábamos a dos manzanas, delante de un bar cerrado. No nos seguía nadie. La g
 
 Lo sentamos en un banco. Se nos escurría. Me senté yo y le puse la cabeza en mis piernas.
 
-Parecía tener ciento diez años.
+Parecía tener más de cien años.
 
 «Abuelo».
 
@@ -300,7 +300,7 @@ Asintió, muy poco. Se le fue la mirada por encima de mi hombro, hacia Nora, hac
 
 Y se quedó quieto. Cada vez más despacio, como un reloj al que se le acaba la cuerda, y luego ya no.
 
-Pasó un coche, y la luz de sus faros nos barrió un segundo: en el cristal de un bar cerrado nos vi a los cuatro, el banco, la rebeca gris, la cabeza sobre mis piernas. Segundero se posó en el respaldo sin hacer ruido.
+Pasó un coche, y la luz de sus faros nos barrió un segundo: en el cristal de un bar cerrado nos vi a los cuatro, el banco, la rebeca gris, la cabeza sobre mis piernas. Segundero se posó en el respaldo.
 
 En mi bolsillo algo dejó de latir. Saqué el reloj. Las agujas, que aquel otoño habían vuelto a andar, se habían parado en las 4:17. En la torre de la iglesia que asomaba al fondo de la calle era exactamente esa hora.
 
@@ -366,7 +366,7 @@ Y se calló todo.
 
 Yo no había hecho nada, con las manos en los bolsillos y la puerta más lejos que nunca. Era lo del callejón: la manta tibia por los hombros. Y la luz, que se puso de oro, con aquel polvo flotando, y encendió los cipreses por un lado.
 
-La panadera, con el pañuelo a medio camino de la nariz. Los operarios, con las cuerdas tensas. Mi madre, con una lágrima quieta en mitad de la mejilla. Íñigo. Bruno. Un gorrión clavado en el aire encima de una lápida.
+La panadera, con el pañuelo contra la nariz. Los operarios, con las cuerdas tensas. Mi madre, con una lágrima quieta en mitad de la mejilla. Íñigo. Bruno. Un gorrión clavado en el aire encima de una lápida.
 
 Me quedé solo entre doscientas personas quietas, como en el gimnasio. Solo que esta vez no tuve miedo. Estaba demasiado triste para tener miedo.
 
@@ -398,7 +398,7 @@ Por la derecha, saltando una lápida de un solo salto, llegó un chaval rapado a
 
 En lo que yo parpadeaba ya había traído una silla de la capilla y se la había puesto a la señora Pilar detrás de las rodillas. Ella se sentó sin darle las gracias, como si la silla hubiera estado ahí desde siempre.
 
-Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo tapándole un ojo. Levantó dos dedos. Un saludo pequeño.
+Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo tapándole un ojo. Levantó dos dedos. Un saludo pequeño. Pensé en su madre sola en un despacho sin relojes, y no supe si decirle que la había visto hacía una semana.
 
 Me faltaba el aire. En la libreta roja tenía escrita una pregunta, la número tres. *¿A quién más le pasa?* Semanas creyendo que la respuesta era a nadie.
 
@@ -484,7 +484,7 @@ Tenía un nudo en la garganta que no era solo de pena. Era como llegar tarde a u
 
 «Y ya sé lo que te ha mandado», dijo la señora Pilar, dándome con el dedo en el pecho. «Que subas todos los días. No hace falta, ¿eh?».
 
-Se dio la vuelta para irse a su sitio y se paró a medio camino.
+Se dio la vuelta para irse a su sitio y se paró en seco.
 
 «Pero sube».
 
@@ -520,7 +520,7 @@ Mi madre cerró el grifo. Se secó las manos rojas en el pantalón.
 
 «Trabajaba para ellos».
 
-«Ya. Y eso fue lo malo. Para quién trabajaba». Se apoyó en la encimera. «Lo de contarle lo que te pasa a quien te cuida está bien, Edu. Eso no lo dejes nunca. Me lo cuentas a mí, se lo cuentas a otro. Pero lo cuentas».
+«Ya. Y eso fue lo malo. Para quién trabajaba». Se apoyó en la encimera. «Lo que te pasa, cuéntalo. A mí, a Íñigo, a quien sea. Lo único que no puedes es callártelo».
 
 Me levanté. Saqué el cronómetro del bolsillo y cogí el boli del bote de la encimera. Mi madre e Íñigo se quedaron quietos.
 
@@ -541,6 +541,8 @@ El lunes volví al instituto. En el grupo de clase alguien había puesto *te aco
 Lo que cuento ahora pasó dos semanas después, un martes por la noche, en el cuarto de mi padre.
 
 Había empezado a bajar todas las tardes. Mi madre me dio permiso sin que se lo pidiera: dejó la llave de la relojería en el cuenco de la entrada, encima de las suyas. La tienda estaba cerrada. Los relojes se habían ido parando uno a uno, cada cual cuando se le acabó la cuerda, y ya solo quedaban tres o cuatro haciendo tic en la oscuridad.
+
+Y subía a ver a la señora Pilar, todos los días, como me había pedido mi abuelo. Me daba torta y no me dejaba hablar de lo que iba a pasar.
 
 Segundero seguía viniendo. A las cinco menos diez se posaba en el dintel de dentro. No sé por dónde entraba. Yo le dejaba migas.
 
@@ -654,14 +656,6 @@ En el bolsillo de la sudadera noté un golpe pequeño. Saqué el reloj.
 La aguja de los minutos se había movido un paso. Ya no marcaba la hora de siempre.
 
 Marcaba las 4:18.
-
-«Edu», dijo Nora.
-
-Se había bajado de la mesa y estaba de pie en mitad del cuarto, con la cabeza ladeada, muy quieta.
-
-«¿No lo oís? Un latido». Se puso la mano en el pecho, marcándolo. «Enorme. Lentísimo. No es de nadie de aquí». Giró sobre sí misma. Señaló el suelo, la pared, a mí. «Viene de todas partes. Como si el pueblo tuviera otro corazón debajo».
-
-Bruno y yo nos miramos. No oíamos nada.
 
 Segundero entró volando por la puerta del cuartucho, que estaba cerrada, y se me posó en el hombro.
 

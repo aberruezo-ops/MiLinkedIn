@@ -30,7 +30,7 @@ No sé mentirle. Mi abuelo nunca pregunta nada que no sepa ya. Saqué el reloj d
 
 «Se ha movido», dije.
 
-Se puso las gafas de lupa y miró el reloj tanto rato que empecé a oírme el pulso en el cuello. Luego lo cogió con las dos manos, como se coge un pájaro caído, y abrió la tapa trasera con la uña. Dentro había un enjambre de ruedas doradas, limpias, mucho más limpias de lo que debería estar un reloj que lleva tres años en un bolsillo. En la cara interior de la tapa había una K pequeña, grabada a mano. Pensé que sería la marca del fabricante.
+Se puso las gafas de lupa y miró el reloj tanto rato que empecé a oírme el pulso en el cuello. Luego lo cogió con las dos manos, con cuidado, y abrió la tapa trasera con la uña. Dentro había un enjambre de ruedas doradas, limpias, mucho más limpias de lo que debería estar un reloj que lleva tres años en un bolsillo. En la cara interior de la tapa había una K pequeña, grabada a mano. Pensé que sería la marca del fabricante.
 
 «Está intacto», dijo. «No ha estado roto nunca. Tres años, Edu, y nunca estuvo roto».
 
@@ -450,7 +450,7 @@ Antes de cerrar entró la señora Pilar, la del piso de arriba, con una maceta p
 
 «Los relojes no necesitan flores, Pilar».
 
-«Los relojes no. Tú sí». Luego me miró a mí, despacio, como se mira un melón en el mercado. «Este niño está creciendo muy deprisa».
+«Los relojes no. Tú sí». Luego me miró a mí, despacio, mirándolo de arriba abajo, como en el mercado. «Este niño está creciendo muy deprisa».
 
 «Es lo que hacen los niños», dijo mi abuelo.
 
