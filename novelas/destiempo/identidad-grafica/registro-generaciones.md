@@ -27,3 +27,10 @@ Carpeta: `ilustraciones/portadas-v5/`. Sin caras, solo figuras de espaldas.
 Retoques: II-b con los chavales asomados 00e0f674-48bd-44d4-9238-8306f06a7e12 · II-a con pueblo andaluz b8f0b665-c489-4c1e-9e25-3997d3cead87
 Libro III: III-a cinco edades subiendo al cerro con la campana rajada 4d0ea78e-4f25-4d0d-ae4b-99e89e6ae46f · III-b acequia de piezas de reloj 9c47211b-4de1-4c63-bc4e-b79ee93b25ff
 Reparto propuesto: I portada 1a, contra o redes 1b · II portada 2b retocada, interior cap. 16 del I o contra del II 2a retocada · III a elegir.
+
+## Portadas v6 del libro I (noviembre de 2026): menos Vera, más impacto
+Modelo gpt_image_2_6, calidad alta, 2k, 2:3. 8 créditos. Carpeta `ilustraciones/portadas-v6/`.
+- portada-1-escalera.png (47aa9242-6355-42b3-a8ea-a89ae979827b): el hueco de la escalera visto desde arriba, lluvia quieta, el peldaño de más brillando en ámbar abajo, Edu mirando hacia arriba con el reloj. Ilustra el prólogo.
+- portada-1-balon.png (ed76338c-312d-4ac3-bf27-bc7c21affa61): primer plano de Edu con el balón parado a un palmo, ecos de su cara detrás. Riesgo: parece un manga de fútbol.
+- portada-1-vaso.png (ea4181a1-3c11-4cab-9e48-0a8d56889136): el vaso de leche parado con once gotas ámbar en corona y, en la ventana, el reflejo de un hombre con la mano levantada.
+- portada-1-reloj-pozo.png (d433a6dc-0c29-47bd-8a65-451627750c36): un reloj de bolsillo gigante abierto como un pozo; dentro, la Vera de 1518 en verde resina con la campana rota; Edu al borde a punto de entrar. Defecto: nieve en los tejados.
