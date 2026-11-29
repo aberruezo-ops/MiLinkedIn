@@ -200,15 +200,9 @@ Ya no era un mechoncito. Era un mechón entero, ancho como un dedo, blanco de ar
 
 ### 21. El segundo que sobraba
 
-Bruno vive en un tercero sin ascensor de la calle del Mar, y su habitación es exactamente lo que uno espera, hasta que abre el armario.
+Volví a subir al tercero sin ascensor de la calle del Mar. En la nevera había pósits nuevos encima de los de la otra vez, con las mismas dos letras. *Bruno, cena tú solo, que llego tarde. M.* *Yo también. P.* Bruno los miró al pasar y no dijo nada, y yo tampoco.
 
-Antes de la habitación está la cocina, y en la cocina está la nevera, y la nevera de casa de Bruno es lo más triste que he visto en mi vida. Está llena de pósits amarillos, uno encima de otro, con dos letras distintas. *Bruno tiene dentista el martes. M.* *El martes no puedo, que lo lleve ella. P.* *Hay lentejas. M.* *Dile a tu madre que la caldera hace un ruido. P.* *Dile a tu padre que lo llame él.*
-
-«Se escriben a través de mí», dijo Bruno. «Llevan así desde verano. Yo soy el grupo de mensajes».
-
-Lo dijo con su voz de chiste, pero no se rio. Yo pensé en mi cocina, en la hoja de récords con la casilla en blanco, en mi madre y mi padre llamándose «mi persona». Y me dio vergüenza haber tenido tanta suerte sin darme cuenta.
-
-Fuera del armario: un aro de luz para el canal, una silla de gamer que le queda grande, un póster de Ibai y otro de Rosalía que él jura que es de su hermana. Bruno no tiene hermana. Dentro: un portátil viejo lleno de pegatinas, un router que no era el de su casa y un cartel escrito a mano que decía NO TOCAR, MAMÁ, ES PARA CLASE.
+Su habitación es exactamente lo que uno espera, hasta que abre el armario. Fuera: un aro de luz para el canal, una silla de gamer que le queda grande, un póster de Ibai y otro de Rosalía que él jura que es de su hermana. Bruno no tiene hermana. Dentro: un portátil viejo lleno de pegatinas, un router que no era el de su casa y un cartel escrito a mano que decía NO TOCAR, MAMÁ, ES PARA CLASE.
 
 «No es para clase», aclaró.
 

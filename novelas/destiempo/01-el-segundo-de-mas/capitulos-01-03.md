@@ -145,7 +145,7 @@ No supe contestarle.
 
 ---
 
-### 2. Cuatro minutos
+### 2. Doce minutos
 
 Lo intenté esa misma noche.
 

@@ -29,7 +29,7 @@ Partes: I (1-7), II (8-13), III (14-24), IV (25-29). Archivos: `capitulos-01-03`
 ## Parte I. El segundo de más (cap. 1 a 6)
 
 1. **La pelota.** En clase de Educación Física, el tiempo se estira. Se aparta. Todos ven un «salto» imposible. *Gancho:* el reloj de su abuelo, parado desde hace tres años, da un tic.
-2. **Cuatro minutos.** Esa noche intenta repetirlo y no puede. Hasta que un vaso resbala. Después faltan doce minutos de su vida. *Gancho:* una chica con auriculares lo observa desde la ventana de enfrente.
+2. **Doce minutos.** Esa noche intenta repetirlo y no puede. Hasta que un vaso resbala. Después faltan doce minutos de su vida. *Gancho:* una chica con auriculares lo observa desde la ventana de enfrente.
 3. **La chica de los auriculares.** Nora, la nueva, es rara y amable. No le explica nada, solo le dice que no se ría de nadie por sentirse «demasiado». Le avisa de la psicóloga. *Gancho:* la doctora dice su nombre sin que nadie se lo haya dado.
 4. **El reloj de Tomás.** El abuelo se queda blanco al ver que el reloj se mueve. Tose. *Gancho:* «¿Cuántos minutos?».
 5. **Cinco, cuatro, tres, dos, uno.** Su madre le enseña a calmarse. *Gancho:* la madre sabe de la psicóloga.

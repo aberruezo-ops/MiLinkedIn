@@ -174,7 +174,7 @@ Conté. Dos, tres, cuatro.
 
 Estaba en la boca del callejón.
 
-Luego supe que había llamado a don Ernesto, el de Bédar, y que don Ernesto, con ochenta y dos años, había venido desde la plaza saltándose los dos semáforos que hay en Vera. Yo solo vi a un viejo con una rebeca verde, sin abrigo y sin bastón, con una paloma gris en el hombro, andando hacia nosotros más derecho de lo que lo había visto nunca.
+Luego supe que había llamado a don Ernesto, el de Bédar, y que don Ernesto, con ochenta y dos años, había venido desde la plaza saltándose los dos semáforos que hay en Vera. Yo solo vi a un viejo con una rebeca gris, sin abrigo y sin bastón, con una paloma gris en el hombro, andando hacia nosotros más derecho de lo que lo había visto nunca.
 
 «Abuelo, vete, que son...».
 
@@ -420,7 +420,7 @@ No contesté.
 
 Tragó. Miró la libreta de colores que llevaba en el bolsillo del abrigo, como si allí tuviera apuntado lo que venía ahora.
 
-«Hay más. Tenía dos amigos en Lorca. Pablo y Leyre. Les dije lo que éramos y en menos de un mes ya no estaban. La policía dijo que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso vinimos a Vera. Por eso me puse en la ventana. Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
+«Hay más. Tenía dos amigos en Zaragoza. Pablo y Leyre. Les dije lo que éramos y en menos de un mes ya no estaban. La policía dijo que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso vinimos a Vera. Por eso me puse en la ventana. Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
 
 Me acordé de la geoda. De lo rápido que había bajado ella. De cómo miraba el suelo y no el cristal.
 

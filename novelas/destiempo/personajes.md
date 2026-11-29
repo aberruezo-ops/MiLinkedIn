@@ -43,7 +43,7 @@ Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Prog
 
 ### NORA IBÁÑEZ · 12 años
 
-**Historia.** Nació en Lorca. A los nueve años descubrió que oía lo que sentían los demás: no pensamientos, sino emociones, como una radio mal sintonizada. Se lo contó a sus dos mejores amigos, Pablo y Leyre, que tenían algo parecido. En menos de un mes desaparecieron los dos. La policía dijo que se habían escapado. Nora sabe que no. Desde entonces su madre se ha mudado cuatro veces con ella, siempre con la excusa del trabajo. Nora cree que su madre sabe algo y no se lo dice. Llega a Vera en septiembre, al piso de enfrente de Edu.
+**Historia.** Nació en Zaragoza. A los nueve años descubrió que oía lo que sentían los demás: no pensamientos, sino emociones, como una radio mal sintonizada. Se lo contó a sus dos mejores amigos, Pablo y Leyre, que tenían algo parecido. En menos de un mes desaparecieron los dos. La policía dijo que se habían escapado. Nora sabe que no. Desde entonces su madre se ha mudado cuatro veces con ella, siempre con la excusa del trabajo. Nora cree que su madre sabe algo y no se lo dice. Llega a Vera en octubre, al piso de enfrente de Edu.
 
 **Trauma.** La culpa. Cree que Pablo y Leyre desaparecieron porque ella les dijo lo que eran, y que nombrar las cosas las hace visibles para quien las busca.
 
@@ -59,7 +59,7 @@ Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Prog
 
 **Mentira que se cuenta.** «Si no me quiere nadie, no le pasará nada a nadie».
 
-**Cara.** Alta para su edad, más que Edu. Pelo negro y liso, largo hasta la mitad de la espalda, con el flequillo recto cortado por ella misma, que se sujeta detrás de la oreja izquierda para dejar el auricular a la vista. Piel morena. Cejas gruesas, rectas, que le dan cara de enfadada aunque no lo esté. Una cicatriz pequeña y blanca en la barbilla, de una caída en bici en Lorca. Uñas pintadas de colores distintos, uno por dedo, a juego con los rotuladores de su libreta. Cuando oye mucho, se le quedan las manos frías y quietas.
+**Cara.** Alta para su edad, más que Edu. Pelo negro y liso, largo hasta la mitad de la espalda, con el flequillo recto cortado por ella misma, que se sujeta detrás de la oreja izquierda para dejar el auricular a la vista. Piel morena. Cejas gruesas, rectas, que le dan cara de enfadada aunque no lo esté. Una cicatriz pequeña y blanca en la barbilla, de una caída en bici en Zaragoza. Uñas pintadas de colores distintos, uno por dedo, a juego con los rotuladores de su libreta. Cuando oye mucho, se le quedan las manos frías y quietas.
 
 **Detalles.** La libreta de colores, donde apunta a cada persona con el color de lo que siente («Doctora Ibarra: (sin color)»). Auriculares sin música. Prefiere escribir a hablar.
 
