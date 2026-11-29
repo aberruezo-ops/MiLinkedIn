@@ -5,7 +5,7 @@ Un chico que puede estirar el tiempo descubre que cada segundo de más lo paga a
 
 ## Contraportada
 
-En Vera, un pueblo de Almería donde todo el mundo se conoce, el levante devuelve a los balcones cosas que se perdieron hace años y el reloj de la iglesia da trece campanadas los viernes. Nadie le da importancia. Edu Moral tiene doce años y una sola estrategia: que nadie lo mire. Cuenta baldosas para calmarse y aguanta callado lo que en el instituto dicen de su padre, que desapareció hace tres años, un martes de lluvia, a las 4:17 de la tarde. El reloj de bolsillo que le dio su abuelo lleva parado en esa hora desde entonces.
+En Vera, un pueblo de Almería donde todo el mundo se conoce, el levante devuelve a los balcones cosas que se perdieron hace años y el reloj de la iglesia da trece campanadas los viernes. Nadie le da importancia. Edu Moral tiene doce años y una sola estrategia: que nadie lo mire. Para calmarse suma los números de las matrículas, busca capicúas e inventa qué quieren decir sus letras. Y aguanta callado lo que en el instituto dicen de su padre, que desapareció hace tres años, un martes de lluvia, a las 4:17 de la tarde. El reloj de bolsillo que le dio su abuelo lleva parado en esa hora desde entonces.
 
 Hasta que un balón vuela hacia su cara y el mundo se detiene. Medio segundo. Lo justo para apartarse.
 

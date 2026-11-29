@@ -856,7 +856,7 @@ Yo no estaba para atar cabos. Yo miraba el trozo de campana, que seguía zumband
 
 *¿Esto lo hago por él o porque yo no aguanto?*
 
-Qué pregunta más cabrona me había dejado mi abuelo. Porque la respuesta era: las dos cosas. Quería a mi padre. Y no aguantaba más. Tres años contando baldosas. Tres años con el mote, y la pregunta en el pasillo, y la silla vacía a la hora de cenar. Un minuto. Un picaporte. Y a lo mejor al otro lado un hombre con la chaqueta mojada que me decía que ya podía dejar de contar.
+Qué pregunta más cabrona me había dejado mi abuelo. Porque la respuesta era: las dos cosas. Quería a mi padre. Y no aguantaba más. Tres años sumando matrículas. Tres años con el mote, y la pregunta en el pasillo, y la silla vacía a la hora de cenar. Un minuto. Un picaporte. Y a lo mejor al otro lado un hombre con la chaqueta mojada que me decía que ya podía dejar de contar.
 
 «Si digo que no», pregunté, «¿qué pasa?».
 

@@ -81,7 +81,7 @@ Regla: nunca más de dos capítulos seguidos al mismo nivel. Después de un pico
 | Se siembra | Cap. | Cobra | Cap. |
 |---|---|---|---|
 | Reloj parado en las 4:17, que vuelve a moverse | 1 | Se para con la muerte de Tomás y avanza a 4:18 | 22 y 24 |
-| Contar baldosas para calmarse | 1 | Contar y los cinco sentidos salvan a Nora | 22 |
+| Sumar matrículas (múltiplos de 4, capicúas, siglas) para calmarse | 1 | Contar y los cinco sentidos salvan a Nora | 22 |
 | Dani que se ríe alto para no mostrar nada | 1 y 5 | Dani no cuenta lo que vio | 23 |
 | Los 12 minutos que faltan | 2 | «Hola, papá» | 24 |
 | La señora Pilar y los geranios nocturnos | 2 | Pilar guarda un secreto del abuelo | 23 |

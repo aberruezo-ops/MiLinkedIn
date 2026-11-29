@@ -59,7 +59,7 @@ Dani me alcanzó en el pasillo de primero, al lado de las taquillas.
 
 «Eh, Moral». Venía con dos de su equipo, los tres oliendo a desodorante de bote. «Dicen que hoy vas al loquero».
 
-No contesté. Seguí andando. Ciento dos baldosas desde la puerta hasta las escaleras, ya contadas.
+No contesté. Seguí andando. Saqué una matrícula de la cabeza, la del coche de la directora, 0408 HJT. Cero más cuatro más cero más ocho, doce: múltiplo de cuatro. Cuatrocientos ocho más ochocientos cuatro, mil doscientos doce. No. Mil doscientos doce más dos mil ciento veintiuno, tres mil trescientos treinta y tres: capicúa. HJT: *Hoy Jueves Tranquilo*. Era martes. Daba igual.
 
 «Que es broma, tío, no te rayes». Me pasó un brazo por los hombros, pesado como un saco de cemento. «Con un padre así, yo también iría, literal. ¿Te va a preguntar si te gustan los tíos? Porque eso se hereda, ¿eh? Lo dice mi padre».
 
@@ -105,7 +105,7 @@ Empezó por lo fácil. ¿Qué tal el instituto? ¿Qué asignaturas se me daban b
 
 «¿Que si cuento qué?».
 
-«Cosas. Las baldosas, los escalones, las farolas. Cuando estás nervioso».
+«Cosas. Los escalones, las farolas, las matrículas de los coches. Cuando estás nervioso».
 
 Debí de poner cara de piedra, porque levantó las manos enseguida.
 
@@ -1044,7 +1044,7 @@ Mi madre llegó una hora más tarde, empapada, con el móvil en la mano y la car
 
 No me lo creí ni un día.
 
-El pueblo sí se lo creyó, y enseguida le puso final. En la panadería, en el portal, en la grada del polideportivo: Raúl Moral se había ido con otro. Era una historia cómoda, cabía en una frase y no obligaba a nadie a preguntarse nada. A mí me la devolvieron en el patio antes de que acabara la semana. Primero en voz baja, en corrillos que se callaban cuando yo pasaba. Después en voz alta. Después escrita con rotulador en la puerta del baño de chicos, con mi apellido y una palabra al lado que no voy a poner aquí. Tenía nueve años. Ese mes empecé a contar baldosas también fuera de casa. Las del patio del colegio eran doscientas cuarenta. Las sigo sabiendo.
+El pueblo sí se lo creyó, y enseguida le puso final. En la panadería, en el portal, en la grada del polideportivo: Raúl Moral se había ido con otro. Era una historia cómoda, cabía en una frase y no obligaba a nadie a preguntarse nada. A mí me la devolvieron en el patio antes de que acabara la semana. Primero en voz baja, en corrillos que se callaban cuando yo pasaba. Después en voz alta. Después escrita con rotulador en la puerta del baño de chicos, con mi apellido y una palabra al lado que no voy a poner aquí. Tenía nueve años. Ese mes empecé con las matrículas. Las del aparcamiento del colegio, las de los profesores, me las sé todavía. La de la tutora de cuarto, 5539 BCN, suma veintidós y no es múltiplo de cuatro, y su capicúa tarda cinco pasos en salir. Nunca me cayó bien.
 
 Yo sabía que era mentira por una razón muy sencilla. A los quince días, Íñigo llamó a nuestra puerta. No traía postre. Traía la cara de no haber dormido y un juego de llaves de mi padre que no sabía a quién devolver. Mi madre lo hizo pasar, cerró la cocina y estuvieron dentro dos horas. Cuando salió, me revolvió el pelo sin mirarme y bajó las escaleras como un señor mayor. No se había ido con nadie. Nos había dejado a los tres en el mismo rellano.
 

@@ -16,7 +16,7 @@ Cada personaje tiene **lo que quiere, lo que necesita, su herida, su secreto, su
 - **Don:** estira su propio tiempo. Primero con miedo, luego con calma.
 - **Arco:** I, de huir a estar presente. II, de buscar a su padre a aceptar lo que cuesta. III, de cargar la deuda a **renunciar al don** para devolver el tiempo que no era suyo.
 - **Escena que no se olvida:** en el libro III, frente a su yo del futuro, Edu se calma con los cinco sentidos y **no gira el picaporte**.
-- **Detalles de verdad:** se muerde las uñas, cuenta cosas, se tapa la boca cuando se ríe. Tiene un pelo blanco desde los 12 años.
+- **Detalles de verdad:** se muerde las uñas, juega con las matrículas de los coches (suma sus números buscando múltiplos de 4, las convierte en capicúas sumándolas al revés y se inventa siglas con sus letras; evita las que llevan 417), cuenta cosas, se tapa la boca cuando se ríe. Tiene un pelo blanco desde los 12 años.
 - **Su familia:** su padre es gay y se lo contaron a los seis años, sin drama. Sus padres dejaron de ser pareja y no dejaron de ser familia. Edu no lo vive como algo que explicar ni que defender: se siente especial por ello. Cree que en su casa la gente se quiere mejor que en las demás, porque ha visto quererse a dos personas que ya no tenían ninguna obligación de hacerlo.
 - **La ironía que le duele:** en su casa se podía hablar de todo. Por eso tardó tanto en ver de qué no se hablaba.
 - **Lo que no soporta:** que en el barrio den por hecho que su padre «se fue con otro». Es la explicación fácil y es mentira. Eso nunca fue el problema.

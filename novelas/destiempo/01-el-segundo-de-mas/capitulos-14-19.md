@@ -227,7 +227,7 @@ Le conté el plan. Lo llamo plan por educación. Los jueves a quinta hora la doc
 
 «Te fijas en unas cosas muy raras».
 
-«Cuento las baldosas de los sitios. Las puertas vienen de regalo».
+«Me fijo en las cosas. Las matrículas del aparcamiento, sobre todo. Las puertas vienen de regalo».
 
 Casi se rio. Con Nora, un casi era una fiesta.
 
@@ -600,7 +600,7 @@ Fue el viernes, a la salida, en el pasillo de las taquillas. Yo iba con el gorro
 
 Hugo hizo el gesto. Lleva cuatro años haciendo el mismo gesto, y sigue esperando que tenga gracia.
 
-Hice lo de siempre. Mirar al suelo, contar. Trece baldosas hasta la puerta. Me puse rojo desde el cuello y odié ponerme rojo. Nunca he tenido vergüenza de mi padre. Ni un día. La vergüenza es de quedarme callado, que es distinta y pesa más.
+Hice lo de siempre. Mirar al suelo y sacar una matrícula de la cabeza. La del coche de Salcedo, 3197 FGP. Tres más uno más nueve más siete, veinte: múltiplo de cuatro. FGP: *Fuera, Gente Pesada*. Me puse rojo desde el cuello y odié ponerme rojo. Nunca he tenido vergüenza de mi padre. Ni un día. La vergüenza es de quedarme callado, que es distinta y pesa más.
 
 «¿Con quién se fue al final?», dijo Dani. «¿Con el de las gafas? Mi padre dice que...».
 
@@ -1196,7 +1196,7 @@ Dani no lo había visto. Estaba metiendo las espinilleras en la bolsa.
 
 «Más de lo que crees».
 
-Me miró. Me miró de verdad, por primera vez en cuatro años. No al mote, ni al hijo de, ni al raro de las baldosas. A mí. Y abrió la boca para preguntar algo.
+Me miró. Me miró de verdad, por primera vez en cuatro años. No al mote, ni al hijo de, ni al raro de las matrículas. A mí. Y abrió la boca para preguntar algo.
 
 «¡DANIEL!».
 

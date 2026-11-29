@@ -23,11 +23,17 @@ Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarm
 
 «Tú tranqui, Edu», me susurró mientras se colocaba el inhalador en el bolsillo de los pantalones, como hacía siempre, igual que otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
 
-Esa era mi táctica desde primero de ESO. Quedarme atrás, hacer como que corría y contar. Contaba las baldosas del suelo del gimnasio, que son trescientas doce en la mitad en que jugábamos. Contaba los pasos hasta la pared, que son nueve. Contaba cualquier cosa. Contar me tranquilizaba, igual que a mi abuelo le tranquiliza limpiar un reloj, y por motivos parecidos: si hay números, nada puede salir demasiado mal.
+Esa era mi táctica desde primero de ESO. Quedarme atrás, hacer como que corría y jugar con las matrículas.
+
+Lo explico, porque si no parece una locura, y lo es, pero es mi locura. Las matrículas de los coches en España tienen cuatro números y tres letras, y las letras nunca son vocales. Cada mañana, de camino al instituto, me guardo cinco en la cabeza. Luego, cuando me pongo nervioso, saco una. Primero sumo los cuatro números: si sale múltiplo de cuatro, el día puede salir bien. Después le doy la vuelta al número y lo sumo con el de antes, y repito hasta que me sale un capicúa. Casi siempre sale en uno o dos pasos, y cuando tarda me pongo peor. Y a las tres letras les invento lo que significan, como si fueran siglas.
+
+Aquel jueves llevaba en la cabeza la del coche del conserje: 2316 DNR. Dos más tres más uno más seis, doce: múltiplo de cuatro. Dos mil trescientos dieciséis más seis mil ciento treinta y dos, ocho mil cuatrocientos cuarenta y ocho: capicúa a la primera. DNR: *Dani No Respira*. Era una buena matrícula. Me tranquilizaba igual que a mi abuelo le tranquiliza limpiar un reloj, y por motivos parecidos: si hay números, nada puede salir demasiado mal.
+
+Solo hay una matrícula que no quiero encontrarme nunca. Cualquiera que lleve un cuatro, un uno y un siete seguidos. Cuando veo una, cruzo la calle.
 
 Lo de quedarme atrás no empezó en el instituto. Empezó en tercero de primaria, un domingo, cuando Dani Roca y otros dos me vieron en el paseo marítimo de Garrucha con mi padre. Mi padre iba de la mano de Íñigo. Yo iba delante, en patinete, contando los balaustres blancos del malecón, y ni me enteré de que nos habían visto. Me enteré el lunes. Me lo llevan recordando desde entonces: cuatro años, un colegio, un instituto y un mote que no pienso escribir aquí. Cuando mi padre desapareció le añadieron la pregunta. «Oye, Moral, ¿y tu padre con quién se fue?». Siempre cuando hay gente.
 
-En mi casa aquello nunca fue un problema. Era lo mejor que teníamos, y ya lo contaré. Pero el pasillo de un instituto no es mi casa, y allí aprendí pronto la única defensa que conozco: hacerme pequeño y contar baldosas.
+En mi casa aquello nunca fue un problema. Era lo mejor que teníamos, y ya lo contaré. Pero el pasillo de un instituto no es mi casa, y allí aprendí pronto la única defensa que conozco: hacerme pequeño y sumar matrículas.
 
 El profesor Salcedo sopló el silbato. Dani Roca, del otro equipo, cogió el balón.
 
@@ -77,7 +83,7 @@ Después, lo contrario del silencio: todos hablando a la vez.
 
 «¡Se ha movido raro, en plan vídeo con lag!».
 
-Yo seguía de pie. Pero ya no estaba donde había estado. Había tres metros de baldosas entre el sitio donde me había quedado y el sitio donde estaba ahora. Eso, ya lo he dicho, se me da bien: contar baldosas. Eran tres metros y ocho baldosas.
+Yo seguía de pie. Pero ya no estaba donde había estado. Había tres metros de suelo entre el sitio donde me había quedado y el sitio donde estaba ahora. Eso se me da bien, medir a ojo: tres metros y veinte centímetros, lo que mide un coche pequeño de parachoques a parachoques.
 
 El profesor Salcedo se acercó con el ceño fruncido.
 
@@ -247,7 +253,7 @@ Me miraba a mí, de frente y sin disimular, como quien lleva doce minutos mirand
 
 Levantó la mano. Dibujó un saludo pequeño en el aire.
 
-Y yo, que me muero de vergüenza ante cualquier persona que no sea Bruno, mi madre o mi abuelo, que cuento baldosas para no hablar con nadie, me quedé quieto con el vaso en la mano, helado de arriba abajo, comprendiendo una cosa que no sabía explicar: que aquella chica sabía *exactamente* qué acababa de pasar en mi cocina.
+Y yo, que me muero de vergüenza ante cualquier persona que no sea Bruno, mi madre o mi abuelo, que sumo matrículas para no hablar con nadie, me quedé quieto con el vaso en la mano, helado de arriba abajo, comprendiendo una cosa que no sabía explicar: que aquella chica sabía *exactamente* qué acababa de pasar en mi cocina.
 
 ---
 

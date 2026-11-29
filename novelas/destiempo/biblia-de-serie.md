@@ -131,7 +131,7 @@ Cada personaje tiene una herida, una mentira que se cuenta y algo que aún no sa
 - **Herida:** su padre se fue sin explicación cuando él tenía 9 años. Edu cree que fue por algo que hizo o dejó de hacer.
 - **Mentira que se cuenta:** «Si soy tranquilo, no molesto y lo hago bien, nadie se va».
 - **Defecto:** evita. Evita conversaciones, miradas, preguntas incómodas. Y miente por omisión para proteger a quien quiere.
-- **Detalles de verdad:** se muerde las uñas hasta hacerse sangre, cuenta cosas (baldosas, pasos, farolas), no sube nada a redes sociales y mira las de los demás sin atreverse a comentar. Piensa más rápido de lo que habla. Cuando se ríe de verdad, se tapa la boca.
+- **Detalles de verdad:** se muerde las uñas hasta hacerse sangre, juega con las matrículas de los coches para calmarse (suma los cuatro números y busca múltiplos de 4, les da la vuelta y suma hasta sacar un capicúa, inventa siglas con las tres consonantes; se guarda cinco matrículas del camino para usarlas dentro del instituto; cruza la calle si ve una con 417), y cuenta cosas (pasos, escalones, segundos), no sube nada a redes sociales y mira las de los demás sin atreverse a comentar. Piensa más rápido de lo que habla. Cuando se ríe de verdad, se tapa la boca.
 - **Por qué se identifican:** ansiedad social, miedo a destacar, sentirse invisible entre gente que parece tenerlo todo claro.
 - **Arco:** de controlar el tiempo a estar presente en él. Aprende que calmarse no es esconderse.
 

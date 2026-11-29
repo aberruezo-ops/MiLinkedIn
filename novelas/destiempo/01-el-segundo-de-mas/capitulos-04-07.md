@@ -408,7 +408,7 @@ Conté los balaustres sin querer. Ciento cuarenta y dos hasta la farola. Seguía
 
 Me miré las manos. Tenía azúcar en los dedos y sangre seca en una uña.
 
-Y se lo conté. No lo de los relojes. Lo otro. Lo que llevaba cuatro años sin contarle porque ella ya tenía bastante con los turnos, con el abuelo, con la silla vacía. Que fue aquí. Que un domingo Dani nos vio. Que el lunes ya lo sabía todo el colegio. Que desde entonces había un mote que no pensaba decirle y una pregunta en el pasillo, «¿y tu padre con quién se fue?», siempre cuando había gente. Que contaba baldosas para no oírla. Que el balón del jueves no fue un accidente.
+Y se lo conté. No lo de los relojes. Lo otro. Lo que llevaba cuatro años sin contarle porque ella ya tenía bastante con los turnos, con el abuelo, con la silla vacía. Que fue aquí. Que un domingo Dani nos vio. Que el lunes ya lo sabía todo el colegio. Que desde entonces había un mote que no pensaba decirle y una pregunta en el pasillo, «¿y tu padre con quién se fue?», siempre cuando había gente. Que sumaba matrículas para no oírla. Que el balón del jueves no fue un accidente.
 
 Mi madre no dijo nada mientras hablaba. Se le fue cayendo un churro de la mano, poco a poco, hasta que lo soltó del todo y un gato se lo llevó.
 
