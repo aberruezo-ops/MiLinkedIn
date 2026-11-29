@@ -13,9 +13,7 @@ Su padre desapareció a las 4:17 de una tarde de lluvia. Quizá no se fue. Quiz�
 
 *Hay personas que viven a otra hora.*
 
-(Propuesta de Marta Soler en el segundo panel, noviembre de 2026.)
-
-## Contraportada anterior
+## Contraportada anterior (sustituida en noviembre de 2026 por la propuesta del segundo panel de lectores)
 
 Edu Moral tiene doce años, vive en Vera y para no pensar suma las matrículas de los coches. En el instituto dicen cosas de su padre, que desapareció hace casi tres años a las 4:17 de una tarde de lluvia. Edu no contesta. Edu no quiere que nadie lo mire.
 
