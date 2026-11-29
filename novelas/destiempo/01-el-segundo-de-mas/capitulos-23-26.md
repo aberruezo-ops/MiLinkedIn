@@ -122,9 +122,23 @@ Don Ernesto nos llevó de vuelta a cuarenta por hora, con la boina puesta. A la 
 
 «Esa chica, la de los auriculares. Ha estado toda la noche en el banco del cerro. La he visto bajar cuando clareaba». Miró por la ventanilla. «No sé qué te habrá hecho. Pero una persona que se pasa la noche helándose en un banco por si vuelves no es de las que hay que fiarse poco».
 
-Mi madre nos esperaba en el portal, con el abrigo encima del pijama. No dijo nada. Me agarró la cara con las dos manos, me miró el mechón blanco y me lo besó.
+Mi madre nos esperaba en el portal, con el abrigo encima del pijama y el móvil en la mano. Tenía los ojos hinchados y la cara de los turnos de noche, pero peor.
 
-Las torrijas estaban quemadas por un lado. Me comí cuatro.
+Se quedó quieta mirándome. Luego vino hacia mí muy deprisa, y por un segundo creí que me iba a dar una bofetada, que no me ha dado nunca.
+
+«¿Tú sabes lo que es llamar a la Guardia Civil para decir que tu hijo no está?», dijo, bajito, y eso era peor que si gritara. «¿Sabes lo que es que te pregunten qué ropa llevaba y no saberlo? Que te pregunten si alguien de la familia ha desaparecido antes. Y tener que decir que sí».
+
+«Mamá...».
+
+«Ni mamá ni nada. Toda la noche, Edu. Toda la noche pensando que me había pasado otra vez».
+
+Y entonces me abrazó tan fuerte que me hizo daño en las costillas, y se echó a llorar contra mi pelo, y me besó el mechón blanco.
+
+Ya en casa, con las torrijas en la mesa, me dijo cómo iba a ser. Un mes sin salir, salvo al instituto y a casa del abuelo. El móvil, en el cuenco de las llaves, y yo sabía que el cuenco era suyo. Y el domingo, una conversación de verdad, los dos, sin que ninguno se levantara de la mesa.
+
+«No te castigo por enfadarte conmigo», dijo. «Tenías motivos. Te castigo por desaparecer. En esta casa ya no desaparece nadie más».
+
+No discutí. Las torrijas estaban quemadas por un lado. Me comí cuatro.
 
 ---
 
@@ -174,7 +188,11 @@ Cuando ya me iba, me agarró de la muñeca.
 
 «¿Conoces a Bruno?».
 
-«Lleva seis años comiéndose mis rosquillas. Conozco a Bruno». Me miró con sus ojos grises, muy claros y muy cansados. «Y otra cosa, que no la voy a repetir. Si me pasa algo, sube a ver a Pilar. Ella sabrá qué decirte».
+«Lleva seis años comiéndose mis rosquillas. Conozco a Bruno». Me miró con sus ojos grises, muy claros y muy cansados. «Y otra cosa, que no la voy a repetir. Si me pasa algo, sube a ver a Pilar».
+
+«¿A Pilar? Si la vi el otro día. Si te llama Tomasico».
+
+«Por eso. Ella sabrá qué decirte».
 
 «No te va a pasar nada».
 
@@ -328,7 +346,7 @@ Mamá
 
 ---
 
-**REGISTRO INTERNO** *(fragmento capturado por Bruno desde el router del armario; formato original)*
+**REGISTRO INTERNO** *(fragmento capturado por Bruno desde el router del armario, formato original)*
 
 ```
 sujeto_0412  · estado: INESTABLE · claridad: ALTA
@@ -551,7 +569,7 @@ Lo sabía. La había visto en el cristal de la geoda.
 
 Encajó el golpe sin defenderse.
 
-«Sí. Y también te enseñé a respirar, y eso era verdad. Las dos cosas las hice yo».
+«Sí. Y también te enseñé a respirar en cuatro tiempos y a ponerle nombre al miedo, y eso era verdad. Las dos cosas las hice yo».
 
 «¿Por qué trabaja para ellos?».
 
@@ -607,7 +625,7 @@ Los relojes hicieron tic.
 
 La doctora la miró de verdad por primera vez, y a Nora se le subieron los hombros hasta las orejas.
 
-«Tú eres la niña de Lorca», dijo muy bajo. «La de los dos amigos que...».
+«Tú eres la niña de la mudanza», dijo muy bajo. «La de Zaragoza. Creíamos que...».
 
 «Yo no soy nadie».
 
