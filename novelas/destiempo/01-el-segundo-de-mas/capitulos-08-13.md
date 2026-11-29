@@ -467,7 +467,7 @@ Me quedé allí, con la mano en la persiana, contando las toses. Siete.
 
 Con la séptima, los relojes se pararon.
 
-Todos a la vez. Los treinta o cuarenta relojes de la tienda, los de pared, los de cuco, los de las vitrinas, el de pie que tiene un péndulo como un plato de sopa. Un silencio tan de golpe que me hizo daño en los oídos. Solo quedó la radio, cantando una copla para nadie.
+Todos a la vez. Los doscientos y pico relojes de la tienda, los de pared, los de cuco, los de las vitrinas, el de pie que tiene un péndulo como un plato de sopa. Un silencio tan de golpe que me hizo daño en los oídos. Solo quedó la radio, cantando una copla para nadie.
 
 Conté. Uno. Dos. Tres. Cuatro. Cinco.
 
@@ -1106,7 +1106,9 @@ Negó con la cabeza.
 
 «Porque cada vez que alguien te nombraba a tu padre te quedabas una semana sin hablar». Se le rompió la voz. «Y porque yo tampoco podía».
 
-«Me dijeron que tu padre estaba enfermo», dijo por fin, mirando la foto y no a mí. «Que lo que tenía no era normal. Que había un grupo de médicos, una especie de programa, que lo podía ayudar. Y que si yo firmaba, lo iban a cuidar mejor».
+Se limpió la cara con la manga del jersey. Tardó un rato en seguir, y cuando siguió fue mirando la foto y no a mí.
+
+«Me dijeron que tu padre estaba enfermo». «Que lo que tenía no era normal. Que había un grupo de médicos, una especie de programa, que lo podía ayudar. Y que si yo firmaba, lo iban a cuidar mejor».
 
 «¿Quiénes?».
 

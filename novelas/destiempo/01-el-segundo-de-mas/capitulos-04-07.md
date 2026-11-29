@@ -336,7 +336,7 @@ Hay frases que se quedan colgadas en el aire como ropa tendida. La miré, y ella
 
 «¿Qué psicóloga?», pregunté.
 
-Yo no le había dicho nada. Ni de la asamblea, ni de la doctora Ibarra, ni de las pulseras. Esa mañana había dormido, y yo me había ido sin despertarla.
+Yo no le había dicho nada. Ni de la asamblea, ni de la doctora Ibarra, ni de las pulseras. Por la mañana, en el sofá, habíamos hablado de cualquier cosa menos de eso.
 
 «Una que viene por ahí», dijo mi madre. «Lo han dicho en el hospital».
 

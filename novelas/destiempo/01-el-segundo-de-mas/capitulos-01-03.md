@@ -151,7 +151,7 @@ Pero antes pasó la tarde, y la tarde fue larga.
 
 Volví a casa solo. Bruno tenía robótica los jueves, o eso dijo, y se fue por la otra acera con la mochila colgada de un hombro y el móvil en la mano, mirando la pantalla con una cara que yo conocía: la de cuando edita. Le conocía desde los cuatro años. Sabía perfectamente que estaba viendo mi vídeo.
 
-Corté por detrás de la plaza de toros, como siempre. Pasé por delante de la tienda de mi abuelo sin pararme, que también es como siempre, pero esta vez lo hice a propósito. Tenía el reloj de bolsillo en la mano, dentro del bolsillo, apretado, y no quería que mi abuelo me viera la cara. A mi abuelo no se le escapa nada que haga tic.
+Corté por detrás de la plaza de toros, como siempre. Pasé por delante del escaparate de la tienda de mi abuelo, que ocupa el bajo de nuestro bloque y tiene la puerta de atrás en el patio, sin pararme, que también es como siempre, pero esta vez lo hice a propósito. Tenía el reloj de bolsillo en la mano, dentro del bolsillo, apretado, y no quería que mi abuelo me viera la cara. A mi abuelo no se le escapa nada que haga tic.
 
 Desde la acera de enfrente lo vi a través del cristal, inclinado sobre el mostrador con la lupa en el ojo. Y en el dintel de la puerta, por dentro, como cada tarde, estaba Segundero.
 

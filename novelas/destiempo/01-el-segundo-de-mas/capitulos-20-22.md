@@ -288,11 +288,11 @@ Tenía fechas. La primera, el jueves del balón, 11:52. La segunda, esa misma no
 
 Cada fila tenía tres columnas. La primera se llamaba *apertura_s*. La segunda, *deuda_min*. La tercera, *paga*.
 
-«Apertura en segundos», leyó Bruno. «Uno. Uno. Dos. Tres. Cuatro. Cinco. Seis. Uno coma cuatro. Siete».
+«Apertura en segundos», leyó Bruno. «Cero coma cinco. Uno. Dos. Tres. Cuatro. Cinco. Seis. Uno coma cuatro. Siete».
 
 «Y deuda en minutos».
 
-«Uno, uno, cuatro, nueve, dieciséis...». Me miró. «Tío, esto es tu libreta. Es tu libreta roja, pero la han escrito ellos. Con decimales».
+«Cero coma veinticinco, uno, cuatro, nueve, dieciséis...». Me miró. «Quince segundos el día del balón. Eso ni lo notaste. Tío, esto es tu libreta. Es tu libreta roja, pero la han escrito ellos. Con decimales».
 
 «El segundo está mal», dije.
 

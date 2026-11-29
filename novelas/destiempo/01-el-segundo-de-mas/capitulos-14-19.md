@@ -440,7 +440,7 @@ Lo noté porque dejé de oír sus pasos detrás de mí. Me giré. Estaba parada 
 
 «Somos quince».
 
-«No. Los de antes». Tragó saliva. «Los niños de los candiles. Se queda. Ya te lo dije. Como el olor a tabaco en un abrigo. Aquí hay cien años de miedo pegado a las paredes».
+«No. Los de antes». Tragó saliva. «Los niños de los candiles. Se queda. Como el olor a tabaco en un abrigo. Aquí hay cien años de miedo pegado a las paredes».
 
 Le cogí la mano. Estaba helada, como si la hubiera tenido metida en la nevera. Detrás de ella, a dos metros, la doctora Ibarra nos miraba. No dijo nada. No se acercó. Se quedó mirando cómo le cogía la mano a Nora con una cara que no supe leer, como quien mira algo que ya ha visto antes en otra parte.
 
