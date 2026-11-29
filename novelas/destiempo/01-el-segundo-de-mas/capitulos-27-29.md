@@ -1,4 +1,4 @@
-### 27. No usar el don
+### 27. Hoy es tu cita
 
 Eran cuatro, y no había visto a ninguno antes. Un repartidor con chaleco naranja. Un hombre con mono de invernadero y botas de goma manchadas de tierra roja. Una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito. Y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y al llegar abajo se abrieron, sin mirarse, cada uno a su sitio, como si alguien les hubiera pintado una cruz en el suelo. Sus zapatos no hacían ruido, o los relojes se lo comían. Solo se oía una respiración, la mía, rápida y corta, la de Bruno con su silbido, y debajo el tic de las paredes, que era lo único que no tenía ninguna prisa.
 
@@ -310,7 +310,7 @@ Yo me quedé con la cabeza de mi abuelo en las piernas, contando. No sé qué co
 
 ---
 
-### 28. El funeral
+### 28. Deja siete
 
 Los dos días siguientes los tengo borrosos, con trozos muy nítidos en medio.
 

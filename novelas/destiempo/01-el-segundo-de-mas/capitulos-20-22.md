@@ -1,4 +1,4 @@
-### 20. El autobús de Garrucha
+### 20. Doble nudo
 
 El lunes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
 
@@ -198,7 +198,7 @@ Ya no era un mechoncito. Era un mechón entero, ancho como un dedo, blanco de ar
 
 ---
 
-### 21. El segundo que sobraba
+### 21. RM-0001
 
 Volví a subir al tercero sin ascensor de la calle del Mar. En la nevera había pósits nuevos encima de los de la otra vez, con las mismas dos letras. *Bruno, cena tú solo, que llego tarde. M.* *Yo también. P.* Bruno los miró al pasar y no dijo nada, y yo tampoco.
 
@@ -296,7 +296,7 @@ La pantalla de mi móvil siguió encendida un rato largo. Luego, debajo de las t
 
 ---
 
-### 22. Lo que no se dice en casa
+### 22. La noche del Salar
 
 Llegué a casa a las nueve de la noche con el móvil apagado, metido en una bolsa de patatas vacía que Bruno había forrado con papel de aluminio.
 

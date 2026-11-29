@@ -3,7 +3,7 @@
 
 ---
 
-### 14. Preguntas buenas
+### 14. Esto es miedo
 
 Mi madre tardó una hora en contarme lo que sabía, y lo que sabía cabía en una servilleta.
 
@@ -159,7 +159,7 @@ Tres caritas esperaban en la pantalla. Las dejé sonreír solas.
 
 ---
 
-### 15. El expediente
+### 15. Cinco minutos y una mandarina
 
 «Es una trampa», dijo Nora.
 
@@ -326,7 +326,7 @@ Nora la había leído sin pestañear.
 
 ---
 
-### 16. Sesenta metros
+### 16. Sesenta metros bajo tierra
 
 La excursión llevaba un mes en el tablón de corcho del pasillo: *SALIDA DE CONVIVENCIA. PROGRAMA DE BIENESTAR. MINA RICA, PULPÍ. TRAER BOCADILLO Y ROPA DE ABRIGO.* Lo de la ropa de abrigo nos había hecho mucha gracia, porque fuera hacía veinticinco grados.
 
@@ -512,7 +512,7 @@ Le apreté la mano. Ella me la apretó a mí. Con la otra, dentro del bolsillo, 
 
 ---
 
-### 17. Bruno
+### 17. Yo paso el pan
 
 A Bruno lo perdí por una mentira y lo recuperé por una pelea.
 
@@ -660,7 +660,7 @@ Se le encendió el móvil encima de la mesa. *Acceso no reconocido. Dispositivo 
 
 ---
 
-### 18. El Indalo
+### 18. La ocasión la pintan calva
 
 Cuando volví de casa de Bruno, le pedí a mi madre el número de Íñigo. Estaba fregando. Se quedó con un plato en la mano y el grifo abierto un rato largo, y luego me lo enseñó en su móvil, para que lo copiara yo, número a número.
 
@@ -818,7 +818,7 @@ En la escalera le pregunté a mi abuelo cuántos años tenía la señora Pilar.
 
 ---
 
-### 19. Fuera de juego
+### 19. El padre de Dani también mide
 
 No sé por qué fui al partido de Dani. La respuesta más honrada que tengo es esta: porque me había devuelto el reloj caliente. Lo había tenido en la mano mucho rato. Lo había abierto. Y había dicho «yo no he visto nada», que es lo contrario de lo que dice alguien que no ha visto nada.
 

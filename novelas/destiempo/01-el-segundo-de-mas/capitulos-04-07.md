@@ -1,4 +1,4 @@
-### 4. El reloj de Tomás
+### 4. Doscientos relojes y un señor sin reloj
 
 La relojería de mi abuelo no tiene cartel. Tiene una persiana verde con una mancha de óxido en forma de Sudamérica y una puerta de cristal donde, con letras doradas medio comidas, pone MORAL E HIJO. El hijo hace tres años que no pasa por allí. Mi abuelo no ha cambiado el cristal. Es la única relojería que queda en la comarca: le traen relojes de Antas, de Turre, de Los Gallardos, y una vez al año baja un señor de Bédar con un despertador que no tiene arreglo, solo para que mi abuelo le diga que no tiene arreglo.
 
@@ -126,7 +126,7 @@ Le oí toser otra vez, bajito, contra la manga.
 
 ---
 
-### 5. Cinco, cuatro, tres, dos, uno
+### 5. Cinco cosas que veas
 
 Los días que mi madre sale del turno de noche duerme hasta media tarde y se levanta con la cara de quien ha ganado una pelea sin querer.
 
@@ -288,7 +288,7 @@ Cuando bajé la vista para cerrar la ventana, había un hombre parado en la acer
 
 ---
 
-### 6. El malecón
+### 6. La ola que no me tocó
 
 El sábado mi madre volvió del turno y, en vez de acostarse, dijo que nos íbamos a Garrucha a comprar pescado. Yo supe que no íbamos a comprar pescado.
 
@@ -470,7 +470,7 @@ Le contesté *de qué*. Dos rayitas grises. No se pusieron azules.
 
 ---
 
-### 7. Lo que Bruno vio
+### 7. Ochenta mil visitas y un chico que no sale
 
 A las once y media de la noche, el móvil se me volvió loco.
 

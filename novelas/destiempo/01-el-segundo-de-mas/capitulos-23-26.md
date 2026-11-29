@@ -1,4 +1,4 @@
-### 23. La ayuda de Tomás
+### 23. Flamencos quietos en el aire
 
 Me despertó una paloma.
 
@@ -202,7 +202,7 @@ Cuando ya me iba, me agarró de la muñeca.
 
 ---
 
-### 24. La llave
+### 24. El sobre 843
 
 Bajé a la tienda esa misma noche, cuando mi abuelo se quedó traspuesto en el sillón con la radio puesta.
 
@@ -369,7 +369,7 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 ---
 
-### 25. El Instituto
+### 25. Una nave sin cartel
 
 La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
 
@@ -521,7 +521,7 @@ Se paró en el último escalón.
 
 ---
 
-### 26. Lo que Ibarra quería
+### 26. Mi hijo, a cambio de ti
 
 Nos quedamos. No sé por qué. Creo que porque ella no se había movido del último escalón y tenía cara de no tener fuerzas para ir a ninguna parte.
 

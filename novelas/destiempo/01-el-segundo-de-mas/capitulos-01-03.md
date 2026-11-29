@@ -5,6 +5,7 @@
 ---
 
 ## PRÓLOGO
+### El peldaño trece
 
 Mi escalera tiene doce escalones entre cada piso. Los he contado desde que sé contar, y salen doce. Siempre doce.
 
@@ -33,7 +34,7 @@ Yo ya no.
 
 ---
 
-### 1. La pelota
+### 1. Dieciocho votos y un balón
 
 En Educación Física hay dos clases de personas: las que quieren que las elijan y las que rezan para que no las elijan. Yo era de una tercera clase, la de los que quieren que se los trague el suelo.
 
@@ -169,7 +170,7 @@ Cerré la tapa y apreté el reloj en el puño. Seguía tibio, y yo no tenía fie
 
 ---
 
-### 2. Doce minutos
+### 2. Doce minutos que no recuerdo
 
 Lo intenté esa misma noche.
 
@@ -269,7 +270,7 @@ Y yo, que me muero de vergüenza ante cualquier persona que no sea Bruno, mi mad
 
 ---
 
-### 3. La chica de los auriculares
+### 3. La chica que oye sin música
 
 Esa noche dormí tres horas, y las tres soñé con una silla.
 

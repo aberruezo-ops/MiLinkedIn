@@ -3,7 +3,7 @@
 
 ---
 
-### 8. El Programa de Bienestar
+### 8. Hoy vas al loquero
 
 Mi madre llegó de la guardia a las ocho y diez, que es la hora a la que llega cuando la noche ha ido mal. Si ha ido bien, llega a las ocho menos cuarto. Si ha ido muy mal, no llega, y me manda un audio desde el arcén de la autovía diciendo que está bien y que me tome la leche.
 
@@ -139,7 +139,7 @@ Yo no me moví. Miré la farola de la esquina. La hoja de cinta de embalar ya no
 
 ---
 
-### 9. Nora no habla
+### 9. El hombre del auricular
 
 El miércoles intenté hablar con Bruno.
 
@@ -349,7 +349,7 @@ Esa noche me quedé despierto pensando en la vela.
 
 ---
 
-### 10. La deuda
+### 10. Dos al cuadrado
 
 El sábado por la noche, solo en mi habitación, con un cronómetro de móvil y una libreta de pastas rojas, me puse a averiguar cuánto cuesta lo que hacía. Se me ocurrió que nadie me había dicho que lo hiciera, y también que nadie me iba a decir que parase.
 
@@ -505,7 +505,7 @@ Blanco como el de una persona de setenta años.
 
 ---
 
-### 11. El chico de la escalera
+### 11. Lentejas
 
 Estuve dos días sin ir.
 
@@ -662,7 +662,7 @@ Después me acordé de la cara de Dani cuando buscaba a quién pegar. Tenía alg
 
 ---
 
-### 12. Lo que escondía la relojería
+### 12. Un reloj con un minuto de más
 
 Esa noche no pude dormir, y no era solo por Dani. Me daban vueltas dos frases. Una que me decía mi madre cuando yo era pequeño: *Cambias de tema con el mismo gesto que tu padre.* Y otra de la doctora: *Raúl contaba segundos.*
 
