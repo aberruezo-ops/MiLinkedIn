@@ -25,5 +25,9 @@ Trata: trabajar en equipo, la paciencia, no poner etiquetas, pedir ayuda y cuida
 Bajo el seto aparece una casita de hojas y en el jardín empiezan los rumores: ahí vive un monstruo con mil pinchos. Cada vez que alguien lo cuenta, el monstruo crece. Lúa se acuerda de cuando ella era la distinta y se acerca a preguntar. Encuentra a Tilo, un erizo que ha perdido su casa y que tiene tanto miedo como ellos. Raspi le pone un mote y no se fía, hasta que se pierde de noche entre las zarzas y solo Tilo, con su abrigo de pinchos y su olfato, puede sacarla.
 Trata: el miedo a lo nuevo y a lo diferente, los rumores, los motes, pedir perdón y dar la bienvenida. 21 escenas, una luciérnaga escondida en cada una, actividades sobre el miedo, saludos en doce idiomas, cómo ayudar a los erizos y 20 páginas de pasatiempos. 80 páginas.
 
+**Volumen IV. Lúa y Robin, la más pequeña**
+Llega al jardín Robin, una gatita blanca y negra, muy menuda, sin colmillos de arriba, independiente y monísima. Lo hace todo ella sola, hasta que las bellotas de Nuez ruedan bajo el cobertizo, por una rendija donde solo cabe alguien muy pequeña. Robin entra con un hilo atado a Lúa y con la ayuda del olfato de Tilo, y descubre que ser independiente no es hacerlo todo sola.
+Trata: ser pequeño sin ser menos, la autonomía, ayudar sin quitar y dejarse querer. 21 escenas, un caracol escondido en cada una y 20 páginas de pasatiempos. 80 páginas.
+
 ## Texto corto para redes o tienda
 Lúa es gris, y por eso nadie la deja jugar. Hasta que descubre todo lo que vale. Una serie de cuentos para colorear sobre ser distintos, esperar, equivocarse y crecer juntos. Para leer y pintar en familia, de 4 a 8 años.

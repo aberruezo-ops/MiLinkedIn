@@ -20,8 +20,13 @@ Cuentos para colorear de 4 a 8 años, firmados como Alex Berruezo. Descripción 
 - Pendiente: que el autor lea y apruebe el cuento; decidir el crédito de la portadilla (ahora solo pone «Alex Berruezo»).
 - Regenerar: `python3 libro.py && node render.js && node aplanar_cubierta.js && python3 aplanar_cubierta.py`.
 
+## Volumen IV · «Lúa y Robin, la más pequeña» (`libro-lua4/`)
+- Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
+- Personaje nuevo: Robin (`kind='robin'` en `animales.py`). Bicho escondido: Tato, el caracol.
+- Pendiente: que el autor lea y apruebe el cuento; confirmar que Robin es de pelo corto (se supuso); volúmenes V y VI, todavía sin escribir.
+
 ## Personajes
-Lúa, gatita gris. Raspi, gata parda atigrada. Neu, gata blanca de pelo corto. Hera, labradora color chocolate con el hocico canoso y collar rojo. Tilo, erizo (volumen III).
+Lúa, gatita gris. Raspi, gata parda atigrada. Neu, gata blanca de pelo corto. Hera, labradora color chocolate con el hocico canoso y collar rojo. Tilo, erizo (volumen III). Robin, gatita blanca y negra muy menuda, de pelo corto, mancha negra en el ojo y la oreja izquierdos y en el lomo, sin colmillos de arriba (volumen IV). Tato, caracol escondido (IV).
 
 ## Preferencias del autor
 Español, tono conversacional y directo, sin rayas «—» ni iconos. Decir siempre la verdad y avisar del coste en créditos. No afirmar que lo hecho con IA es humano.
