@@ -58,7 +58,7 @@ Yo tenía el picaporte en la mano.
 
 Lo notaba más cerca que nunca. Y delante, colgado de su viga, el trozo de campana vibraba al ritmo del reloj de mi sudadera, cada vez más fuerte. Era muy fácil. Giro, saco a Nora, saco a Bruno. O mejor: giro, me siento en la silla un minuto, y que salga mi padre y lo arregle todo.
 
-En la muñeca, la pulsera muerta marcó de pronto 141.
+En la muñeca, la pulsera, que llevaba muda desde que bajamos, se encendió de golpe: 141 pulsaciones. Con tanto miedo había dejado de contar, y Cronos volvía a encontrarme.
 
 «Eso es», dijo el del chaleco, muy bajito. «Así. Asústate un poco más».
 
@@ -653,11 +653,11 @@ Y más abajo, más pequeño, con su puntito de escribiendo:
 
 «¿Cómo que lo debes tú?», dijo Bruno.
 
-«Lo que mi abuelo les daba cada mañana», dije despacio. «A Pilar. A don Ernesto. A Rosa. A los chicos. Ahora se lo debo yo».
+«Mi abuelo les prestaba tiempo», dije despacio. «Un poco cada mañana, del suyo. A Pilar. A don Ernesto. A Rosa. A los chicos. Por eso seguían vivos. Ahora ya no hay nadie que se lo preste, y eso que daba él, lo tengo que dar yo».
 
 Y yo no sabía dar. Solo sabía estirar. Y dos personas me habían dicho que el segundo de más no era mío.
 
-Veintiún días.
+Veintiún días. Lo ponía en el cuaderno de mi padre, en la página de las acequias: una tanda es lo que tarda el agua en dar la vuelta a todos los bancales y volver al primero. Si en ese tiempo a un bancal no le llega su agua, se seca.
 
 En el bolsillo de la sudadera noté un golpe pequeño. Saqué el reloj.
 
