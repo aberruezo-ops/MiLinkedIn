@@ -292,7 +292,7 @@ No lo hizo adrede, me dije. Era el único sitio libre. Los auriculares estaban d
 
 «Te lo digo en serio. Mira cómo nos mira. Como si fuéramos NPC tarareando una canción que no le gusta».
 
-No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido, como quien aguanta un ruido que no se puede apagar.
+No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido. Era la cara que pone mi madre cuando le duele la cabeza y no hay pastillas en casa.
 
 Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta, todo el rato, muy fino. Una vez me giré con la excusa de pasar unas fotocopias y la pillé dibujando círculos de colores, uno al lado de otro, con nombres debajo. Tapó la página con el brazo. No disimuló. Solo la tapó, y me miró como diciendo: tú también tienes cosas que tapar. En el recreo intenté perderme entre los de primero, que son muchos y no te miran, y me fui al fondo de la pista, junto a la valla, donde nadie va porque está llena de chicles pegados. Estaba contando las rejillas cuando una sombra se puso a mi lado.
 

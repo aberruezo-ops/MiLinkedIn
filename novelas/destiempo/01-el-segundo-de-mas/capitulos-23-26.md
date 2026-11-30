@@ -503,7 +503,7 @@ No lo había visto nunca, y lo conocía como se conoce una voz. Lo había oído 
 
 El reloj de bolsillo me empezó a latir en la sudadera. Y el trozo de campana, sin que nadie lo tocara, empezó a vibrar con él, un zumbido grave que se notaba más en los dientes que en los oídos.
 
-«No la toques», dijo Nora, agarrándome del brazo. Se había llevado el otro puño a la sien, y respiraba por la nariz, corto y duro, como quien carga un peso.
+«No la toques», dijo Nora, agarrándome del brazo. Se había llevado el otro puño a la sien, y respiraba por la nariz, corto y duro, con los dientes apretados.
 
 «No iba a...».
 

@@ -742,13 +742,11 @@ Olía igual, a la colonia de lavanda que a mi padre le parecía «de señora may
 
 «Nora».
 
-«Nora». Sonrió de lado. «La novia».
+«Nora», repitió, y le dio la mano como a una persona mayor. «Encantado, Nora. Este no ha traído nunca a nadie».
 
-«NO», dijimos los dos a la vez.
+«Se nota», dijo Nora.
 
-«Perdón, perdón. Soy de otra generación».
-
-Soltó una carcajada que asustó a dos palomas. Me puse rojo hasta las orejas. Nora miró una maceta con mucho interés.
+Íñigo soltó una carcajada que asustó a dos palomas. Me puse rojo hasta las orejas. Nora miró una maceta con mucho interés.
 
 ---
 

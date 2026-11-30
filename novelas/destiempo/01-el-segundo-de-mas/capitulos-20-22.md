@@ -110,7 +110,7 @@ Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la
 
 Doble nudo. Uno más para el cordón, el séptimo.
 
-Me senté en el suelo con mis amigos. Ya me zumbaban los oídos. Hice la cuenta sin querer, porque no sé no hacerla.
+Me senté en el suelo con mis amigos. Ya me zumbaban los oídos. Hice la cuenta sin querer. La hago siempre.
 
 Cuarenta y nueve minutos.
 
@@ -348,7 +348,7 @@ No dije nada. Ella siguió, ya sin frenar.
 
 «Sí lo sabes. Te pagan para que yo esté aquí, quieto, en el mismo piso, yendo al mismo instituto, con la aplicación puesta, hasta que me pase lo que me tenía que pasar». Me había levantado sin darme cuenta. «Tengo una carpeta, mamá. En el despacho de esa mujer. Con una foto mía con el paraguas verde. Llevan tres años esperándome. Y tú llevas tres años cobrando el alquiler».
 
-Fue lo más cruel que he dicho en mi vida. Lo supe mientras lo decía, y lo dije entero.
+Me di cuenta a mitad de frase de que era lo más cruel que había dicho nunca. Y la terminé.
 
 Mi madre no lloró. Habría sido mejor.
 

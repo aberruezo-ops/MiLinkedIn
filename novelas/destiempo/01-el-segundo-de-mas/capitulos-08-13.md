@@ -531,7 +531,7 @@ Se le quedó la mano en el aire.
 
 «Mamá».
 
-«Nada, cariño. Es... estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, como quien dice una mentira que repite desde hace mucho. «Duerme. Mañana no vas al instituto. Voy a pedir una cita con el médico».
+«Nada, cariño. Es... estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, y sin mirarme, que es como dice ella las mentiras. «Duerme. Mañana no vas al instituto. Voy a pedir una cita con el médico».
 
 Me llevó a la cama. Me tapó. Salió dejando la puerta entreabierta, y oí cómo cerraba el pestillo del baño y abría el grifo para que yo no oyera que lloraba.
 

@@ -168,7 +168,7 @@ Entonces me acordé del autobús de Garrucha. De la pulsera diciendo SIN SEÑAL 
 
 Nora lo entendió a la primera. «Ventanas», susurró, con los ojos clavados en la nave de enfrente. «Una. Dos. Tres...».
 
-Bruno no podía hablar. Le cogí la mano y le fui dando golpecitos en la palma con el dedo, uno, dos, tres, y él movía los labios con cada golpe, sin aire, contándolos. Yo me agarré a la matrícula del coche sin ruedas. La sumé, la multipliqué, le di la vuelta y la volví a sumar. Noté la puerta muy cerca, a un palmo, y no la abrí.
+Bruno no podía hablar. Le cogí la mano y le fui dando golpecitos en la palma con el dedo, uno, dos, tres, y él movía los labios con cada golpe, sin aire, contándolos. Yo me agarré a la matrícula del coche sin ruedas. La sumé, la multipliqué, le di la vuelta y la volví a sumar. Noté la puerta ahí mismo, y no la abrí.
 
 En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también. A Nora no la habían encontrado nunca.
 
@@ -208,7 +208,7 @@ Sabía lo que costaba. Lo había visto en don Nicanor, en su silla. Bruno se mor
 
 Me sonrió con toda la cara. Hacía años que no le veía los dientes.
 
-«Mira bien cómo se hace. Que no se pide. Se da».
+«Mira bien cómo se hace, que solo lo voy a hacer una vez».
 
 Cerró los ojos.
 
@@ -574,7 +574,7 @@ Se me fue el suelo.
 
 Dos segundos de silencio. Tres. Y contestó un hombre, lejos, como desde el fondo de un pasillo muy largo, pero se entendía todo.
 
-«Hola, campeón. Hoy tenemos doce minutos». Respiraba deprisa, como quien llega corriendo a una puerta. «Y no los vamos a gastar en lo que tú quieres. Escúchame. No vengas más».
+«Hola, campeón. Hoy tenemos doce minutos». Respiraba deprisa, con el aire cortado de haber corrido. «Y no los vamos a gastar en lo que tú quieres. Escúchame. No vengas más».
 
 En la grabación mi voz se encogió. «Pero si solo se me ha caído un vaso...».
 
