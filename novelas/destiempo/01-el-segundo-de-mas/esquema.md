@@ -186,3 +186,25 @@ Cada capítulo debe tocar al menos dos de estos cinco registros, y ninguno puede
 - **Capítulo 29.** El mensaje de Cronos ya no se contradice: no piensa esperar los veintiún días. Segundero ya no atraviesa una puerta cerrada. La tanda, el préstamo de tiempo y el 141 quedan explicados.
 - **Costura.** En el 26, «treinta y seis minutos».
 - **Se mantienen las dos esquelas.** *Deja siete* da título al 28 y cierra la serie de esquelas. La de Pilar es el gancho final.
+
+## Cambios tras el panel 6
+
+- **Calendario.** La cita queda a 25 días en el Interludio II y en el 14. El aniversario cae el martes de la primera sesión. El 25 abre con la visita al taller y una semana de silencio del abuelo. En el 28, el sobre de Ibarra y el repartidor se sitúan «después del entierro». La transferencia se devuelve «el día diez del mes siguiente».
+- **Hechos.**
+  - Ibarra lleva cuatro años sin dormir, no cinco.
+  - El peldaño trece no vuelve: Edu se sienta en el último escalón.
+  - Fuera la K del 4 y el «desde lo del niño» de Ernesto.
+  - La matrícula 1518 JTV se paga en el 12, cuando Edu la relaciona con la Vera de 1518.
+  - RM paga los tres segundos de las lentejas.
+  - «Deja siete» son tres viejos que vivían del préstamo y cuatro chicos con el don.
+  - El archivo de Bruno es «uno de doce».
+  - La expulsión de Bruno sale en el entierro.
+  - El mote ya no se escribe en el 8.
+  - La madre ya no dice que el padre era callado.
+- **Estilo.**
+  - Fuera dos de los tres parches de psicóloga y la línea de la IA del móvil.
+  - «Primera vez» baja de 19 a 10.
+  - La risa «por la nariz» baja de 6 a 4.
+  - Fuera el «bro».
+  - Fuera seis frases de molde o de subrayar: el piropo, la mentira en la mochila, cada ojo a su hora, la carrera sin correr, el abrazo, el blanco de rabia.
+  - El «Nunca me llamaba. Me paraba» queda resuelto sin el molde.

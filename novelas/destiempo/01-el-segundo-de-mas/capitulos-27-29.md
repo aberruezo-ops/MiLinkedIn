@@ -320,17 +320,17 @@ Los dos días siguientes los tengo borrosos, con trozos muy nítidos en medio.
 
 Un médico de urgencias que miró el carné de mi abuelo, miró a mi abuelo, volvió a mirar el carné y no preguntó nada.
 
-Mi madre llegando con el uniforme puesto y la coleta deshecha. Le cogió las manos a mi abuelo y se las miró por dentro, las palmas, como buscando algo que se hubiera gastado. Luego me abrazó, y esta vez la abracé yo también. El día diez de ese mes devolvió la transferencia de Bienestar+ a una cuenta que no existía, y la siguiente, y la siguiente, hasta que dejaron de llegar.
+Mi madre llegando con el uniforme puesto y la coleta deshecha. Le cogió las manos a mi abuelo y se las miró por dentro, las palmas, como buscando algo que se hubiera gastado. Luego me abrazó, y esta vez la abracé yo también. El día diez del mes siguiente devolvió la transferencia de Bienestar+ a una cuenta que no existía, y la siguiente, y la siguiente, hasta que dejaron de llegar.
 
 La doctora Ibarra no volvió al instituto. En su despacho pusieron a un orientador joven con barba. Del cuenco de mandarinas no quedó ni el cuenco.
 
-El viernes, en el buzón, había un sobre sin sello y sin remite. Dentro venía una mandarina envuelta en papel de cocina y una tarjeta con su letra redonda, la de las notas de las sesiones:
+El viernes después del entierro, en el buzón, había un sobre sin sello y sin remite. Dentro venía una mandarina envuelta en papel de cocina y una tarjeta con su letra redonda, la de las notas de las sesiones:
 
 *Lo de ponerle nombre al miedo era verdad. Lo demás no te pido que lo perdones. Digo su nombre en voz alta todas las noches, por si sirve. Tú también lo dijiste, y nadie más lo había hecho.*
 
-No ponía dónde estaba. Me comí la mandarina sentado en el peldaño trece, despacio, gajo a gajo, y no supe si estaba enfadado con ella o si la echaba de menos. Creo que las dos cosas, como ella había dicho.
+No ponía dónde estaba. Me comí la mandarina sentado en el último escalón, donde aquella tarde estuvo el trece, despacio, gajo a gajo, y no supe si estaba enfadado con ella o si la echaba de menos. Creo que las dos cosas, como ella había dicho.
 
-A la semana, el repartidor del chaleco naranja me trajo un paquete de mi madre. Silbaba. Me pidió que firmara en su pantalla y me deseó buen día. No me reconoció. Le temblaba un poco el pulso y no sabía por qué.
+A la semana del entierro, el repartidor del chaleco naranja me trajo un paquete de mi madre. Silbaba. Me pidió que firmara en su pantalla y me deseó buen día. No me reconoció. Le temblaba un poco el pulso y no sabía por qué.
 
 Esa noche, a las 23:14:
 
@@ -364,7 +364,7 @@ Se encogió de hombros. Tenía los ojos rojos.
 
 Se fue antes de que yo pudiera contestar. Mejor. No habría sabido.
 
-Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el callejón del polígono casi no nos habíamos hablado.
+Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo y los tres días de expulsión que le tocaban justo esa semana. Había venido igual. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el callejón del polígono casi no nos habíamos hablado.
 
 Bajaron la caja con cuerdas. Yo miraba la madera y pensaba una tontería: que dentro no cabía. Que unas manos como las suyas no podían caber en algo tan estrecho.
 
@@ -474,9 +474,9 @@ Me fijé entonces en que cada uno tenía un reloj en la mano. Pilar, el suyo de 
 
 Conté sin querer. Pilar, don Ernesto, Rosa. La chica de la trenza, el rapado, Marcos. Nora. Siete.
 
-Pilar miró a los chicos uno por uno, a la trenza, al rapado, a Marcos, a Nora, y luego a mí. Por primera vez le vi la edad entera, detrás de los ojos.
+Pilar miró a los chicos uno por uno, a la trenza, al rapado, a Marcos, a Nora, y luego a mí. Le vi la edad entera, detrás de los ojos.
 
-«Este rato es lo último que le quedaba. Se lo guardó para hoy, para que nos viéramos las caras». Se ajustó el pañuelo en la manga.
+«Este rato es lo último que le quedaba. Se lo guardó para hoy, para que nos viéramos las caras. Tres viejos que vivíamos de lo suyo y cuatro chicos que tenéis lo mismo que tú. Siete. Deja siete, hijo: ese era el recado». Se ajustó el pañuelo en la manga.
 
 Miré la caja, allí abajo, con la luz de oro encima.
 
@@ -552,7 +552,7 @@ Aquel martes estábamos los tres. Bruno, en el suelo, con el portátil. Nora, se
 
 «¿El qué?».
 
-«Cuando no sabe dónde estás, la app hace lo que hacen las máquinas cuando no saben: grabarlo todo. Desde el primer día que la instalaste en el móvil, antes de las pulseras. Lo guarda en una carpeta escondida». Tragó saliva. «Tengo catorce archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero el primero...».
+«Cuando no sabe dónde estás, la app hace lo que hacen las máquinas cuando no saben: grabarlo todo. Desde el primer día que la instalaste en el móvil, antes de las pulseras. Lo guarda en una carpeta escondida». Tragó saliva. «Tengo catorce archivos, Edu. Uno por cada vez que abriste. El más largo es de cuarenta y nueve minutos y solo se oye una fregona. Pero hay uno de doce...».
 
 «El de la cocina».
 
@@ -598,7 +598,7 @@ Nadie dijo nada. En la tienda, uno de los últimos relojes hizo tic.
 
 Tenía el cronómetro apretado en la mano sin saber cuándo lo había sacado. Era su voz. Tres años intentando acordarme de cómo sonaba, y sonaba así, un poco ronca al final de las frases.
 
-Y yo lo había entendido todo al revés. Los golpes en la madera, al otro lado del picaporte, en el sótano. La mano levantada en el cristal de mi cuarto, la de la geoda, el dedo en los labios en la ventana del taller. Nunca me llamaba. Me paraba. Cada apagón que yo había apuntado como una multa lo había pagado él, segundo a segundo, desde un sitio donde no podía hacer otra cosa que pedirme por favor que dejara de pedírselo. Mientras yo abría, él pagaba, y le dolía el doble.
+Y yo lo había entendido todo al revés. Los golpes en la madera, al otro lado del picaporte, en el sótano. La mano levantada en el cristal de mi cuarto, la de la geoda, el dedo en los labios en la ventana del taller. Todas esas veces, lo que intentaba era pararme. Cada apagón que yo había apuntado como una multa lo había pagado él, segundo a segundo, desde un sitio donde no podía hacer otra cosa que pedirme por favor que dejara de pedírselo. Mientras yo abría, él pagaba, y le dolía el doble.
 
 «Hay más», dijo Nora, muy bajito.
 
@@ -623,7 +623,7 @@ Bruno bajó la vista. Ya había hecho la cuenta hacía semanas y esperaba a que 
 
 Nora cerró la libreta despacio.
 
-Mi padre había pagado el estuche de Nora y la bola de papel en la papelera. Y las lentejas. Los nueve minutos del comedor llevaban el mismo código. Mi padre había pagado mi venganza.
+Mi padre había pagado el estuche de Nora y la bola de papel en la papelera. Y las lentejas. Los tres segundos del comedor llevaban el mismo código. Mi padre había pagado mi venganza.
 
 Me senté en el suelo.
 
@@ -645,7 +645,7 @@ Y más abajo, más pequeño, con su puntito de escribiendo:
 
 «¿Cómo que lo debes tú?», dijo Bruno.
 
-«Mi abuelo les prestaba tiempo», dije despacio. «Un poco cada mañana, del suyo. A Pilar. A don Ernesto. A Rosa. A los chicos. Por eso seguían vivos. Ahora ya no hay nadie que se lo preste, y eso que daba él, lo tengo que dar yo».
+«Mi abuelo les prestaba tiempo», dije despacio. «Un poco cada mañana, del suyo. A Pilar. A don Ernesto. A Rosa. Por eso seguían vivos. Ahora ya no hay nadie que se lo preste, y eso que daba él, lo tengo que dar yo».
 
 Y yo no sabía dar. Solo sabía estirar. Y dos personas me habían dicho que el segundo de más no era mío.
 
@@ -659,7 +659,7 @@ Marcaba las 4:18.
 
 Segundero, que no sé cuándo había entrado, se me posó en el hombro.
 
-Nora estaba asustada, y era la primera vez que me dejaba verlo.
+Nora estaba asustada, y no lo escondió.
 
 «Se ha despertado algo», dijo.
 

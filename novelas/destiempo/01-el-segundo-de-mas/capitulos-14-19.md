@@ -43,7 +43,7 @@ Me puso el gorro otra vez, un poco torcido, y se le quedó la mano encima un mom
 
 «Si no voy, sabrán que sé algo».
 
-Se quedó mirándome entre el orgullo y el susto. Creo que era la primera vez que me oía razonar como alguien a quien le pasan cosas.
+Se quedó mirándome entre el orgullo y el susto. Creo que nunca me había oído razonar como alguien a quien le pasan cosas.
 
 Me guardé la servilleta en el bolsillo, me calé el gorro y fui. En el grupo, Bruno había escrito *suerte con la psico*. Debajo, Nora: *no le cuentes nada*. Y Bruno otra vez: *eso no hace falta decírselo. no contar nada es su personalidad*.
 
@@ -105,7 +105,7 @@ Levanté la cabeza.
 
 Yo la había leído en un membrete, encima de la firma de mi madre. Puse toda mi fuerza en que no se me notara en la cara. En la muñeca se me notó: 112.
 
-Ella miró la tableta y luego me miró a mí. Supo que yo ya había visto esa palabra. Y no dijo nada, y eso me dio más miedo que si lo hubiera dicho.
+Ella miró la tableta y luego me miró a mí. Supo que yo ya había visto esa palabra. Y no dijo nada, y eso fue peor.
 
 «Tu padre trabajó con nosotros», siguió. «Era el mejor. Un día encontró algo, quiso enseñárselo a quien no debía y se quedó dentro».
 
@@ -153,7 +153,7 @@ Nadie le había hablado a aquella mujer de mi libreta roja.
 
 En el móvil vibró Bienestar+, con su campanita de spa:
 
-*Hola, Edu. Hemos notado 6 minutos de tensión esta mañana. ¿Quieres contarnos cómo te sientes? Recuerda tu cita de bienestar: faltan 32 días.*
+*Hola, Edu. Hemos notado 6 minutos de tensión esta mañana. ¿Quieres contarnos cómo te sientes? Recuerda tu cita de bienestar: faltan 25 días.*
 
 Tres caritas esperaban en la pantalla. Las dejé sonreír solas.
 
@@ -207,7 +207,7 @@ Eso tampoco se lo había contado yo. Se lo habría contado Bruno, que en una sem
 
 Tardó mucho en contestar.
 
-«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. En el grupo de clase pusieron un mensaje y luego nadie se acordó de poner otro. A las dos semanas ya nadie hablaba de ellos». Me miró por fin. «Lo de la psicóloga te lo digo. Eso no me lo vuelvo a callar». Se mordió el labio. «Y no es por ser psicóloga, ¿eh? En Zaragoza, cuando pasó, mi madre me llevó a otra y me ayudó un montón. Es por esta. Por la del jersey verde».
+«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. En el grupo de clase pusieron un mensaje y luego nadie se acordó de poner otro. A las dos semanas ya nadie hablaba de ellos». Me miró por fin. «Lo de la psicóloga te lo digo, que eso no me lo vuelvo a callar». Se mordió el labio. «Ojo con esta. Con la del jersey verde».
 
 «¿Qué cosa les contaste?».
 
@@ -310,7 +310,7 @@ Nora leía por encima de mi hombro. Y no tenía cara de nada. Tenía la cara de 
 
 «Te imaginas muchas cosas tú».
 
-Me miró, y vi algo moverse detrás de sus ojos, algo que quería salir y que ella sujetaba con las dos manos. Tenía una mirada rara, Nora. Cada ojo parecía ir a su hora.
+Me miró, y vi algo moverse detrás de sus ojos, algo que quería salir y que ella sujetaba con las dos manos.
 
 Después empujó con el pie el cajón de abajo. Demasiado de golpe. No lo bastante para que yo no viera, dos carpetas por detrás de la mía, una pestaña escrita a rotulador.
 
@@ -800,7 +800,7 @@ A la vuelta subió la señora de la gallina. La misma. Me reconoció.
 
 «¿Ya no te mareas, rey?». Me dio un caramelo y, con él, mi pulsera, llena de paja. «Esto se lo llevó mi Paquita, rey. Un señor muy raro me ha seguido hasta la venta y luego se ha ido sin comprar nada». Nos miró a Nora y a mí con la sonrisa de quien ya ha decidido una cosa. «Yo con mi Paco empecé así. Él se mareaba en el coche de línea y yo le daba caramelos. Cincuenta y dos años». Le dio una palmadita a la caja. «Esta es Paquita. Por él. Que en paz descanse. Y pone unos huevos que dan gloria».
 
-Nora se tapó la cara con las manos. Le temblaban los hombros de una risa que no podía sacar porque si la sacaba no iba a parar. La gallina la miró. Nora se rio más. Fue la primera vez que la oí reírse de verdad.
+Nora se tapó la cara con las manos. Le temblaban los hombros de una risa que no podía sacar porque si la sacaba no iba a parar. La gallina la miró. Nora se rio más. Nunca la había oído reírse así.
 
 ---
 
@@ -958,7 +958,7 @@ Tenía que decirle lo de las lentejas. Lo tenía en la boca. Pero eso habría si
 
 «No. Me medía cosas con un cronómetro. Cuánto tarda una gota de miel en caer. Cuánto aguantas sin parpadear».
 
-Dani se rio, pero era otra risa, pequeña, por la nariz, que no era para nadie.
+Dani se rio, pero era otra risa, pequeña, hacia dentro, que no era para nadie.
 
 «Qué raro es tu padre». Abrió la chocolatina. «El mío también mide. Goles. Los que no meto».
 
@@ -996,6 +996,6 @@ Esa noche, a las once y catorce, me llegó la pregunta de Bienestar+.
 > ○ Sí, avisadme
 > ○ No, gracias
 
-Miré la pulsera. Brillaba en la oscuridad con su lucecita verde, latiendo a mi ritmo. Por primera vez pensé en quitármela. Y me di cuenta de que no sabía qué pasaría si lo hacía, y de que ellos tampoco querían que lo averiguara.
+Miré la pulsera. Brillaba en la oscuridad con su lucecita verde, latiendo a mi ritmo. Pensé en quitármela. Y me di cuenta de que no sabía qué pasaría si lo hacía, y de que ellos tampoco querían que lo averiguara.
 
 Al día siguiente dejaron de disimular.

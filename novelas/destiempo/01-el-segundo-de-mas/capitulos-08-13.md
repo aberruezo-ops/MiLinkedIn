@@ -47,7 +47,7 @@ No contesté. Saqué una matrícula de la cabeza, la del coche de la directora, 
 
 «Que es broma, tío, no te rayes». Me pasó un brazo por los hombros, pesado como un saco de cemento. «Con un padre así, yo también iría, literal. ¿Te va a preguntar si te gustan los tíos? Porque eso se hereda, ¿eh? Lo dice mi padre».
 
-Los otros dos se rieron. Uno ya tenía el móvil fuera, grabando por si yo hacía algo que mereciera subirse al grupo. Me quité su brazo de encima y seguí andando. Detrás oí la palabra «maricón», una risa y una puerta. En el bolsillo, el móvil vibró dos veces seguidas, que es como vibra el grupo de clase cuando alguien ha subido algo de ti. No lo miré. A la hora de comer ya no se acordaría nadie. A mí se me iba a quedar hasta la noche.
+Los otros dos se rieron. Uno ya tenía el móvil fuera, grabando por si yo hacía algo que mereciera subirse al grupo. Me quité su brazo de encima y seguí andando. Detrás oí la palabra de siempre, la que no pienso escribir, una risa y una puerta. En el bolsillo, el móvil vibró dos veces seguidas, que es como vibra el grupo de clase cuando alguien ha subido algo de ti. No lo miré. A la hora de comer ya no se acordaría nadie. A mí se me iba a quedar hasta la noche.
 
 El despacho de la doctora Ibarra no tenía ningún reloj.
 
@@ -221,13 +221,13 @@ Nora la cogió antes de que yo pudiera tocarla, la metió en la libreta y se sen
 
 «Has dicho "no es tan raro". No has dicho "no es raro"».
 
-Se me quedó mirando. Por primera vez me pareció que me veía de verdad.
+Se me quedó mirando. Me pareció que me veía de verdad.
 
 «Eres más listo de lo que parece».
 
 «Gracias. Creo».
 
-«No era un piropo. Es un problema». Desenroscó el termo. «¿Quieres? Lo hace mi tía. Lleva canela y algo más que no me quiere decir. Creo que es pimienta. Mi tía es un poco psicópata con las especias».
+«No te lo decía para bien. Es un problema». Desenroscó el termo. «¿Quieres? Lo hace mi tía. Lleva canela y algo más que no me quiere decir. Creo que es pimienta. Mi tía es un poco psicópata con las especias».
 
 Me hizo reír sin querer. Tenía un humor seco que te pillaba de lado. Y lo dejé estar, porque estaba tan aliviado de que no se hubiera reído de mí que no quise pensar en lo que acababa de esconder debajo de la pierna.
 
@@ -327,7 +327,7 @@ A la tercera calle el Pulso parpadeó, marcó 0 y puso su palabra de pantalla ba
 
 El hombre se paró en mitad de la acera. Ladeó la cabeza hacia el otro lado, como un perro al que han quitado el olor. Se tocó el auricular. «Repite», dijo, bajito, a nadie. Se quedó mirando a su alrededor, buscando a alguien que ya no estaba.
 
-Yo doblé la esquina y me apoyé en una pared, temblando, con la cabeza por fin vacía. Había ganado una carrera sin correr.
+Yo doblé la esquina y me apoyé en una pared, temblando, con la cabeza por fin vacía.
 
 Cuando se me pasó el temblor, me acerqué a la tienda por la calle de atrás.
 
@@ -373,7 +373,7 @@ Clic. La bola entró sin rozar el borde.
 
 Alguien aplaudió. La profesora dijo «Eduardo, haz el favor», pero se le escapaba la risa. Y yo me reí de verdad, con la mano en la boca, con un ataque de los que suben por la tripa, mientras detrás Nora decía entre dientes: «Para».
 
-En el recreo me llevó a la valla de los chicles. Yo no podía dejar de sonreír. Los de segundo, que nunca dejan el balón a los de primero, jugaban a tres metros, y el balón vino rodando. Giré, se lo quité de los pies al más grande y se lo dejé a Nora en los suyos. Clic. El de segundo le dio una patada al aire y se cayó de culo. A Nora se le escapó la risa por la nariz, la corta, y se la tapó con la mano. Luego se le quitó.
+En el recreo me llevó a la valla de los chicles. Yo no podía dejar de sonreír. Los de segundo, que nunca dejan el balón a los de primero, jugaban a tres metros, y el balón vino rodando. Giré, se lo quité de los pies al más grande y se lo dejé a Nora en los suyos. Clic. El de segundo le dio una patada al aire y se cayó de culo. A Nora se le escapó una risa corta y se la tapó con la mano. Luego se le quitó.
 
 «Delante de la gente no, Edu». Me cogió la muñeca del Pulso. «La gente mira. Y luego alguien apunta lo que ha mirado».
 
@@ -401,7 +401,7 @@ Y lo había buscado. Toda la tarde.
 
 Empecé escribiendo en el buscador cosas que me daba vergüenza escribir incluso a solas: «el tiempo se para cuando me asusto», «veo todo a cámara lenta y luego me desmayo». Salieron páginas de medicina con palabras como *síncope* y *consulte a su médico*, y un hilo de 2011 de un señor de Albacete al que le pasaba desde la mili y que tenía pruebas. El enlace de las pruebas estaba muerto. El señor no había vuelto a escribir.
 
-Al final hice lo que se hace cuando ya no sabes a quién preguntar: se lo pregunté a la inteligencia artificial del móvil, con los pulgares sudados. Me contestó, larguísima y amable, que el estrés y la adrenalina alteran la percepción del tiempo, que hablara con un adulto de confianza y, en una línea aparte: *¿Quieres que te ayude a encontrar un psicólogo cerca de ti?*
+Al final hice lo que se hace cuando ya no sabes a quién preguntar: se lo pregunté a la inteligencia artificial del móvil, con los pulgares sudados. Me contestó, larguísima y amable, que el estrés y la adrenalina alteran la percepción del tiempo, y que hablara con un adulto de confianza.
 
 No contesté. Era buena idea, de las que todavía no se pueden hacer: Nora había ido a una psicóloga y le había ayudado, pero yo tendría que sentarme delante de alguien y mentirle en lo único que importaba. Lo apunté en la libreta, en la columna de «más adelante», y borré la conversación.
 
@@ -479,7 +479,7 @@ Y en el cristal de la ventana, que de noche hace de espejo, me vi a mí, sentado
 
 Y detrás de mí, de pie, había alguien.
 
-No lo vi bien. Era una forma alta, más alta que yo, de hombre, con la cara cortada por el reflejo de la farola. Tenía una mano levantada. No para pegar. Para decir *para*. Para agarrarte del brazo antes de que cruces la calle.
+No lo vi bien. Era una forma alta, más alta que yo, de hombre, con la cara cortada por el reflejo de la farola. Tenía una mano levantada, con la palma hacia mí, de las que dicen *para*, igual que cuando te agarran del brazo antes de cruzar la calle.
 
 Me giré.
 
@@ -702,7 +702,7 @@ Me senté. Esta vez no se movió dos dedos a la izquierda.
 
 «Has sido tú», dijo.
 
-No era una pregunta. Tenía la mentira de siempre a mano, «se le ha resbalado», y me di cuenta de lo cansado que estaba de ella. Una mentira pesa lo suyo cuando la llevas en la mochila desde el día del balón.
+No era una pregunta. Tenía la mentira de siempre a mano, «se le ha resbalado», y me di cuenta de lo cansado que estaba de ella.
 
 «Sí».
 
@@ -803,6 +803,8 @@ Me acordé de él en el balcón las noches de levante, y de mi madre diciéndole
 En la página siguiente había un dibujo del cerro del Espíritu Santo, con la estatua arriba. Pero mi padre lo había dibujado como se dibujan los hormigueros en los libros de Ciencias, cortado por la mitad. Y dentro del cerro, debajo de la tierra, a lápiz, muy flojo, había un pueblo entero: casas, una iglesia con su torre, humo recto saliendo de las chimeneas. El pueblo que yo había visto un segundo con la mano de Nora en la mía.
 
 *Vera, 1518. Debajo del cerro. El terremoto. ¿A qué hora? Nadie lo apuntó.*
+
+Mil quinientos dieciocho. Como la matrícula del coche gris del señor sin reloj. La había sumado sin querer en la tienda y se me había quedado, igual que se me quedan todas.
 
 Y más abajo, con otra tinta, subrayado dos veces:
 
@@ -930,7 +932,7 @@ A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recorta
 
 Y entonces me acordé de la fecha.
 
-El martes. El martes había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en la libreta roja y en mí, y no me había acordado.
+El martes. El martes pasado, el de mi primera sesión con la doctora, había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en la libreta roja y en mí, y no me había acordado.
 
 Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj de estación se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
 
@@ -1056,7 +1058,7 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 >
 > *Tu próxima sesión con la doctora Ibarra es el viernes a las 10:00.*
 >
-> *Cita de bienestar: faltan 32 días.*
+> *Cita de bienestar: faltan 25 días.*
 
 ---
 

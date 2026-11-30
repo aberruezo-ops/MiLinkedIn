@@ -30,7 +30,7 @@ No sé mentirle. Mi abuelo nunca pregunta nada que no sepa ya. Saqué el reloj d
 
 «Se ha movido», dije.
 
-Se puso las gafas de lupa y miró el reloj tanto rato que empecé a oírme el pulso en el cuello. Luego lo cogió con las dos manos, con cuidado, y abrió la tapa trasera con la uña. Dentro había un enjambre de ruedas doradas, limpias, mucho más limpias de lo que debería estar un reloj que lleva tres años en un bolsillo. En la cara interior de la tapa había una K pequeña, grabada a mano. Pensé que sería la marca del fabricante.
+Se puso las gafas de lupa y miró el reloj tanto rato que empecé a oírme el pulso en el cuello. Luego lo cogió con las dos manos, con cuidado, y abrió la tapa trasera con la uña. Dentro había un enjambre de ruedas doradas, limpias, mucho más limpias de lo que debería estar un reloj que lleva tres años en un bolsillo.
 
 «Está intacto», dijo. «No ha estado roto nunca. Tres años, Edu, y nunca estuvo roto».
 
@@ -66,7 +66,7 @@ Don Ernesto desenvolvió el pañuelo encima del mostrador. Era un despertador re
 
 «No es la fecha», dijo mi abuelo.
 
-«Ya lo sé». Se quitó la boina y debajo había una calva brillante de sudor. «Esta mañana se ha puesto a andar. Él solo. Cuarenta años parado, Tomás, desde lo del niño, y esta mañana ha dado once tics y se ha vuelto a parar».
+«Ya lo sé». Se quitó la boina y debajo había una calva brillante de sudor. «Esta mañana se ha puesto a andar. Él solo. Cuarenta años parado, Tomás, y esta mañana ha dado once tics y se ha vuelto a parar».
 
 Mi abuelo no dijo nada. Los relojes siguieron con sus grillos. Yo miraba el despertador.
 
@@ -76,7 +76,7 @@ Delante de los tres, encima del mostrador. La aguja de los segundos, que llevaba
 
 Don Ernesto apartó las manos del mostrador de golpe.
 
-Mi abuelo miró el despertador. Luego me miró a mí. Fue una mirada corta, y no me gustó nada, porque era la primera vez que le veía miedo.
+Mi abuelo miró el despertador. Luego me miró a mí. Fue una mirada corta, y no me gustó nada, porque nunca le había visto miedo.
 
 «Hoy no, Ernesto», dijo muy bajo. «Todavía no».
 
@@ -100,7 +100,7 @@ Tenía las manos lisas, sin un callo, más frías que la tienda.
 
 «Venía a que me miraran un reloj», le dijo a mi abuelo. Se tocó la muñeca izquierda con dos dedos, buscando. No llevaba nada. Sonrió y se quedó mirando la muñeca vacía, sin ninguna prisa. «Qué despiste. No tengo».
 
-Mi abuelo se había puesto blanco. No de susto. Blanco de rabia aguantada, que es otro blanco.
+Mi abuelo se había puesto blanco de rabia aguantada.
 
 «Lo suyo aquí no se arregla, Aurelio».
 
@@ -116,7 +116,7 @@ Por el cristal le vi subirse a un coche gris, limpio de concesionario. Le saqué
 
 No entendí nada, y tampoco le di más vueltas. Bastante tenía con el despertador.
 
-Me quedé a ayudarle, que es lo que hacemos juntos desde que mi padre se fue. Él arregla relojes que nadie le ha pedido y yo le paso las pinzas: la de punta fina, la de punta curva, la que lleva cinta aislante en el mango desde que se le rompió en 1987. No hablamos de mi padre. Es lo más parecido a un abrazo que sabemos darnos.
+Me quedé a ayudarle, que es lo que hacemos juntos desde que mi padre se fue. Él arregla relojes que nadie le ha pedido y yo le paso las pinzas: la de punta fina, la de punta curva, la que lleva cinta aislante en el mango desde que se le rompió en 1987. No hablamos de mi padre.
 
 Tenía una pregunta que llevaba tres años sin hacer, sobre lo que le dije a mi padre aquella mañana en el desayuno. Me subió hasta los dientes y se quedó allí. En vez de eso dije otra cosa.
 
@@ -194,7 +194,7 @@ Lo cuento ya, porque es corto. Mi padre es gay. Se lo dijo a mi madre cuando yo 
 
 Mis padres no se divorciaron. Una vez le pregunté a mi madre por qué y me dijo: «Porque no hemos encontrado un motivo». Cuando tienen que presentarse no dicen «mi marido» ni «mi ex». Dicen «mi persona». La gente pone cara de no entender y ellos hace mucho que no lo explican. He estado en casa de Bruno, donde sus padres siguen juntos y no se hablan, y he pensado muchas veces que lo raro era lo suyo.
 
-En mi casa se podía hablar de todo. Por eso me quedé clavado: era la primera vez que mi madre me pedía que no hablara de algo.
+En mi casa se podía hablar de todo. Por eso me quedé clavado: mi madre nunca me había pedido que no hablara de algo.
 
 «¿Quién me va a preguntar?».
 
@@ -362,7 +362,7 @@ Mi madre no dijo nada mientras hablaba. Se le fue cayendo un churro de la mano, 
 
 «Sí».
 
-«Cuatro años, y yo pensando que eras callado porque eras como tu padre». Se le rompió la voz en la última palabra. «¿Por qué no me lo dijiste?».
+«Cuatro años, y yo pensando que eras callado de nacimiento». Se le rompió la voz en la última palabra. «¿Por qué no me lo dijiste?».
 
 «Porque tú ya tenías bastante».
 
@@ -608,7 +608,7 @@ Con el pulgar iba pasando las notificaciones de su canal sin abrirlas. Tenía no
 
 «Lo siento, Bruno».
 
-«Ya lo has dicho. Para de decirlo, bro, que me pongo triste».
+«Ya lo has dicho. Para de decirlo, que me pongo triste».
 
 Nos quedamos callados. Entre los dos había un palmo de cemento, y por primera vez desde los cuatro años no sabía cómo cruzarlo.
 

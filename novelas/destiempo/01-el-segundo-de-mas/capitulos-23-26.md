@@ -371,7 +371,7 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 ### 25. Una nave sin cartel
 
-Pasó una semana sin que pasara nada, que es lo peor que puede pasar cuando esperas algo. El domingo por la noche la pulsera me recordó la cita: dos días.
+Al taller fuimos al día siguiente, los tres, y no encontramos nada que no hubiéramos visto ya. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo. El domingo por la noche la pulsera me recordó la cita: dos días.
 
 La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
 
@@ -519,7 +519,7 @@ La doctora Ibarra bajaba despacio, con una mano en la barandilla. Llevaba una ba
 
 Se paró en el último escalón.
 
-«O podéis quedaros cinco minutos, y os enseño por qué llevo casi cinco años sin dormir».
+«O podéis quedaros cinco minutos, y os enseño por qué llevo cuatro años sin dormir».
 
 ---
 

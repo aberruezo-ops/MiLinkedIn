@@ -128,7 +128,7 @@ En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo 
 
 «Me he apartado, Bruno».
 
-«Eso no es apartarse, bro. Eso es un glitch de los gordos».
+«Eso no es apartarse, tío. Eso es un glitch de los gordos».
 
 Sacó el móvil a escondidas, porque en el instituto no se puede, y me puso la pantalla delante de la cara. Bruno tiene un canal de vídeos que se llama *Bruno Glitch*. Tiene cuarenta y tres suscriptores y la mitad son primos suyos. Esa mañana había dejado el móvil apoyado en una espaldera, grabando la clase por si pasaba algo gracioso.
 
@@ -342,7 +342,7 @@ Sonó la sirena del fin del recreo. Los chicos corrían hacia las puertas. A lo 
 
 «¿La conoces?».
 
-«No. Pero conozco a las psicólogas que son tan amables. En el otro colegio vino una con el mismo jersey verde». Hizo una pausa. «Yo fui a una psicóloga y me vino bien, que conste. No le cuentes lo del salto. Todo lo demás, cuéntaselo, que a mí me han ayudado».
+«No. Pero en el otro colegio vino una con el mismo jersey verde». Hizo una pausa. «No le cuentes lo del salto. Lo demás, cuéntaselo. A mí hablar me sirvió».
 
 «¿Por qué lo del salto?».
 
@@ -364,7 +364,7 @@ Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al 
 
 «Pero lo he pensado mucho, ¿eh? Mucho». Se aplastó el pelo de punta con la mano y se le volvió a levantar. «Tío, es que es un vídeo que no se repite. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe. ¿Tú sabes lo injusto que es eso? Me raya muchísimo».
 
-Se rio. Yo también, un poco. Era la primera vez que nos reíamos desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. Bruno y yo siempre hemos funcionado así: nos ponemos de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
+Se rio. Yo también, un poco. No nos habíamos reído desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. Bruno y yo siempre hemos funcionado así: nos ponemos de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
 
 No duró mucho. Pero eso es del lunes.
 

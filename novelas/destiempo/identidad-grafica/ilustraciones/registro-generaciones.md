@@ -39,3 +39,5 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | portadas-v6/portada-1-lluvia-a-edu-foto.png | ed15bf21-86b9-4be2-8209-9470169bc12f | Portada con la cara de Edu sacada de esa misma foto. 2 créditos. Candidata final. |
 | portadas-v6/portada-1-lluvia-final.png | 58487a2d-f67a-4557-b9da-2bc2bdcaecd6 | La cara de Edu sigue el trazo de la ilustración y toma la foto solo como aire de familia. 2 créditos. Portada propuesta para el libro I. |
 | caras/edu-retrato-v8.png | 631442ba-089b-412b-8df3-75c2ec5fd57c | Retrato integrado en el estilo, con parecido suave. 2 créditos. Referencia de cara. |
+| portadas-v6/portada-1-v7-a.png | 15e6553d-6a9a-4fb3-8f11-4d6656025fb6 | Tras el panel 6. Plano general a sangre, sin franja negra. Edu de doce años con sudadera, gorro y pantalón largo. Al fondo, la iglesia fortaleza y el cerro con el Sagrado Corazón. Reloj ámbar a las 4:17. 2 créditos. |
+| portadas-v6/portada-1-v7-b.png | 9e88df43-658c-47d4-a866-cc6aa2323104 | Tras el panel 6. Primer plano partido en dos luces, ámbar dentro y verde fuera. Mechón blanco, escalera de madera, gota en el dedo y Vera con la fortaleza y el Sagrado Corazón. 2 créditos. Recomendada. |
