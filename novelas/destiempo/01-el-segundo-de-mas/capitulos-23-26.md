@@ -6,15 +6,15 @@ Estaba posada en mi rodilla, que es un sitio donde una paloma de plaza no se pos
 
 «Segundero», dije, con la boca dormida de frío.
 
-Echó a volar hasta la barandilla de la pasarela. Allí había un señor mayor sentado, con la rebeca gris debajo de un abrigo que le quedaba grande, las gafas de lupa colgando de su cadenita, un bastón entre las piernas y un termo de cuadros.
+Echó a volar hasta la barandilla de la pasarela. Allí había un señor mayor sentado, con la rebeca gris debajo de un abrigo que le quedaba grande, un bastón entre las piernas y un termo de cuadros.
 
 «Son las seis y veinte», dijo mi abuelo. «Te he dejado dormir porque roncabas con mucha convicción».
 
 «¿Cómo me has encontrado?».
 
-«Yo no. Ella». Señaló a la paloma con la barbilla. «Yo solo he venido detrás. Y Ernesto, que me ha traído en el coche y está ahí arriba, en el camino, rezando por cómo conduce».
+«Yo no. Ella». Señaló a la paloma con la barbilla. «Y Ernesto, que me ha traído en el coche y está ahí arriba, en el camino, rezando por cómo conduce».
 
-Del camino a la pasarela hay quinientos metros de arena blanda y matojos de sal. Mi abuelo no andaba quinientos metros seguidos desde hacía dos inviernos. Tenía los labios morados, el bigote blanco mojado de relente, y respiraba con un silbido de fuelle.
+Del camino a la pasarela hay quinientos metros de arena blanda. Mi abuelo no andaba quinientos metros seguidos desde hacía dos inviernos. Tenía los labios morados y respiraba con un silbido de fuelle.
 
 «Abuelo, tú no puedes...».
 
@@ -38,19 +38,13 @@ Me lo devolvió y me cerró los dedos encima.
 
 «Las cosas vuelven, Edu. No siempre a quien las perdió. A quien le hacen falta».
 
-La laguna se había puesto rosa y estaba tan quieta que el cielo salía dos veces. En el centro dormían cien o doscientos flamencos, de pie sobre una pata. Nadie nos miraba: un viejo y un niño en una pasarela, lo más normal del mundo.
+La laguna se había puesto rosa y estaba tan quieta que el cielo salía dos veces. En el centro dormían cien o doscientos flamencos, de pie sobre una pata.
 
 «Tu madre no ha dormido», dijo. «Ha bajado a las dos a pedirme que saliera a buscarte, luego me ha prohibido salir a buscarte y luego ha llorado en mi cocina. Me ha contado lo del dinero. Yo no lo sabía».
 
-«Tú lo sabes todo».
-
-«Yo sé muchas cosas viejas. De las nuevas me entero el último, como todos los abuelos».
-
 «Me dijiste "mañana". Hace dos semanas».
 
-«También es verdad». Apoyó las dos manos en el puño del bastón. Tenía los nudillos como nueces. «Yo llevo toda la vida dejando conversaciones para mañana. Es lo único que he hecho mal de verdad. Lo demás han sido averías».
-
-Segundero se le había subido al hombro.
+«También es verdad». Apoyó las dos manos en el puño del bastón. «Yo llevo toda la vida dejando conversaciones para mañana. Es lo único que he hecho mal de verdad. Lo demás han sido averías».
 
 «Tu padre tenía treinta y un años cuando vino a decirme que le gustaban los hombres. Tú eras así». Puso la mano a la altura de una mesa. «Entró en la tienda un martes, a la hora de cerrar, blanco como una pared. Me lo soltó de pie, con el abrigo puesto, por si tenía que irse corriendo. ¿Y sabes lo que hice yo?».
 
@@ -118,13 +112,13 @@ Echamos a andar hacia el coche, parando cada veinte pasos. Al pasar junto al agu
 
 «Qué bonito», dijo. Solo eso.
 
-Don Ernesto nos llevó de vuelta a cuarenta por hora, con la boina puesta. A la altura de la fuente de los Cuatro Caños, mi abuelo dijo sin venir a cuento:
+Don Ernesto nos llevó de vuelta a cuarenta por hora, con la boina puesta. Mi abuelo dijo sin venir a cuento:
 
-«Esa chica, la de los auriculares. Ha estado toda la noche en el banco del cerro. La he visto bajar cuando clareaba». Miró por la ventanilla. «No sé qué te habrá hecho. Pero una persona que se pasa la noche helándose en un banco por si vuelves no es de las que hay que fiarse poco».
+«Esa chica, la de los auriculares. Ha estado toda la noche en el banco del cerro. La he visto bajar cuando clareaba. No sé qué te habrá hecho. Pero una persona que se pasa la noche helándose en un banco por si vuelves no es de las que hay que fiarse poco».
 
 Mi madre nos esperaba en el portal, con el abrigo encima del pijama y el móvil en la mano. Tenía los ojos hinchados y la cara de los turnos de noche, pero peor.
 
-Se quedó quieta mirándome. Luego vino hacia mí muy deprisa, y por un segundo creí que me iba a dar una bofetada, que no me ha dado nunca.
+Vino hacia mí muy deprisa, y por un segundo creí que me iba a dar una bofetada, que no me ha dado nunca.
 
 «¿Tú sabes lo que es llamar a la Guardia Civil para decir que tu hijo no está?», dijo, bajito, y eso era peor que si gritara. «¿Sabes lo que es que te pregunten qué ropa llevaba y no saberlo? Que te pregunten si alguien de la familia ha desaparecido antes. Y tener que decir que sí».
 
@@ -136,7 +130,7 @@ Y entonces me abrazó tan fuerte que me hizo daño en las costillas, y se echó 
 
 «Perdona lo del alquiler», dije contra su hombro. «Era mentira. Y lo sabía mientras lo decía».
 
-Ya en casa, con las torrijas en la mesa, me dijo cómo iba a ser. Un mes sin salir, salvo al instituto y a casa del abuelo. El móvil, en el cuenco de las llaves, y yo sabía que el cuenco era suyo. Y el domingo que viene, una conversación de verdad, los dos, sin que ninguno se levantara de la mesa.
+Ya en casa, con las torrijas en la mesa, me dijo cómo iba a ser. Un mes sin salir, salvo al instituto y a casa del abuelo. El móvil, en el cuenco de las llaves. Y el domingo que viene, una conversación de verdad, los dos, sin que ninguno se levantara de la mesa.
 
 «No te castigo por enfadarte conmigo», dijo. «Tenías motivos. Te castigo por desaparecer. En esta casa ya no desaparece nadie más».
 
@@ -144,13 +138,13 @@ No discutí. Las torrijas estaban quemadas por un lado. Me comí cuatro.
 
 ---
 
-Por la tarde bajé a casa de mi abuelo. Estaba en el sillón, junto a la ventana del patio, con una copla en la radio y un pañuelo de tela arrugado en la mano izquierda, la que me quedaba más lejos. No lo miré. Él vio que no lo miraba.
+Por la tarde bajé a casa de mi abuelo. Estaba en el sillón, junto a la ventana del patio, con un pañuelo de tela arrugado en la mano izquierda, la que me quedaba más lejos. No lo miré. Él vio que no lo miraba.
 
 «Trae la caja pequeña de herramientas», dijo. «La de la balda de arriba».
 
 Sacó de un cajón un reloj de bolsillo de cliente, de los que llevan años parados, y me lo puso en la palma.
 
-«Los relojes no andan solos. Dentro tienen un muelle apretado, y al soltarse mueve las ruedas. El tiempo que anda un reloj es la fuerza que le ha dado alguien con los dedos. Nada más».
+«Los relojes no andan solos. Dentro tienen un muelle apretado, y al soltarse mueve las ruedas».
 
 Me enseñó a coger la corona con el pulgar y el índice, a girarla despacio, a notar cuándo el muelle dice basta. Giré demasiado deprisa y se me resbaló. Giré demasiado poco y el reloj dio dos tics y se paró.
 
@@ -166,15 +160,13 @@ Me reí con la mano en la boca, como un crío, por un reloj que no valía nada.
 
 «Eso es dar cuerda», dijo bajito. «Le das un poco de tu fuerza a una cosa parada, y la cosa anda. Y tú te quedas con un poco menos. No mucho. Pero un poco cada día, durante cincuenta años, es mucho».
 
-Se quedó mirando el reloj que andaba en mi mano.
-
 «Mi padre regaba por horas. En Garrucha, de chico. Le tocaba el agua los martes, de tres a cuatro de la madrugada, una hora cada veintiún días, y se levantaba aunque tuviera fiebre. Decía que una hora de agua que se pierde no vuelve. Y que el que te la quita no te la devuelve: te la cobra». Se calló un momento. «Me he acordado ahora. No sé por qué».
 
 «Abuelo, ¿y a ti quién te da cuerda?».
 
 Tardó en contestar.
 
-«Nadie. No he dejado. Llevo más de cincuenta años decidiendo yo solito a quién le doy y a quién no, sin preguntarle a nadie y sin contárselo a nadie». Sonrió sin ganas. «No me mires así, que ya lo sé. Lo sé desde hace mucho y no he sabido hacerlo de otra manera. Tú no hagas como yo. Tú pide ayuda, aunque te dé vergüenza».
+«Nadie. No he dejado. Llevo más de cincuenta años decidiendo yo solito a quién le doy y a quién no, sin preguntarle a nadie y sin contárselo a nadie». Sonrió sin ganas. «Tú no hagas como yo. Tú pide ayuda, aunque te dé vergüenza».
 
 Segundero bajó del respaldo, cogió con el pico el tornillo más pequeño de la caja y se fue volando hacia la ventana del patio.
 
@@ -190,7 +182,7 @@ Cuando ya me iba, me agarró de la muñeca.
 
 «¿Conoces a Bruno?».
 
-«Lleva ocho años comiéndose mis rosquillas. Conozco a Bruno». Me miró con sus ojos grises, muy claros y muy cansados. «Y otra cosa, que no la voy a repetir. Si me pasa algo, sube a ver a Pilar».
+«Lleva ocho años comiéndose mis rosquillas. Conozco a Bruno». Me miró. «Y otra cosa, que no la voy a repetir. Si me pasa algo, sube a ver a Pilar».
 
 «¿A Pilar? Si la vi el otro día. Si te llama Tomasico».
 

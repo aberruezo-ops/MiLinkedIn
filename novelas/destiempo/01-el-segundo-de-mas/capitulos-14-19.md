@@ -179,7 +179,7 @@ No corrimos. Cuando doblamos la esquina, miré atrás. El hombre seguía apuntan
 
 «Es una trampa», dijo Nora.
 
-Estábamos en el cerro, en el banco, que a la tercera vez ya era «el de siempre». Ella en el respaldo, yo en el asiento, el termo en medio.
+Estábamos en el cerro, en el banco. Ella en el respaldo, yo en el asiento, el termo en medio.
 
 «Ya sé que es una trampa. Pero sabe dónde está mi padre».
 
@@ -193,8 +193,6 @@ Abrió la libreta, la cerró.
 
 Era una respuesta tan razonable que no se me ocurrió seguir preguntando.
 
-Abajo empezaban a encenderse las farolas de la carretera de Garrucha, en fila. El levante movía el tomillo con un ruido de papel.
-
 «En el otro instituto tenía dos amigos», dijo Nora de pronto, sin mirarme. «Un chico y una chica. Hacíamos todo juntos. Un poco como Bruno y tú, pero sin un vídeo de por medio».
 
 Eso tampoco se lo había contado yo. Se lo habría contado Bruno, que en una semana le había contado a Nora más cosas que a mí en un año.
@@ -207,7 +205,7 @@ Eso tampoco se lo había contado yo. Se lo habría contado Bruno, que en una sem
 
 Tardó mucho en contestar.
 
-«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. En el grupo de clase pusieron un mensaje y luego nadie se acordó de poner otro. A las dos semanas ya nadie hablaba de ellos». Me miró por fin. «Lo de la psicóloga te lo digo, que eso no me lo vuelvo a callar». Se mordió el labio. «Ojo con esta. Con la del jersey verde».
+«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. A las dos semanas ya nadie hablaba de ellos». Me miró por fin. «Lo de la psicóloga te lo digo, que eso no me lo vuelvo a callar». Se mordió el labio. «Ojo con esta. Con la del jersey verde».
 
 «¿Qué cosa les contaste?».
 
@@ -221,7 +219,7 @@ Le conté el plan. Lo llamo plan por educación. Los jueves a quinta hora la doc
 
 «Me fijo en las matrículas. Las puertas vienen de regalo».
 
-Casi se rio. Con Nora, un casi era una fiesta.
+Casi se rio.
 
 «¿Y Bruno?».
 
@@ -233,7 +231,7 @@ Casi se rio. Con Nora, un casi era una fiesta.
 
 ---
 
-El jueves, a las 12:35, el pasillo de administración estaba vacío salvo por Fermín, el conserje, que dormía con los ojos abiertos detrás de un periódico deportivo. Pasamos con dos carpetas en la mano y cara de llevar un recado, que es el disfraz perfecto en cualquier instituto de España.
+El jueves, a las 12:35, el pasillo de administración estaba vacío salvo por Fermín, el conserje, que dormía con los ojos abiertos detrás de un periódico deportivo. Pasamos con dos carpetas en la mano y cara de llevar un recado.
 
 A dos metros de la puerta, Fermín bajó el periódico.
 
@@ -249,7 +247,7 @@ Nora levantó su carpeta de Naturales.
 
 «Eso le dije yo. Y me dijo que ahora sí. Que viene de la Consejería».
 
-Fermín suspiró con el suspiro de un hombre que lleva treinta años en un instituto y ha decidido que hay batallas que ya no le tocan.
+Fermín suspiró.
 
 «De la Consejería. Todo viene de la Consejería. Hasta el papel del váter». Volvió a subir el periódico. «Dejadla y salid. Y no toquéis las mandarinas, que las cuenta».
 
@@ -684,7 +682,7 @@ Se le encendió el móvil encima de la mesa. *Acceso no reconocido. Dispositivo 
 
 ### 18. La ocasión la pintan calva
 
-Cuando volví de casa de Bruno, le pedí a mi madre el número de Íñigo. Estaba fregando. Se quedó con un plato en la mano y el grifo abierto un rato largo, y luego me lo enseñó en su móvil, para que lo copiara yo, número a número.
+Cuando volví de casa de Bruno, le pedí a mi madre el número de Íñigo. Estaba fregando. Se quedó con un plato en la mano y el grifo abierto un rato largo, y luego me lo enseñó en su móvil.
 
 «Le va a hacer ilusión», dijo. Y ya de espaldas: «Y le va a doler».
 
@@ -728,9 +726,9 @@ Era verdad. Se me había olvidado.
 
 ---
 
-Mojácar es un pueblo blanco colgado de un monte, con calles que suben, escaleras que se meten debajo de las casas y, en todas partes, el Indalo: un hombrecillo con los brazos abiertos y un arco por encima de las manos, pintado en las puertas para que no pase nada malo. Íñigo me había explicado una vez, cuando yo tenía seis años, que si funcionaba dependía de lo que le pidieras.
+Mojácar es un pueblo blanco colgado de un monte, con el Indalo pintado en todas las puertas, un hombrecillo con los brazos abiertos, para que no pase nada malo.
 
-Nos esperaba en la plaza, al lado de la iglesia. Era más alto de lo que yo recordaba, con el pelo rizado más canoso, la barba bien recortada y una camisa de lino arremangada. Tenía los dedos manchados de tinta, de corregir láminas. Me vio bajar la cuesta y dio un paso. Luego se paró, como si no supiera si tenía derecho a dar el segundo.
+Nos esperaba en la plaza. Era más alto de lo que yo recordaba, con el pelo rizado más canoso. Tenía los dedos manchados de tinta, de corregir láminas. Me vio bajar la cuesta y dio un paso. Luego se paró, como si no supiera si tenía derecho a dar el segundo.
 
 Lo di yo.
 
@@ -748,13 +746,13 @@ Olía igual, a la colonia de lavanda que a mi padre le parecía «de señora may
 
 ---
 
-Nos llevó a una terraza en el mirador, desde donde se veía la costa entera. Pidió tostadas y un café que no se tomó. Esperó a que yo empezara. Era profesor de dibujo técnico, y tenía la paciencia de quien espera a que la línea salga sola.
+Nos llevó a una terraza en el mirador. Pidió tostadas y un café que no se tomó. Esperó a que yo empezara.
 
 «Papá no se fue con nadie», dije al fin. «Le pasó algo».
 
-Íñigo dejó la taza. Miró a Nora, y yo dije «ella lo sabe», y él asintió. No contestó enseguida. Tardó tanto, mirando el café que no se bebía, que pensé que no me había oído.
+Íñigo dejó la taza. Miró a Nora, y yo dije «ella lo sabe», y él asintió.
 
-«Lo sé desde hace tres años», dijo al fin, sin mirarme. «Y te voy a confesar una cosa fea: quince días me creí que se había ido. Estuve enfadado con él, con Raúl, y no se lo he dicho a nadie. Cuando se me pasó la rabia me dio vergüenza, y la vergüenza dura más». Se frotó los dedos manchados de tinta. «Los últimos dos meses no dormía. Pero no era tristeza, Edu. Eso quiero que lo sepas. Estaba encendido, de los que descubren una cosa y no paran de hablar de ella hasta las tantas. Una vez me dijo que había encontrado una habitación que no salía en los planos del mundo. Y que estaba en un minuto». Se le torció la boca. «Yo le dije que se fuera a dormir, que al día siguiente tenía que llevarte al cole. Esa fue mi gran aportación a la ciencia».
+«Lo sé desde hace tres años», dijo, sin mirarme. «Y te voy a confesar una cosa fea: quince días me creí que se había ido. Estuve enfadado con él, con Raúl, y no se lo he dicho a nadie». Se frotó los dedos manchados de tinta. «Los últimos dos meses no dormía. Pero no era tristeza, Edu. Eso quiero que lo sepas. Una vez me dijo que había encontrado una habitación que no salía en los planos del mundo. Y que estaba en un minuto». Se le torció la boca. «Yo le dije que se fuera a dormir, que al día siguiente tenía que llevarte al cole. Esa fue mi gran aportación a la ciencia».
 
 «¿Y después?».
 
@@ -768,11 +766,11 @@ Nora se puso blanca. Íñigo la borró con el pulgar, apagó el móvil del todo 
 
 «La última vez que lo vi», dijo, «fue la semana antes. Vino un domingo y me dejó esto».
 
-Sacó del bolsillo de la camisa un pañuelo doblado y lo abrió entre las tostadas. Era un reloj de pulsera de hombre, antiguo, de acero, con la correa de cuero gastada y la esfera blanca. Mi abuelo me había hablado alguna vez del reloj que le regaló a mi padre cuando acabó la carrera. Era ese. No hacía falta que nadie me lo dijera.
+Sacó del bolsillo de la camisa un pañuelo doblado y lo abrió entre las tostadas. Era un reloj de pulsera de hombre, antiguo, de acero, con la correa de cuero gastada y la esfera blanca. Mi abuelo me había hablado alguna vez del reloj que le regaló a mi padre cuando acabó la carrera. Era ese.
 
 Estaba parado. A la misma hora que el del abuelo, que llevaba yo en el bolsillo.
 
-«Me dijo: "Guárdamelo tú, que en mi casa los relojes se ponen nerviosos". Y se rio, y yo me reí, y no le pregunté. Nunca le preguntaba lo que tenía que preguntarle». Pasó el dedo por el cristal. «El martes de la lluvia, no sé por qué, me fui a casa en el recreo de la tarde y abrí el cajón. Estaba parado. Lo supe ahí, antes de que llamara tu madre».
+«Me dijo: "Guárdamelo tú, que en mi casa los relojes se ponen nerviosos". Y se rio, y yo me reí, y no le pregunté». Pasó el dedo por el cristal. «El martes de la lluvia, no sé por qué, me fui a casa en el recreo de la tarde y abrí el cajón. Estaba parado. Lo supe ahí, antes de que llamara tu madre».
 
 Lo empujó hacia mí.
 
@@ -802,7 +800,7 @@ Nora se tapó la cara con las manos. Le temblaban los hombros de una risa que no
 
 ---
 
-Nora se bajó en la parada de la gasolinera y se fue calle arriba con las manos en los bolsillos, sin volver la cabeza. Yo seguí a pie, con el caramelo de menta deshaciéndose en la boca y la frase de Íñigo dando vueltas. *Que contando se llega.* Conté los pasos hasta casa por si acaso: cuatrocientos doce, y solo llegué al portal.
+Nora se bajó en la parada de la gasolinera. Yo seguí a pie, con la frase de Íñigo dando vueltas. *Que contando se llega.* Conté los pasos hasta casa por si acaso: cuatrocientos doce, y solo llegué al portal.
 
 Y en el portal estaba mi abuelo, con su rebeca gris y una bolsa de papel en la mano.
 
@@ -810,7 +808,7 @@ Y en el portal estaba mi abuelo, con su rebeca gris y una bolsa de papel en la m
 
 La señora Pilar vivía en el piso de arriba desde antes de que yo naciera, y yo nunca había entrado en su casa.
 
-«Así que este es», dijo al abrir. «Pasa, hijo, que no muerdo. Ya no tengo con qué». Y se rio enseñando las encías, con toda la cara, como una niña a la que se le han caído los dientes de leche.
+«Así que este es», dijo al abrir. «Pasa, hijo, que no muerdo. Ya no tengo con qué». Y se rio enseñando las encías.
 
 La casa olía a café de puchero. Sacó una torta de aceite y tres vasos de leche. Mi abuelo, sin que nadie se lo dijera, fue al armario de la izquierda y sacó el azucarero. Sabía cuál era el armario.
 
@@ -824,7 +822,7 @@ Me quedé con la torta en la mano. Mi abuelo carraspeó.
 
 *Tomasico.* Nadie llamaba así a mi abuelo. Ni mi madre.
 
-Hablaron de una riada y del invierno en que se heló la balsa. Hablaban pisándose las frases, terminando cada uno las del otro, y en algún momento ella dijo «como aquel año que me diste por muerta» y él la cortó con una mirada. Me puse a contar. Si mi abuelo tenía setenta y cuatro y ella hablaba de cuando él era joven como de una época en la que ella ya era mayor, a ella no le salían las cuentas. Se conocían desde hacía demasiado. Mucho más de lo que se conocen dos vecinos.
+Hablaron de una riada y del invierno en que se heló la balsa. Hablaban pisándose las frases, terminando cada uno las del otro, y en algún momento ella dijo «como aquel año que me diste por muerta» y él la cortó con una mirada. Me puse a contar. Si mi abuelo tenía setenta y cuatro y ella hablaba de cuando él era joven como de una época en la que ella ya era mayor, a ella no le salían las cuentas. Se conocían desde hacía demasiado.
 
 Cuando nos íbamos, Pilar me quitó el gorro sin pedir permiso y se quedó mirando el mechón blanco que yo escondía debajo.
 
