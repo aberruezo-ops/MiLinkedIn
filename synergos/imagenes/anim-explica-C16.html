@@ -5,111 +5,107 @@ canvas{position:absolute;left:0;top:0}
 <canvas id="c" width="1080" height="1350"></canvas>
 <script>
 const cv=document.getElementById('c'),ctx=cv.getContext('2d');
-const INK='#1F1D1A',GREEN='#2C6D3F',LIGHT='#8FC9A0',GREY='#C9D0CF',TERRA='#B5512A',ALB='#C89A2A',MUTED='#56606A';
+const INK='#1F1D1A',GREEN='#2C6D3F',LIGHT='#8FC9A0',GREY='#C3CBCA',TERRA='#B5512A',ALB='#C89A2A',MUTED='#56606A',BG='#F4F6F6';
 const logo=new Image(); logo.src='logo-synergos.svg';
-const COLS=20,ROWS=10,SP=44,X0=100+22,Y0=470;
-let s=7; function rnd(){s=(s*16807)%2147483647; return s/2147483647}
-const N=COLS*ROWS, dots=[];
-const pilot=new Set(); for(let c=5;c<15;c++) pilot.add(4*COLS+c);
-for(let i=0;i<N;i++) dots.push({i,x:X0+(i%COLS)*SP,y:Y0+Math.floor(i/COLS)*SP,pop:rnd(),fade:rnd(),keep:false,back:rnd(),pil:pilot.has(i)});
-// los que se quedan al cabo de tres meses: 14 (10 del piloto, 4 más)
-const keepIdx=new Set([...pilot].slice(0,10)); let extra=0; for(const d of dots){ if(!d.pil && extra<4 && rnd()<0.03){keepIdx.add(d.i);extra++} } while(extra<4){const k=Math.floor(rnd()*N); if(!keepIdx.has(k)){keepIdx.add(k);extra++}}
-for(const d of dots) d.keep=keepIdx.has(d.i);
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3), lerp=(a,b,t)=>a+(b-a)*t;
+const back=x=>{x=clamp(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 function mix(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const A=p(a),B=p(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')'}
-function text(t,x,y,size,color,font,alpha=1,align='left',weight=''){ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.font=`${weight} ${size}px '${font}'`;ctx.textAlign=align;ctx.fillText(t,x,y);ctx.globalAlpha=1}
+let seed=11; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const COLS=20,ROWS=10,SP=44,X0=122,Y0=520,U=0.36;
+const N=COLS*ROWS,dots=[]; const pilot=[]; for(let c=5;c<15;c++) pilot.push(4*COLS+c);
+const BODY=[GREEN,ALB,TERRA,'#4E8B63',INK];
+for(let i=0;i<N;i++){const c=i%COLS,r=Math.floor(i/COLS);dots.push({i,x:X0+c*SP,y:Y0+r*SP+34,pop:rnd(),fade:rnd(),back:rnd(),keep:false,pil:pilot.includes(i),body:BODY[Math.floor(rnd()*4)],ph:rnd()*6.28,dist:Math.hypot(c-9.5,r-4.5)})}
+const keep=new Set(pilot); while(keep.size<24){keep.add(Math.floor(rnd()*N))} // 24 siguen al cabo de tres meses? no: 14
+const keepArr=[...keep].slice(0,14); const keepSet=new Set(keepArr); for(const d of dots) d.keep=keepSet.has(d.i)||false;
+// los 10 del piloto todos se mantienen para que la historia sea coherente (10 + 4)
+for(const i of pilot) dots[i].keep=true; let extra=0; for(const d of dots){ if(!d.pil&&d.keep) extra++ } 
+while(extra>4){for(const d of dots){ if(!d.pil&&d.keep){d.keep=false;extra--;break} }} 
+while(extra<4){const d=dots[Math.floor(rnd()*N)]; if(!d.pil&&!d.keep){d.keep=true;extra++}}
+// pilotos grandes (posición inicial)
+const bigPos=pilot.map((id,k)=>({x:200+(k%5)*170,y:k<5?640:830}));
+function person(x,y,u,body,o={}){
+  const bob=o.bob||0,arms=o.arms||0,slump=o.slump||0,al=o.alpha==null?1:o.alpha,t=o.t||0,lw=Math.max(2,5.2*u);
+  ctx.save(); ctx.globalAlpha=al; ctx.translate(x,y-(bob?Math.abs(Math.sin(t*5+(o.ph||0)))*9*u*bob:0));
+  ctx.rotate(0.1*slump); ctx.lineCap='round'; ctx.lineJoin='round'; ctx.strokeStyle=body; ctx.fillStyle=body;
+  // piernas
+  ctx.lineWidth=lw; ctx.beginPath(); ctx.moveTo(-7*u,-30*u); ctx.lineTo(-9*u,0); ctx.moveTo(7*u,-30*u); ctx.lineTo(9*u,0); ctx.stroke();
+  // torso
+  ctx.beginPath(); ctx.moveTo(-12*u,-66*u); ctx.lineTo(12*u,-66*u); ctx.lineTo(10*u,-28*u); ctx.lineTo(-10*u,-28*u); ctx.closePath(); ctx.fill();
+  // brazos
+  const ay=lerp(-24*u,-96*u,arms), ax=lerp(18*u,26*u,arms); ctx.beginPath(); ctx.moveTo(-12*u,-62*u); ctx.lineTo(-ax,-62*u-(arms>0?0:0)+ (ay+62*u)); ctx.moveTo(12*u,-62*u); ctx.lineTo(ax,-62*u+(ay+62*u)); ctx.stroke();
+  // cabeza
+  ctx.fillStyle=INK; ctx.beginPath(); ctx.arc(0,-82*u+slump*7*u,13*u,0,7); ctx.fill();
+  if(o.smile&&u>0.8){ctx.strokeStyle=BG;ctx.lineWidth=2.4*u;ctx.beginPath();ctx.arc(0,-80*u,6*u,0.15*Math.PI,0.85*Math.PI);ctx.stroke()}
+  ctx.restore();
+}
+function txt(t,x,y,size,color,font,al=1,align='left',weight=''){ctx.globalAlpha=al;ctx.fillStyle=color;ctx.font=`${weight} ${size}px '${font}'`;ctx.textAlign=align;ctx.fillText(t,x,y);ctx.globalAlpha=1}
 function rr(x,y,w,h,r,fill,stroke,lw){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||2;ctx.stroke()}}
-// cronología
-const T1=1.6,T2=7.4,T3=15.4,T4=22.6,T5=30.0; window.TOTAL=33.2; window.FPS=30;
-function head(kick,lines,t0,accent){ // kicker + titular con entrada
-  const e=ease((t-t0)/0.5); // t global se pasa por cierre
-}
+function star(x,y,r,col,a,rot){ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.globalAlpha=a;ctx.fillStyle=col;ctx.beginPath();for(let k=0;k<8;k++){const rad=k%2?r*0.35:r;const ang=k*Math.PI/4;ctx.lineTo(rad*Math.cos(ang),rad*Math.sin(ang))}ctx.closePath();ctx.fill();ctx.restore()}
+const conf=[];for(let i=0;i<70;i++)conf.push({x:90+rnd()*900,y:-rnd()*500,v:260+rnd()*220,c:[GREEN,ALB,TERRA,LIGHT][i%4],r:rnd()*6,w:8+rnd()*8,sw:rnd()*3});
+const T1=2.4,T2=8.6,T3=16.6,T4=23.8,T5=31.2; window.TOTAL=35.2; window.FPS=30;
 let t=0;
-function header(kick,h1,h2,t0,t1,col2){const a=clamp(Math.min((t-t0)/0.45,(t1-t)/0.35)); if(a<=0)return; const dy=(1-ease((t-t0)/0.5))*14;
-  text(kick.toUpperCase(),90,112+dy,26,GREEN,'DejaVu Sans',a); text(h1,90,200+dy,64,INK,'DejaVu Serif',a); if(h2) text(h2,90,278+dy,64,col2||GREEN,'DejaVu Serif',a)}
-function dot(d,color,r,alpha=1){ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.beginPath();ctx.arc(d.x,d.y,r,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1}
-function drawGrid(mode){
-  for(const d of dots){ // casillas vacías
-    dot(d,'#E3E8E7',4.5,1);
+function header(kick,h1,h2,t0,t1,c2){const a=clamp(Math.min((t-t0)/0.45,(t1-t)/0.35)); if(a<=0)return; const dy=(1-ease((t-t0)/0.5))*16;
+  txt(kick.toUpperCase(),90,112+dy,26,GREEN,'DejaVu Sans',a); txt(h1,90,204+dy,66,INK,'DejaVu Serif',a); if(h2) txt(h2,90,284+dy,66,c2||GREEN,'DejaVu Serif',a)}
+function state(d){ // posición/escala/color/estado de cada monigote según fase
+  const o={x:d.x,y:d.y,u:U,body:d.body,arms:0,bob:0,slump:0,alpha:1,ph:d.ph,t:t,smile:false};
+  if(t<T2){ // piloto: solo los 10 grandes
+    if(!d.pil) {o.alpha=0;return o}
+    const k=pilot.indexOf(d.i), e=back((t-(T1+0.2+k*0.12))/0.55); o.x=bigPos[k].x;o.y=bigPos[k].y;o.u=1.35*e;o.alpha=clamp(e*3);o.body=k%3==0?GREEN:k%3==1?ALB:TERRA;o.arms=0.85;o.bob=1;o.smile=true;return o;
   }
-  for(const d of dots){
-    let col=null,r=0,al=1;
-    if(t<T2){ // fase 1: solo el piloto
-      if(d.pil){const e=ease((t-(T1+0.3+d.pop*1.6))/0.5); r=15*e; col=GREEN}
-    } else if(t<T3){ // fase 2: se extiende
-      if(d.pil){r=15;col=GREEN} else {const e=ease((t-(T2+0.2+d.pop*3.6))/0.5); r=15*e; col=LIGHT}
-    } else if(t<T4){ // fase 3: tres meses, se apagan
-      const k=ease((t-(T3+0.6+d.fade*5.2))/0.9);
-      if(d.keep){r=15;col=GREEN} else {r=lerp(15,9,k); col=mix(LIGHT,GREY,k)}
-    } else { // fase 4: con las tres cosas por escrito, reaparecen
-      const k=ease((t-(T4+2.4+d.back*3.4))/0.7);
-      if(d.keep){r=15;col=GREEN} else {r=lerp(9,15,k); col=mix(GREY,LIGHT,k)}
-      if(t>T4+7.4 && !d.keep) {col=LIGHT}
-    }
-    if(col&&r>0.3) dot(d,col,r,al);
+  if(t<T3){
+    if(d.pil){const k=pilot.indexOf(d.i), m=ease((t-(T2))/1.3); o.x=lerp(bigPos[k].x,d.x,m);o.y=lerp(bigPos[k].y,d.y,m);o.u=lerp(1.35,U,m);o.body=k%3==0?GREEN:k%3==1?ALB:TERRA;o.arms=lerp(0.85,0.3,m);o.bob=1;return o}
+    const e=back((t-(T2+1.2+d.dist*0.22))/0.5); o.u=U*e; o.alpha=clamp(e*3); o.arms=0.2; o.bob=0.6; return o;
   }
+  if(t<T4){
+    const k=ease((t-(T3+0.5+d.fade*5.6))/0.9);
+    if(d.keep){o.arms=0.5;o.bob=1; if(d.pil){const kk=pilot.indexOf(d.i);o.body=kk%3==0?GREEN:kk%3==1?ALB:TERRA} return o}
+    o.body=mix(d.body,GREY,k);o.slump=k;o.arms=lerp(0.2,0,k);o.bob=lerp(0.6,0,k);return o;
+  }
+  const k=ease((t-(T4+2.6+d.back*3.4))/0.7); // vuelven con las tres cosas por escrito
+  if(d.keep){o.arms=0.5;o.bob=1; if(d.pil){const kk=pilot.indexOf(d.i);o.body=kk%3==0?GREEN:kk%3==1?ALB:TERRA} return o}
+  o.body=mix(GREY,d.body,k);o.slump=1-k;o.arms=lerp(0,0.45,k);o.bob=k;return o;
 }
-function countUsers(){ // cuenta de dots activos por fase
-  let n=0;
-  for(const d of dots){
-    if(t<T2){ if(d.pil){ if(ease((t-(T1+0.3+d.pop*1.6))/0.5)>0.5) n++ } }
-    else if(t<T3){ if(d.pil) n++; else if(ease((t-(T2+0.2+d.pop*3.6))/0.5)>0.5) n++ }
-    else if(t<T4){ if(d.keep) n++; else if(ease((t-(T3+0.6+d.fade*5.2))/0.9)<0.5) n++ }
-    else { if(d.keep) n++; else if(ease((t-(T4+2.4+d.back*3.4))/0.7)>0.5) n++ }
-  } return n;
-}
-function counter(t0,t1,compact){
-  const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.3)); if(a<=0) return;
-  let n=countUsers();
-  if(t>=T4) n=Math.min(n,168);
-  if(compact){ text(n+' de 200',90,420,36,GREEN,'DejaVu Serif',a,'left'); text('lo usan',90+ctx.measureText(n+' de 200').width+14,420,28,MUTED,'DejaVu Sans',a,'left'); }
-  else { text(String(n),90,1070,150,t>=T3?TERRA:GREEN,'DejaVu Serif',a); const w=ctx.measureText(String(n)).width; text('personas lo usan',90+w+24,1070,36,MUTED,'DejaVu Sans',a) }
-}
-function chart(t0,t1){ // línea que sube en la fase 1: «resultados buenos»
-  const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.4)); if(a<=0) return;
-  const p=ease((t-t0-0.3)/2.4); ctx.globalAlpha=a; ctx.strokeStyle=GREEN; ctx.lineWidth=7; ctx.lineCap='round'; ctx.beginPath();
-  const x0=620,y0=1180,x1=990,y1=950, pts=[[0,0],[0.25,0.12],[0.5,0.45],[0.75,0.7],[1,1]];
-  ctx.moveTo(x0,y0); for(let i=1;i<pts.length;i++){ if(p>=pts[i][0]){ctx.lineTo(lerp(x0,x1,pts[i][0]),lerp(y0,y1,pts[i][1]))} else { const q=(p-pts[i-1][0])/(pts[i][0]-pts[i-1][0]); if(q>0) ctx.lineTo(lerp(x0,x1,lerp(pts[i-1][0],pts[i][0],q)),lerp(y0,y1,lerp(pts[i-1][1],pts[i][1],q))); break } }
-  ctx.stroke(); ctx.globalAlpha=1; text('resultados buenos',x0,y0+50,28,MUTED,'DejaVu Sans',a)
-}
-function chips(t0){
-  const items=[['Qué deja de hacer',0],['Quién le enseña',1],['Cómo se sabe que lo usa bien',2]];
-  items.forEach(([lab,i],k)=>{
-    const st=t0+0.4+k*1.7, e=ease((t-st)/0.6); if(e<=0) return;
-    const w=290,h=300,x=90+i*(w+25),y=940+(1-e)*30; ctx.globalAlpha=e;
-    rr(x,y,w,h,18,'#fff','#D5DCDA',2);
-    const cx=x+w/2, cy=y+110;
-    ctx.lineCap='round';
-    if(i===0){ // tarea tachada
-      rr(cx-60,cy-48,120,86,10,'#F8E9E1',TERRA,3); ctx.strokeStyle='#E0B9A8';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-38,cy-18);ctx.lineTo(cx+38,cy-18);ctx.moveTo(cx-38,cy+8);ctx.lineTo(cx+20,cy+8);ctx.stroke();
-      const p=ease((t-st-0.5)/0.6); ctx.strokeStyle=TERRA;ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(cx-72,cy+52);ctx.lineTo(lerp(cx-72,cx+72,p),lerp(cy+52,cy-62,p));ctx.stroke();
-    } else if(i===1){ // maestro a aprendiz
-      ctx.fillStyle=GREEN;ctx.beginPath();ctx.arc(cx-62,cy,26,0,7);ctx.fill();
-      const p=ease((t-st-0.5)/0.7); ctx.strokeStyle=GREEN;ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-30,cy);ctx.lineTo(lerp(cx-30,cx+28,p),cy);ctx.stroke();
-      if(p>0.9){ctx.fillStyle=GREEN;ctx.beginPath();ctx.moveTo(cx+38,cy);ctx.lineTo(cx+20,cy-12);ctx.lineTo(cx+20,cy+12);ctx.fill()}
-      ctx.fillStyle=LIGHT;ctx.beginPath();ctx.arc(cx+66,cy,16*ease((t-st-0.9)/0.5)+0.01,0,7);ctx.fill();
-    } else { // medidor
-      ctx.strokeStyle='#E3E8E7';ctx.lineWidth=16;ctx.beginPath();ctx.arc(cx,cy+30,62,Math.PI,2*Math.PI);ctx.stroke();
-      const p=ease((t-st-0.5)/1.0); ctx.strokeStyle=ALB;ctx.beginPath();ctx.arc(cx,cy+30,62,Math.PI,Math.PI+Math.PI*0.78*p);ctx.stroke();
-      const ang=Math.PI+Math.PI*0.78*p; ctx.strokeStyle=INK;ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(cx,cy+30);ctx.lineTo(cx+44*Math.cos(ang),cy+30+44*Math.sin(ang));ctx.stroke();
-      ctx.fillStyle=INK;ctx.beginPath();ctx.arc(cx,cy+30,8,0,7);ctx.fill();
-    }
-    ctx.globalAlpha=e; const words=lab.split(' '); const mid=Math.ceil(words.length/2); const l1=words.slice(0,mid).join(' '), l2=words.slice(mid).join(' ');
-    text(l1,cx,y+222,27,INK,'DejaVu Sans',e,'center','bold'); text(l2,cx,y+256,27,INK,'DejaVu Sans',e,'center','bold');
-  });
-}
-window.renderFrame=function(tt){
-  t=tt; ctx.clearRect(0,0,1080,1350); ctx.fillStyle='#F4F6F6'; ctx.fillRect(0,0,1080,1350);
-  // barra de marca
-  ctx.fillStyle=GREEN; ctx.beginPath(); ctx.moveTo(0,0); ctx.lineTo(320,0); ctx.arcTo(320,36,284,36,36); ctx.lineTo(0,36); ctx.fill();
-  if(t<T1){ const a=ease(t/0.8)*clamp((T1-t)/0.3); ctx.globalAlpha=a; const w=620,h=w*(logo.naturalHeight/logo.naturalWidth||0.25); ctx.drawImage(logo,(1080-w)/2,(1350-h)/2,w,h); ctx.globalAlpha=1; return; }
-  if(t>=T5){ const a=ease((t-T5)/0.6); ctx.globalAlpha=a; const w=620,h=w*(logo.naturalHeight/logo.naturalWidth||0.25); ctx.drawImage(logo,(1080-w)/2,520,w,h); ctx.globalAlpha=1; text('Crecer a la vez.',540,520+h+110,50,GREEN,'DejaVu Serif',a,'center'); return; }
+function active(d){ if(t<T2) return d.pil&&t>T1+0.6; if(t<T3) return d.pil||ease((t-(T2+1.2+d.dist*0.22))/0.5)>0.5; if(t<T4) return d.keep||ease((t-(T3+0.5+d.fade*5.6))/0.9)<0.5; return d.keep||ease((t-(T4+2.6+d.back*3.4))/0.7)>0.5 }
+function count(){let n=0;for(const d of dots) if(active(d)) n++; return t>=T4?Math.min(n,168):n}
+function counter(t0,t1,compact){const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.3)); if(a<=0)return; const n=count(); const bad=t>=T3&&t<T4;
+  if(compact){txt(n+' de 200',90,452,38,GREEN,'DejaVu Serif',a);const w=ctx.measureText(n+' de 200').width;txt('lo usan',90+w+14,452,28,MUTED,'DejaVu Sans',a);txt('ejemplo ilustrativo',990,452,24,MUTED,'DejaVu Sans',a,'right')}
+  else{txt(String(n),90,1140,150,bad?TERRA:GREEN,'DejaVu Serif',a);const w=ctx.measureText(String(n)).width;txt('personas lo usan',90+w+24,1140,36,MUTED,'DejaVu Sans',a)}}
+function chart(t0,t1){const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.4)); if(a<=0)return; const p=ease((t-t0-0.3)/2.6);ctx.globalAlpha=a;ctx.strokeStyle=GREEN;ctx.lineWidth=9;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();
+  const x0=700,y0=1250,x1=990,y1=1030,pts=[[0,0],[0.25,0.1],[0.5,0.45],[0.75,0.7],[1,1]];ctx.moveTo(x0,y0);
+  for(let i=1;i<pts.length;i++){if(p>=pts[i][0])ctx.lineTo(lerp(x0,x1,pts[i][0]),lerp(y0,y1,pts[i][1]));else{const q=(p-pts[i-1][0])/(pts[i][0]-pts[i-1][0]);if(q>0)ctx.lineTo(lerp(x0,x1,lerp(pts[i-1][0],pts[i][0],q)),lerp(y0,y1,lerp(pts[i-1][1],pts[i][1],q)));break}}
+  ctx.stroke();ctx.globalAlpha=1;txt('resultados buenos',x0,y0+52,28,MUTED,'DejaVu Sans',a);if(p>0.98)star(x1,y1,22,ALB,a,t*2)}
+function chips(t0){[['Qué deja','de hacer',0],['Quién le','enseña',1],['Cómo se sabe','que lo usa bien',2]].forEach(([l1,l2,i],k)=>{
+  const st=t0+0.5+k*1.8,e=ease((t-st)/0.6);if(e<=0)return;const w=290,h=300,x=90+i*(w+25),y=960+(1-e)*34;ctx.globalAlpha=e;rr(x,y,w,h,20,'#fff','#D5DCDA',2);const cx=x+w/2,cy=y+112;ctx.lineCap='round';ctx.lineJoin='round';
+  if(i===0){rr(cx-62,cy-50,124,92,10,'#F8E9E1',TERRA,3);ctx.strokeStyle='#E0B9A8';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-40,cy-20);ctx.lineTo(cx+40,cy-20);ctx.moveTo(cx-40,cy+8);ctx.lineTo(cx+22,cy+8);ctx.stroke();const p=ease((t-st-0.5)/0.6);ctx.strokeStyle=TERRA;ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(cx-76,cy+56);ctx.lineTo(lerp(cx-76,cx+76,p),lerp(cy+56,cy-66,p));ctx.stroke();ctx.globalAlpha=1}
+  else if(i===1){person(cx-60,cy+44,0.62,GREEN,{arms:0.9,bob:1,t:t,smile:false});const p=ease((t-st-0.5)/0.7);ctx.strokeStyle=ALB;ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-24,cy-6);ctx.lineTo(lerp(cx-24,cx+18,p),cy-6);ctx.stroke();person(cx+66,cy+50,0.42*ease((t-st-0.9)/0.5)+0.001,LIGHT,{arms:0.3,bob:1,t:t});ctx.globalAlpha=e}
+  else{ctx.lineWidth=16;ctx.strokeStyle='#E3E8E7';ctx.beginPath();ctx.arc(cx,cy+34,62,Math.PI,2*Math.PI);ctx.stroke();const p=ease((t-st-0.5)/1.0);ctx.strokeStyle=ALB;ctx.beginPath();ctx.arc(cx,cy+34,62,Math.PI,Math.PI+Math.PI*0.8*p);ctx.stroke();const ang=Math.PI+Math.PI*0.8*p;ctx.strokeStyle=INK;ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(cx,cy+34);ctx.lineTo(cx+46*Math.cos(ang),cy+34+46*Math.sin(ang));ctx.stroke();ctx.fillStyle=INK;ctx.beginPath();ctx.arc(cx,cy+34,8,0,7);ctx.fill()}
+  txt(l1,cx,y+236,28,INK,'DejaVu Sans',e,'center','bold');txt(l2,cx,y+270,28,INK,'DejaVu Sans',e,'center','bold');ctx.globalAlpha=1})}
+window.renderFrame=function(tt){t=tt;ctx.clearRect(0,0,1080,1350);ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1350);
+  ctx.fillStyle=GREEN;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(320,0);ctx.arcTo(320,36,284,36,36);ctx.lineTo(0,36);ctx.fill();
+  if(t<T1){ // gancho
+    const a=ease(t/0.5)*clamp((T1-t)/0.3);
+    txt('Funcionó',90,360,110,INK,'DejaVu Serif',a); txt('el piloto.',90,480,110,GREEN,'DejaVu Serif',a);
+    txt('¿Y ahora',90,640,78,INK,'DejaVu Serif',clamp((t-0.9)/0.4)*clamp((T1-t)/0.3)); txt('nadie lo usa?',90,732,78,TERRA,'DejaVu Serif',clamp((t-1.2)/0.4)*clamp((T1-t)/0.3));
+    const e=back(t/0.6); ctx.globalAlpha=a; person(780,1040,2.4*e+0.01,GREEN,{arms:0.9,bob:1,t:t,smile:true}); star(930,640,34,ALB,a*(0.5+0.5*Math.sin(t*9)),t*2); star(650,820,22,TERRA,a*(0.5+0.5*Math.sin(t*7+1)),-t*2); ctx.globalAlpha=1; return}
+  if(t>=T5){const a=ease((t-T5)/0.6);ctx.globalAlpha=a;
+    for(let k=0;k<5;k++){person(300+k*120,520,0.9,[GREEN,ALB,TERRA,GREEN,ALB][k],{arms:0.8,bob:1,t:t,ph:k,smile:true})}
+    txt('Antes de escalar,',540,700,62,INK,'DejaVu Serif',a,'center'); txt('por escrito.',540,780,62,GREEN,'DejaVu Serif',a,'center');
+    const b=clamp((t-T5-1.0)/0.5); rr(190,860,700,110,55,GREEN); txt('Sigue leyendo en el post',540,930,38,'#fff','DejaVu Sans',b,'center','bold');
+    const bounce=Math.sin(t*6)*8; ctx.globalAlpha=b; ctx.fillStyle=GREEN; ctx.beginPath(); ctx.moveTo(540,1050+bounce);ctx.lineTo(500,1000+bounce);ctx.lineTo(580,1000+bounce);ctx.fill();
+    const w=420,h=w*(logo.naturalHeight/logo.naturalWidth||0.25); ctx.globalAlpha=a; ctx.drawImage(logo,(1080-w)/2,1130,w,h); txt('Crecer a la vez.',540,1130+h+56,34,GREEN,'DejaVu Serif',a,'center'); ctx.globalAlpha=1; return}
   header('El piloto','Diez voluntarios lo prueban.','',T1,T2);
-  header('El despliegue','Se extiende a',  'doscientas personas.',T2,T3);
-  header('Tres meses después','Casi nadie',  'lo usa.',T3,T4,TERRA);
+  header('El despliegue','Se extiende a','doscientas personas.',T2,T3);
+  header('Tres meses después','Casi nadie','lo usa.',T3,T4,TERRA);
   header('Antes de escalar','Para la persona once,','tres cosas por escrito.',T4,T5);
-  drawGrid();
-  if(t<T4){ counter(T1+1.2,T4-0.2,false); chart(T1+1.0,T2-0.3); }
-  else { counter(T4+0.4,T5-0.3,true); text('ejemplo ilustrativo',990,420,24,MUTED,'DejaVu Sans',clamp(Math.min((t-T4)/0.5,(T5-0.3-t)/0.3)),'right'); chips(T4); }
+  // confeti del éxito del piloto
+  if(t>T1+1.2&&t<T2+0.8){for(const c of conf){const lt=t-(T1+1.2);const y=c.y+c.v*lt;if(y>300&&y<1350){const a=clamp((T2+0.8-t)/0.8);ctx.save();ctx.globalAlpha=a;ctx.translate(c.x+Math.sin(lt*2+c.sw)*20,y);ctx.rotate(c.r+lt*2);ctx.fillStyle=c.c;ctx.fillRect(-c.w/2,-3,c.w,6);ctx.restore()}}}
+  // casillas vacías (solo al pasar a rejilla)
+  if(t>=T2){const a=ease((t-T2)/0.8);for(const d of dots){ctx.globalAlpha=a*0.9;ctx.fillStyle='#E3E8E7';ctx.beginPath();ctx.arc(d.x,d.y-6,4,0,7);ctx.fill();ctx.globalAlpha=1}}
+  // monigotes
+  const order=[...dots].sort((a,b)=>a.y-b.y);
+  for(const d of order){const o=state(d); if(o.alpha>0.02&&o.u>0.01) person(o.x,o.y,o.u,o.body,o)}
+  if(t<T4){counter(T1+1.4,T4-0.2,false); chart(T1+1.2,T2-0.3)} else {counter(T4+0.4,T5-0.3,true); chips(T4)}
+  // chispas en la vuelta
+  if(t>T4+2.6&&t<T4+6.4){for(let k=0;k<6;k++){const x=120+((t*140+k*170)%850),y=Y0+((k*97+t*40)%400);star(x,y,10,ALB,0.7*(0.5+0.5*Math.sin(t*8+k)),t*3+k)}}
 };
 </script></body></html>
