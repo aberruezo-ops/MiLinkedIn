@@ -342,9 +342,7 @@ En el patio, Nora se quitó un auricular, cosa que hacía muy pocas veces.
 
 Sonó el timbre y se fue con la cabeza gacha. Me quedé en mitad del patio con el móvil lleno de pruebas y una piedrecita en el zapato.
 
-Yo había abierto una carpeta con mi vida entera dentro, y casi me caigo redondo.
-
-Nora la había leído sin pestañear.
+Yo había abierto una carpeta con mi vida entera dentro y casi me caigo redondo. Nora, a mi lado, la había leído sin pestañear. Me acordé de eso toda la tarde.
 
 ---
 
