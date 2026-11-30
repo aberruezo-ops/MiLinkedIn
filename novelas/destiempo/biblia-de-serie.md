@@ -36,6 +36,7 @@ Cada libro destapa una pieza de ese lugar. La saga acaba cuando los chicos llega
 - Capítulos de 1.500 a 2.500 palabras, cada uno con un gancho final.
 - Diálogos entre comillas angulares («así»), sin rayas.
 - Nada de moralina. Que el lector saque sus conclusiones.
+- **Regla de enganche (indicación del autor, noviembre de 2026).** El libro tiene que ser trepidante y costar dejarlo: emoción en unos momentos, acción en otros, intriga, thriller y hasta miedo. Cada capítulo toca al menos dos de esos registros y ninguno es solo conversación. Los remansos se permiten justo después de un pico. Mapa por capítulos en `01-el-segundo-de-mas/esquema.md`.
 
 ## 4. Reglas del mundo
 

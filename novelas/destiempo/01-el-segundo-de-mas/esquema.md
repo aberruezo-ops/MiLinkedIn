@@ -131,3 +131,42 @@ Interludio III.
 - **Jugar con el don (9):** escena nueva el viernes (estuche de Nora, bola de papel en la papelera, balón robado a los de segundo), con Nora riéndose por la nariz y avisando «delante de la gente no». Apagón de tres minutos esa noche y la lámpara que parpadea. En 11, las lentejas son «la primera vez contra alguien». En 21 la tabla añade las tres filas del viernes, pagadas por RM-0001, y en 29 los archivos pasan de once a catorce.
 - **La pandilla desde el 11:** Bruno ve lo de las lentejas, Edu no lo niega, reconciliación a medias («sigo enfadado, pero contigo»), Nora se suma y nace el grupo de tres. Bruno no quiere explicaciones hasta verlo: en 17 pasa de dudar a creer. Ajustados 12, 14, 15, 16, 17, 18 y 20.
 - **Aurelio con cara (4 y 28):** entra en la relojería sin reloj («Qué despiste. No tengo»), Tomás le despacha («Lo suyo aquí no se arregla, Aurelio»), matrícula 1518 JTV. Reaparece al fondo del funeral, junto a un coche gris, y desaparece.
+
+## Mapa de registros (regla del autor: que cueste dejar de leer)
+
+Cada capítulo debe tocar al menos dos de estos cinco registros, y ninguno puede ser solo conversación: **E** emoción, **A** acción, **I** intriga, **T** thriller (peligro, persecución, alguien que viene), **M** miedo. Se permiten remansos (un capítulo de emoción pura) siempre que vengan justo después de un pico y anuncien el siguiente.
+
+| Cap. | Registros | Nota |
+|---|---|---|
+| Prólogo | I, M | El peldaño trece |
+| 1 | A, I, M, E | |
+| 2 | I, M, E | |
+| 3 | I | **Flojo.** Solo intriga suave |
+| 4 | I, M | Aurelio |
+| 5 | E, I | Hombre del auricular al final |
+| 6 | E, A | La ola |
+| 7 | E, I | La misión |
+| 8 | I, M | Don Nicanor |
+| 9 | E, T, I | Persecución y juego |
+| 10 | M, I, A | Las pruebas |
+| 11 | E, A, I | Lentejas, pandilla |
+| 12 | I, M | Relojería de noche |
+| 13 | E, M | 4:17 |
+| 14 | E, I | **Flojo.** Sesión con Ibarra |
+| 15 | T, I | El expediente |
+| 16 | M, I, E | La geoda |
+| 17 | E, I | Bruno le ve desaparecer |
+| 18 | T, E | Autobús a Mojácar |
+| 19 | E | **Flojo.** Solo emoción |
+| 20 | A, T, M | Autobús de Garrucha |
+| 21 | I, M | RM-0001, «Saluda a Bruno» |
+| 22 | E, I | **Flojo** en peligro: la huida de noche no asusta |
+| 23 | E | Remanso legítimo antes del tramo final |
+| 24 | I, E | El sobre 843 |
+| 25 | T, A, M | La nave |
+| 26 | I, E | Ibarra |
+| 27 | A, T, M, E | La cita |
+| 28 | E, I | El funeral |
+| 29 | E, I, M | La esquela de Pilar |
+
+**Capítulos que piden una inyección:** 3, 14, 19 y 22 (el 23 se queda como remanso).
