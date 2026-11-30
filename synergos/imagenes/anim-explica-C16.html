@@ -42,7 +42,7 @@ function txt(t,x,y,size,color,font,al=1,align='left',weight=''){ctx.globalAlpha=
 function rr(x,y,w,h,r,fill,stroke,lw){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||2;ctx.stroke()}}
 function star(x,y,r,col,a,rot){ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.globalAlpha=a;ctx.fillStyle=col;ctx.beginPath();for(let k=0;k<8;k++){const rad=k%2?r*0.35:r;const ang=k*Math.PI/4;ctx.lineTo(rad*Math.cos(ang),rad*Math.sin(ang))}ctx.closePath();ctx.fill();ctx.restore()}
 const conf=[];for(let i=0;i<70;i++)conf.push({x:90+rnd()*900,y:-rnd()*500,v:260+rnd()*220,c:[GREEN,ALB,TERRA,LIGHT][i%4],r:rnd()*6,w:8+rnd()*8,sw:rnd()*3});
-const T1=2.4,T2=8.6,T3=16.6,T4=23.8,T5=31.2; window.TOTAL=35.2; window.FPS=30;
+const T1=2.4,T2=8.6,T3=16.6,T4=23.8,TS=31.2,T5=39.6,T6=43.0; window.TOTAL=48.0; window.FPS=30;
 let t=0;
 function header(kick,h1,h2,t0,t1,c2){const a=clamp(Math.min((t-t0)/0.45,(t1-t)/0.35)); if(a<=0)return; const dy=(1-ease((t-t0)/0.5))*16;
   txt(kick.toUpperCase(),90,112+dy,26,GREEN,'DejaVu Sans',a); txt(h1,90,204+dy,66,INK,'DejaVu Serif',a); if(h2) txt(h2,90,284+dy,66,c2||GREEN,'DejaVu Serif',a)}
@@ -61,12 +61,12 @@ function state(d){ // posición/escala/color/estado de cada monigote según fase
     if(d.keep){o.arms=0.5;o.bob=1; if(d.pil){const kk=pilot.indexOf(d.i);o.body=kk%3==0?GREEN:kk%3==1?ALB:TERRA} return o}
     o.body=mix(d.body,GREY,k);o.slump=k;o.arms=lerp(0.2,0,k);o.bob=lerp(0.6,0,k);return o;
   }
-  const k=ease((t-(T4+2.6+d.back*3.4))/0.7); // vuelven con las tres cosas por escrito
+  const k=t<TS?0:ease((t-(TS+2.6+d.back*3.4))/0.7); // vuelven con las tres cosas por escrito
   if(d.keep){o.arms=0.5;o.bob=1; if(d.pil){const kk=pilot.indexOf(d.i);o.body=kk%3==0?GREEN:kk%3==1?ALB:TERRA} return o}
   o.body=mix(GREY,d.body,k);o.slump=1-k;o.arms=lerp(0,0.45,k);o.bob=k;return o;
 }
-function active(d){ if(t<T2) return d.pil&&t>T1+0.6; if(t<T3) return d.pil||ease((t-(T2+1.2+d.dist*0.22))/0.5)>0.5; if(t<T4) return d.keep||ease((t-(T3+0.5+d.fade*5.6))/0.9)<0.5; return d.keep||ease((t-(T4+2.6+d.back*3.4))/0.7)>0.5 }
-function count(){let n=0;for(const d of dots) if(active(d)) n++; return t>=T4?Math.min(n,168):n}
+function active(d){ if(t<T2) return d.pil&&t>T1+0.6; if(t<T3) return d.pil||ease((t-(T2+1.2+d.dist*0.22))/0.5)>0.5; if(t<T4) return d.keep||ease((t-(T3+0.5+d.fade*5.6))/0.9)<0.5; return d.keep||(t>=TS&&ease((t-(TS+2.6+d.back*3.4))/0.7)>0.5) }
+function count(){let n=0;for(const d of dots) if(active(d)) n++; return t>=TS?Math.min(n,168):n}
 function counter(t0,t1,compact){const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.3)); if(a<=0)return; const n=count(); const bad=t>=T3&&t<T4;
   if(compact){txt(n+' de 200',90,452,38,GREEN,'DejaVu Serif',a);const w=ctx.measureText(n+' de 200').width;txt('lo usan',90+w+14,452,28,MUTED,'DejaVu Sans',a);txt('ejemplo ilustrativo',990,452,24,MUTED,'DejaVu Sans',a,'right')}
   else{txt(String(n),90,1140,150,bad?TERRA:GREEN,'DejaVu Serif',a);const w=ctx.measureText(String(n)).width;txt('personas lo usan',90+w+24,1140,36,MUTED,'DejaVu Sans',a)}}
@@ -75,11 +75,39 @@ function chart(t0,t1){const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.4)); if(a<=0)re
   for(let i=1;i<pts.length;i++){if(p>=pts[i][0])ctx.lineTo(lerp(x0,x1,pts[i][0]),lerp(y0,y1,pts[i][1]));else{const q=(p-pts[i-1][0])/(pts[i][0]-pts[i-1][0]);if(q>0)ctx.lineTo(lerp(x0,x1,lerp(pts[i-1][0],pts[i][0],q)),lerp(y0,y1,lerp(pts[i-1][1],pts[i][1],q)));break}}
   ctx.stroke();ctx.globalAlpha=1;txt('resultados buenos',x0,y0+52,28,MUTED,'DejaVu Sans',a);if(p>0.98)star(x1,y1,22,ALB,a,t*2)}
 function chips(t0){[['Qué deja','de hacer',0],['Quién le','enseña',1],['Cómo se sabe','que lo usa bien',2]].forEach(([l1,l2,i],k)=>{
-  const st=t0+0.5+k*1.8,e=ease((t-st)/0.6);if(e<=0)return;const w=290,h=300,x=90+i*(w+25),y=960+(1-e)*34;ctx.globalAlpha=e;rr(x,y,w,h,20,'#fff','#D5DCDA',2);const cx=x+w/2,cy=y+112;ctx.lineCap='round';ctx.lineJoin='round';
+  const st=t0+0.6+k*2.1,e=ease((t-st)/0.6);if(e<=0)return;const w=290,h=300,x=90+i*(w+25),y=960+(1-e)*34;ctx.globalAlpha=e;rr(x,y,w,h,20,'#fff','#D5DCDA',2);const cx=x+w/2,cy=y+112;ctx.lineCap='round';ctx.lineJoin='round';
   if(i===0){rr(cx-62,cy-50,124,92,10,'#F8E9E1',TERRA,3);ctx.strokeStyle='#E0B9A8';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-40,cy-20);ctx.lineTo(cx+40,cy-20);ctx.moveTo(cx-40,cy+8);ctx.lineTo(cx+22,cy+8);ctx.stroke();const p=ease((t-st-0.5)/0.6);ctx.strokeStyle=TERRA;ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(cx-76,cy+56);ctx.lineTo(lerp(cx-76,cx+76,p),lerp(cy+56,cy-66,p));ctx.stroke();ctx.globalAlpha=1}
   else if(i===1){person(cx-60,cy+44,0.62,GREEN,{arms:0.9,bob:1,t:t,smile:false});const p=ease((t-st-0.5)/0.7);ctx.strokeStyle=ALB;ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-24,cy-6);ctx.lineTo(lerp(cx-24,cx+18,p),cy-6);ctx.stroke();person(cx+66,cy+50,0.42*ease((t-st-0.9)/0.5)+0.001,LIGHT,{arms:0.3,bob:1,t:t});ctx.globalAlpha=e}
   else{ctx.lineWidth=16;ctx.strokeStyle='#E3E8E7';ctx.beginPath();ctx.arc(cx,cy+34,62,Math.PI,2*Math.PI);ctx.stroke();const p=ease((t-st-0.5)/1.0);ctx.strokeStyle=ALB;ctx.beginPath();ctx.arc(cx,cy+34,62,Math.PI,Math.PI+Math.PI*0.8*p);ctx.stroke();const ang=Math.PI+Math.PI*0.8*p;ctx.strokeStyle=INK;ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(cx,cy+34);ctx.lineTo(cx+46*Math.cos(ang),cy+34+46*Math.sin(ang));ctx.stroke();ctx.fillStyle=INK;ctx.beginPath();ctx.arc(cx,cy+34,8,0,7);ctx.fill()}
   txt(l1,cx,y+236,28,INK,'DejaVu Sans',e,'center','bold');txt(l2,cx,y+270,28,INK,'DejaVu Sans',e,'center','bold');ctx.globalAlpha=1})}
+
+function persona(){
+  const lt=t-(T4+0.5), a=clamp(Math.min(lt/0.5,(TS-t)/0.4)); if(a<=0) return;
+  const fx=430,fy=1090;
+  // portátil con la herramienta que se va apagando
+  const dim=ease((lt-2.2)/2.0); ctx.globalAlpha=a; rr(80,1010,170,110,10,'#fff','#C9D0CF',3); rr(60,1120,210,16,8,'#D5DCDA'); star(165,1062,30,mix(ALB,GREY,dim),a,t*1.5);
+  // cola de llamadas que se apila
+  for(let k=0;k<7;k++){const st=0.5+k*0.62, e=back((lt-st)/0.45); if(e<=0) continue; const x=640,y=1130-k*92, w=330,h=74;
+    ctx.globalAlpha=a*clamp(e*2); rr(x,y,w*e,h,16,'#fff','#E0B9A8',2.5);
+    if(e>0.8){ ctx.globalAlpha=a; ctx.fillStyle=TERRA; ctx.beginPath(); ctx.arc(x+38,y+37,17,0,7); ctx.fill(); ctx.strokeStyle='#fff'; ctx.lineWidth=4; ctx.lineCap='round'; ctx.beginPath(); ctx.moveTo(x+31,y+30); ctx.lineTo(x+45,y+44); ctx.stroke();
+      ctx.fillStyle='#E9D5CB'; rr(x+72,y+28,150,8,4,'#E9D5CB'); rr(x+72,y+46,100,8,4,'#F0E4DD');
+      const ring=(lt*2+k*0.3)%1; ctx.globalAlpha=a*(1-ring)*0.6; ctx.strokeStyle=TERRA; ctx.lineWidth=3; ctx.beginPath(); ctx.arc(x+38,y+37,17+ring*16,0,7); ctx.stroke(); ctx.globalAlpha=a}}
+  // la persona once: agobiada, con gota de sudor
+  const sl=ease((lt-1.0)/1.5); person(fx,fy,2.6,TERRA,{arms:lerp(0.7,0,sl),slump:sl*0.7,t:t,alpha:a,bob:0});
+  const dy=((lt*1.2)%1)*60; ctx.globalAlpha=a*(1-((lt*1.2)%1)); ctx.fillStyle=LIGHT; ctx.beginPath(); ctx.arc(fx+52,fy-235+dy,9,0,7); ctx.fill();
+  // bocadillo
+  const bb=ease((lt-2.4)/0.5); if(bb>0){ctx.globalAlpha=a*bb; rr(110,760,310,76,22,'#fff',INK,3); ctx.fillStyle='#fff'; ctx.beginPath(); ctx.moveTo(360,836); ctx.lineTo(400,880); ctx.lineTo(410,836); ctx.fill(); txt('Ahora no puedo.',265,810,30,INK,'DejaVu Sans',a*bb,'center','bold')}
+  ctx.globalAlpha=1;
+}
+function brand(){
+  const lt=t-T6; const k=Math.min(1,lt/1.4), shown=Math.floor(700*(1-Math.pow(1-k,2)));
+  const GA=137.50776405*Math.PI/180,Nn_=700,cx=870,cy=1350-220,R=330,c=R/Math.sqrt(Nn_);
+  const col=n=>n<Nn_*0.62?mix(INK,GREEN,Math.min(1,n/Nn_*1.6)):mix(GREEN,'#7CC090',(n/Nn_-0.62)/0.38);
+  const a2=(180-137.5)*Math.PI/180,Nv=[-Math.sin(a2),-Math.cos(a2)],hh=R*0.64;
+  for(let n=1;n<=shown;n++){const r=c*Math.sqrt(n),th=n*GA,x=cx+r*Math.cos(th),y=cy+r*Math.sin(th); if(((x-cx)*Nv[0]+(y-cy)*Nv[1])>hh) continue; ctx.globalAlpha=0.9; ctx.fillStyle=col(n); ctx.beginPath(); ctx.arc(x,y,c*(0.40+0.10*Math.sqrt(n/Nn_)),0,7); ctx.fill()}
+  ctx.globalAlpha=ease((lt-0.5)/0.6); const w=760,h=w*(logo.naturalHeight/logo.naturalWidth||0.25); ctx.drawImage(logo,160,675-250,w,h);
+  const e=ease((lt-1.0)/0.6); ctx.globalAlpha=e; txt('Crecer a la vez.',540,675+30+(1-e)*14,46,GREEN,'DejaVu Serif',e,'center'); ctx.globalAlpha=1;
+}
 window.renderFrame=function(tt){t=tt;ctx.clearRect(0,0,1080,1350);ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1350);
   ctx.fillStyle=GREEN;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(320,0);ctx.arcTo(320,36,284,36,36);ctx.lineTo(0,36);ctx.fill();
   if(t<T1){ // gancho
@@ -87,25 +115,27 @@ window.renderFrame=function(tt){t=tt;ctx.clearRect(0,0,1080,1350);ctx.fillStyle=
     txt('Funcionó',90,360,110,INK,'DejaVu Serif',a); txt('el piloto.',90,480,110,GREEN,'DejaVu Serif',a);
     txt('¿Y ahora',90,640,78,INK,'DejaVu Serif',clamp((t-0.9)/0.4)*clamp((T1-t)/0.3)); txt('nadie lo usa?',90,732,78,TERRA,'DejaVu Serif',clamp((t-1.2)/0.4)*clamp((T1-t)/0.3));
     const e=back(t/0.6); ctx.globalAlpha=a; person(780,1040,2.4*e+0.01,GREEN,{arms:0.9,bob:1,t:t,smile:true}); star(930,640,34,ALB,a*(0.5+0.5*Math.sin(t*9)),t*2); star(650,820,22,TERRA,a*(0.5+0.5*Math.sin(t*7+1)),-t*2); ctx.globalAlpha=1; return}
-  if(t>=T5){const a=ease((t-T5)/0.6);ctx.globalAlpha=a;
-    for(let k=0;k<5;k++){person(300+k*120,520,0.9,[GREEN,ALB,TERRA,GREEN,ALB][k],{arms:0.8,bob:1,t:t,ph:k,smile:true})}
-    txt('Antes de escalar,',540,700,62,INK,'DejaVu Serif',a,'center'); txt('por escrito.',540,780,62,GREEN,'DejaVu Serif',a,'center');
-    const b=clamp((t-T5-1.0)/0.5); rr(190,860,700,110,55,GREEN); txt('Sigue leyendo en el post',540,930,38,'#fff','DejaVu Sans',b,'center','bold');
-    const bounce=Math.sin(t*6)*8; ctx.globalAlpha=b; ctx.fillStyle=GREEN; ctx.beginPath(); ctx.moveTo(540,1050+bounce);ctx.lineTo(500,1000+bounce);ctx.lineTo(580,1000+bounce);ctx.fill();
-    const w=420,h=w*(logo.naturalHeight/logo.naturalWidth||0.25); ctx.globalAlpha=a; ctx.drawImage(logo,(1080-w)/2,1130,w,h); txt('Crecer a la vez.',540,1130+h+56,34,GREEN,'DejaVu Serif',a,'center'); ctx.globalAlpha=1; return}
+  if(t>=T6){brand();return}
+  if(t>=T5){const a=ease((t-T5)/0.6)*clamp((T6-t)/0.4);ctx.globalAlpha=a;
+    for(let k=0;k<5;k++){person(300+k*120,560,0.95,[GREEN,ALB,TERRA,GREEN,ALB][k],{arms:0.85,bob:1,t:t,ph:k,smile:true,alpha:a})}
+    txt('Antes de escalar,',540,760,66,INK,'DejaVu Serif',a,'center'); txt('por escrito.',540,846,66,GREEN,'DejaVu Serif',a,'center');
+    const b=clamp((t-T5-0.9)/0.5)*clamp((T6-t)/0.4); rr(190,930,700,110,55,GREEN); ctx.globalAlpha=1; ctx.fillStyle=GREEN; ctx.beginPath(); ctx.fill(); rr(190,930,700,110,55,'rgba(44,109,63,'+b+')'); txt('Sigue leyendo en el post',540,1000,38,'#fff','DejaVu Sans',b,'center','bold');
+    const bounce=Math.sin(t*6)*8; ctx.globalAlpha=b; ctx.fillStyle=GREEN; ctx.beginPath(); ctx.moveTo(540,1150+bounce);ctx.lineTo(500,1100+bounce);ctx.lineTo(580,1100+bounce);ctx.fill(); ctx.globalAlpha=1; return}
+  const ga=t<T4?1:t<T4+0.6?1-(t-T4)/0.6:t<TS?0:t<TS+0.6?(t-TS)/0.6:1;
   header('El piloto','Diez voluntarios lo prueban.','',T1,T2);
   header('El despliegue','Se extiende a','doscientas personas.',T2,T3);
   header('Tres meses después','Casi nadie','lo usa.',T3,T4,TERRA);
-  header('Antes de escalar','Para la persona once,','tres cosas por escrito.',T4,T5);
+  header('La persona once','Tiene cola de llamadas.','',T4+0.5,TS);
+  header('Antes de escalar','Para la persona once,','tres cosas por escrito.',TS,T5);
   // confeti del éxito del piloto
   if(t>T1+1.2&&t<T2+0.8){for(const c of conf){const lt=t-(T1+1.2);const y=c.y+c.v*lt;if(y>300&&y<1350){const a=clamp((T2+0.8-t)/0.8);ctx.save();ctx.globalAlpha=a;ctx.translate(c.x+Math.sin(lt*2+c.sw)*20,y);ctx.rotate(c.r+lt*2);ctx.fillStyle=c.c;ctx.fillRect(-c.w/2,-3,c.w,6);ctx.restore()}}}
   // casillas vacías (solo al pasar a rejilla)
-  if(t>=T2){const a=ease((t-T2)/0.8);for(const d of dots){ctx.globalAlpha=a*0.9;ctx.fillStyle='#E3E8E7';ctx.beginPath();ctx.arc(d.x,d.y-6,4,0,7);ctx.fill();ctx.globalAlpha=1}}
+  if(t>=T2){const a=ease((t-T2)/0.8)*ga;for(const d of dots){ctx.globalAlpha=a*0.9;ctx.fillStyle='#E3E8E7';ctx.beginPath();ctx.arc(d.x,d.y-6,4,0,7);ctx.fill();ctx.globalAlpha=1}}
   // monigotes
   const order=[...dots].sort((a,b)=>a.y-b.y);
-  for(const d of order){const o=state(d); if(o.alpha>0.02&&o.u>0.01) person(o.x,o.y,o.u,o.body,o)}
-  if(t<T4){counter(T1+1.4,T4-0.2,false); chart(T1+1.2,T2-0.3)} else {counter(T4+0.4,T5-0.3,true); chips(T4)}
+  for(const d of order){const o=state(d); o.alpha*=ga; if(o.alpha>0.02&&o.u>0.01) person(o.x,o.y,o.u,o.body,o)}
+  if(t<T4){counter(T1+1.4,T4-0.2,false); chart(T1+1.2,T2-0.3)} else if(t>=TS){counter(TS+0.4,T5-0.3,true); chips(TS)} else {persona()}
   // chispas en la vuelta
-  if(t>T4+2.6&&t<T4+6.4){for(let k=0;k<6;k++){const x=120+((t*140+k*170)%850),y=Y0+((k*97+t*40)%400);star(x,y,10,ALB,0.7*(0.5+0.5*Math.sin(t*8+k)),t*3+k)}}
+  if(t>TS+2.6&&t<TS+6.4){for(let k=0;k<6;k++){const x=120+((t*140+k*170)%850),y=Y0+((k*97+t*40)%400);star(x,y,10,ALB,0.7*(0.5+0.5*Math.sin(t*8+k)),t*3+k)}}
 };
 </script></body></html>
