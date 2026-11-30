@@ -83,3 +83,4 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | portadas-v6/portada-1-v9.png → portada-libro-1.png | a56193f2-7bf8-4e85-b1c7-8713a92aea6e | **Portada oficial.** Edu más pequeño, de 12 años. Escalera de terrazo con el peldaño de madera mojada abajo, Segundero en el pasamanos y reloj a las 4:17. Iglesia fortaleza almenada, Sagrado Corazón y cielo libre para el título. El mechón no se ve desde este ángulo. |
 
 10 créditos.
+| portadas-v6/portada-1-v9b.png → portada-libro-1.png | b6f736ce-3540-4f4f-ba42-6750ccb987dc | Mechón blanco visible. Por el ángulo cae en la sien derecha de Edu, y el texto dice izquierda. 2 créditos. |
