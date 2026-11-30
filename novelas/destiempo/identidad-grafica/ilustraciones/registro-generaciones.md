@@ -37,3 +37,5 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | caras/edu-retrato-v6.png | 53fbdc31-629f-482a-a31e-39f97603454f | Retrato de Edu con esos mismos rasgos: jersey de ochos en zigzag sobre un cuello vuelto granate, reloj de bolsillo, mechón blanco y reflejo ámbar en el ojo. 2 créditos. Referencia de cara para todo lo demás. |
 | caras/edu-retrato-v7-foto.png | 74e20d41-8abc-4f1c-b11d-523831239764 | Retrato de Edu con la foto de infancia del autor como referencia, subida con su permiso (media b23b515b). La foto no está en el repositorio. Se ha perdido el reflejo del reloj en la pupila. 2 créditos. |
 | portadas-v6/portada-1-lluvia-a-edu-foto.png | ed15bf21-86b9-4be2-8209-9470169bc12f | Portada con la cara de Edu sacada de esa misma foto. 2 créditos. Candidata final. |
+| portadas-v6/portada-1-lluvia-final.png | 58487a2d-f67a-4557-b9da-2bc2bdcaecd6 | La cara de Edu sigue el trazo de la ilustración y toma la foto solo como aire de familia. 2 créditos. Portada propuesta para el libro I. |
+| caras/edu-retrato-v8.png | 631442ba-089b-412b-8df3-75c2ec5fd57c | Retrato integrado en el estilo, con parecido suave. 2 créditos. Referencia de cara. |
