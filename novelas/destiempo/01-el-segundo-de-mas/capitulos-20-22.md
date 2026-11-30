@@ -426,7 +426,7 @@ Llegué a mil cuatrocientos doce antes de quedarme dormido.
 
 Me desperté una vez, de madrugada, con frío. Me había despertado un ruido.
 
-Un tablón de la pasarela crujió, allá donde empieza, junto a la orilla. Luego otro, más cerca. Luego otro. Despacio, con el ritmo de alguien que anda sin prisa y pesa lo que pesa un hombre.
+Un tablón de la pasarela crujió, allá donde empieza, junto a la orilla. Luego otro, más cerca. Luego otro. Despacio, con el ritmo de alguien que pesa lo que pesa un hombre.
 
 Me incorporé. La pasarela estaba vacía. La luna daba en la costra de sal, a los dos lados, y no había nadie: ni una sombra, ni una huella. Y los tablones seguían crujiendo, uno detrás de otro, hacia mí.
 

@@ -289,7 +289,7 @@ Me ardían las orejas. Serví chocolate en la tapa del termo, espeso y casi dema
 
 «¿Cuántas veces te has mudado?», le pregunté.
 
-Contó con los dedos, sin prisa. «Cuatro. En tres años. Cuatro grupos de clase de los que me sacaron a la semana de irme. En uno me echaron antes de irme, que tiene su mérito».
+Contó con los dedos. «Cuatro. En tres años. Cuatro grupos de clase de los que me sacaron a la semana de irme. En uno me echaron antes de irme, que tiene su mérito».
 
 «¿Por qué os mudáis tanto?».
 

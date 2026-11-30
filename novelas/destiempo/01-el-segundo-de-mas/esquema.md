@@ -208,3 +208,22 @@ Cada capítulo debe tocar al menos dos de estos cinco registros, y ninguno puede
   - Fuera el «bro».
   - Fuera seis frases de molde o de subrayar: el piropo, la mentira en la mochila, cada ojo a su hora, la carrera sin correr, el abrazo, el blanco de rabia.
   - El «Nunca me llamaba. Me paraba» queda resuelto sin el molde.
+
+## Cambios del duodécimo borrador (tras el editor, 9,3)
+
+- **El libro pasa a tener 30 capítulos.** El antiguo 25 se divide en dos:
+  - **25. Cuatro moratones.** El taller, la semana de silencio, Nora y la mina, Lía, la amenaza del hombre del mono y la conversación con la madre en escena.
+  - **26. Una nave sin cartel.** El martes de la cita.
+- **Los demás capítulos se renumeran:**
+  - 27. Mi hijo, a cambio de ti.
+  - 28. Hoy es tu cita.
+  - 29. Deja siete.
+  - 30. 4:18.
+- **El capítulo 8 cambia de título:** «Una alarma cansada».
+- **Más cambios:**
+  - fuera el salto adelante de la expulsión de Bruno;
+  - Ibarra pregunta por Marcos ante la frase de Nora;
+  - dos gestos del abuelo en el 23;
+  - «sin prisa» baja a 3.
+
+La lista de capítulos de más arriba conserva la numeración anterior; esta nota manda.

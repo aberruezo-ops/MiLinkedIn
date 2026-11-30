@@ -46,7 +46,7 @@ La laguna se había puesto rosa y estaba tan quieta que el cielo salía dos vece
 
 «También es verdad». Apoyó las dos manos en el puño del bastón. «Yo llevo toda la vida dejando conversaciones para mañana. Es lo único que he hecho mal de verdad. Lo demás han sido averías».
 
-«Tu padre tenía treinta y un años cuando vino a decirme que le gustaban los hombres. Tú eras así». Puso la mano a la altura de una mesa. «Entró en la tienda un martes, a la hora de cerrar, blanco como una pared. Me lo soltó de pie, con el abrigo puesto, por si tenía que irse corriendo. ¿Y sabes lo que hice yo?».
+Se quitó las gafas y las limpió con el borde de la rebeca antes de seguir. «Tu padre tenía treinta y un años cuando vino a decirme que le gustaban los hombres. Tú eras así». Puso la mano a la altura de una mesa. «Entró en la tienda un martes, a la hora de cerrar, blanco como una pared. Me lo soltó de pie, con el abrigo puesto, por si tenía que irse corriendo. ¿Y sabes lo que hice yo?».
 
 «¿Qué?».
 
@@ -160,7 +160,7 @@ Me reí con la mano en la boca, como un crío, por un reloj que no valía nada.
 
 «Eso es dar cuerda», dijo bajito. «Le das un poco de tu fuerza a una cosa parada, y la cosa anda. Y tú te quedas con un poco menos. No mucho. Pero un poco cada día, durante cincuenta años, es mucho».
 
-«Mi padre regaba por horas. En Garrucha, de chico. Le tocaba el agua los martes, de tres a cuatro de la madrugada, una hora cada veintiún días, y se levantaba aunque tuviera fiebre. Decía que una hora de agua que se pierde no vuelve. Y que el que te la quita no te la devuelve: te la cobra». Se calló un momento. «Me he acordado ahora. No sé por qué».
+Señaló con la barbilla los canales de la laguna, rectos como acequias. «Mi padre regaba por horas. En Garrucha, de chico. Le tocaba el agua los martes, de tres a cuatro de la madrugada, una hora cada veintiún días, y se levantaba aunque tuviera fiebre. Decía que una hora de agua que se pierde no vuelve. Y que el que te la quita no te la devuelve: te la cobra». Se calló un momento. «Me he acordado ahora. No sé por qué».
 
 «Abuelo, ¿y a ti quién te da cuerda?».
 
@@ -361,7 +361,7 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 ---
 
-### 25. Una nave sin cartel
+### 25. Cuatro moratones
 
 Al taller fuimos al día siguiente, los tres. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
 
@@ -427,7 +427,7 @@ El sábado, al salir de la tienda, el del mono de invernadero me estaba esperand
 
 «El martes, Eduardo. A las cuatro y diecisiete. No faltes, que hay gente esperando».
 
-No me salía ningún número. Fue Segundero quien bajó del dintel y se le tiró a la cara a aletazos, y el hombre me soltó para taparse los ojos. Me metí en el portal y cerré con las dos manos. Al otro lado del cristal se quedó un rato mirando la puerta, sin prisa, con un arañazo en la mejilla que no se tocó.
+No me salía ningún número. Fue Segundero quien bajó del dintel y se le tiró a la cara a aletazos, y el hombre me soltó para taparse los ojos. Me metí en el portal y cerré con las dos manos. Al otro lado del cristal se quedó un rato mirando la puerta, con un arañazo en la mejilla que no se tocó.
 
 Esa noche tenía en el brazo cuatro moratones redondos, uno por dedo.
 
@@ -455,7 +455,7 @@ Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella tamb
 
 Esa misma noche la pulsera me recordó la cita: dos días.
 
----
+### 26. Una nave sin cartel
 
 La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
 
@@ -466,8 +466,6 @@ Seguirla a pie era una tontería, y Bruno tenía una idea mejor. Si las pulseras
 «¿Y si te pillan?».
 
 «No me pillan».
-
-Le pillaron a los pocos días. Tres días de expulsión, y su padre se enteró por el director, en una llamada al trabajo, antes de que Bruno se atreviera a contárselo. Bruno me dijo luego que su padre se quedó en la puerta del despacho sin decir nada, con las llaves del coche en la mano, y que esa cara le dolió más que los tres días. Pero ese martes, en el banco, aún no lo sabía nadie.
 
 En la pantalla había un plano gris de Vera y un puntito azul parpadeando en el aparcamiento de profesores.
 
@@ -569,7 +567,7 @@ El reloj de bolsillo me empezó a latir en la sudadera. Y el trozo de campana, s
 
 «Ibas».
 
-Las luces del techo se encendieron, blancas, de quirófano, con un zumbido que me llegó a los dientes. Arriba sonaron unos zapatos en los escalones de hierro, uno, otro, sin prisa, y entre un paso y otro, tic.
+Las luces del techo se encendieron, blancas, de quirófano, con un zumbido que me llegó a los dientes. Arriba sonaron unos zapatos en los escalones de hierro, uno, otro, y entre un paso y otro, tic.
 
 «Has tardado ocho minutos más de lo que calculé», dijo una voz desde lo alto de la escalera. «Y el código no lo tenía calculado».
 
@@ -583,7 +581,7 @@ Se paró en el último escalón.
 
 ---
 
-### 26. Mi hijo, a cambio de ti
+### 27. Mi hijo, a cambio de ti
 
 Nos quedamos. No sé por qué. Creo que porque ella no se había movido del último escalón y parecía no tener fuerzas para ir a ninguna parte.
 
@@ -656,6 +654,10 @@ Ella no le corrigió.
 «Ni de coña», dijo Bruno. «Edu. Vámonos».
 
 «Ahí dentro, en la máquina, solo está tu padre», dijo Nora, con los ojos cerrados. «Es una casa con una sola habitación encendida».
+
+«¿Y Marcos?», dijo la doctora, muy deprisa.
+
+Nora tardó en contestar. «Marcos no está dentro. Está fuera, en el filo. Muy cerca».
 
 La doctora la miró. «Tú eres la niña de la mudanza. La de Zaragoza. Creíamos que...».
 

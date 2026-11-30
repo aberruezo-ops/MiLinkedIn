@@ -1,4 +1,4 @@
-### 27. Hoy es tu cita
+### 28. Hoy es tu cita
 
 Eran cuatro. A dos los conocía del autobús de Garrucha: el repartidor del chaleco naranja y el hombre del mono de invernadero y botas de goma manchadas de tierra roja. Una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito. Y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y al llegar abajo se abrieron cada uno a su sitio, como si alguien les hubiera pintado una cruz en el suelo. Sus zapatos no hacían ruido, o los relojes se lo comían. Solo se oía una respiración, la mía, rápida y corta, la de Bruno con su silbido, y debajo el tic de las paredes, que era lo único que no tenía ninguna prisa.
 
@@ -330,14 +330,13 @@ Yo me quedé con la cabeza de mi abuelo en las piernas, contando. No sé qué co
 
 ---
 
-### 28. Deja siete
+### 29. Deja siete
 
 Los dos días siguientes los tengo borrosos, con trozos muy nítidos en medio.
 
 Un médico de urgencias que miró el carné de mi abuelo, miró a mi abuelo, volvió a mirar el carné y no preguntó nada.
 
 Mi madre llegando con el uniforme puesto y la coleta deshecha. Le cogió las manos a mi abuelo y se las miró por dentro, las palmas, como buscando algo que se hubiera gastado. Luego me abrazó, y esta vez la abracé yo también.
-
 
 Esa noche, a las 23:14:
 
@@ -463,7 +462,7 @@ Se dio la vuelta para irse a su sitio y se paró en seco.
 
 ---
 
-### 29. 4:18
+### 30. 4:18
 
 El mundo arrancó sin ruido.
 
