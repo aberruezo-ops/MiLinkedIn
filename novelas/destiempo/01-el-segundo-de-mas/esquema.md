@@ -25,7 +25,7 @@ Interludio I.
 
 ## Parte II. Fuera de hora
 
-8. **Hoy vas al loquero.** Primera sesión con Ibarra. Es buena terapeuta de verdad: la ansiedad como alarma de humo, respirar cuatro dentro y seis fuera. *Gancho:* sabe que su padre se llamaba Raúl y contaba segundos.
+8. **Una alarma cansada.** Primera sesión con Ibarra. Es buena terapeuta de verdad: la ansiedad como alarma de humo, respirar cuatro dentro y seis fuera. *Gancho:* sabe que su padre se llamaba Raúl y contaba segundos.
 9. **El hombre del auricular.** En el cerro, Edu se lo cuenta todo a Nora y ve un instante la Vera antigua. Nora pregunta si su padre bajó alguna vez a la geoda de Pulpí y esconde una foto de la geoda con una pulsera en el suelo.
 10. **Dos al cuadrado.** Edu mide el don como un científico: cada segundo se paga con su cuadrado en minutos de apagón. Se le va de las manos, vomita y se desmaya. «NO MÁS» con otra letra en la libreta. La figura con la mano levantada en el reflejo. Las trece campanadas del viernes y Lía quieta en el escalón del mercado.
 11. **Lentejas.** Nora nota el daño y le hace prometer. Marcos en la escalera. *Escena clave:* el jueves en el comedor, Edu estira tres segundos a propósito y le vuelca a Dani la bandeja de lentejas. Se ríe toda la clase. Esa noche, primero la risa y luego nada de gracia.

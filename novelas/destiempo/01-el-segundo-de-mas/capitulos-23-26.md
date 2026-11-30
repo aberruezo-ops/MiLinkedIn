@@ -385,7 +385,7 @@ Nora había venido, como dijo por teléfono. Antes de saludar me dio una página
 
 Me guardé el papel al lado del cronómetro.
 
-Después, nada. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
+Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
 
 El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
 
@@ -431,9 +431,27 @@ No me salía ningún número. Fue Segundero quien bajó del dintel y se le tiró
 
 Esa noche tenía en el brazo cuatro moratones redondos, uno por dedo.
 
-El domingo tuvimos la conversación que mi madre había prometido, en la mesa de la cocina, sin que ninguno se levantara. Se lo conté casi todo: el balón, el vaso de leche, las pruebas, el cerro, el autobús, el mechón, el señor del traje gris. Ella no me interrumpió ni una vez. Lloró en lo de las pruebas y apretó los dientes en lo de Aurelio. Al final se quedó mirando el mechón un rato largo.
+El domingo tuvimos la conversación que mi madre había prometido. Puso dos vasos de agua en la mesa de la cocina, se sentó enfrente y apagó el móvil delante de mí, para que lo viera.
 
-«Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Me hizo prometer que no abriría ninguna puerta sin decírselo antes. Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.
+«Empieza por donde quieras», dijo. «Yo no me levanto».
+
+Empecé por el balón. Luego el vaso de leche, las doce gotas, la silla tibia. Ella no dijo nada. Cuando llegué a las pruebas de la libreta roja, a los seis segundos y los treinta y seis minutos en el suelo del baño, se tapó la boca con la mano y siguió sin decir nada, pero se le mojó la mano.
+
+«¿Y el pelo?».
+
+«Eso fue en Garrucha. En el autobús».
+
+Le enseñé los moratones del brazo. Le conté lo del señor del traje gris, que me había parado el corazón con dos dedos en la tienda del abuelo. Ahí apretó tanto los dientes que se le marcó un músculo en la mejilla que yo no sabía que tenía.
+
+Cuando terminé, se quedó un rato mirándome el mechón.
+
+«Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Se bebió el agua de un trago. «Una cosa te pido. Antes de abrir ninguna puerta, me lo dices. Aunque sea por el móvil. Aunque sea un mensaje con una letra».
+
+«Vale».
+
+«Y yo a ti te pido perdón por el dinero. Otra vez. Las que hagan falta».
+
+Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.
 
 Esa misma noche la pulsera me recordó la cita: dos días.
 
@@ -619,7 +637,7 @@ Cerró los ojos. «Dilo otra vez».
 
 Asintió. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
 
-«Hoy», dijo Bruno de pronto. «La cita es hoy. Van a hacer sonar la trece hoy».
+«Hoy», dijo Bruno. «La cita era hoy, y la hemos adelantado nosotros. Van a hacer sonar la trece hoy».
 
 Miró la silla de cocina, delante del aparato.
 
@@ -637,7 +655,7 @@ Ella no le corrigió.
 
 «Ni de coña», dijo Bruno. «Edu. Vámonos».
 
-«Ahí dentro solo está él», dijo Nora, con los ojos cerrados. «Es una casa con una sola habitación encendida».
+«Ahí dentro, en la máquina, solo está tu padre», dijo Nora, con los ojos cerrados. «Es una casa con una sola habitación encendida».
 
 La doctora la miró. «Tú eres la niña de la mudanza. La de Zaragoza. Creíamos que...».
 
@@ -661,6 +679,6 @@ Junto a la máquina, en la sombra, estaba Marcos. Lo vi de frente por primera ve
 
 Arriba se abrió una puerta de metal. Pasos. No corrían.
 
-A la doctora se le fue la sangre de la cara. «No. Era para esta tarde, no ahora. Edu, te juro que yo no he avisado».
+A la doctora se le fue la sangre de la cara. «No. Era para las cuatro y diecisiete, no ahora. Edu, te juro que yo no he avisado».
 
 «Mi pulsera», dijo Bruno. «Dos doctoras Ibarra. Catorce minutos».

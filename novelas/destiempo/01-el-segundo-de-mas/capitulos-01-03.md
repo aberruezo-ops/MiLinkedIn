@@ -116,7 +116,7 @@ El profesor Salcedo se acercó con el ceño fruncido.
 
 «Nadie se aparta así».
 
-«Buenos reflejos», dijo Dani, que tenía la cara de quien acaba de ver pasar un tren por su salón. Después se rio, alto, demasiado alto, y le dio un codazo a otro. «¡Acho, buenos reflejos, Moral!».
+«Buenos reflejos», dijo Dani, con cara de haber visto pasar un tren por su salón. Después se rio, alto, demasiado alto, y le dio un codazo a otro. «¡Acho, buenos reflejos, Moral!».
 
 Todos se rieron, y la clase continuó. En la esquina, Lucía miraba su móvil con la frente arrugada: el vídeo de su baile tenía un salto en medio, decía. Lo borró y lo volvió a grabar. A la media hora nadie hablaba de ello porque los chicos tenemos una capacidad enorme para dejar de hablar de lo que no entendemos. Y porque en el grupo ya estaban con otra encuesta. Pero Bruno no se rio.
 
@@ -384,7 +384,7 @@ Recorrió la sala con los ojos mientras hablaba. Pasó por los de primero, los d
 
 Y se detuvo en mí.
 
-Fue una mirada de las que se quedan un segundo de más, justo un segundo: la mirada de quien acaba de encontrar lo que buscaba.
+Fue una mirada de las que se quedan un segundo de más, justo un segundo, y que dicen que alguien acaba de encontrar lo que buscaba.
 
 Sonrió con la boca cerrada.
 
@@ -398,5 +398,5 @@ Yo no había dicho mi nombre a nadie en esa sala. Mi nombre no estaba en ninguna
 
 Detrás de mí, muy baja, tan baja que casi no la oí, Nora susurró:
 
-«¿Ves? Te lo dije. Es esa».
+«¿Ves? Es esa».
 

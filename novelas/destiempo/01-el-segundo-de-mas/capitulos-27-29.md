@@ -176,7 +176,7 @@ Salieron los cuatro y se quedaron en la boca del cierre, esperando. El del chale
 
 La mujer de las zapatillas echó a andar hacia el coche. Le seguía sonando la canción de gimnasio en el otro oído. Pum, pum. Se paró a un metro de Bruno, que silbaba al respirar, y yo apreté los golpecitos en su palma, siete, ocho, nueve, diez. Ella ladeó la cabeza hacia el auricular. No le llegó nada. Y entonces Nora dejó de contar ventanas y cerró los ojos, igual que en el cuarto de las redes. A la mujer se le arrugó la cara. Se llevó la mano al pecho, dijo «aquí no hay nadie», con una pena repentina, de las que no se saben de dónde vienen, y dio un paso atrás. Nora abrió los ojos, blanca, y volvió a contar.
 
-Lejos, una sirena. Las cuatro cabezas se giraron hacia la calle y los cuatro echaron a andar callejón abajo, sin prisa, sin mirarse.
+Lejos, una sirena. Las cuatro cabezas se giraron hacia la calle y los cuatro echaron a andar callejón abajo.
 
 En la boca del callejón, recortado contra la luz, había un viejo con una rebeca gris.
 
@@ -188,11 +188,11 @@ Los cuatro se detuvieron delante de él.
 
 «Y tú hablas mucho para ser un despertador».
 
-Al fondo de la calle se abrió la puerta de un coche gris. Aurelio bajó sin prisa, se abrochó la chaqueta y vino andando por el centro del callejón. Los cuatro se apartaron para dejarle pasar, igual que se apartan los muebles en un sueño.
+Al fondo de la calle se abrió la puerta de un coche gris. Aurelio bajó, se abrochó la chaqueta y vino andando por el centro del callejón. Los cuatro se apartaron para dejarle pasar, igual que se apartan los muebles en un sueño.
 
 Se paró delante de mi abuelo. Por encima de su hombro me miró a mí, a tres metros, detrás del coche sin ruedas. Me miró de verdad. Yo seguía contando.
 
-«A ellos los has dejado ciegos, Eduardo», dijo. «Cronos mide, y a un niño que cuenta no lo puede medir. Yo no necesito medir». Volvió a mirar a mi abuelo. «Hola, Tomás».
+«A ellos los has dejado ciegos, Eduardo», dijo. «Cronos es mío. Mide para mí, y a un niño que cuenta no lo puede medir. Yo no necesito medir. Yo cobro». Volvió a mirar a mi abuelo. «Hola, Tomás».
 
 «Ya los has visto. Ahora vete».
 
@@ -407,7 +407,7 @@ Entre las tumbas de la izquierda venía andando una chica alta, de catorce o as�
 
 «Lía, hija, deja de apuntar un rato», dijo Pilar. «Que esto es un entierro».
 
-Lía cerró la libreta.
+Lía cerró la libreta, la volvió a abrir por la última página y me la enseñó. Estaba en blanco. «Hoy no ha tocado la trece», dijo. «Hoy no hacía falta».
 
 Por la derecha, saltando una lápida de un solo salto, llegó un chaval rapado al cero, moreno de sol, con la medalla de la Virgen del Carmen por fuera de la camiseta. Iván. El de la lonja. Se plantó a tres metros y me miró de arriba abajo.
 
@@ -562,6 +562,8 @@ El viernes después del entierro, en el buzón, había un sobre sin sello y sin 
 No ponía dónde estaba. Me comí la mandarina sentado en el último escalón, donde aquella tarde estuvo el trece, gajo a gajo, y no supe si estaba enfadado con ella o si la echaba de menos. Creo que las dos cosas, como ella había dicho.
 
 Ese fin de semana, el repartidor del chaleco naranja me trajo un paquete para mi madre. Silbaba. Me pidió que firmara en su pantalla y me deseó buen día. No me reconoció. Le temblaba un poco el pulso y no sabía por qué.
+
+Don Nicanor seguía sentándose cada mañana a la puerta del estanco, con sus cien años de golpe, mirando pasar los coches. Me saludaba con la mano cuando pasaba. No sé si se acordaba de por qué.
 
 El lunes volví al instituto. En el grupo de clase alguien había puesto *te acompañamos en el sentimiento edu*, y debajo había veintitrés corazones negros. Lucía me dejó una chocolatina en la mesa y, pegado encima, un pósit con su letra de puntos redondos: *lo del gimnasio. el salto del vídeo. lo he mirado doscientas veces. no se lo he enseñado a nadie y no se lo voy a enseñar.* Cuando la miré, estaba de espaldas, hablando de otra cosa con su amiga, con las orejas rojas. Sergio me dibujó unas zapatillas en el margen del libro de Geografía. En el pasillo de las taquillas, Dani se apartó un paso para dejarme sitio, y cuando Hugo abrió la boca, Dani le dio un codazo sin mirarlo.
 
