@@ -23,7 +23,7 @@ Después abrió el cuaderno de mi padre. No lo leyó. Lo hojeó despacio, con la
 
 «Tu padre se pasó la semana apuntando la hora en todas partes. Decía que las cosas no se perdían, que se quedaban esperando en algún sitio y que alguien las devolvía». Cerró el cuaderno. «Yo le decía que era el viento. Y él me decía: "Marta, que algo pase siempre no quiere decir que sea normal"».
 
-Se rio por la nariz, con los ojos mojados.
+Se rio con los ojos mojados.
 
 «El muy pesado. Siempre tenía razón en las cosas que no servían para nada».
 
@@ -420,7 +420,7 @@ La luz entraba por un lado y salía por todos.
 
 «Son de yeso», dijo la guía, bajito, como en una iglesia. «Tardaron millones de años en crecer, gota a gota, sin prisa. Por eso son tan transparentes: han tenido todo el tiempo del mundo».
 
-Me dio un escalofrío que no era del frío.
+Me dio un escalofrío.
 
 Nos dejó asomarnos de dos en dos, unos segundos cada uno. Bruno y un chaval de Tecnología. Lucía y una amiga, que se olvidó de grabar. Dani y Hugo, que se quedaron muy callados. Y luego Nora y yo.
 
@@ -438,7 +438,7 @@ Era eso. La Vera de antes del terremoto. No se había caído y ya está. Se hab�
 
 En la iglesia había un reloj de sol. La sombra marcaba las cuatro y algo.
 
-Y en la plaza, de espaldas, había un hombre. Alto. Con una chaqueta que no era de aquella época. Mirando hacia la campana. Quieto como todo lo demás.
+Y en la plaza, de espaldas, había un hombre. Alto. Con una chaqueta de otra época. Mirando hacia la campana. Quieto como todo lo demás.
 
 Hasta que levantó una mano. Despacio. Sin girarse. Como si supiera que yo estaba ahí detrás.
 

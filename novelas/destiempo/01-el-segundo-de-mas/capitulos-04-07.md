@@ -224,7 +224,7 @@ Abrió un cajón, sacó tres cremalleras y las midió con el metro contra la rot
 
 «Un poco».
 
-Se le paró la mano encima del cajón. Se puso las gafas, aunque no tenía nada que mirar, y me miró a mí. Luego se las quitó. Dejó la cremallera en el mostrador y se miró la muñeca, un reloj pequeñito de correa roja, con prisa por algo que no era cerrar. «Pues dile que pase un día. Que hace mucho que no le veo. Dile que se lo digo yo».
+Se le paró la mano encima del cajón. Se puso las gafas, aunque no tenía nada que mirar, y me miró a mí. Luego se las quitó. Dejó la cremallera en el mostrador y se miró la muñeca, un reloj pequeñito de correa roja, con prisa por algo más que cerrar. «Pues dile que pase un día. Que hace mucho que no le veo. Dile que se lo digo yo».
 
 No me cobró. Dijo que ya se lo apuntaba a mi madre. Desde la puerta me giré a decir adiós, y ella seguía mirando su reloj.
 
@@ -254,7 +254,7 @@ El aire empezaba a espesarse. Me subió desde el estómago el frío de siempre, 
 
 Cinco cosas que veas, había dicho mi madre.
 
-La torre de la iglesia. Un chicle pegado al suelo. El cordón desatado de Dani. Una paloma que no era Segundero. El reloj rojo de la farmacia. Luego cuatro que toques, tres que oigas, dos que huelas. Las fui diciendo por dentro, una detrás de otra, hasta la última: la sangre de la uña, que todavía me sabía en la boca.
+La torre de la iglesia. Un chicle pegado al suelo. El cordón desatado de Dani. Una paloma, pero no Segundero. El reloj rojo de la farmacia. Luego cuatro que toques, tres que oigas, dos que huelas. Las fui diciendo por dentro, una detrás de otra, hasta la última: la sangre de la uña, que todavía me sabía en la boca.
 
 Y el aire volvió a ser aire. El zumbido se fue. Dani seguía hablando a su velocidad normal.
 
@@ -350,7 +350,7 @@ Mi madre no dijo nada mientras hablaba. Se le fue cayendo un churro de la mano, 
 
 «Porque tú ya tenías bastante».
 
-Se giró hacia mí de golpe. El levante le había sacado media coleta y tenía los ojos llenos de lágrimas y de una rabia que no era conmigo.
+Se giró hacia mí de golpe. El levante le había sacado media coleta y tenía los ojos llenos de lágrimas y de rabia, y la rabia no iba conmigo.
 
 «Edu, mírame. Yo nunca tengo bastante de ti. ¿Me entiendes? Nunca. No hay una cantidad de ti que sea demasiada». Me agarró la cara con las dos manos, con azúcar y todo. «Y el lunes voy a ir a ese instituto y voy a...».
 

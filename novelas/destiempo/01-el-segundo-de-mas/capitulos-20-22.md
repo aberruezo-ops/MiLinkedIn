@@ -1,6 +1,6 @@
 ### 20. Doble nudo
 
-El lunes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
+El martes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
 
 No hacía como que no me miraba, que es lo que hace la gente normal. Me miraba. Con la cabeza un poco ladeada hacia la derecha, hacia un auricular blanco, pequeño, que llevaba en esa oreja. En Vera nadie espera sin mirar el móvil, y él no lo miraba. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, con aire de fin de turno.
 
@@ -256,8 +256,6 @@ Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador 
 
 «Es el fiado», dijo Bruno, muy bajito. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
 
-Miré las dos letras del código, RM, de lado, para no verlas, como miraba a Marcos en la escalera. Había una idea que cabía justo detrás de ellas, y decidí no tenerla todavía.
-
 Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que es mi amigo. Cerré el cuaderno y me senté encima de las manos para que no se notara que temblaban.
 
 «Hay otra cosa», dijo después de un rato. «El mensaje de las 23:14 sale veinte segundos antes de que te suban las pulsaciones. Primero el mensaje. Luego los nervios». Tragó saliva. «Edu, el que te pone nervioso es él».
@@ -454,4 +452,4 @@ Me lo apreté contra el pecho, por dentro de la sudadera, al lado del reloj de m
 
 Pensé en mi madre sentada en el suelo de la cocina. Pensé que ella también tenía un número que nadie le había dejado apuntar: un mensaje de las cuatro y diez que no se atrevió a oír.
 
-Me volví a dormir. Esta vez no conté nada.
+Me volví a dormir.

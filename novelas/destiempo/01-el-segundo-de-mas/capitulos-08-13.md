@@ -403,7 +403,7 @@ Empecé escribiendo en el buscador cosas que me daba vergüenza escribir incluso
 
 Al final hice lo que se hace cuando ya no sabes a quién preguntar: se lo pregunté a la inteligencia artificial del móvil, con los pulgares sudados. Me contestó, larguísima y amable, que el estrés y la adrenalina alteran la percepción del tiempo, y que hablara con un adulto de confianza.
 
-No contesté. Era buena idea, de las que todavía no se pueden hacer: Nora había ido a una psicóloga y le había ayudado, pero yo tendría que sentarme delante de alguien y mentirle en lo único que importaba. Lo apunté en la libreta, en la columna de «más adelante», y borré la conversación.
+No contesté. Era buena idea, de las que todavía no se pueden hacer: pero yo tendría que sentarme delante de alguien y mentirle en lo único que importaba. Lo apunté en la libreta, en la columna de «más adelante», y borré la conversación.
 
 A nadie, pensé. No le pasa a nadie.
 
@@ -776,7 +776,7 @@ Me entró una risa nerviosa que tuve que tragarme. Era como andar por dentro de 
 
 Probé la llave en la puerta del taller. No giraba. Miré por el ojo de la cerradura: la mesa de trabajo tapada con una sábana, la silla de escritorio de mi padre, la de ruedas, girada hacia la puerta, recién dejada por alguien, y la pizarra borrada, gris de tiza vieja.
 
-«Detrás del grande», dijo una voz muy bajita, que sonó por dentro, como un pensamiento que no era mío.
+«Detrás del grande», dijo una voz muy bajita, que sonó por dentro, como un pensamiento ajeno.
 
 Miré a Segundero. Segundero me miró a mí.
 
@@ -814,7 +814,7 @@ Más adelante había un plano de las acequias viejas de Vera, con flechas, horas
 
 *¿Y si alguien reparte así otra cosa?*
 
-Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.* Y entendí lo de don Nicanor. No había envejecido de golpe. Le habían quitado de golpe los años que alguien le había prestado.
+Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.*
 
 Y entonces crujió la escalera.
 
@@ -928,7 +928,7 @@ A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recorta
 
 Y entonces me acordé de la fecha.
 
-El martes. El martes pasado, el de mi primera sesión con la doctora, había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en la libreta roja y en mí, y no me había acordado.
+El martes. El martes de la semana pasada había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en la libreta roja y en mí, y no me había acordado.
 
 Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj de estación se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
 

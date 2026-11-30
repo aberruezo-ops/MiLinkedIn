@@ -74,7 +74,7 @@ El balón venía hacia mi cara.
 
 Lo vi girar. Lo vi girar *despacio*, como gira un planeta pequeño y feo. Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Vi cómo el aire se curvaba delante de él. Vi las motas de polvo del gimnasio quietas en un rayo de sol que se había vuelto espeso y ámbar, caliente como el cristal de una botella al sol, cada una clavada en su sitio.
 
-Y pensé, con una calma que no era mía: *Me va a dar en la nariz. Y si me da en la nariz sangraré y todos me mirarán.*
+Y pensé, con una calma rarísima: *Me va a dar en la nariz. Y si me da en la nariz sangraré y todos me mirarán.*
 
 Di un paso a la izquierda.
 
@@ -286,7 +286,7 @@ Se sentó justo detrás de mí.
 
 No lo hizo adrede, me dije. Era el único sitio libre. Los auriculares estaban desconectados: lo vi cuando se inclinó para dejar la mochila. El cable colgaba suelto. No sonaba nada. Los llevaba como un casco de moto con la visera bajada.
 
-«Bro, ¿has visto eso?», me susurró Bruno desde el pupitre de al lado. «La nueva tiene aura de espía. Seguro que es hija de un agente del CNI».
+«Tío, ¿has visto eso?», me susurró Bruno desde el pupitre de al lado. «La nueva tiene aura de espía. Seguro que es hija de un agente del CNI».
 
 «Bruno, por favor».
 
@@ -300,7 +300,7 @@ Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta,
 
 No me asusté. Estaba demasiado ocupado en no existir.
 
-Nora estaba a un metro. Se había quitado los auriculares y los llevaba en la mano, y sin ellos parecía más pequeña y más cansada, con una arruga entre las cejas que no era de su edad.
+Nora estaba a un metro. Se había quitado los auriculares y los llevaba en la mano, y sin ellos parecía más pequeña y más cansada, con una arruga entre las cejas de persona mayor.
 
 «Te vi anoche», dijo. «En tu cocina. Y esta mañana he visto el montaje que se pasan. Solo quería decirte que no me hace gracia. Se ríen todos y a mí no me hace gracia nada».
 

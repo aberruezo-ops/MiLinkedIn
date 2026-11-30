@@ -371,7 +371,7 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 ### 25. Una nave sin cartel
 
-Al taller fuimos al día siguiente, los tres, y no encontramos nada que no hubiéramos visto ya. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
+Al taller fuimos al día siguiente, los tres. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
 
 Bueno, casi. El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
 
@@ -445,7 +445,7 @@ Seguirla a pie era una tontería, y Bruno tenía una idea mejor. Si las pulseras
 
 «No me pillan».
 
-Le pillaron nueve días después. Tres días de expulsión, y su padre se enteró por el director, en una llamada al trabajo, antes de que Bruno se atreviera a contárselo. Bruno me dijo luego que su padre se quedó en la puerta del despacho sin decir nada, con las llaves del coche en la mano, y que esa cara le dolió más que los tres días. Pero ese martes, en el banco, todavía no lo sabía nadie.
+Le pillaron a los pocos días. Tres días de expulsión, y su padre se enteró por el director, en una llamada al trabajo, antes de que Bruno se atreviera a contárselo. Bruno me dijo luego que su padre se quedó en la puerta del despacho sin decir nada, con las llaves del coche en la mano, y que esa cara le dolió más que los tres días. Pero ese martes, en el banco, todavía no lo sabía nadie.
 
 En la pantalla había un plano gris de Vera y un puntito azul parpadeando en el aparcamiento de profesores.
 
