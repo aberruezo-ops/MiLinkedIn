@@ -72,9 +72,9 @@ Mi abuelo no dijo nada. Los relojes siguieron con sus grillos. Yo miraba el desp
 
 Y el despertador echó a andar.
 
-Delante de los tres, encima del mostrador. La aguja de los segundos, que llevaba cuarenta años quieta, dio un salto. Otro. Otro. Tic, tic, tic, seco y fuerte, más fuerte que los doscientos relojes de la tienda juntos, como si los demás se hubieran apartado para dejarle hablar. Conté once. Al undécimo se paró, y la campana de arriba vibró sola, muy bajito, sin que nadie la tocara.
+Delante de los tres, encima del mostrador. La aguja de los segundos, que llevaba cuarenta años quieta, dio un salto. Otro. Otro. Tic, tic, tic, seco y fuerte, más fuerte que los doscientos relojes de la tienda juntos, como si los demás se hubieran apartado para dejarle hablar. Conté once. Al undécimo se paró, y la campana de arriba vibró sola, sin que nadie la tocara.
 
-Don Ernesto apartó las manos del mostrador de golpe.
+Don Ernesto apartó las manos del mostrador.
 
 Mi abuelo miró el despertador. Luego me miró a mí. Fue una mirada corta, y no me gustó nada, porque nunca le había visto miedo.
 
@@ -108,7 +108,7 @@ Mi abuelo se había puesto blanco de rabia aguantada.
 
 Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza, de camarero de hotel, y se fue. Segundero no le siguió con la cabeza. Se le había ahuecado todo el plumaje.
 
-Por el cristal le vi subirse a un coche gris, limpio de concesionario. Le saqué la matrícula sin querer, que es lo que hago con todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. JTV: *Jamás Tuvo Verano*.
+Por el cristal le vi subirse a un coche gris, limpio de concesionario. Le saqué la matrícula sin querer, como a todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. JTV: *Jamás Tuvo Verano*.
 
 «¿Quién era?».
 
@@ -132,7 +132,7 @@ Me devolvió el reloj. El bolsillo me pesó más que antes.
 
 «Te lo prometo».
 
-Tenía la mano en la puerta de cristal cuando me alcanzó su voz por la espalda. No la levantó. Era la voz de preguntar si había comido.
+Tenía la mano en la puerta de cristal cuando me alcanzó su voz por la espalda, sin levantarla, la misma voz de preguntar si había comido.
 
 «Edu. ¿Cuántos minutos?».
 
@@ -152,7 +152,7 @@ Le oí toser otra vez, bajito, contra la manga.
 
 ### 5. Cinco cosas que veas
 
-Los días que mi madre sale del turno de noche duerme hasta media tarde y se levanta con la cara de quien ha ganado una pelea sin querer.
+Los días que mi madre sale del turno de noche duerme hasta media tarde y se levanta como si hubiera ganado una pelea sin querer.
 
 Cuando subí de la tienda estaba en el sofá con el uniforme azul todavía puesto, despierta a medias, con la coleta baja deshecha sobre el hombro. Marta Valdés es delgada, más alta que mi padre, y tiene unas ojeras que ya no se le van ni en vacaciones. Sabe coger una vía con la mano izquierda mientras habla por teléfono con la derecha. Desde hace tres años no sabe qué hacer conmigo.
 
@@ -346,13 +346,13 @@ Mi madre no dijo nada mientras hablaba. Se le fue cayendo un churro de la mano, 
 
 «Porque tú ya tenías bastante».
 
-Se giró hacia mí de golpe. El levante le había sacado media coleta y tenía los ojos llenos de lágrimas y de rabia, y la rabia no iba conmigo.
+Se giró hacia mí. El levante le había sacado media coleta y tenía los ojos llenos de lágrimas y de rabia, y la rabia no iba conmigo.
 
 «Edu, mírame. Yo nunca tengo bastante de ti. ¿Me entiendes? Nunca. No hay una cantidad de ti que sea demasiada». Me agarró la cara con las dos manos, con azúcar y todo. «Y el lunes voy a ir a ese instituto y voy a...».
 
 «No. Si vas, es peor. Ya lo sé yo».
 
-Me miró un rato largo. Vi cómo se peleaba por dentro la enfermera que sabe lo que hay que hacer con la madre que quiere romper algo.
+Me miró sin decir nada. Vi cómo se peleaba por dentro la enfermera que sabe lo que hay que hacer con la madre que quiere romper algo.
 
 «Vale», dijo. «No voy. Esta semana. Pero me lo cuentas todo, aunque sea una tontería. Y si un día te tocan un pelo, voy, y me da igual que sea peor».
 
@@ -470,7 +470,7 @@ Esa noche, a las once y veinte, me llegó un mensaje de Bruno. El primero desde 
 
 **Bruno:** perdón
 
-Solo eso. Me quedé mirándolo en la oscuridad sin saber de qué me pedía perdón, si de la cara del vestuario, del visto del jueves o de algo que todavía no había hecho.
+Solo eso. Me quedé mirándolo en la oscuridad sin saber de qué me pedía perdón, si de lo del vestuario, del visto del jueves o de algo que aún no había hecho.
 
 Le contesté *de qué*. Dos rayitas grises. No se pusieron azules.
 
@@ -502,7 +502,7 @@ El vídeo duraba seis segundos y tenía once mil cuatrocientas vistas. A media m
 
 Me temblaban los dedos. Me los metí en los bolsillos y cerré la mano alrededor del reloj, frío, quieto.
 
-Bruno estaba en la puerta del instituto, apoyado en la pared, con la cara de no haber dormido y el pelo de punta sin mojar, sin ni siquiera intentarlo. Llevaba el inhalador en la mano en vez de en el bolsillo izquierdo. Lo apretaba como una piedra.
+Bruno estaba en la puerta del instituto, apoyado en la pared, con ojeras de no haber dormido y el pelo de punta sin mojar, sin ni siquiera intentarlo. Llevaba el inhalador en la mano en vez de en el bolsillo izquierdo. Lo apretaba como una piedra.
 
 «Edu, déjame...».
 
@@ -516,7 +516,7 @@ No supe qué contestar.
 
 «Estaba en mi cuarto», siguió, mirando el inhalador. «En el salón mis padres no se hablaban, que era lo de siempre, y yo tenía en el móvil un vídeo que sabía que se iba a ver. Te mandé el perdón antes de darle. Antes, ¿entiendes? Ya sabía que estaba mal y le di igual». Se le quebró la voz. «Porque por una vez alguien me iba a mirar a mí».
 
-Quise gritarle. Noté la rabia subir desde el estómago, y supe que si abría la boca le iba a decir cosas que no se pueden recoger después. Pero vi sus ojos. Y en los ojos de Bruno, debajo del susto, había algo que reconocí de golpe, porque lo veo en el espejo todas las mañanas: una vergüenza enorme de querer que alguien te mire.
+Quise gritarle. Noté la rabia subir desde el estómago, y supe que si abría la boca le iba a decir cosas que no se pueden recoger después. Pero vi sus ojos. Y en los ojos de Bruno, debajo del susto, había algo que reconocí enseguida, porque lo veo en el espejo todas las mañanas: una vergüenza enorme de querer que alguien te mire.
 
 «¿Cuánta gente lo ha visto?».
 
@@ -594,13 +594,13 @@ Nos quedamos callados. Entre los dos había un palmo de cemento, y por primera v
 
 «Tengo que enseñarte una cosa», dijo de pronto, y esa vez me miró. «Antes de borrarlo del todo. Por si acaso».
 
-Abrió el vídeo original, el largo, el de antes de recortarlo, y lo pasó muy despacio. Yo ya sabía lo que iba a ver: mi espalda, el balón, el borrón. Pero Bruno no lo paró en el borrón. Lo paró un poco más allá, en un fotograma suelto.
+Abrió el vídeo original, el largo, el de antes de recortarlo, y lo pasó fotograma a fotograma. Yo ya sabía lo que iba a ver: mi espalda, el balón, el borrón. Pero Bruno no lo paró en el borrón. Lo paró un poco más allá, en un fotograma suelto.
 
 «Mira al fondo», dijo. «En la puerta».
 
 Al fondo del gimnasio estaba la puerta doble de los vestuarios. Y en el hueco, apoyado en el marco, con las manos en los bolsillos de una sudadera gris, había un chico.
 
-Tendría unos dieciséis años. Muy alto y muy delgado, con los hombros caídos y el pelo castaño claro, largo, recogido detrás de las orejas. Estaba muy pálido, como alguien que lleva mucho sin salir al sol. No miraba el balón, ni a Dani, ni a Bruno. Me miraba a mí.
+Tendría unos dieciséis años. Muy alto y muy delgado, con los hombros caídos y el pelo castaño claro, largo, recogido detrás de las orejas. Estaba muy pálido, como alguien que lleva mucho sin salir al sol. Con todo el lío del balón, de Dani y de Bruno, él me miraba a mí.
 
 «Pasa el siguiente», pedí.
 
@@ -622,7 +622,7 @@ Y lo que me heló, más que verlo allí sin estar, fue su cara. Me miraba con lo
 
 ---
 
-Esa noche no encendí el móvil. Me senté en la cama a oscuras, con el Pulso latiendo verde en la muñeca, y me puse a hacer cuentas, que es lo que hago cuando no me puedo dormir.
+Esa noche no encendí el móvil. Me senté en la cama a oscuras, con el Pulso latiendo verde en la muñeca, y me puse a hacer cuentas para ver si me dormía.
 
 Un vídeo con ochenta mil visitas. Un amigo desde los cuatro años al que había dejado por mentiroso delante de veinte personas, y que había sonreído para que me saliera bien. Y un chico en una puerta, mirándome, al que no recordaba nadie aunque había estado allí todo el rato.
 

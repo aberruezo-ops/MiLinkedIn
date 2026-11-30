@@ -58,9 +58,9 @@ Yo tenía el picaporte en la mano.
 
 Lo notaba más cerca que nunca. Y delante, colgado de su viga, el trozo de campana vibraba al ritmo del reloj de mi sudadera, cada vez más fuerte. Era muy fácil. Giro, saco a Nora, saco a Bruno. O mejor: giro, me siento en la silla un minuto, y que salga mi padre y lo arregle todo.
 
-En la muñeca, la pulsera, que llevaba muda desde que bajamos, se encendió de golpe: 141 pulsaciones. Con tanto miedo había dejado de contar, y Cronos volvía a encontrarme.
+En la muñeca, la pulsera, que llevaba muda desde que bajamos, se encendió: 141 pulsaciones. Con tanto miedo había dejado de contar, y Cronos volvía a encontrarme.
 
-«Eso es», dijo el del chaleco, muy bajito. «Así. Asústate un poco más».
+«Eso es», dijo el del chaleco. «Así. Asústate un poco más».
 
 Y lo entendí. Los cuatro, la calle, el dolor de Nora, todo era para mí. Cronos no podía abrirme la puerta, pero empujaba: me ponía el miedo delante, entero, para que yo no tuviera otra cosa que hacer que girar. Y al otro lado, lo noté, alguien golpeaba la madera con los nudillos, con insistencia. Mi padre. Me llamaba. Y parecía de verdad.
 
@@ -172,9 +172,9 @@ Bruno no podía hablar. Le cogí la mano y le fui dando golpecitos en la palma c
 
 En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también. A Nora la voz no la había encontrado nunca.
 
-Salieron los cuatro y se quedaron en la boca del cierre con la cabeza ladeada, esperando. El del chaleco miró los contenedores, el coche sin ruedas, a nosotros. Estábamos a tres metros. Nos miró igual que se mira una pared.
+Salieron los cuatro y se quedaron en la boca del cierre, esperando. El del chaleco miró los contenedores, el coche sin ruedas, a nosotros. Estábamos a tres metros. Nos miró igual que se mira una pared.
 
-La mujer de las zapatillas echó a andar hacia el coche. Le seguía sonando la canción de gimnasio en el otro oído. Pum, pum. Se paró a un metro de Bruno, que silbaba al respirar, y yo apreté los golpecitos en su palma, siete, ocho, nueve, diez. Ella ladeó la cabeza hacia el auricular. No le llegó nada. Y entonces Nora dejó de contar ventanas y cerró los ojos, igual que en el cuarto de las redes. A la mujer se le arrugó la cara. Se llevó la mano al pecho, dijo muy bajito «aquí no hay nadie», con una pena repentina, de las que no se saben de dónde vienen, y dio un paso atrás. Nora abrió los ojos, blanca, y volvió a contar.
+La mujer de las zapatillas echó a andar hacia el coche. Le seguía sonando la canción de gimnasio en el otro oído. Pum, pum. Se paró a un metro de Bruno, que silbaba al respirar, y yo apreté los golpecitos en su palma, siete, ocho, nueve, diez. Ella ladeó la cabeza hacia el auricular. No le llegó nada. Y entonces Nora dejó de contar ventanas y cerró los ojos, igual que en el cuarto de las redes. A la mujer se le arrugó la cara. Se llevó la mano al pecho, dijo «aquí no hay nadie», con una pena repentina, de las que no se saben de dónde vienen, y dio un paso atrás. Nora abrió los ojos, blanca, y volvió a contar.
 
 Lejos, una sirena. Las cuatro cabezas se giraron hacia la calle y los cuatro echaron a andar callejón abajo, sin prisa, sin mirarse.
 
@@ -200,7 +200,7 @@ Se paró delante de mi abuelo. Por encima de su hombro me miró a mí, a tres me
 
 «Pues te la pago yo», dijo mi abuelo. «Como en 1971. Apúntamela a mí».
 
-Aurelio le miró mucho rato. Le vi en la cara algo que no era educación. Eran ganas.
+Aurelio le miró mucho rato. Se le veían las ganas en la cara.
 
 «Como quieras», dijo al fin. «Pero hoy no te la cobro yo. Te la vas a cobrar tú solo. Te conozco».
 
@@ -252,7 +252,7 @@ Cuando llegué al callejón, mi abuelo seguía de rodillas, con las manos extend
 
 Y mi abuelo se estaba gastando.
 
-El pelo de los lados, que se peinaba hacia atrás con agua, se le iba poniendo fino como el de un bebé. La piel de la cara se le pegaba a los huesos. Los hombros se le hundían dentro de la rebeca. De las puntas de los dedos le salía un polvo dorado, muy despacio, que se quedaba flotando en la luz de oro sin caer. Envejecía un año por cada segundo que nos daba, y nos estaba dando treinta.
+El pelo de los lados, que se peinaba hacia atrás con agua, se le iba poniendo fino como el de un bebé. La piel de la cara se le pegaba a los huesos. Los hombros se le hundían dentro de la rebeca. De las puntas de los dedos le salía un polvo dorado, finísimo, que se quedaba flotando en la luz de oro sin caer. Envejecía un año por cada segundo que nos daba, y nos estaba dando treinta.
 
 «¡Para!», grité. «¡Abuelo, para!».
 
@@ -511,7 +511,7 @@ Me acordé de la geoda. De lo rápido que había bajado ella. De cómo miraba el
 
 «Luego no». Se limpió la nariz con la manga. «Luego ya no sé cuándo dejaste de serlo. Pero al principio sí, Edu. No te lo voy a decir de otra forma».
 
-Me dolió más eso que lo otro. Lo de callarse lo entendía. Mi abuelo se había callado lo más importante hasta el último minuto y yo lo quería más que a nadie. Lo del mapa no lo entendía. Me dolía en un sitio concreto, debajo de las costillas, como cuando te dan un balonazo y no puedes coger aire.
+Lo de callarse lo entendía. Mi abuelo se había callado lo más importante hasta el último minuto y yo lo quería más que a nadie. Lo del mapa no lo entendía. Me dolía en un sitio concreto, debajo de las costillas, como cuando te dan un balonazo y no puedes coger aire.
 
 «Ahora no puedo», dije. «No me sale perdonarte ahora».
 
@@ -559,7 +559,7 @@ El viernes después del entierro, en el buzón, había un sobre sin sello y sin 
 
 *Lo de ponerle nombre al miedo era verdad. Lo demás no te pido que lo perdones. Digo su nombre en voz alta todas las noches, por si sirve. Tú también lo dijiste, y nadie más lo había hecho.*
 
-No ponía dónde estaba. Me comí la mandarina sentado en el último escalón, donde aquella tarde estuvo el trece, despacio, gajo a gajo, y no supe si estaba enfadado con ella o si la echaba de menos. Creo que las dos cosas, como ella había dicho.
+No ponía dónde estaba. Me comí la mandarina sentado en el último escalón, donde aquella tarde estuvo el trece, gajo a gajo, y no supe si estaba enfadado con ella o si la echaba de menos. Creo que las dos cosas, como ella había dicho.
 
 Ese fin de semana, el repartidor del chaleco naranja me trajo un paquete para mi madre. Silbaba. Me pidió que firmara en su pantalla y me deseó buen día. No me reconoció. Le temblaba un poco el pulso y no sabía por qué.
 
@@ -647,7 +647,7 @@ Tenía el cronómetro apretado en la mano sin saber cuándo lo había sacado. Er
 
 Y yo lo había entendido todo al revés. Los golpes en la madera, al otro lado del picaporte, en el sótano. La mano levantada en el cristal de mi cuarto, la de la geoda, el dedo en los labios en la ventana del taller. Todas esas veces, lo que intentaba era pararme. Cada apagón que yo había apuntado como una multa lo había pagado él, segundo a segundo, desde un sitio donde no podía hacer otra cosa que pedirme por favor que dejara de pedírselo. Mientras yo abría, él pagaba, y le dolía el doble.
 
-«Hay más», dijo Nora, muy bajito.
+«Hay más», dijo Nora.
 
 Tenía mi libreta roja abierta por la página del sábado de las pruebas.
 
@@ -668,7 +668,7 @@ Bruno bajó la vista. Ya había hecho la cuenta hacía semanas y esperaba a que 
 
 «RM», dije. «Raúl Moral. Mi padre».
 
-Nora cerró la libreta despacio.
+Nora cerró la libreta.
 
 Mi padre había pagado el estuche de Nora y la bola de papel en la papelera. Y las lentejas. Los tres segundos del comedor llevaban el mismo código. Mi padre había pagado mi venganza.
 
@@ -692,7 +692,7 @@ Y más abajo, más pequeño, con su puntito de escribiendo:
 
 «¿Cómo que lo debes tú?», dijo Bruno.
 
-«Mi abuelo les prestaba tiempo», dije despacio. «Un poco cada mañana, del suyo. A Pilar. A don Ernesto. A Rosa. Por eso seguían vivos. Ahora ya no hay nadie que se lo preste, y eso que daba él, lo tengo que dar yo».
+«Mi abuelo les prestaba tiempo», dije. «Un poco cada mañana, del suyo. A Pilar. A don Ernesto. A Rosa. Por eso seguían vivos. Ahora ya no hay nadie que se lo preste, y eso que daba él, lo tengo que dar yo».
 
 Y yo no sabía dar. Solo sabía estirar. Y dos personas me habían dicho que el segundo de más no era mío.
 
@@ -729,11 +729,11 @@ Bruno abrió y la cogió antes de que se volara. La pusimos bajo el flexo.
 *a las 4:17 horas de la madrugada de mañana.*
 *Sus vecinos lo comunican.*
 
-Una esquela para una muerte que todavía no había pasado.
+Una esquela para una muerte que aún no había pasado.
 
 Bruno tenía la esquela en la mano y no respiraba.
 
-«La tanda es tu plazo», dijo Bruno, despacio, con la cuenta hecha en la cara. «Pero a cada uno le quedaba un trozo de la última cuerda de tu abuelo. Cuanto más viejo, menos le dura. A ella no le llega ni a mañana».
+«La tanda es tu plazo», dijo Bruno, con la cuenta hecha en la cara. «Pero a cada uno le quedaba un trozo de la última cuerda de tu abuelo. Cuanto más viejo, menos le dura. A ella no le llega ni a mañana».
 
 «Ciento doce años», dijo Nora. «Si se los cobran de golpe...».
 

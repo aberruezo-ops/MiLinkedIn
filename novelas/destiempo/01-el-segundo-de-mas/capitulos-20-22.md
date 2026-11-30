@@ -46,7 +46,7 @@ En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, de
 
 «Arranca», murmuraba Bruno. «Arranca, arranca, arranca».
 
-Tenía el móvil en la mano, grabando la puerta sin darse cuenta. Nora le puso un dedo encima de la pantalla y la bajó despacio, sin decir nada. Bruno se miró la mano y guardó el móvil con cara de que le hubieran pillado robando.
+Tenía el móvil en la mano, grabando la puerta sin darse cuenta. Nora le puso un dedo encima de la pantalla y la bajó sin decir nada. Bruno se miró la mano y guardó el móvil con cara de que le hubieran pillado robando.
 
 «Perdón», dijo. «Es que si no lo grabo no me creo que esté pasando».
 
@@ -194,7 +194,7 @@ Respiré. El gorro se había caído, y Bruno lo sostenía entre las manos y no m
 
 Me acercó el móvil con la cámara de selfis puesta.
 
-Ya no era un mechoncito. Era un mechón entero, ancho como un dedo, blanco de arriba abajo, encima de la sien izquierda.
+El mechoncito se había convertido en un mechón entero, ancho como un dedo, blanco de arriba abajo, encima de la sien izquierda.
 
 ---
 
@@ -254,7 +254,7 @@ Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador 
 
 *El que abre solo paga el apagón. El segundo sale siempre de otra persona. Si nadie presta, alguien tiene que dar la cara.*
 
-«Es el fiado», dijo Bruno, muy bajito. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
+«Es el fiado», dijo Bruno. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
 
 Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que es mi amigo. Cerré el cuaderno y me senté encima de las manos para que no se notara que temblaban.
 
@@ -280,7 +280,7 @@ La pantalla de mi móvil siguió encendida un rato largo. Luego, debajo de las t
 
 Llegué a casa a las nueve de la noche con el móvil apagado, metido en una bolsa de patatas vacía que Bruno había forrado con papel de aluminio.
 
-Mi madre estaba en la cocina. No tenía turno. Tenía a Estopa bajito en el móvil, que es lo que pone desde que yo nací cuando necesita valor. Había hecho tortilla, que es lo que hace cuando quiere hablar, y había puesto una servilleta doblada en triángulo, de cuando yo era pequeño.
+Mi madre estaba en la cocina. No tenía turno. Tenía a Estopa bajito en el móvil, que es lo que pone desde que yo nací cuando necesita valor. Había hecho la tortilla de cuando quiere hablar, y había puesto una servilleta doblada en triángulo, de cuando yo era pequeño.
 
 «Siéntate, anda. Que llevamos días cruzándonos por el pasillo como dos inquilinos».
 
@@ -406,7 +406,7 @@ Me frenó una frase escrita al final de una libreta roja, con una letra tembloro
 
 Me abracé las rodillas y me puse a contar tablones de la pasarela, luces de barcos y estrellas, por ese orden.
 
-Hacia las dos vi unas luces en la carretera de la playa. Iban despacio, mucho más despacio que un coche normal, y giraban. Azules. Un coche de la Guardia Civil, con un foco que barría los matorrales del arcén.
+Hacia las dos vi unas luces en la carretera de la playa. Avanzaban mucho más lentas que un coche normal, y giraban. Azules. Un coche de la Guardia Civil, con un foco que barría los matorrales del arcén.
 
 Me buscaban a mí.
 
@@ -422,7 +422,7 @@ Un tablón de la pasarela crujió, allá donde empieza, junto a la orilla. Luego
 
 Me incorporé. La pasarela estaba vacía. La luna daba en la costra de sal, a los dos lados, y no había nadie: ni una sombra, ni una huella. Y los tablones seguían crujiendo, uno detrás de otro, hacia mí.
 
-No pude moverme. No era el don. Era el miedo de siempre, el que te deja pegado al suelo. El Pulso ni siquiera vibró. Marcaba SIN SEÑAL.
+No pude moverme. Me tenía pegado al suelo el miedo de siempre. El Pulso ni siquiera vibró. Marcaba SIN SEÑAL.
 
 Los crujidos se pararon a un metro. Olía a colonia de bote grande.
 
@@ -450,6 +450,4 @@ Alguien lo había medido. Alguien había guardado ese número tres años. Y el l
 
 Me lo apreté contra el pecho, por dentro de la sudadera, al lado del reloj de mi abuelo. Los dos fríos. Los dos haciendo, cada uno a su manera, tic.
 
-Pensé en mi madre sentada en el suelo de la cocina. Pensé que ella también tenía un número que nadie le había dejado apuntar: un mensaje de las cuatro y diez que no se atrevió a oír.
-
-Me volví a dormir.
+Pensé en mi madre sentada en el suelo de la cocina. Pensé que ella también tenía un número que nadie le había dejado apuntar: un mensaje de las cuatro y diez que no se atrevió a oír. Y me volví a dormir.

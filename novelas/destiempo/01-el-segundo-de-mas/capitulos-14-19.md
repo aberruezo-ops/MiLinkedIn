@@ -15,7 +15,7 @@ Que mi padre llevaba meses durmiendo mal y apuntando cosas. Que una tarde vino a
 
 Le pregunté si había algo más. Tardó un segundo de más en decir que no. Ya sé lo que vale un segundo de más. Me lo guardé.
 
-Después abrió el cuaderno de mi padre. No lo leyó. Lo hojeó despacio, con la yema del dedo, hasta la página del LEVANTE.
+Después abrió el cuaderno de mi padre. No lo leyó. Lo hojeó con la yema del dedo, hasta la página del LEVANTE.
 
 «El anillo de la abuela Julia», dijo, poniendo el dedo en una línea. «Me acuerdo de esa mañana. Apareció en la maceta de la entrada, entre los geranios. Tu abuelo lo había buscado veinte años. Se lo guardó en el bolsillo del chaleco y no dijo nada en todo el día. Por la noche lo oí llorar desde la escalera».
 
@@ -27,7 +27,7 @@ Se rio con los ojos mojados.
 
 «El muy pesado. Siempre tenía razón en las cosas que no servían para nada».
 
-Luego alargó la mano y me quitó el gorro, como había hecho el abuelo, y me miró el pelo blanco un rato largo. Le conocía esa cara. Era la de contar pastillas, o gotas de un suero.
+Luego alargó la mano y me quitó el gorro, como había hecho el abuelo, y me miró el pelo blanco. Le conocía esa cara. Era la de contar pastillas, o gotas de un suero.
 
 «¿Cuántos hay?».
 
@@ -49,7 +49,7 @@ Me guardé la servilleta en el bolsillo, me calé el gorro y fui. En el grupo, B
 
 ---
 
-El despacho olía a mandarina y a papel viejo. El clavo vacío seguía en la pared. La doctora Ibarra llevaba el jersey verde, o uno gemelo, y las gafas encima de los rizos. Tenía los ojos de quien ha llorado hace poco y se ha lavado la cara con agua fría. En la estantería, al lado del lomo azul, había un marco pequeño bocabajo. La otra vez no estaba.
+El despacho olía a mandarina y a papel viejo. El clavo vacío seguía en la pared. La doctora Ibarra llevaba el jersey verde, o uno gemelo, y las gafas encima de los rizos. Tenía los ojos de haber llorado hace poco y haberse lavado la cara con agua fría. En la estantería, al lado del lomo azul, había un marco pequeño bocabajo. La otra vez no estaba.
 
 «Te veo cansado», dijo.
 
@@ -125,7 +125,7 @@ Uno solo. Tan bajito que, si no llega a ser porque en el despacho no había más
 
 La doctora Ibarra se quedó blanca como el papel. Le temblaba la barbilla. Cogió el reloj con dos dedos, lo metió en su cajita y cerró el cajón.
 
-«Cuatro años», dijo, muy bajo, para ella. «Cuatro años sin un tic».
+«Cuatro años», dijo, para ella. «Cuatro años sin un tic».
 
 Después se arregló las gafas en el pelo y volvió a ser la doctora Ibarra, entera, con su voz de sillón calentito. Pero yo ya había visto la de debajo. Y la de debajo tenía muchísima más prisa.
 
@@ -147,7 +147,7 @@ En la puerta me tocó el gorro con dos dedos, justo encima de la sien izquierda.
 
 «Y Edu. Lo de los mareos. Deja de hacer pruebas tú solo». Bajó la voz hasta que fue casi aire. «Cada vez que lo haces, alguien lo anota. Y no soy yo».
 
-Y cerró la puerta tras de mí, muy despacio, sin dejar que sonara el pestillo.
+Y cerró la puerta tras de mí sin dejar que sonara el pestillo.
 
 Nadie le había hablado a aquella mujer de mi libreta roja.
 
@@ -159,7 +159,7 @@ Tres caritas esperaban en la pantalla. Las dejé sonreír solas.
 
 A la salida, Nora me esperaba en la verja. Íbamos a cruzar cuando me agarró de la manga.
 
-En la acera de enfrente, apoyado en un coche, había un hombre con un auricular blanco y la cabeza ladeada a la derecha. El de la calle Mayor, o uno igual. Tenía el móvil levantado, en vertical, grabando.
+En la acera de enfrente, apoyado en un coche, había un hombre con un auricular blanco en la oreja. El de la calle Mayor, o uno igual. Tenía el móvil levantado, en vertical, grabando.
 
 Me empezó a subir el pulso. Me puse a buscar matrículas.
 
@@ -167,7 +167,7 @@ Me empezó a subir el pulso. Me puse a buscar matrículas.
 
 Tenía razón. El móvil no me apuntaba a mí. Apuntaba un palmo a mi derecha. A ella.
 
-Nora no se movió. Se le quedaron las manos quietas a los lados y se recolocó los auriculares sin música, despacio.
+Nora no se movió. Se le quedaron las manos quietas a los lados y se recolocó los auriculares sin música.
 
 «Vámonos», dijo. «Por la otra calle. Y no corras».
 
@@ -203,8 +203,6 @@ Eso tampoco se lo había contado yo. Se lo habría contado Bruno, que en una sem
 
 «¿Y dónde están?».
 
-Tardó mucho en contestar.
-
 «No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. A las dos semanas ya nadie hablaba de ellos». Me miró por fin. «Lo de la psicóloga te lo digo, que eso no me lo vuelvo a callar». Se mordió el labio. «Ojo con esta. Con la del jersey verde».
 
 «¿Qué cosa les contaste?».
@@ -231,7 +229,7 @@ Casi se rio.
 
 ---
 
-El jueves, a las 12:35, el pasillo de administración estaba vacío salvo por Fermín, el conserje, que dormía con los ojos abiertos detrás de un periódico deportivo. Pasamos con dos carpetas en la mano y cara de llevar un recado.
+El jueves, a las 12:35, el pasillo de administración estaba vacío salvo por Fermín, el conserje, que dormía con los ojos abiertos detrás de un periódico deportivo. Pasamos con dos carpetas en la mano, haciendo como que llevábamos un recado.
 
 A dos metros de la puerta, Fermín bajó el periódico.
 
@@ -296,13 +294,13 @@ Debajo, un formulario. Leí a saltos, porque los ojos no me obedecían.
 
 Y grapadas detrás, hojas y hojas. El parte de enfermería de cuando me rompí la muñeca en quinto. Las notas de cada trimestre. Una captura de mi perfil de Bienestar+ del primer día de instituto. Una gráfica de semanas con mis noches a las 23:14, llena de huecos donde ponía SIN SEÑAL.
 
-No me habían encontrado por el balón. Llevaban tres años sentados esperando a que el balón llegara.
+Llevaban tres años sentados esperando a que el balón llegara.
 
 «Nora. Tres años. Me estaban esperando desde antes de que...».
 
 Me volví.
 
-Nora leía por encima de mi hombro. Y no tenía cara de nada. Tenía la cara de quien lee el prospecto de una medicina que ya ha tomado.
+Nora leía por encima de mi hombro, muy tranquila. Parecía estar leyendo el prospecto de una medicina que ya se había tomado.
 
 «Sí», dijo. «Así funcionan. Me lo imaginaba».
 
@@ -310,7 +308,7 @@ Nora leía por encima de mi hombro. Y no tenía cara de nada. Tenía la cara de 
 
 Me miró, y vi algo moverse detrás de sus ojos, algo que quería salir y que ella sujetaba con las dos manos.
 
-Después empujó con el pie el cajón de abajo. Demasiado de golpe. No lo bastante para que yo no viera, dos carpetas por detrás de la mía, una pestaña escrita a rotulador.
+Después empujó con el pie el cajón de abajo. Demasiado fuerte. No lo bastante para que yo no viera, dos carpetas por detrás de la mía, una pestaña escrita a rotulador.
 
 MARCOS I.
 
@@ -332,7 +330,7 @@ A Nora le temblaban las manos. Se las metió en los bolsillos antes de que yo pu
 
 «Seis», dijo, sin voz. Le salió solo aire.
 
-Devolvimos la carpeta, la llave bajo la mandarina, el pomo hacia arriba. Salimos por el otro lado del pasillo. Cuando nos alejábamos, oí la fotocopiadora pararse de golpe y unos pasos que se iban hacia la salida con prisa. En un instituto nadie lleva botas con barro de invernadero.
+Devolvimos la carpeta, la llave bajo la mandarina, el pomo hacia arriba. Salimos por el otro lado del pasillo. Cuando nos alejábamos, oí que la fotocopiadora se paraba y unos pasos que se iban hacia la salida con prisa. En un instituto nadie lleva botas con barro de invernadero.
 
 En el patio, Nora se quitó un auricular, cosa que hacía muy pocas veces.
 
@@ -468,7 +466,7 @@ La geoda latía como el reloj de una torre, y cada latido caía a la vez que el 
 
 Me obligué a mirar.
 
-Los cristales. Las linternas. La cara de Nora. La cara de Bruno, que me miraba a mí y no a la geoda. La cara de la doctora Ibarra, al fondo, verde por la luz de los cristales, con lágrimas cayéndole despacio.
+Los cristales. Las linternas. La cara de Nora. Bruno, que me miraba a mí y no a la geoda. La doctora Ibarra, al fondo, verde por la luz de los cristales, con lágrimas que no se secaba.
 
 Toqué lo que tenía cerca. La mano helada de Nora. Mi casco. La correa de la mochila. El reloj, a través de la tela.
 
@@ -520,7 +518,7 @@ Nora se sentó a mi lado. No me pasó el auricular. Me cogió la mano por debajo
 
 «¿Tú también?».
 
-Tardó en contestar. Los invernaderos pasaban brillando.
+Los invernaderos pasaban brillando.
 
 «He oído a alguien. Dentro de la geoda. Muy lejos. Alguien que estaba muy contento de verte».
 
@@ -592,7 +590,7 @@ Goteaba un grifo. Lo conté: once gotas.
 
 «Me dijiste que no te lo contara hasta que lo vieras».
 
-«¡Y me hiciste caso! ¿Desde cuándo me haces caso tú?». Se le fue la rabia de golpe. «En mi casa no me cuenta nadie nada. Que tú también me hicieras eso...». Se encogió de hombros, para quitarle importancia, y le salió al revés.
+«¡Y me hiciste caso! ¿Desde cuándo me haces caso tú?». Se le fue la rabia. «En mi casa no me cuenta nadie nada. Que tú también me hicieras eso...». Se encogió de hombros, para quitarle importancia, y le salió al revés.
 
 Y ahí se me acabó la mentira. No me quedaba.
 
@@ -600,7 +598,7 @@ Se lo conté todo en el suelo del baño de profesores, con la espalda en los azu
 
 Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
-«O sea», dijo despacio, «que mi mejor amigo para el tiempo».
+«O sea», dijo, «que mi mejor amigo para el tiempo».
 
 «No lo paro. Lo estiro. Y sale carísimo».
 
@@ -626,7 +624,7 @@ Lo dejé en un rincón de la cabeza, para más tarde.
 
 Cuando salimos, Dani estaba en la verja de la calle. Solo, con la mochila del fútbol a los pies. Bruno se me puso delante sin pensarlo, medio palmo más bajo que él, con el inhalador en el puño.
 
-Dani me miró por encima del hombro de Bruno. Tenía cara de haber visto un accidente y no haber decidido todavía si lo había visto.
+Dani me miró por encima del hombro de Bruno. Parecía haber visto un accidente y no haber decidido todavía si lo había visto.
 
 «Se te ha caído esto».
 
@@ -634,7 +632,7 @@ Era el reloj de mi abuelo. Se me había salido del bolsillo contra las taquillas
 
 «Gracias».
 
-«Yo no he visto nada, ¿vale?», dijo muy bajo, más para él que para mí. Y se fue calle abajo, hacia el campo de fútbol.
+«Yo no he visto nada, ¿vale?», dijo, más para él que para mí. Y se fue calle abajo, hacia el campo de fútbol.
 
 Abrí el reloj. Seguía parado en la hora de siempre. Pero en el cristal había una huella pequeña, de un pulgar. Alguien lo había abierto para mirarlo y lo había cerrado con mucho cuidado.
 
@@ -682,7 +680,7 @@ Se le encendió el móvil encima de la mesa. *Acceso no reconocido. Dispositivo 
 
 ### 18. La ocasión la pintan calva
 
-Cuando volví de casa de Bruno, le pedí a mi madre el número de Íñigo. Estaba fregando. Se quedó con un plato en la mano y el grifo abierto un rato largo, y luego me lo enseñó en su móvil.
+Cuando volví de casa de Bruno, le pedí a mi madre el número de Íñigo. Estaba fregando. Se quedó con un plato en la mano y el grifo abierto, sin moverse, y luego me lo enseñó en su móvil.
 
 «Le va a hacer ilusión», dijo. Y ya de espaldas: «Y le va a doler».
 
@@ -700,7 +698,7 @@ En el autobús viajaba una señora con una gallina viva en una caja de cartón. 
 
 «Si vomitas encima de mí», dijo Nora, mirando por la ventana, «te borro de mi libreta».
 
-En una parada de la carretera se subió un hombre. Unos cuarenta años, vaqueros, mochila pequeña, un auricular blanco en la oreja derecha y la cabeza ladeada hacia ese lado. Pagó sin mirar a nadie y se sentó dos filas detrás de nosotros. Nora dejó de mirar por la ventana.
+En una parada de la carretera se subió un hombre. Unos cuarenta años, vaqueros, mochila pequeña, un auricular blanco en la oreja derecha. Pagó sin mirar a nadie y se sentó dos filas detrás de nosotros. Nora dejó de mirar por la ventana.
 
 «No te des la vuelta», dijo sin mover los labios.
 
@@ -794,7 +792,7 @@ No lo sabía. Me lo guardé con los números.
 
 A la vuelta subió la señora de la gallina. La misma. Me reconoció.
 
-«¿Ya no te mareas, rey?». Me dio un caramelo y, con él, mi pulsera, llena de paja. «Esto se lo llevó mi Paquita, rey. Un señor muy raro me ha seguido hasta la venta y luego se ha ido sin comprar nada». Nos miró a Nora y a mí con la sonrisa de quien ya ha decidido una cosa. «Yo con mi Paco empecé así. Él se mareaba en el coche de línea y yo le daba caramelos. Cincuenta y dos años». Le dio una palmadita a la caja. «Esta es Paquita. Por él. Que en paz descanse. Y pone unos huevos que dan gloria».
+«¿Ya no te mareas, rey?». Me dio un caramelo y, con él, mi pulsera, llena de paja. «Esto se lo llevó mi Paquita, rey. Un señor muy raro me ha seguido hasta la venta y luego se ha ido sin comprar nada». Nos miró a Nora y a mí con una sonrisa de haber decidido algo. «Yo con mi Paco empecé así. Él se mareaba en el coche de línea y yo le daba caramelos. Cincuenta y dos años». Le dio una palmadita a la caja. «Esta es Paquita. Por él. Que en paz descanse. Y pone unos huevos que dan gloria».
 
 Nora se tapó la cara con las manos. Le temblaban los hombros de una risa que no podía sacar porque si la sacaba no iba a parar. La gallina la miró. Nora se rio más. Nunca la había oído reírse así.
 
@@ -834,7 +832,7 @@ Mi abuelo me volvió a poner el gorro, hasta las cejas, y no dijo nada. Pilar me
 
 En la escalera le pregunté a mi abuelo cuántos años tenía la señora Pilar.
 
-«Los que le tocan», dijo. Y bajó delante de mí, despacio, agarrado a la barandilla.
+«Los que le tocan», dijo. Y bajó delante de mí, agarrado a la barandilla.
 
 ---
 
@@ -1057,8 +1055,6 @@ Mi abuelo tardó en volverse. Cuando lo hizo, tenía la cara del color del papel
 «No vuelvas a quedarte a solas con ese hombre. Nunca. ¿Me oyes?».
 
 «¿Quién es, abuelo?».
-
-Tardó mucho en contestar.
 
 «El que reparte», dijo. Y se sentó en el taburete que había dejado Aurelio, y se levantó enseguida, como si quemara.
 

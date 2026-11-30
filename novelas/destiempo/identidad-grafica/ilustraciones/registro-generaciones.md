@@ -53,3 +53,21 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | caras/reparto-v7.png | (montaje) | Los cuatro juntos. 8 créditos en total. |
 | caras/nora-retrato-v7.png (retocado) | 92c275a9-ddc7-499f-97e3-e81e787efdc1 | Piel morena, cicatriz visible en la barbilla y reloj reflejado en la pupila. 2 créditos. |
 | caras/bruno-retrato-v7.png (retocado) | 506635a3-5d11-4604-b61c-3348acedd436 | Pelo rubio rojizo, aunque sale algo rosado. 2 créditos. |
+
+## Hojas de personaje fijas (tras el panel 7), referencia de estilo: portada 9e88df43
+
+| Archivo | Job | Notas |
+|---|---|---|
+| hojas/hoja-edu.png | 7365de50-4b90-47d1-babf-6afa1d44dc38 | Frente, tres cuartos y perfil. Sin pecas, orejas algo despegadas y mechón blanco a la izquierda. En el perfil el mechón cae del lado visible. |
+| hojas/hoja-nora.png | 6051f8b3-9687-47db-b125-b6441d68f32c | Piel morena, flequillo, cascos, uñas de colores y libreta. |
+| hojas/hoja-bruno.png | 9314b083-fb14-46b5-a2c5-363d390d690a | Pelo rubio rojizo de punta, sin rizos ni rosa. Gafas azules, sudadera grande e inhalador en el bolsillo izquierdo. |
+| hojas/hoja-tomas.png | e869c690-7a91-4e84-b27a-9e3fc9e7aa11 | Rebeca gris, bigote, gafas de lupa y Segundero. Sin boina. |
+| hojas/hoja-ibarra.png | d94a9509-daf8-4af9-bb44-1b83938675a1 | Rizos con canas, jersey verde, anillo en el pulgar y mandarina. |
+| hojas/hoja-marta.png | c02d2b8b-c182-42a1-87f4-0d2ca409298a | Enfermera con pijama azul, coleta baja y reloj colgado al revés. |
+| hojas/hoja-dani.png | 9cbae2cb-8283-4808-8af5-fa9f5be704bd | Chándal de equipo, rapado por los lados y nariz algo torcida. |
+| hojas/hoja-aurelio.png | 28ca070d-8568-4a3b-855e-8e6e247ffc51 | Traje gris, pelo blanco hacia atrás y muñeca sin reloj. |
+| hojas/hoja-marcos.png | dfee91ae-0518-48df-9f7b-a4b06a0d09fe | Retocado: sin gorro, pelo largo, sudadera corta y reloj azul a las 11:15. La primera versión (43e6c098) llevaba gorro. |
+| portadas-v6/portada-1-v8.png | 7c07da4b-627f-471b-85e0-f35df03390a7 | Portada corregida: escalera de piedra, cerro solo con el Sagrado Corazón, Edu sin pecas, paloma en el dintel y cielo libre para el título. El mechón salía en el lado equivocado. |
+| portadas-v6/portada-1-v8b.png | 3c9eff09-a764-461d-aeb0-5c5465b149bc | Retoque con el mechón en el lado izquierdo de Edu. **Portada oficial**, copiada como portada-libro-1.png. |
+
+24 créditos en total.

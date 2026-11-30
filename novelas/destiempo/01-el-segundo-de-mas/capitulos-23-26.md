@@ -66,7 +66,7 @@ Me dolió la garganta.
 
 Me pasó un brazo por los hombros. Pesaba poco. Olía a aceite de máquina y a caramelo de eucalipto.
 
-«Te voy a contar otra cosa, y no es la que quieres oír. Esa todavía no puedo. Hay cosas que, si las sabes antes de hora, haces justo la tontería que te mata. Lo sé porque yo la hice. Se llamaba Julia».
+«Te voy a contar otra cosa, y no es la que quieres oír. Esa, más adelante. Hay cosas que, si las sabes antes de hora, haces justo la tontería que te mata. Lo sé porque yo la hice. Se llamaba Julia».
 
 Mi abuela. Yo la conocía por la foto en blanco y negro del pasillo de abajo: una chica riéndose con la boca muy abierta delante de un Seiscientos. Mi padre decía que se daba un aire a Penélope Cruz. Mi abuelo decía que era al revés.
 
@@ -116,7 +116,7 @@ Don Ernesto nos llevó de vuelta a cuarenta por hora, con la boina puesta. Mi ab
 
 «Esa chica, la de los auriculares. Ha estado toda la noche en el banco del cerro. La he visto bajar cuando clareaba. No sé qué te habrá hecho. Pero una persona que se pasa la noche helándose en un banco por si vuelves no es de las que hay que fiarse poco».
 
-Mi madre nos esperaba en el portal, con el abrigo encima del pijama y el móvil en la mano. Tenía los ojos hinchados y la cara de los turnos de noche, pero peor.
+Mi madre nos esperaba en el portal, con el abrigo encima del pijama y el móvil en la mano. Tenía los ojos hinchados y las ojeras de los turnos de noche, pero peores.
 
 Vino hacia mí muy deprisa, y por un segundo creí que me iba a dar una bofetada, que no me ha dado nunca.
 
@@ -234,7 +234,7 @@ Me senté en la cama con el ticket en la mano y lloré mucho rato, bajito, para 
 
 La llave abrió la puerta del taller con un ruido de bisagra que no había oído en tres años. La bombilla estaba fundida. Olía a cerrado y a estaño. La mesa de trabajo con su sábana encima, la silla girada hacia la puerta, la pizarra borrada y, en una esquina, una hora escrita con tiza: el minuto siguiente al de mi reloj de bolsillo. La tiza brillaba, fresca.
 
-No toqué la sábana. Me senté en su silla. Giraba un poco hacia la izquierda sola, por una rueda floja, y me acordé de golpe de que mi padre me hacía girar en ella hasta marearme.
+No toqué la sábana. Me senté en su silla. Giraba un poco hacia la izquierda sola, por una rueda floja, y me acordé de que mi padre me hacía girar en ella hasta marearme.
 
 Le di un empujoncito con el pie.
 
@@ -284,7 +284,7 @@ En la cocina había luz de flexo, y mi abuelo hablaba por teléfono con esa voz 
 
 «Ernesto. Sí, soy yo». Una tos ahogada contra la manga. «No, no me encuentro bien. Pero no es eso. Ya está cerca. Lo noto. Esta semana». Un silencio. «No se lo voy a decir. Si se lo digo, hará justo lo que no tiene que hacer. Es igual que su padre». Se rio sin aire. «Igual que yo, mejor dicho. Tú ten el coche a mano, con gasolina. Y si te llamo, vienes, aunque te pille en misa».
 
-La puerta del salón se abrió un poco. Vi su silueta a contraluz, con el pijama de rayas y el pelo de punta, mirándome. Cerré los ojos y respiré despacio, haciéndome el dormido. Oí un aleteo pequeño, Segundero posándose en su hombro, aunque las palomas no vuelan de noche y la ventana estaba cerrada.
+La puerta del salón se abrió un poco. Vi su silueta a contraluz, con el pijama de rayas y el pelo de punta, mirándome. Cerré los ojos y respiré por la nariz, haciéndome el dormido. Oí un aleteo pequeño, Segundero posándose en su hombro, aunque las palomas no vuelan de noche y la ventana estaba cerrada.
 
 «Mañana», le susurró mi abuelo a la paloma. «Mañana se lo cuento. Te lo prometo».
 
@@ -363,7 +363,7 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 ### 25. Una nave sin cartel
 
-Al taller fuimos al día siguiente, los tres. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón, despacio, sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
+Al taller fuimos al día siguiente, los tres. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
 
 En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tamaño de una tostadora, con un cristal redondo en el centro y, detrás del cristal, ruedas de relojería soldadas a una placa verde llena de chips. En la tapa, con rotulador: CRONÓGRAFO.
 
@@ -371,13 +371,13 @@ Bruno le dio vueltas una hora con las manos a la espalda, sin tocarlo. Al final 
 
 «Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se quedó mirándolo con la boca abierta. «Acho, tu padre estaba fatal. En el buen sentido».
 
-Catorce veces había bajado mi padre a la geoda. No bajaba a mirar. Bajaba a buscar un trozo.
+Catorce veces había bajado mi padre a la geoda, y cada vez a buscar un trozo.
 
 Nora había venido, como dijo por teléfono. Antes de saludar me dio una página arrancada de su libreta, con su letra pequeña de lápiz:
 
 *Edu, jueves: naranja con borde azul, muy roto.*
 *Edu, viernes: igual, con una raya blanca en el medio. Me da miedo.*
-*Edu, hoy: tienes que perdonarme algo que todavía no te he dicho.*
+*Edu, hoy: tienes que perdonarme algo que aún no te he dicho.*
 
 «¿Cuándo me lo vas a decir?».
 
@@ -415,7 +415,7 @@ Se fue corriendo hacia su calle, con el puño cerrado.
 
 El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza. La torre dio las doce, y luego otra. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado como la otra vez, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
 
-«Tú también la oyes», dijo. No era una pregunta.
+«Tú también la oyes», dijo.
 
 «¿Quién eres?».
 
@@ -441,7 +441,7 @@ Seguirla a pie era una tontería, y Bruno tenía una idea mejor. Si las pulseras
 
 «No me pillan».
 
-Le pillaron a los pocos días. Tres días de expulsión, y su padre se enteró por el director, en una llamada al trabajo, antes de que Bruno se atreviera a contárselo. Bruno me dijo luego que su padre se quedó en la puerta del despacho sin decir nada, con las llaves del coche en la mano, y que esa cara le dolió más que los tres días. Pero ese martes, en el banco, todavía no lo sabía nadie.
+Le pillaron a los pocos días. Tres días de expulsión, y su padre se enteró por el director, en una llamada al trabajo, antes de que Bruno se atreviera a contárselo. Bruno me dijo luego que su padre se quedó en la puerta del despacho sin decir nada, con las llaves del coche en la mano, y que esa cara le dolió más que los tres días. Pero ese martes, en el banco, aún no lo sabía nadie.
 
 En la pantalla había un plano gris de Vera y un puntito azul parpadeando en el aparcamiento de profesores.
 
@@ -495,7 +495,7 @@ Al fondo del pasillo había una puerta gris, y detrás se oía un ruido.
 
 Tic.
 
-No era un reloj. Eran muchos, todos a la vez, un tic enorme de cien gargantas. Después, un silencio demasiado largo. Y otro tic.
+Eran muchos relojes, todos a la vez, un tic enorme de cien gargantas. Después, un silencio demasiado largo. Y otro tic.
 
 Acerqué la muñeca. El lector se puso naranja y debajo se encendió un teclado numérico.
 
@@ -547,7 +547,7 @@ Las luces del techo se encendieron, blancas, de quirófano, con un zumbido que m
 
 «Has tardado ocho minutos más de lo que calculé», dijo una voz desde lo alto de la escalera. «Y el código no lo tenía calculado».
 
-La doctora Ibarra bajaba despacio, con una mano en la barandilla. Llevaba una bata blanca encima del jersey verde, las gafas subidas en los rizos y el mismo cansancio de siempre. Venía sola.
+La doctora Ibarra bajaba con una mano en la barandilla. Llevaba una bata blanca encima del jersey verde, las gafas subidas en los rizos y el mismo cansancio de siempre. Venía sola.
 
 «Podéis iros», dijo. «Los tres. La puerta de arriba está abierta y no he avisado a nadie. Todavía».
 
@@ -559,7 +559,7 @@ Se paró en el último escalón.
 
 ### 26. Mi hijo, a cambio de ti
 
-Nos quedamos. No sé por qué. Creo que porque ella no se había movido del último escalón y tenía cara de no tener fuerzas para ir a ninguna parte.
+Nos quedamos. No sé por qué. Creo que porque ella no se había movido del último escalón y parecía no tener fuerzas para ir a ninguna parte.
 
 Se sentó allí mismo, con la bata arrugada contra las rodillas, y sacó una mandarina del bolsillo. Debía de llevarlas siempre. Empezó a pelarla sin mirarla, con el pulgar, y la piel se le fue quedando en trocitos naranjas sobre el escalón, uno detrás de otro, en fila, hasta que de la mandarina ya no quedó nada que se pudiera comer y ella siguió pelando.
 
@@ -613,7 +613,7 @@ Asintió. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
 
 «Hoy», dijo Bruno de pronto. «La cita es hoy. Van a hacer sonar la trece hoy».
 
-Tardó en contestar. Miró la silla de cocina, delante del aparato.
+Miró la silla de cocina, delante del aparato.
 
 «Alguien se sienta ahí y abre. Un minuto entero. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
 

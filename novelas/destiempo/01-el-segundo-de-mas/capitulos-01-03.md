@@ -23,9 +23,7 @@ Hace casi tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fu
 
 Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Solo que no se paró del todo: yo seguía dentro. Ese día empezó una cuenta atrás de cuarenta días. Yo todavía no sabía que existía.
 
-Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo se fía de que son los que son.
-
-Yo ya no.
+Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo se fía de que son los que son. Yo ya no.
 
 ---
 
@@ -92,7 +90,7 @@ Todas menos una.
 
 Una paloma gris, con una pata torcida, andaba por el alféizar de fuera, de lado a lado, con la cabeza adelantada y sin prisa. Como si para ella fuera un jueves cualquiera. Llegó al final del alféizar, se dio la vuelta y me miró a través del cristal. A mí. Con un ojo naranja, redondo, que no parpadeaba. Se parecía muchísimo a Segundero, la paloma de mi abuelo. Pero Segundero, a esa hora, está siempre en la tienda, en su dintel.
 
-Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solitario. Y tuve miedo de verdad. Del balón ya no: de ser el único que se movía en un mundo que se había parado. Bueno. Yo y una paloma coja. Y eso, no sé por qué, me dio todavía más miedo.
+Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solitario. Y tuve miedo de verdad. Del balón ya no: de ser el único que se movía en un mundo que se había parado. Bueno. Yo y una paloma coja. Y eso, no sé por qué, fue lo peor.
 
 Algo hizo clic.
 
@@ -122,7 +120,7 @@ El profesor Salcedo se acercó con el ceño fruncido.
 
 Todos se rieron, y la clase continuó. En la esquina, Lucía miraba su móvil con la frente arrugada: el vídeo de su baile tenía un salto en medio, decía. Lo borró y lo volvió a grabar. A la media hora nadie hablaba de ello porque los chicos tenemos una capacidad enorme para dejar de hablar de lo que no entendemos. Y porque en el grupo ya estaban con otra encuesta. Pero Bruno no se rio.
 
-En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo que casi todos, con el flequillo castaño pegado a la frente y las orejas de soplillo de mi padre rojas como dos ventanas encendidas. Me aparté el pelo con dos dedos y me puse a morderme las uñas, que es lo que hago cuando no puedo contar. Bruno me cogió del brazo, con fuerza.
+En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo que casi todos, con el flequillo castaño pegado a la frente y las orejas de soplillo de mi padre rojas como dos ventanas encendidas. Me aparté el pelo con dos dedos y me puse a morderme las uñas. Bruno me cogió del brazo, con fuerza.
 
 «Tío», susurró. «Te he visto. Estabas ahí, y luego ahí. Sin nada en medio».
 
@@ -210,7 +208,7 @@ Me dolió bastante. Y me di cuenta de algo que me enfadó mucho: que aquello, fu
 
 Lo malo es que no sabía fabricar miedo a voluntad.
 
-Abrí la ventana para que me diera el aire en la frente. El levante entró de golpe, caliente, con olor a polvo y a sal, y me tiró los papeles de la mesa. Cuando me agaché a recogerlos vi que en el alféizar, por fuera, había algo enganchado en el canalón.
+Abrí la ventana para que me diera el aire en la frente. El levante entró caliente, con olor a polvo y a sal, y me tiró los papeles de la mesa. Cuando me agaché a recogerlos vi que en el alféizar, por fuera, había algo enganchado en el canalón.
 
 Un globo azul, deshinchado y arrugado. Tenía letras plateadas medio borradas: *FELIZ CUMPLE, ...U. 6.*
 
@@ -298,7 +296,7 @@ Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta,
 
 «No te asustes», dijo una voz. «A mí me pasa cuando alguien se me acerca por la espalda. Perdona».
 
-No me asusté. Estaba demasiado ocupado en no existir.
+Estaba demasiado ocupado en no existir para asustarme.
 
 Nora estaba a un metro. Se había quitado los auriculares y los llevaba en la mano, y sin ellos parecía más pequeña y más cansada, con una arruga entre las cejas de persona mayor.
 
