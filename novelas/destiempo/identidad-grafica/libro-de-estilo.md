@@ -195,3 +195,8 @@ Edu tiene el aire de una foto de infancia del autor: pelo castaño oscuro y liso
 ## Portada elegida del libro I (noviembre de 2026)
 
 El autor ha elegido `ilustraciones/portadas-v6/portada-1-v7-b.png` (job 9e88df43). Está copiada como `portada-libro-1.png`. Es un primer plano de Edu con la luz partida, ámbar dentro y verde resina fuera. Lleva gorro, sudadera y mechón blanco, la gota en el dedo, el reloj a las 4:17 y, al fondo, Vera con la iglesia fortaleza y el Sagrado Corazón. Para la versión de imprenta: un ilustrador debe variar la forma de las gotas y retocar el reflejo del reloj en la pupila. El título va en el cielo, arriba.
+
+
+## Retratos del reparto (noviembre de 2026)
+
+Nora, Bruno, Tomás e Ibarra están rehechos en el estilo de la portada elegida y sustituyen a los de `ilustraciones/caras/` y `ilustraciones/personajes/` de versiones anteriores. Están en `ilustraciones/caras/*-retrato-v7.png`, con un montaje en `reparto-v7.png`. Diferencias con la ficha: Nora debería tener la piel más morena y la cicatriz visible, y Bruno el pelo más rubio rojizo que pelirrojo.

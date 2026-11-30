@@ -5,6 +5,16 @@ Un chico que puede estirar el tiempo descubre que cada segundo de más lo paga a
 
 ## Contraportada
 
+En Vera el levante devuelve lo que el tiempo pierde: una llave, un guante, una carta que nunca llegó. Edu Moral tiene doce años, suma matrículas para no oír lo que dicen de su padre, que bajó la escalera una tarde de lluvia a las 4:17 y no volvió, y no espera que el viento le traiga nada.
+
+Hasta que un balón le vuela a la cara y el mundo se queda quieto.
+
+Edu puede estirar los segundos. Lo que no sabe es quién los paga. Su abuelo, el relojero, lo sabe desde hace cincuenta años, y calla.
+
+*Hay personas que viven a otra hora.*
+
+## Contraportada del sexto borrador (sustituida tras el panel 6 por la propuesta de Marta)
+
 Edu Moral tiene doce años, suma matrículas para no oír lo que dicen de su padre, que desapareció a las 4:17 de una tarde de lluvia, y lleva en la muñeca la pulsera que el instituto reparte «por su bienestar». Cada noche, a las 23:14, la app le pregunta cómo está. Sabe más de lo que debería.
 
 Un balonazo, medio segundo detenido, y Edu descubre que puede estirar el tiempo. Pero en Vera las horas se reparten como el agua de las acequias: por tandas, y alguien cobra cada gota.

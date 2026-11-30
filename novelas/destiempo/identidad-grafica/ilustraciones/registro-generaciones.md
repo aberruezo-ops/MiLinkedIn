@@ -41,3 +41,13 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | caras/edu-retrato-v8.png | 631442ba-089b-412b-8df3-75c2ec5fd57c | Retrato integrado en el estilo, con parecido suave. 2 créditos. Referencia de cara. |
 | portadas-v6/portada-1-v7-a.png | 15e6553d-6a9a-4fb3-8f11-4d6656025fb6 | Tras el panel 6. Plano general a sangre, sin franja negra. Edu de doce años con sudadera, gorro y pantalón largo. Al fondo, la iglesia fortaleza y el cerro con el Sagrado Corazón. Reloj ámbar a las 4:17. 2 créditos. |
 | portadas-v6/portada-1-v7-b.png | 9e88df43-658c-47d4-a866-cc6aa2323104 | Tras el panel 6. Primer plano partido en dos luces, ámbar dentro y verde fuera. Mechón blanco, escalera de madera, gota en el dedo y Vera con la fortaleza y el Sagrado Corazón. 2 créditos. Recomendada. |
+
+## Retratos del reparto en el estilo de la portada elegida (referencia: job 9e88df43)
+
+| Archivo | Job | Notas |
+|---|---|---|
+| caras/nora-retrato-v7.png | f4915cd1-f4ba-413e-afac-40dfa78a9ec5 | Flequillo recto, cascos al cuello, uñas de colores y libreta con rotuladores. La piel sale menos morena de lo que dice la ficha y la cicatriz apenas se ve. |
+| caras/bruno-retrato-v7.png | 0072708f-72a4-4855-9920-cfdc060d869c | Pecas, gafas azules subidas con el nudillo, sudadera grande, inhalador y portátil con pegatinas. El pelo sale más pelirrojo que rubio rojizo. |
+| caras/tomas-retrato-v7.png | 6b772cef-5364-4fe1-91c5-5c60517193db | Rebeca gris, bigote, gafas de lupa con cadenita, reloj abierto, Segundero al hombro y luz de oro. Sin boina. |
+| caras/ibarra-retrato-v7.png | 89c51902-6b7f-4be9-bc2f-bd8e13865e12 | Rizos con canas, gafas en la cabeza, jersey verde, anillo en el pulgar y mandarina. Detrás, la sombra de Marcos con el reloj azul. |
+| caras/reparto-v7.png | (montaje) | Los cuatro juntos. 8 créditos en total. |
