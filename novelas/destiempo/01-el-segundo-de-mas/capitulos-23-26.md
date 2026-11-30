@@ -114,7 +114,7 @@ Se levantó apoyándose en el bastón y en mi hombro. Le crujió todo.
 
 «No le digas nada. Te sientas y te comes una. Lo demás sale solo».
 
-Echamos a andar hacia el coche, parando cada veinte pasos. Al pasar junto al agua, los flamencos se asustaron y levantaron el vuelo todos a la vez, con un ruido de sábanas sacudidas. Durante un instante se quedaron quietos en el aire, doscientas alas abiertas en una luz de oro viejo, con un polvo dorado flotando entre las plumas y las gotas colgando de las patas. Luego siguieron volando. Yo no había hecho nada. Miré a mi abuelo. Él miraba los flamencos y sonreía.
+Echamos a andar hacia el coche, parando cada veinte pasos. Al pasar junto al agua, los flamencos se asustaron y levantaron el vuelo, con un ruido de sábanas sacudidas. Durante un instante se quedaron quietos en el aire, doscientas alas abiertas en una luz de oro viejo, con un polvo dorado flotando entre las plumas y las gotas colgando de las patas. Luego siguieron volando. Yo no había hecho nada. Miré a mi abuelo. Él miraba los flamencos y sonreía.
 
 «Qué bonito», dijo. Solo eso.
 
@@ -373,6 +373,10 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 Al taller fuimos al día siguiente, los tres. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
 
+El domingo tuvimos la conversación que mi madre había prometido, en la mesa de la cocina, sin que ninguno se levantara. Se lo conté casi todo: el balón, el vaso de leche, las pruebas, el cerro, el autobús, el mechón, el señor del traje gris. Ella no me interrumpió ni una vez. Lloró en lo de las pruebas y apretó los dientes en lo de Aurelio. Al final se quedó mirando el mechón un rato largo.
+
+«Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Me hizo prometer que no abriría ninguna puerta sin decírselo antes. Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.
+
 Bueno, casi. El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
 
 A las ocho y media sonó la campanilla de la tienda.
@@ -399,7 +403,7 @@ Se levantó. En la puerta se dio la vuelta, y por un momento pensé que iba a ab
 
 Se fue corriendo hacia su calle, con el puño cerrado.
 
-El viernes, a medianoche, esperé a Bruno en la plaza. La torre dio las doce, y luego otra. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado como la otra vez, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
+El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza. La torre dio las doce, y luego otra. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado como la otra vez, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
 
 «Tú también la oyes», dijo. No era una pregunta.
 
@@ -413,7 +417,7 @@ El domingo por la noche la pulsera me recordó la cita: dos días.
 
 La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
 
-Nos habíamos reunido en el taller de mi padre. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón, despacio, sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
+Aquel lunes, antes de la semana de silencio, nos habíamos reunido los tres en el taller de mi padre. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón, despacio, sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
 
 En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tamaño de una tostadora, con un cristal redondo en el centro y, detrás del cristal, ruedas de relojería soldadas a una placa verde llena de chips. En la tapa, con rotulador: CRONÓGRAFO.
 
@@ -547,7 +551,7 @@ El reloj de bolsillo me empezó a latir en la sudadera. Y el trozo de campana, s
 
 «Ibas».
 
-Las luces del techo se encendieron todas a la vez, blancas, de quirófano, con un zumbido que me llegó a los dientes. Arriba sonaron unos zapatos en los escalones de hierro, uno, otro, sin prisa, y entre un paso y otro, tic.
+Las luces del techo se encendieron, blancas, de quirófano, con un zumbido que me llegó a los dientes. Arriba sonaron unos zapatos en los escalones de hierro, uno, otro, sin prisa, y entre un paso y otro, tic.
 
 «Has tardado ocho minutos más de lo que calculé», dijo una voz desde lo alto de la escalera. «Y el código no lo tenía calculado».
 
@@ -613,7 +617,7 @@ Cerró los ojos. «Dilo otra vez».
 
 «Y alguien muy educado le dijo que aquí se lo devolverían», dije, y pensé en mi madre, en una llamada de número oculto. *Os lo devolveremos.*
 
-Asintió sin mirarme. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
+Asintió. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
 
 «Hoy», dijo Bruno de pronto. «La cita es hoy. Van a hacer sonar la trece hoy».
 

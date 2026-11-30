@@ -360,7 +360,7 @@ Me sonrió. Yo me fui al fondo.
 
 Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz. Bruno con los de Tecnología, que llevaban un dron en una caja y le habían guardado sitio para que lo viera, girándose cada dos minutos a hacerme muecas por encima del respaldo hasta que Salcedo le pitó. Lucía y sus amigas grabándose un baile en el pasillo. Y Nora, sola, junto a la ventanilla, con el asiento de al lado guardado con la mochila.
 
-Cuando llegué a su fila, quitó la mochila sin mirarme. Llevábamos sin hablar desde el patio del jueves, ni siquiera en el grupo, donde Bruno se había pasado la noche preguntando *q os pasa* y *hola??* y al final *vale, me hablo yo solo*. A la altura de Cuevas me pasó un auricular, el que no tenía música, y así hicimos los cuarenta minutos de carretera, entre invernaderos y montes pelados del color del cartón. Con Nora eso era casi una conversación.
+Cuando llegué a su fila, quitó la mochila. Llevábamos sin hablar desde el patio del jueves, ni siquiera en el grupo, donde Bruno se había pasado la noche preguntando *q os pasa* y *hola??* y al final *vale, me hablo yo solo*. A la altura de Cuevas me pasó un auricular, el que no tenía música, y así hicimos los cuarenta minutos de carretera, entre invernaderos y montes pelados del color del cartón. Con Nora eso era casi una conversación.
 
 En la última fila, Dani ponía reguetón, Salcedo pitaba, Dani lo bajaba y lo volvía a subir. Así todo el viaje.
 
@@ -784,7 +784,7 @@ Tenía la mano casi encima del reloj de mi padre. No lo cogí.
 
 Íñigo dobló el pañuelo por las mismas marcas y se lo guardó en el bolsillo del pecho.
 
-«Vale», dijo, sin mirarme. «Lo guardo. Hasta que venga a por él».
+«Vale», dijo. «Lo guardo. Hasta que venga a por él».
 
 En la parada, cuando ya nos íbamos, me agarró del brazo.
 
@@ -1018,7 +1018,7 @@ Aurelio sonrió.
 
 Dejé de contar.
 
-«Tu padre está en un sitio muy incómodo, Eduardo. Ni aquí ni allí. Cada vez que tú estiras un segundo, a él le duele. Lo sabes, ¿verdad? Lo has notado. Los golpes en la madera». Hablaba bajito, con mucha paciencia, de profesor bueno. «Yo puedo hacer que deje de dolerle. Puedo hacer que vuelva. El martes veinticinco, a las cuatro y diecisiete, abres una puerta un minuto, solo uno, en un sitio que yo te diré. Y tu padre sube la escalera y llama al timbre. Así de fácil».
+«Tu padre está en un sitio muy incómodo, Eduardo. Ni aquí ni allí. Cada vez que tú estiras un segundo, alguien lo nota. Lo sabes, ¿verdad? Lo has notado. Los golpes en la madera». Hablaba bajito, con mucha paciencia, de profesor bueno. «Yo puedo hacer que deje de dolerle. Puedo hacer que vuelva. El martes veinticinco, a las cuatro y diecisiete, abres una puerta un minuto, solo uno, en un sitio que yo te diré. Y tu padre sube la escalera y llama al timbre. Así de fácil».
 
 «¿Y a cambio?».
 
@@ -1044,7 +1044,7 @@ Uno. Dos. Tres. Los conté sin corazón.
 
 Me soltó.
 
-El latido volvió de golpe, con un dolor que me dobló por la mitad. Me agarré al mostrador. Los relojes arrancaron todos a la vez, con un ruido de lluvia.
+El latido volvió de golpe, con un dolor que me dobló por la mitad. Me agarré al mostrador. Los relojes arrancaron todos juntos, con un ruido de lluvia.
 
 «Eso es lo que cuesta un segundo cuando no lo presta nadie», dijo Aurelio, mientras se colocaba el puño de la camisa. «Tres. Y eres joven. Piénsalo. No hace falta que me contestes hoy. La cita ya la tienes».
 

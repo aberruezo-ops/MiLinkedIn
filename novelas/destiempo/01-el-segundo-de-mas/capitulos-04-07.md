@@ -560,7 +560,7 @@ Después sonrió. Le salió una sonrisa enorme, de payaso al que le han dicho qu
 
 Todos se rieron. Dani soltó un «¡qué cabrón!» con admiración. Alguien le dio a Bruno una palmada en la espalda.
 
-Y en ese mismo momento, todos a la vez, vibraron los Pulsos.
+Y en ese mismo momento vibraron los Pulsos.
 
 Veinte muñecas. Un zumbido corto, sincronizado. Veinte cabezas bajando a mirar la pantallita. Pude leer la de Lucía, que tenía delante:
 

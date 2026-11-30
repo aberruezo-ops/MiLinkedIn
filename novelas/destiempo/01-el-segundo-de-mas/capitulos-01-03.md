@@ -42,7 +42,7 @@ Aquel jueves de octubre jugábamos a balón prisionero, que es un deporte invent
 
 Antes de que llegara el profesor, el gimnasio era otro sitio. Lucía y dos de su grupo se habían puesto en la esquina de las colchonetas a grabarse un baile para subirlo, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos una y otra vez hasta que salía perfecto o hasta que una se reía y había que empezar. Sergio, sentado en el banco, dibujaba zapatillas en el margen de una libreta. Los de fútbol se pasaban un balón con el empeine, sin dejarlo caer, contando en voz alta para que se oyera bien quién llegaba a cien. En el altavoz de alguien sonaba un reguetón que había sido el éxito del verano y que en octubre ya nadie soportaba y todos cantaban.
 
-Y en el grupo de clase, que vibraba en treinta bolsillos a la vez, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Dieciocho votos. Yo no había votado. Lo había visto, que es peor. La tutora ya había pedido dos veces por el grupo que lo dejaran. Lo dejaron, y abrieron otro grupo sin ella.
+Y en el grupo de clase, que vibraba en treinta bolsillos, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Dieciocho votos. Yo no había votado. Lo había visto, que es peor. La tutora ya había pedido dos veces por el grupo que lo dejaran. Lo dejaron, y abrieron otro grupo sin ella.
 
 Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Por cómo juego, me tocaba ir el último. Bruno es bajito y ancho, con pecas hasta en los pómulos, el pelo rubio rojizo de punta aunque se lo moje cada mañana y unas gafas de pasta azul que se sube con el nudillo.
 
@@ -146,11 +146,11 @@ Me miró. Vi que dudaba, y que le dolía dudar. «Vale», dijo al final. «Esta 
 
 No me gustó cómo dijo «pienso».
 
-No contesté. Tenía la boca seca. Y en el bolsillo del pantalón, junto al lugar donde Bruno guardaba el inhalador y yo guardaba algo mucho más viejo, notaba una vibración muy leve, un cosquilleo contra la pierna.
+No contesté. Tenía la boca seca. Y en el bolsillo del pantalón, donde Bruno lleva el inhalador y yo llevaba algo mucho más viejo, notaba una vibración muy leve, un cosquilleo contra la pierna.
 
 Saqué el reloj de mi abuelo.
 
-Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes, como Bruno su inhalador. No lo había abierto ni una vez. No hacía falta: estaba parado, y yo lo sabía.
+Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes, como Bruno su inhalador. Lo había abierto una sola vez, aquella noche, y no había vuelto a levantar la tapa. No hacía falta: estaba parado, y yo lo sabía.
 
 Lo abrí.
 
@@ -394,7 +394,7 @@ Sonrió con la boca cerrada.
 
 Alguien me dio un codazo.
 
-En ese momento, todas las pulseras del salón vibraron a la vez. Un zumbido corto, de doscientas muñecas. Y doscientas cabezas se giraron hacia mí al mismo tiempo, con el mismo ángulo, como si alguien hubiera tirado de un hilo. Un segundo. Después cada uno volvió a lo suyo, riéndose, sin acordarse de haber mirado.
+En ese momento, todas las pulseras del salón vibraron. Un zumbido corto, de doscientas muñecas. Y doscientas cabezas se giraron hacia mí al mismo tiempo, con el mismo ángulo, como si alguien hubiera tirado de un hilo. Un segundo. Después cada uno volvió a lo suyo, riéndose, sin acordarse de haber mirado.
 
 Yo no había dicho mi nombre a nadie en esa sala. Mi nombre no estaba en ninguna lista de bienvenida, porque había sido una asamblea de última hora. El director ni siquiera lo había dicho todavía.
 

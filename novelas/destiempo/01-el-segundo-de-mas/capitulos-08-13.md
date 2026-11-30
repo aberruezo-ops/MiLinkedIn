@@ -129,7 +129,7 @@ En el instituto todos sabían lo de mi padre, pero nadie decía su nombre. Decí
 
 Me metí en el baño de chicos, me senté en la tapa del váter y conté hasta sesenta sin mover los labios.
 
-A las cinco y veinte pasé por la calle Mayor, camino de casa, sin decidirlo. Don Nicanor estaba en su silla, a la puerta del estanco, con la camiseta del Almería y el periódico doblado en la rodilla, riéndose de algo con un vecino. La esquela decía setenta y nueve, pero don Nicanor parecía de sesenta y tantos: se le veía fuerte y se le oía desde la esquina. Saqué el reloj de bolsillo. Las 17:21.
+A las cinco y veinte pasé por la calle Mayor, camino de casa, sin decidirlo. Don Nicanor estaba en su silla, a la puerta del estanco, con la camiseta del Almería y el periódico doblado en la rodilla, riéndose de algo con un vecino. La esquela decía setenta y nueve, pero don Nicanor parecía de sesenta y tantos: se le veía fuerte y se le oía desde la esquina. Saqué el reloj de bolsillo, que desde lo del balón andaba cuando le daba la gana. Las 17:21.
 
 Me quedé parado en la acera de enfrente. Conté. Cuando la aguja marcó las 17:22, don Nicanor dejó de reírse a mitad de frase.
 
@@ -804,8 +804,6 @@ En la página siguiente había un dibujo del cerro del Espíritu Santo, con la e
 
 *Vera, 1518. Debajo del cerro. El terremoto. ¿A qué hora? Nadie lo apuntó.*
 
-Mil quinientos dieciocho. Como la matrícula del coche gris del señor sin reloj. La había sumado sin querer en la tienda y se me había quedado, igual que se me quedan todas.
-
 Y más abajo, con otra tinta, subrayado dos veces:
 
 *Yo creo que lo sé.*
@@ -814,13 +812,13 @@ Más adelante había un plano de las acequias viejas de Vera, con flechas, horas
 
 *¿Y si alguien reparte así otra cosa?*
 
-Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.*
+Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Mira siempre la hora.*
 
 Y entonces crujió la escalera.
 
 Cerré el cuaderno, me lo metí en la sudadera, apagué la linterna y me quedé de pie sobre la silla, sin aire.
 
-Una luz amarilla subió por el pasillo, la de una lámpara de queroseno que mi abuelo conserva para los cortes de luz. Los relojes se callaron todos a la vez, como niños pillados.
+Una luz amarilla subió por el pasillo, la de una lámpara de queroseno que mi abuelo conserva para los cortes de luz. Los relojes se callaron todos, como niños pillados.
 
 Mi abuelo estaba en el umbral, en pijama, con la lámpara en una mano y el bastón en la otra. Sin gafas. Con el pelo blanco de los lados de punta. Parecía mucho más viejo y mucho más pequeño que a las cinco de la tarde.
 
@@ -928,7 +926,7 @@ A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recorta
 
 Y entonces me acordé de la fecha.
 
-El martes. El martes de la semana pasada había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en la libreta roja y en mí, y no me había acordado.
+El martes. El martes de la semana pasada había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en don Nicanor y en la doctora, y no me había acordado.
 
 Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj de estación se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
 

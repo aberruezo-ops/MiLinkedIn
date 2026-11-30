@@ -4,7 +4,7 @@ El martes, en la parada del autobús de la plaza, había un repartidor con un ch
 
 No hacía como que no me miraba, que es lo que hace la gente normal. Me miraba. Con la cabeza un poco ladeada hacia la derecha, hacia un auricular blanco, pequeño, que llevaba en esa oreja. En Vera nadie espera sin mirar el móvil, y él no lo miraba. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, con aire de fin de turno.
 
-El martes, en la puerta del instituto, era una señora con un carrito de la compra. La misma cabeza ladeada. El mismo auricular blanco. El miércoles, en el banco de enfrente de la relojería, un chaval con el uniforme de la hamburguesería de la rotonda, que se pasó la tarde sentado sin comerse nada.
+Esa misma tarde, en la puerta del instituto, era una señora con un carrito de la compra. La misma cabeza ladeada. El mismo auricular blanco. El miércoles, en el banco de enfrente de la relojería, un chaval con el uniforme de la hamburguesería de la rotonda, que se pasó la tarde sentado sin comerse nada.
 
 Cada día alguien distinto. Cada día la misma postura.
 
@@ -240,9 +240,9 @@ Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una lista con to
 
 Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A las dos y doce de los jueves estamos en el comedor, y ese jueves había lentejas. Ahí estaba mi risa, apuntada, y al lado un código que no era el mío: RM-0001. Alguien había pagado para que veinte chavales se rieran de un niño manchado de yogur. Me entraron ganas de vomitar el zumo.
 
-«Todas las filas llevan el mismo», dijo Bruno. «Tú eres el 0412, el que se desmaya. Ese RM es otra persona. Alguien que paga lo tuyo».
+«Todas las filas llevan el mismo», dijo Bruno. «Tú eres el 0412, el que se desmaya. El RM no sé quién es».
 
-La del vaso de leche decía un minuto. Fueron doce. Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza.
+La del vaso de leche decía un minuto. Fueron doce.
 
 En la última fila no había cobro. Había una fecha: *CITA · 25/11 · 16:17.* Faltaban diez días.
 
@@ -400,7 +400,7 @@ Noté la puerta, muy cerca. Pensé en mi padre al otro lado, levantando la mano.
 
 No giré.
 
-Me frenó una frase escrita al final de una libreta roja, con la letra de otro y un temblor enorme.
+Me frenó una frase escrita al final de una libreta roja, con una letra temblorosa.
 
 *NO MÁS.*
 
