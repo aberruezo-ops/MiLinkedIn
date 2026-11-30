@@ -191,3 +191,7 @@ Truco de composición que ha funcionado: pedir que el 35 % superior sea negro li
 ## Cara de referencia de Edu (noviembre de 2026)
 
 Edu tiene el aire de una foto de infancia del autor: pelo castaño oscuro y liso, cortado en casco con el flequillo entero y un poco ladeado, cara todavía redonda, cejas rectas y bastante pobladas, ojos marrones grandes con la mirada seria y algo triste, boca pequeña y orejas algo despegadas. Le sienta bien el jersey de punto oscuro con zigzag blanco sobre un cuello vuelto granate. La referencia es `ilustraciones/caras/edu-retrato-v8.png` (parecido suave, integrado en el dibujo; el v7 es demasiado literal). La foto original está subida a Higgsfield con permiso del autor (media b23b515b-3738-4fb5-afe2-3695db712e7c) y no se guarda en el repositorio.
+
+## Portada elegida del libro I (noviembre de 2026)
+
+El autor ha elegido `ilustraciones/portadas-v6/portada-1-v7-b.png` (job 9e88df43). Está copiada como `portada-libro-1.png`. Es un primer plano de Edu con la luz partida, ámbar dentro y verde resina fuera. Lleva gorro, sudadera y mechón blanco, la gota en el dedo, el reloj a las 4:17 y, al fondo, Vera con la iglesia fortaleza y el Sagrado Corazón. Para la versión de imprenta: un ilustrador debe variar la forma de las gotas y retocar el reflejo del reloj en la pupila. El título va en el cielo, arriba.
