@@ -21,10 +21,11 @@ Cuentos para colorear de 4 a 8 años, firmados como Alex Berruezo. Descripción 
 - Regenerar: `python3 libro.py && node render.js && node aplanar_cubierta.js && python3 aplanar_cubierta.py`.
 
 ## Volumen IV · «Lúa y la Navidad» (`libro-lua4/`)
+- PUBLICADO en KDP (confirmado por el autor el 30-11-2026) con el interior y la cubierta de papel blanco de esta carpeta. No cambiar nada de este libro sin avisar: cualquier cambio exige volver a subir los archivos a KDP.
 - Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
 - Bicho escondido: Rojillo, el petirrojo. Tilo aparece dormido (los erizos hibernan; la guía lo explica).
 - Pendiente: que el autor lea y apruebe el cuento. Para una Navidad es mejor publicarlo antes de mediados de noviembre, así que si no entra este año, dejarlo para el siguiente.
-- Ojo con la continuidad: Robin sale en este libro (IV) pero se presenta en el V. Los libros se leen por separado, pero la Navidad ya la trata como amiga conocida. Decisión pendiente del autor.
+- Continuidad: Robin sale en este libro (IV), ya publicado, pero el V cuenta su llegada al jardín. Solución propuesta, sin tocar el IV: ajustar los dos primeros textos del V para que Robin ya viviera en el jardín desde el invierno. Pendiente de OK del autor.
 
 ## Volumen V · «Lúa y Robin, la más pequeña» (`libro-lua5/`)
 - Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
