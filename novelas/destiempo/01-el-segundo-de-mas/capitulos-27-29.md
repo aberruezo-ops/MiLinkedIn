@@ -370,7 +370,7 @@ Se encogió de hombros. Tenía los ojos rojos.
 
 Se fue antes de que yo pudiera contestar. Mejor. No habría sabido.
 
-Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo y los tres días de expulsión que le tocaban justo esa semana. Había venido igual. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el callejón del polígono casi no nos habíamos hablado.
+Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el callejón del polígono casi no nos habíamos hablado.
 
 Bajaron la caja con cuerdas. Yo miraba la madera y pensaba una tontería: que dentro no cabía. Que unas manos como las suyas no podían caber en algo tan estrecho.
 

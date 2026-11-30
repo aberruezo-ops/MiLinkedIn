@@ -385,7 +385,7 @@ Nora había venido, como dijo por teléfono. Antes de saludar me dio una página
 
 Me guardé el papel al lado del cronómetro.
 
-Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
+Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasaron los días, que es lo peor que puede pasar cuando esperas algo.
 
 El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
 
@@ -402,8 +402,6 @@ Miré el polvo de sus zapatillas. Ella vio que lo miraba. No lo explicó.
 «¿Qué llevas en la mano?».
 
 Apretó más el puño. Mi abuelo, desde el banco, dejó la pinza y se puso a mirar un reloj que no tenía nada que mirar, para no estar.
-
-«Todavía no, Edu».
 
 «Es la segunda vez», dije. «La goma de la geoda y el oculista».
 
@@ -454,6 +452,8 @@ Cuando terminé, se quedó un rato mirándome el mechón.
 Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.
 
 Esa misma noche la pulsera me recordó la cita: dos días.
+
+---
 
 ### 26. Una nave sin cartel
 
