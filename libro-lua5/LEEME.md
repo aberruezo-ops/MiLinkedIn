@@ -1,8 +1,8 @@
-# Lúa y la Navidad (libro 5 de la serie)
+# Lúa y Robin, la más pequeña (libro 5 de la serie)
 
-Interior: `interior-KDP.pdf` (80 páginas, 8,5 x 11 in, sin sangrado). Cubierta en acuarela aplanada a 300 ppp: `cubierta-KDP-papel-blanco.pdf` (17,43 x 11,25 in) y `cubierta-KDP-papel-crema.pdf` (17,45 x 11,25 in).
+Interior: `interior-KDP.pdf` (80 páginas, 8,5 x 11 in, sin sangrado). Cubierta en acuarela aplanada a 300 ppp: `cubierta-KDP-papel-blanco.pdf` (17,43 x 11,25 in) y `cubierta-KDP-papel-crema.pdf` (17,45 x 11,25 in). `portada-frontal.jpg` es la portada sola.
 
-Textos de las escenas en `escenas.py` (TEXTOS). El bicho escondido es Rojillo, el petirrojo. Portadilla, guía, actividades, pasatiempos y cubierta en `libro.py`. Regenerar:
+Textos de las escenas en `escenas.py` (TEXTOS). Robin se dibuja con `kind='robin'` en `animales.py` (mancha en ojo y oreja izquierdos y en el lomo, lengüita al sonreír). Portadilla, guía, actividades, pasatiempos y cubierta en `libro.py`. Regenerar:
 
     python3 libro.py && node render.js && node aplanar_cubierta.js && python3 aplanar_cubierta.py
 

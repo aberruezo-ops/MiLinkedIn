@@ -1,14 +1,14 @@
-# Libro 5: "Lúa y la Navidad". Genera interior.html y portada.html (cubierta KDP).
+# Libro 5: "Lúa y Robin, la más pequeña". Genera interior.html y portada.html (cubierta KDP).
 import os
 import animales as A
 import pasatiempos as P
 from base import *
-from escenas import SCENES, TEXTOS, HIDDEN, csit, robin, abeto, regalo, luces, copos, nieve, zzz, musgo, mesa
-from animales import bird
+from escenas import SCENES, TEXTOS, HIDDEN, csit, robin, acorn, wall, cesta, hilo, sniff
+from jardin import snail
 
 # ---- datos editables ---------------------------------------------------
-TITULO = 'Lúa y la Navidad'
-SUBTITULO = 'Un cuento para colorear sobre dar, compartir y no dejar a nadie solo'
+TITULO = 'Lúa y Robin, la más pequeña'
+SUBTITULO = 'Un cuento para colorear sobre ser pequeño, ser independiente y dejarse querer'
 VOLUMEN = 'Volumen V'
 AUTOR = 'Alex Berruezo'
 CREDITO = AUTOR               # linea de la portadilla (ver ESTADO-LUA.md: decision pendiente sobre "ilustraciones")
@@ -21,14 +21,16 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 
 
 def pagina_titulo():
-    s = moon(650, 80, 40) + star(100, 90, 16) + star(250, 150, 12) + twinkle(480, 60, 1.0) + cloud(60, 160, 130) + hill(640, 750, 740, 18) + nieve(20, 740, 640)
-    s += abeto(375, 640, 0.95)
-    s += csit(130, 715, 0.75, mood='joy') + robin(250, 715, 0.5, 'happy') + hera_sit(560, 722, 0.7, 'smile') + csit(660, 705, 0.5, mood='mischief', kind='raspi')
-    s += regalo(330, 720, 0.5) + regalo(430, 725, 0.4) + copos([(80, 300), (700, 300), (200, 420), (560, 440)], 1.3)
+    s = sun(90, 95, 38) + cloud(540, 40, 140) + cloud(250, 120, 100) + hill(640, 750, 740, 18)
+    s += wall(0, 330, 640, 100)
+    s += robin(175, 540, 0.42, 'smile')
+    s += flower(70, 700, 1.0) + flower(690, 700, 0.9) + grass(300, 700)
+    s += csit(430, 715, 0.8, mood='happy') + hera_sit(580, 722, 0.7, 'smile') + csit(690, 705, 0.5, mood='mischief', kind='raspi')
+    s += robin(300, 715, 0.5, 'happy') + butterfly(520, 330, 0.7) + snail(110, 735, 0.7)
     return pag(f'''
 <div class="center" style="margin-top:.05in">
   <p style="margin:0 0 .04in;font-family:Fraunces;font-weight:700;font-size:15pt;letter-spacing:.18em;text-transform:uppercase">{VOLUMEN} de la serie Lúa</p>
-  <h1 style="font-size:55pt;line-height:1.05;-webkit-text-stroke:2px #111;color:#fff">Lúa y<br>la Navidad</h1>
+  <h1 style="font-size:55pt;line-height:1.05;-webkit-text-stroke:2px #111;color:#fff">Lúa y Robin,<br>la más pequeña</h1>
   <p style="font-family:Fraunces;font-weight:600;font-style:italic;font-size:16pt;margin:.14in 0 0">{SUBTITULO}</p>
 </div>
 <div class="art" style="margin-top:.1in">{svg(s, '0 0 750 740')}</div>
@@ -38,31 +40,30 @@ def pagina_titulo():
 def pagina_guia1():
     return pag(f'''<div class="note">
 <h2>Para las familias</h2>
-<p>La Navidad es una época llena de ilusión, y también de comparaciones, prisas y ausencias. Este cuento habla de lo que de verdad se queda: dar con cariño, aunque sea poco, y hacer sitio a quien está solo. Se puede leer en diciembre o en cualquier época del año.</p>
+<p>Este cuento habla de dos cosas que a veces chocan: querer hacerlo todo solo y necesitar a los demás. Robin es muy pequeña y muy independiente, y los mayores a su alrededor tienen una tentación enorme: hacérselo todo. El libro enseña que se puede ayudar sin quitar, y pedir ayuda sin perder la independencia.</p>
 <h3>Lo que trabaja cada personaje</h3>
 <ul>
-<li><b>Lúa</b> quiere hacer un regalo a cada amigo y se compara con los regalos enormes que ve. Aprende que un regalo no vale por lo que mide.</li>
-<li><b>Robin</b> consuela a Lúa desde su tamaño: lo pequeño se quiere mucho.</li>
-<li><b>Raspi</b> y <b>Neu</b> regalan lo que saben hacer: un dibujo a escondidas y una función de risas.</li>
-<li><b>Hera</b> pone palabras a lo importante, sin sermones.</li>
-<li><b>Trébol</b> está sola esta noche. La escena abre la conversación sobre quien no tiene con quién celebrar.</li>
-<li><b>Tilo</b> duerme. Los erizos hibernan en invierno y no hay que despertarlos: cuidar a veces es dejar descansar.</li>
+<li><b>Robin</b> es menuda, orgullosa y encantadora. Dice «yo sola» muchas veces. Aprende que ser independiente no es no tener a nadie: es decidir ella cuándo y cómo.</li>
+<li><b>Lúa</b> observa antes de ayudar. Ofrece su compañía sin hacerle el trabajo.</li>
+<li><b>Raspi</b> ofrece ayuda con las mejores intenciones, y descubre que ser grande no sirve para todo.</li>
+<li><b>Neu</b> pregunta por los colmillos de Robin con curiosidad y sin burla. Las diferencias se pueden preguntar con cariño.</li>
+<li><b>Hera</b> pone palabras a lo que pasa: ayudar no es quitar lo del otro, es hacerlo juntos.</li>
 </ul>
 <h3>Cuatro ideas que se repiten</h3>
 <ul>
-<li><b>Los mejores regalos se hacen con cariño.</b> El tiempo y la atención también son regalos.</li>
-<li><b>Compararse duele.</b> Siempre hay alguien con algo más grande. Lo que importa es lo que quiere decir lo que das.</li>
-<li><b>Nadie se queda sin mesa.</b> Compartir lo que tenemos con quien está solo es el verdadero espíritu de estas fiestas.</li>
-<li><b>Cuidar también es respetar.</b> Dejar dormir a quien duerme es una forma de querer.</li>
+<li><b>Ser pequeño no es ser menos.</b> El tamaño no mide lo que vale alguien, ni lo que sabe hacer.</li>
+<li><b>Independiente no es sola.</b> Quien decide por sí misma también puede dejarse acompañar.</li>
+<li><b>Ayudar sin quitar.</b> Preguntar «¿quieres que te ayude?» antes de hacerlo es un gesto de respeto.</li>
+<li><b>Cada uno tiene su sitio.</b> Lo que no cabe en unos, cabe en otros.</li>
 </ul>
-<p>Cada familia celebra a su manera o no celebra, y hay Navidades con una silla vacía. El cuento trata del invierno, las luces y las ganas de estar juntos, y se puede adaptar a lo que vivís en casa.</p>
+<p>Robin tampoco tiene colmillos de arriba. En el cuento no es un problema ni un tema: es un rasgo suyo, contado con humor y naturalidad. Si tu hijo o hija tiene alguna particularidad física, puede ser una buena forma de hablar de ello.</p>
 <h3>Cómo usarlo, con 5 minutos al día</h3>
 <ol>
-<li>Leed una escena y preguntad: ¿qué siente Lúa? ¿Qué le diríais?</li>
-<li>Dejad que coloreen como quieran. El abeto puede ser verde, azul o de purpurina.</li>
-<li>Terminad con «Una estrella para ti»: escribid algo bonito a alguien.</li>
+<li>Leed una escena y preguntad: ¿qué siente Robin? ¿Y quien la mira?</li>
+<li>Dejad que coloreen como quieran. Robin puede ser blanca y negra, o de colores.</li>
+<li>Terminad con la página «Yo solo, con ayuda»: es la mejor forma de hablar de autonomía.</li>
 </ol>
-<p>En cada escena se esconde Rojillo, el petirrojo. ¡Buscadlo! Al final hay 20 páginas de pasatiempos, impresas por las dos caras: usad lápices o rotuladores finos.</p>
+<p>En cada escena se esconde Tato, el caracol. ¡Buscadlo! Al final hay 20 páginas de pasatiempos, impresas por las dos caras: usad lápices o rotuladores finos.</p>
 </div>''')
 
 
@@ -71,22 +72,21 @@ def pagina_guia2():
 <h2>Frases y preguntas</h2>
 <h3>Frases que ayudan</h3>
 <ul>
-<li>Si se compara con otros regalos: «Lo que has hecho tú tiene algo que nadie más puede regalar: eres tú».</li>
-<li>Si pide mucho: «¿Y qué podemos regalar nosotros con nuestras manos?».</li>
-<li>Si alguien está solo: «¿Le invitamos a venir con nosotros?».</li>
-<li>Si echa de menos a alguien que ya no está: «Se puede echar de menos y estar contentos a la vez».</li>
+<li>Si quiere hacerlo todo solo: «Me encanta cómo lo intentas. Si necesitas algo, dímelo».</li>
+<li>Si le ayudas y se enfada: «Perdona, me adelanté. La próxima vez te pregunto primero».</li>
+<li>Si le dicen pequeño o pequeña: «Eres pequeña de tamaño. Lo que sabes hacer no tiene tamaño».</li>
+<li>Si pide ayuda y se siente mal: «Pedir ayuda y hacerlo tú pueden ir juntos».</li>
 </ul>
 <h3>Preguntas para conversar</h3>
 <ul>
-<li>¿Por qué se puso triste Lúa? ¿Te ha pasado alguna vez?</li>
-<li>¿Qué regaló cada amigo? ¿Cuál es el que más te gusta?</li>
-<li>¿Por qué no despertaron a Tilo? ¿Qué hicieron por él?</li>
-<li>¿Quién estaba solo en Nochebuena? ¿Qué hizo Lúa?</li>
-<li>¿A quién le harías tú una estrella con una frase bonita?</li>
+<li>¿Por qué quería Robin hacerlo todo sola? ¿A ti te pasa?</li>
+<li>¿Qué hizo Lúa para ayudar sin quitarle el trabajo?</li>
+<li>¿Quién podía entrar por la rendija? ¿Y quién no?</li>
+<li>¿Qué cosa sabes hacer tú que otros no saben?</li>
+<li>¿Hay algo que te gustaría hacer solo y aún no puedes? ¿Cómo podemos ayudarte sin hacértelo?</li>
 </ul>
 <h3>Cuándo buscar ayuda</h3>
 <p>Este libro es un apoyo para conversar en casa, no un tratamiento. Si tu hijo lleva semanas triste o muy retraído, evita ir al colegio o sufre burlas o agresiones repetidas, habla con su tutor o tutora y con su pediatra o un psicólogo infantil.</p>
-<p style="font-size:11.5pt">Lo que se cuenta de los erizos es cierto: hibernan en invierno y despertarlos les hace gastar fuerzas que necesitan. Si ves uno en el suelo de día en pleno invierno, o herido, avisa a un adulto: puede necesitar un centro de recuperación de fauna.</p>
 <div class="legal">© {ANIO} {AUTOR}. Todos los derechos reservados. Prohibida la reproducción total o parcial de esta obra sin permiso del autor. Primera edición. {VOLUMEN} de la serie «Lúa».</div>
 </div>''')
 
@@ -99,32 +99,32 @@ def pagina_personajes():
                        ('Raspi', 'la gata parda', 250, 703), ('Neu', 'la gata blanca', 500, 703)):
         s += f'<text x="{x}" y="{y}" {font(34, 700)} fill="#111">{n}</text><text x="{x}" y="{y + 28}" {font(19, 600)} fill="#111">{d}</text>'
     return pag(f'<div class="art">{svg(s, "0 0 750 760")}</div>'
-               f'<div class="txt"><p style="font-size:14pt">Y Nuez, Pipa, Trébol y Tilo, que duerme todo el invierno. Rojillo, el petirrojo, se esconde en cada escena. ¡Buscadlo!</p></div>')
+               f'<div class="txt"><p style="font-size:14pt">Y Nuez, la ardilla, y Tilo, el erizo. Tato, el caracol, se esconde en cada escena. ¡Buscadlo!</p></div>')
 
 
 def pagina_escena(i):
-    return pag(f'<div class="art">{svg(SCENES[i]() + bird(HIDDEN[i][0], HIDDEN[i][1], 0.3, "happy"), "0 0 750 780", marco=True)}</div><div class="txt">{PAW}<p>{TEXTOS[i]}</p></div>')
+    return pag(f'<div class="art">{svg(SCENES[i]() + snail(*HIDDEN[i], 0.45), "0 0 750 780", marco=True)}</div><div class="txt">{PAW}<p>{TEXTOS[i]}</p></div>')
 
 
 # ------------------------------------------------------------- actividades
-def pagina_regalos():
-    s = f'<text x="375" y="46" {font(34, 700)} fill="#111">Regalos que no se compran</text>'
-    for i, t in enumerate(('un abrazo', 'una canción', 'un dibujo')):
-        x = 25 + i * 245
-        s += f'<rect x="{x}" y="80" width="225" height="330" rx="22" fill="#fff" {ST} stroke-dasharray="2 12"/>'
-        s += regalo(x + 112, 330, 1.2) + f'<text x="{x + 112}" y="445" {font(28, 700)} fill="#111">{t}</text>'
-    return pag(f'<div class="art">{svg(s, "0 0 750 480")}</div>'
-               f'<div class="note"><p style="font-size:14pt;text-align:center"><b>Dibuja en cada cuadro cómo sería ese regalo.</b></p>'
-               f'<p style="font-family:Fraunces;font-weight:600;font-size:16pt;margin-top:.15in">Un regalo que quiero hacer con mis manos y para quién:</p>'
-               f'<div class="line"></div><div class="line"></div><div class="line"></div></div>')
+def pagina_solo():
+    s = f'<text x="375" y="46" {font(36, 700)} fill="#111">Yo solo, con ayuda</text>'
+    for x, t in ((25, 'Lo hago yo solo'), (390, 'Me ayudan')):
+        s += f'<rect x="{x}" y="80" width="335" height="400" rx="22" fill="#fff" {ST}/>'
+        s += f'<text x="{x + 167}" y="525" {font(26, 700)} fill="#111">{t}</text>'
+    s += robin(80, 470, 0.22, 'happy') + csit(640, 470, 0.2, mood='happy') + robin(700, 470, 0.14, 'smile')
+    return pag(f'<div class="art">{svg(s, "0 0 750 560")}</div>'
+               f'<div class="note"><p style="font-size:14pt;text-align:center"><b>Dibuja en cada cuadro algo que haces solo y algo en lo que te ayudan.</b></p>'
+               f'<p style="font-family:Fraunces;font-weight:600;font-size:16pt;margin-top:.15in">Algo que me gustaría aprender a hacer solo o sola:</p>'
+               f'<div class="line"></div><div class="line"></div></div>')
 
 
 def pagina_aprendizaje():
-    filas = [('lua', 'happy', 'Lúa aprendió que un regalo no vale por lo que mide.'),
-             ('robin', 'smile', 'Robin aprendió que lo pequeño también se quiere mucho.'),
-             ('raspi', 'mischief', 'Raspi aprendió a regalar con un dibujo hecho a escondidas.'),
-             ('neu', 'silly', 'Neu aprendió que una risa es un regalo.'),
-             ('hera', 'smile', 'Hera nos recordó que cuidar a veces es dejar dormir.')]
+    filas = [('lua', 'happy', 'Lúa aprendió a ayudar sin quitar lo de los demás.'),
+             ('robin', 'smile', 'Robin aprendió que puede ser independiente y tener amigas.'),
+             ('raspi', 'mischief', 'Raspi aprendió que ser grande no sirve para todo.'),
+             ('neu', 'silly', 'Neu aprendió a preguntar con cariño y sin burla.'),
+             ('hera', 'smile', 'Hera nos recordó que ayudar es hacerlo juntas.')]
     filas_html = ''
     for kind, mood, texto in filas:
         if kind == 'hera':
@@ -140,35 +140,44 @@ def pagina_aprendizaje():
                f'<p style="font-family:Fraunces;font-weight:600;font-size:16pt;margin-top:.12in">Y tú, ¿qué has aprendido?</p><div class="line"></div>')
 
 
-def pagina_estrella():
-    s = f'<text x="375" y="46" {font(36, 700)} fill="#111">Una estrella para ti</text>'
-    s += star(375, 330, 290) + f'<text x="375" y="330" {font(26, 600)} fill="#111">Escribe aquí algo bonito</text>'
-    s += star(70, 130, 30) + star(680, 130, 30) + star(70, 590, 22) + star(680, 590, 22)
-    return pag(f'<div class="art">{svg(s, "0 0 750 640")}</div>'
-               f'<div class="txt" style="text-align:left"><p style="font-size:15pt;font-family:Nunito;font-weight:700">Para: ____________________ &nbsp; De: ____________________</p>'
-               f'<p style="font-size:13pt;font-family:Nunito">Escribe una frase bonita para alguien, colorea la estrella y recórtala con un adulto.</p></div>')
-
-
-def pagina_arbol():
-    s = f'<text x="375" y="46" {font(36, 700)} fill="#111">Adorna el árbol</text>'
-    s += abeto(375, 640, 1.65, False)
-    for x, y in ((300, 460), (450, 430), (370, 330), (260, 540), (490, 540), (375, 230)):
-        s += f'<circle cx="{x}" cy="{y}" r="16" fill="#fff" {ST} stroke-dasharray="3 6"/>'
-    s += regalo(120, 640, 0.9) + regalo(640, 640, 0.9) + copos([(100, 200), (650, 220), (130, 350), (630, 400)], 1.4)
+def pagina_cabe():
+    s = f'<text x="375" y="46" {font(34, 700)} fill="#111">¿Quién cabe por la rendija?</text>'
+    s += f'<rect x="40" y="80" width="670" height="220" rx="12" fill="#fff" {ST}/>'
+    anchos = [40, 80, 120, 170]
+    xs = [110, 270, 430, 590]
+    for x, w in zip(xs, anchos):
+        s += f'<path d="M{x - w / 2},300 L{x - w / 2},{300 - 70} Q{x},{300 - 70 - w * .5} {x + w / 2},{300 - 70} L{x + w / 2},300 Z" fill="#fff" {ST}/>'
+        s += f'<circle cx="{x}" cy="335" r="9" fill="#fff" {ST}/>'
+    figs = [(robin(110, 640, 0.42, 'happy'), 110), (squirrel(270, 640, 0.7, 'happy'), 270), (csit(430, 640, 0.42, mood='mischief', kind='raspi'), 430), (hera_sit(595, 640, 0.5, 'smile'), 595)]
+    for f, x in figs:
+        s += f + f'<circle cx="{x}" cy="440" r="9" fill="#fff" {ST}/>'
     return pag(f'<div class="art">{svg(s, "0 0 750 660")}</div>'
-               f'<div class="txt"><p style="font-size:14pt;font-family:Nunito;font-weight:700">Dibuja luces, estrellas, bolas y regalos. Pon debajo los regalos que has hecho tú.</p></div>')
+               f'<div class="txt"><p style="font-size:13pt;font-family:Nunito;font-weight:700">Une cada amigo con una rendija por la que pueda pasar. Cada uno cabe en una distinta. Respuesta para adultos: lo que cabe por la más estrecha, cabe por todas; Hera solo cabe por la más ancha.</p></div>')
 
 
-def pagina_invierno():
-    s = f'<text x="375" y="46" {font(34, 700)} fill="#111">Cuida a los animales en invierno</text>'
-    s += bowl(150, 250, 2.0) + leaf_pile(375, 260, 1.4) + abeto(610, 260, 0.6, False)
-    s += bird(610, 250, 0.9, 'happy') if False else ''
-    tips = ['Pon un plato de agua y rompe el hielo si se congela.', 'A los pájaros, semillas y frutos secos sin sal. Nunca pan.',
-            'Deja un rincón con hojas secas y ramas: es casa para erizos y bichitos.', 'Si ves un erizo dormido, no lo toques ni lo despiertes.',
-            'Si ves uno herido, o en el suelo de día en pleno invierno, avisa a un adulto: puede necesitar un centro de recuperación de fauna.']
-    lis = ''.join(f'<li style="margin:.07in 0">{t}</li>' for t in tips)
-    return pag(f'<div class="art">{svg(s, "0 0 750 290")}</div><div class="note"><ul style="margin-top:.15in;font-size:15pt">{lis}</ul>'
-               f'<p style="font-size:12pt">Colorea los dibujos. Cuidar a los animales cuando hace frío también es un regalo.</p></div>')
+def pagina_hilo():
+    s = f'<text x="375" y="46" {font(36, 700)} fill="#111">Mi hilo de amigos</text>'
+    pts = [(375, 330), (130, 170), (620, 170), (130, 500), (620, 500)]
+    for (x, y) in pts[1:]:
+        s += hilo(375, 330, x, y, 20)
+    for i, (x, y) in enumerate(pts):
+        r = 90 if i == 0 else 70
+        s += f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" {ST}/>'
+    s += f'<text x="375" y="338" {font(26, 700)} fill="#111">Yo</text>'
+    s += heart(375, 590, 0.3)
+    return pag(f'<div class="art">{svg(s, "0 0 750 620")}</div>'
+               f'<div class="txt" style="text-align:left"><p style="font-size:14pt;font-family:Nunito;font-weight:700">Dibújate en el centro y dibuja a cuatro personas que te acompañan. Escribe sus nombres:</p><div class="line"></div></div>')
+
+
+def pagina_pequeno():
+    s = f'<text x="375" y="46" {font(34, 700)} fill="#111">Lo pequeño también cuenta</text>'
+    for i, t in enumerate(('una cosa pequeña', 'otra más pequeña', 'la más pequeña')):
+        x = 30 + i * 240
+        s += f'<rect x="{x}" y="90" width="220" height="{360 - i * 70}" rx="18" fill="#fff" {ST} stroke-dasharray="2 12"/>'
+        s += f'<text x="{x + 110}" y="{480 - i * 70}" {font(20, 700)} fill="#111">{t}</text>'
+    s += acorn(130, 540, 1.4) + snail(375, 580, 0.9) + sprout(620, 580, 0.9)
+    return pag(f'<div class="art">{svg(s, "0 0 750 620")}</div>'
+               f'<div class="txt" style="text-align:left"><p style="font-size:14pt;font-family:Nunito;font-weight:700">Dibuja tres cosas pequeñas que te gusten o que sean muy importantes. ¿Cuál es la más importante para ti?</p><div class="line"></div></div>')
 
 
 def pagina_diploma():
@@ -176,40 +185,38 @@ def pagina_diploma():
     s += f'<rect x="42" y="42" width="666" height="616" rx="20" fill="none" {ST} stroke-dasharray="3 12"/>'
     s += star(95, 100, 24) + star(655, 100, 24)
     s += outlined_text(375, 150, 'DIPLOMA', 80)
-    s += f'<text x="375" y="198" {font(24, 600)} fill="#111">de buen regalador o buena regaladora</text>'
+    s += f'<text x="375" y="198" {font(24, 600)} fill="#111">de amigo o amiga independiente</text>'
     s += f'<path d="M150,290 L600,290" {ST} stroke-width="4"/><text x="375" y="325" {font(21, 600)} fill="#111">(escribe aquí tu nombre)</text>'
-    prom = ['Haré regalos con mis manos y con mi cariño.', 'Haré sitio en mi mesa a quien esté solo.', 'Cuidaré a quien duerme y a quien tiene frío.']
+    prom = ['Haré solo lo que pueda y aceptaré ayuda si la necesito.', 'Ayudaré a los demás sin quitarles lo suyo.', 'Preguntaré con cariño y no me reiré de nadie.']
     for i, p in enumerate(prom):
-        s += star(100, 392 + i * 50, 13) + f'<text x="130" y="{399 + i * 50}" {font(23, 600, "start")} fill="#111">{p}</text>'
-    s += f'<g transform="translate(140,575) scale(.3)">{cat_head(.3, "joy")}</g><g transform="translate(610,575) scale(.3)">{cat_head(.3, "smile", 0, False, "robin")}</g>'
+        s += star(95, 392 + i * 50, 13) + f'<text x="122" y="{399 + i * 50}" {font(21, 600, "start")} fill="#111">{p}</text>'
+    s += f'<g transform="translate(140,575) scale(.3)">{cat_head(.3, "smile", 0, False, "robin")}</g><g transform="translate(610,575) scale(.3)">{cat_head(.3, "happy")}</g>'
     s += f'<path d="M230,610 L370,610 M390,610 L530,610" {ST} stroke-width="4"/><text x="300" y="640" {font(18, 600)} fill="#111">Mi firma</text><text x="460" y="640" {font(18, 600)} fill="#111">Un adulto que me quiere</text>'
     return pag(f'<div style="margin-top:.35in">{svg(s, "0 0 750 700")}</div>')
 
 
 def pasatiempos():
-    P.ADIV[1] = ('Blanca cae del cielo y no es de algodón. Cubre jardines, y si la tocas, está fría.', 'La nieve')
-    P.ADIV[4] = ('Tengo hojas verdes todo el año y en Navidad me llenan de luces, bolas y una estrella.', 'El abeto')
-    P.LIKE['hojas'] = lambda x, y: leaf_pile(x, y + 40, 0.75)
+    P.ADIV[1] = ('Soy pequeña y redonda, con sombrero marrón. La ardilla me guarda para el invierno.', 'La bellota')
     cast = [dict(name='Lúa', fig=lambda cx, g, s: csit(cx, g, s, mood='happy'), h=402, like='pez'),
             dict(name='Robin', fig=lambda cx, g, s: csit(cx, g, s, mood='smile', kind='robin'), h=402, like='ovillo'),
-            dict(name='Tilo', fig=lambda cx, g, s: tilo(cx, g, s, 'sleep'), h=250, like='hojas'),
+            dict(name='Hera', fig=lambda cx, g, s: hera_sit(cx, g, s, 'smile'), h=335, like='hueso'),
             dict(name='Nuez', fig=lambda cx, g, s: squirrel(cx, g, s, 'happy'), h=300, like='bellota')]
-    sombra_cast = [dict(name='Tilo', fig=lambda cx, g, s: tilo(cx, g, s, 'happy'), h=250),
+    sombra_cast = [dict(name='Robin', fig=lambda cx, g, s: csit(cx, g, s, mood='smile', kind='robin'), h=402),
                    dict(name='Hera', fig=lambda cx, g, s: hera_sit(cx, g, s, 'smile'), h=335),
                    dict(name='Nuez', fig=lambda cx, g, s: squirrel(cx, g, s, 'happy'), h=300),
                    dict(name='Pipa', fig=lambda cx, g, s: bird(cx, g, s, 'happy'), h=150)]
-    cfg = dict(cast=cast, sombra_cast=sombra_cast, hat_name='Lúa', words=['LUA', 'NAVIDAD', 'ESTRELLA', 'REGALO', 'TILO', 'NIEVE', 'LUCES', 'AMIGOS'],
+    cfg = dict(cast=cast, sombra_cast=sombra_cast, hat_name='Robin', words=['LUA', 'ROBIN', 'NEU', 'HERA', 'RASPI', 'NUEZ', 'BELLOTA', 'AMIGAS'],
                head_main=lambda cx, cy, s, mood: f'<g transform="translate({cx},{cy}) scale({s})">{cat_head(s, mood)}</g>',
-               head_hat=lambda cx, cy, s: f'<g transform="translate({cx},{cy}) scale({s})">{cat_head(s, "joy")}</g>',
+               head_hat=lambda cx, cy, s: f'<g transform="translate({cx},{cy}) scale({s})">{cat_head(s, "happy", 0, False, "robin")}</g>',
                hero_sit=lambda cx, g, s, mood: csit(cx, g, s, mood=mood),
-               story=[SCENES[0], SCENES[4], SCENES[10], SCENES[15]],
-               retos=['Haz un regalo con tus manos para alguien.', 'Escribe una frase bonita en una estrella de papel.', 'Invita a jugar o a merendar a alguien que esté solo.',
-                      'Canta un villancico, aunque desafines.', 'Ayuda a poner la mesa.', 'Da las gracias antes de comer.',
-                      'Pon un plato de agua para los animales.', 'Guarda un juguete para regalarlo a quien lo necesite.', 'Pide a una persona mayor que te cuente una historia.',
-                      'Da un abrazo largo a alguien que quieres.'],
+               story=[SCENES[0], SCENES[7], SCENES[11], SCENES[15]],
+               retos=['Haz tú solo algo que sueles pedir que te hagan.', 'Pregunta «¿quieres que te ayude?» antes de ayudar.', 'Pide ayuda con una frase educada.',
+                      'Busca algo pequeño y obsérvalo con calma.', 'Mide con tu mano algo muy pequeño.', 'Ayuda a alguien a hacer algo, sin hacérselo.',
+                      'Dile a alguien algo que hace muy bien.', 'Cuenta hasta diez antes de decir «yo solo».', 'Dibuja a un amigo mayor y a uno más pequeño que tú.',
+                      'Da las gracias a alguien que te ayudó.'],
                extra=dict(bee=bee, snail=snail, tin_can=tin_can, rocks=rocks, sprout=sprout, leaf=leaf))
     out = P.build(cfg, TITULO)
-    rep = {'Mandala del jardín': 'Mandala de nieve', 'Diez retos de jardín': 'Diez retos de Navidad',
+    rep = {'Mandala del jardín': 'Mandala de primavera', 'Diez retos de jardín': 'Diez retos de independencia',
            'Valen el jardín, el parque o un paseo.': 'Podéis hacerlos en casa, en el cole o en la calle.'}
     res = []
     for h in out:
@@ -223,8 +230,8 @@ def interior():
     p = [pagina_titulo(), BLANCO, pagina_guia1(), pagina_guia2(), pagina_personajes(), BLANCO]
     for i in range(len(SCENES)):
         p += [pagina_escena(i), BLANCO]
-    p += [pagina_regalos(), BLANCO, pagina_aprendizaje(), BLANCO, pagina_estrella(), BLANCO, pagina_arbol(), BLANCO,
-          pagina_invierno(), BLANCO, pagina_diploma(), BLANCO] + pasatiempos()
+    p += [pagina_solo(), BLANCO, pagina_aprendizaje(), BLANCO, pagina_cabe(), BLANCO, pagina_hilo(), BLANCO,
+          pagina_pequeno(), BLANCO, pagina_diploma(), BLANCO] + pasatiempos()
     assert len(p) == PAGINAS_TOTAL, len(p)
     return f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{TITULO}</title><style>{CSS}</style></head><body>{"".join(p)}</body></html>'
 
@@ -239,9 +246,9 @@ def _geom():
     return spine, Wi, Hi, u, Wu, Hu, sx, sw, sx + sw
 
 
-CONTRA = ['Volumen V de la serie Lúa', 'Lúa quiere hacer un regalo a cada amigo,', 'pero no tiene dinero ni tienda. Entre estrellas',
-          'de papel, un erizo que duerme todo el invierno', 'y una conejita que esta noche está sola,', 'descubre que el mejor regalo es compartir y',
-          'no dejar a nadie solo.', 'Con guía para familias.']
+CONTRA = ['Volumen V de la serie Lúa', 'Robin es blanca y negra, muy menuda, no tiene', 'colmillos de arriba y lo hace todo ella sola.',
+          'Hasta que las bellotas de Nuez ruedan bajo el', 'cobertizo, por una rendija donde solo cabe', 'alguien muy pequeña. Un cuento sobre ser',
+          'independiente, ser pequeña y dejarse querer.', 'Con guía para familias.']
 
 
 def _html(s, Wi, Hi, Wu, Hu):
@@ -258,11 +265,11 @@ def cubierta_acuarela():
     tinta, crema = '#3a2a1e', '#fffaf0'
     s = f'<image href="arte/contraportada-acuarela.jpg" x="0" y="0" width="{sx}" height="{Hu}" preserveAspectRatio="xMidYMid slice"/>'
     s += f'<image href="arte/portada-acuarela.jpg" x="{fx}" y="0" width="{Wu - fx}" height="{Hu}" preserveAspectRatio="xMidYMid slice"/>'
-    s += f'<rect x="{sx}" y="0" width="{sw}" height="{Hu}" fill="#a8322d"/>'
+    s += f'<rect x="{sx}" y="0" width="{sw}" height="{Hu}" fill="#c9a8d4"/>'
     halo = f'stroke="{crema}" stroke-width="10" stroke-opacity=".85" paint-order="stroke" stroke-linejoin="round"'
     s += f'<text x="{cx0}" y="120" font-family="Fraunces" font-weight="700" font-size="30" fill="{tinta}" {halo} text-anchor="middle" letter-spacing="9">VOLUMEN V</text>'
-    s += f'<text x="{cx0}" y="222" font-family="Fraunces" font-weight="700" font-size="96" fill="{tinta}" {halo} text-anchor="middle">Lúa y</text>'
-    s += f'<text x="{cx0}" y="318" font-family="Fraunces" font-weight="700" font-size="96" fill="#a8322d" {halo} text-anchor="middle">la Navidad</text>'
+    s += f'<text x="{cx0}" y="222" font-family="Fraunces" font-weight="700" font-size="96" fill="{tinta}" {halo} text-anchor="middle">Lúa y Robin,</text>'
+    s += f'<text x="{cx0}" y="318" font-family="Fraunces" font-weight="700" font-size="84" fill="#b5562b" {halo} text-anchor="middle">la más pequeña</text>'
     s += f'<rect x="{cx0 - 285}" y="342" width="570" height="48" rx="24" fill="{crema}" fill-opacity=".9"/>'
     s += f'<text x="{cx0}" y="374" font-family="Fraunces" font-weight="600" font-size="23" text-anchor="middle" fill="{tinta}">Para colorear · 4 a 8 años · Con guía para familias</text>'
     s += f'<rect x="{cx0 - 170}" y="968" width="340" height="56" rx="28" fill="{crema}" fill-opacity=".88"/>'

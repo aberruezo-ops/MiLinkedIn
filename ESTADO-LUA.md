@@ -20,18 +20,19 @@ Cuentos para colorear de 4 a 8 años, firmados como Alex Berruezo. Descripción 
 - Pendiente: que el autor lea y apruebe el cuento; decidir el crédito de la portadilla (ahora solo pone «Alex Berruezo»).
 - Regenerar: `python3 libro.py && node render.js && node aplanar_cubierta.js && python3 aplanar_cubierta.py`.
 
-## Volumen IV · «Lúa y Robin, la más pequeña» (`libro-lua4/`)
-- Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
-- Personaje nuevo: Robin (`kind='robin'` en `animales.py`). Bicho escondido: Tato, el caracol.
-- Pendiente: que el autor lea y apruebe el cuento; confirmar que Robin es de pelo corto (se supuso); volúmenes V y VI, todavía sin escribir.
-
-## Volumen V · «Lúa y la Navidad» (`libro-lua5/`)
+## Volumen IV · «Lúa y la Navidad» (`libro-lua4/`)
 - Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
 - Bicho escondido: Rojillo, el petirrojo. Tilo aparece dormido (los erizos hibernan; la guía lo explica).
-- Pendiente: que el autor lea y apruebe el cuento. Para una Navidad es mejor publicarlo antes de mediados de noviembre, así que si no entra este año, dejarlo para el siguiente. Volumen VI, todavía sin escribir.
+- Pendiente: que el autor lea y apruebe el cuento. Para una Navidad es mejor publicarlo antes de mediados de noviembre, así que si no entra este año, dejarlo para el siguiente.
+- Ojo con la continuidad: Robin sale en este libro (IV) pero se presenta en el V. Los libros se leen por separado, pero la Navidad ya la trata como amiga conocida. Decisión pendiente del autor.
+
+## Volumen V · «Lúa y Robin, la más pequeña» (`libro-lua5/`)
+- Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
+- Personaje nuevo: Robin (`kind='robin'` en `animales.py`). Bicho escondido: Tato, el caracol.
+- Pendiente: que el autor lea y apruebe el cuento; confirmar que Robin es de pelo corto (se supuso); volumen VI, todavía sin escribir.
 
 ## Personajes
-Lúa, gatita gris. Raspi, gata parda atigrada. Neu, gata blanca de pelo corto. Hera, labradora color chocolate con el hocico canoso y collar rojo. Tilo, erizo (volumen III). Robin, gatita blanca y negra muy menuda, de pelo corto, mancha negra en el ojo y la oreja izquierdos y en el lomo, sin colmillos de arriba (volumen IV). Tato, caracol escondido (IV).
+Lúa, gatita gris. Raspi, gata parda atigrada. Neu, gata blanca de pelo corto. Hera, labradora color chocolate con el hocico canoso y collar rojo. Tilo, erizo (volumen III). Robin, gatita blanca y negra muy menuda, de pelo corto, mancha negra en el ojo y la oreja izquierdos y en el lomo, sin colmillos de arriba (se presenta en el volumen V). Tato, caracol escondido (V).
 
 ## Preferencias del autor
 Español, tono conversacional y directo, sin rayas «—» ni iconos. Decir siempre la verdad y avisar del coste en créditos. No afirmar que lo hecho con IA es humano.

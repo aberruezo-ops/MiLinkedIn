@@ -162,63 +162,15 @@ Volumen III de la serie Lúa. Se puede leer sin haber leído los anteriores.
 
 **Precio:** 8,99 €
 
-## Volumen IV: Lúa y Robin, la más pequeña
+## Volumen IV: Lúa y la Navidad
 
-- Título: Lúa y Robin, la más pequeña
-- Subtítulo: Cuento para colorear sobre ser pequeño, ser independiente y dejarse querer. Con pasatiempos y guía para familias. De 4 a 8 años
+- Título: Lúa y la Navidad
+- Subtítulo: Cuento para colorear sobre dar, compartir y no dejar a nadie solo. Con pasatiempos y guía para familias. De 4 a 8 años
 - Serie: Lúa  ·  Número: 4  ·  Edición: 1
 - Autor: Alex Berruezo
 - Páginas: 80
 - Manuscrito: `libro-lua4/interior-KDP.pdf`
 - Cubierta: `libro-lua4/cubierta-KDP-papel-blanco.pdf` (o `-papel-crema.pdf`)
-
-**Descripción** (pegar tal cual)
-
-Robin es blanca y negra, muy menuda, no tiene colmillos de arriba y lo hace todo ella sola. Sube al cesto sola, bebe agua sola y no deja que nadie le eche una pata. Es independiente, y es monísima.
-
-Hasta que un día las bellotas de Nuez ruedan bajo el cobertizo, por una rendija tan estrecha que no cabe nadie. Nadie, salvo alguien muy pequeña. Robin tendrá que decidir si entra a oscuras, y descubrirá que ser independiente no es hacerlo todo sola: es elegir cuándo y cómo, y que los amigos pueden sujetar el hilo sin hacerte el trabajo.
-
-Un cuento para colorear con muy poco texto, para leer y pintar en familia. Lúa, Hera, Raspi y Neu acompañan a Robin, y Tilo, el erizo, echa una mano con su nariz.
-
-Dentro encontrarás:
-- 21 escenas para colorear con una historia de final feliz
-- Tato, el caracol, escondido en cada escena
-- Actividades para hablar de autonomía, de tamaños y de ayudar sin quitar
-- 20 páginas de pasatiempos: laberinto, sopa de letras, diferencias, sudoku de dibujos, mandala y más
-- Guía para madres, padres y docentes con frases y preguntas para conversar
-- Diploma de amigo o amiga independiente
-
-Un libro para hablar de ser pequeño sin ser menos, de la autonomía y de pedir ayuda sin perderla.
-
-Volumen IV de la serie Lúa. Se puede leer sin haber leído los anteriores.
-
-**Palabras clave** (una por casilla)
-
-1. cuentos con valores autonomía independencia niños
-2. libro infantil gatitos animales ardilla bellotas
-3. actividades niños laberintos sopa de letras
-4. regalo niño niña 5 6 7 años cumpleaños
-5. educación emocional infantil autoestima
-6. cuento sobre el tamaño y la diferencia física
-7. cuento de gatos y perros para niños pequeños
-
-**Categorías** (hasta tres)
-
-- Libros infantiles > Libros de actividades > Colorear
-- Libros infantiles > Animales > Gatos
-- Libros infantiles > Temas sociales > Autoestima (o Amistad, si aparece)
-
-**Precio:** 8,99 €
-
-## Volumen V: Lúa y la Navidad
-
-- Título: Lúa y la Navidad
-- Subtítulo: Cuento para colorear sobre dar, compartir y no dejar a nadie solo. Con pasatiempos y guía para familias. De 4 a 8 años
-- Serie: Lúa  ·  Número: 5  ·  Edición: 1
-- Autor: Alex Berruezo
-- Páginas: 80
-- Manuscrito: `libro-lua5/interior-KDP.pdf`
-- Cubierta: `libro-lua5/cubierta-KDP-papel-blanco.pdf` (o `-papel-crema.pdf`)
 
 **Descripción** (pegar tal cual)
 
@@ -238,7 +190,7 @@ Dentro encontrarás:
 
 Un libro para hablar de regalos que no se compran, de compararse con los demás y de no dejar a nadie solo en Navidad.
 
-Volumen V de la serie Lúa. Se puede leer sin haber leído los anteriores.
+Volumen IV de la serie Lúa. Se puede leer sin haber leído los anteriores.
 
 **Palabras clave** (una por casilla)
 
@@ -258,7 +210,55 @@ Volumen V de la serie Lúa. Se puede leer sin haber leído los anteriores.
 
 **Precio:** 8,99 €
 
-## Nota sobre el volumen V
+## Volumen V: Lúa y Robin, la más pequeña
+
+- Título: Lúa y Robin, la más pequeña
+- Subtítulo: Cuento para colorear sobre ser pequeño, ser independiente y dejarse querer. Con pasatiempos y guía para familias. De 4 a 8 años
+- Serie: Lúa  ·  Número: 5  ·  Edición: 1
+- Autor: Alex Berruezo
+- Páginas: 80
+- Manuscrito: `libro-lua5/interior-KDP.pdf`
+- Cubierta: `libro-lua5/cubierta-KDP-papel-blanco.pdf` (o `-papel-crema.pdf`)
+
+**Descripción** (pegar tal cual)
+
+Robin es blanca y negra, muy menuda, no tiene colmillos de arriba y lo hace todo ella sola. Sube al cesto sola, bebe agua sola y no deja que nadie le eche una pata. Es independiente, y es monísima.
+
+Hasta que un día las bellotas de Nuez ruedan bajo el cobertizo, por una rendija tan estrecha que no cabe nadie. Nadie, salvo alguien muy pequeña. Robin tendrá que decidir si entra a oscuras, y descubrirá que ser independiente no es hacerlo todo sola: es elegir cuándo y cómo, y que los amigos pueden sujetar el hilo sin hacerte el trabajo.
+
+Un cuento para colorear con muy poco texto, para leer y pintar en familia. Lúa, Hera, Raspi y Neu acompañan a Robin, y Tilo, el erizo, echa una mano con su nariz.
+
+Dentro encontrarás:
+- 21 escenas para colorear con una historia de final feliz
+- Tato, el caracol, escondido en cada escena
+- Actividades para hablar de autonomía, de tamaños y de ayudar sin quitar
+- 20 páginas de pasatiempos: laberinto, sopa de letras, diferencias, sudoku de dibujos, mandala y más
+- Guía para madres, padres y docentes con frases y preguntas para conversar
+- Diploma de amigo o amiga independiente
+
+Un libro para hablar de ser pequeño sin ser menos, de la autonomía y de pedir ayuda sin perderla.
+
+Volumen V de la serie Lúa. Se puede leer sin haber leído los anteriores.
+
+**Palabras clave** (una por casilla)
+
+1. cuentos con valores autonomía independencia niños
+2. libro infantil gatitos animales ardilla bellotas
+3. actividades niños laberintos sopa de letras
+4. regalo niño niña 5 6 7 años cumpleaños
+5. educación emocional infantil autoestima
+6. cuento sobre el tamaño y la diferencia física
+7. cuento de gatos y perros para niños pequeños
+
+**Categorías** (hasta tres)
+
+- Libros infantiles > Libros de actividades > Colorear
+- Libros infantiles > Animales > Gatos
+- Libros infantiles > Temas sociales > Autoestima (o Amistad, si aparece)
+
+**Precio:** 8,99 €
+
+## Nota sobre el volumen IV
 
 Es un libro de Navidad. Para vender este año hay que subirlo cuanto antes, pero KDP tarda hasta 72 horas en revisarlo. Si no llega a tiempo, déjalo programado para finales de octubre del año que viene.
 

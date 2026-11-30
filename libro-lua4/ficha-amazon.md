@@ -5,8 +5,8 @@
 | Campo de KDP | Qué poner |
 |---|---|
 | Idioma | Español |
-| Título | Lúa y Robin, la más pequeña |
-| Subtítulo | Cuento para colorear sobre ser pequeño, ser independiente y dejarse querer. Con pasatiempos y guía para familias. De 4 a 8 años |
+| Título | Lúa y la Navidad |
+| Subtítulo | Cuento para colorear sobre dar, compartir y no dejar a nadie solo. Con pasatiempos y guía para familias. De 4 a 8 años |
 | Serie | Lúa |
 | Número en la serie | 4 |
 | Edición | 1 |
@@ -21,52 +21,52 @@
 | Contenido generado con IA | Sí. Texto: asistido por IA. Imágenes: generadas con IA (interior dibujado con código por un asistente de IA, cubierta con Higgsfield) |
 
 ## Subtítulo, alternativas
-1. **Cuento para colorear sobre ser pequeño, ser independiente y dejarse querer. Con pasatiempos y guía para familias. De 4 a 8 años** (recomendado)
-2. Un cuento para colorear sobre ser pequeño, ser independiente y dejarse querer (el que lleva el libro dentro)
-3. Cuento para colorear con 20 pasatiempos sobre autonomía, tamaño y amistad. Niños de 4 a 8 años
+1. **Cuento para colorear sobre dar, compartir y no dejar a nadie solo. Con pasatiempos y guía para familias. De 4 a 8 años** (recomendado)
+2. Un cuento de Navidad para colorear sobre dar, compartir y no dejar a nadie solo (el que lleva el libro dentro)
+3. Cuento de Navidad para colorear con 20 pasatiempos sobre regalos hechos a mano y amistad. Niños de 4 a 8 años
 
 ## Descripción
 
-Robin es blanca y negra, muy menuda, no tiene colmillos de arriba y lo hace todo ella sola. Sube al cesto sola, bebe agua sola y no deja que nadie le eche una pata. Es independiente, y es monísima.
+Lúa quiere hacer un regalo a cada amigo. Pero es una gata: no tiene dinero, ni tienda, ni lazos.
 
-Hasta que un día las bellotas de Nuez ruedan bajo el cobertizo, por una rendija tan estrecha que no cabe nadie. Nadie, salvo alguien muy pequeña. Robin tendrá que decidir si entra a oscuras, y descubrirá que ser independiente no es hacerlo todo sola: es elegir cuándo y cómo, y que los amigos pueden sujetar el hilo sin hacerte el trabajo.
+Con papel, lápiz de cera y mucho cariño, recorta una estrella para cada uno con algo bonito escrito. Pero cuando oye hablar de regalos enormes, más grandes que Hera, se siente muy pequeña. Hasta que llega una conejita que esta Nochebuena está sola, y Lúa descubre lo que de verdad importa: hacer sitio en la mesa, regalar con las manos y cuidar a quien duerme. Como Tilo, el erizo, que hiberna todo el invierno y al que nadie despierta.
 
-Un cuento para colorear con muy poco texto, para leer y pintar en familia. Lúa, Hera, Raspi y Neu acompañan a Robin, y Tilo, el erizo, echa una mano con su nariz.
+Un cuento para colorear con muy poco texto, para leer y pintar en familia en Navidad o en cualquier época del año.
 
 Dentro encontrarás:
 - 21 escenas para colorear con una historia de final feliz
-- Tato, el caracol, escondido en cada escena
-- Actividades para hablar de autonomía, de tamaños y de ayudar sin quitar
+- Rojillo, el petirrojo, escondido en cada escena
+- Actividades para regalar con las manos, escribir una estrella con una frase bonita, adornar el árbol y cuidar a los animales en invierno
 - 20 páginas de pasatiempos: laberinto, sopa de letras, diferencias, sudoku de dibujos, mandala y más
 - Guía para madres, padres y docentes con frases y preguntas para conversar
-- Diploma de amigo o amiga independiente
+- Diploma de buen regalador o buena regaladora
 
-Un libro para hablar de ser pequeño sin ser menos, de la autonomía y de pedir ayuda sin perderla.
+Un libro para hablar de regalos que no se compran, de compararse con los demás y de no dejar a nadie solo en Navidad.
 
 Volumen IV de la serie Lúa. Se puede leer sin haber leído los anteriores.
 
 ## 7 palabras clave
 No repiten palabras del título ni del subtítulo. Máximo 50 caracteres por casilla.
 
-1. cuentos con valores autonomía independencia niños
-2. libro infantil gatitos animales ardilla bellotas
+1. libro navideño infantil cuentos con valores
+2. regalo niño niña 5 6 7 años cumpleaños
 3. actividades niños laberintos sopa de letras
-4. regalo niño niña 5 6 7 años cumpleaños
-5. educación emocional infantil autoestima
-6. cuento sobre el tamaño y la diferencia física
-7. cuento de gatos y perros para niños pequeños
+4. cuentos de gatos y animales para niños pequeños
+5. educación emocional infantil generosidad
+6. cuentos de invierno con nieve luces y estrellas
+7. libro infantil erizo petirrojo animales del bosque
 
-Comprueba cada una en el buscador de amazon.es antes de guardarla: si Amazon la autocompleta, es que la gente la busca.
+Comprueba cada una en el buscador de amazon.es antes de guardarla.
 
 ## Categorías (KDP deja elegir tres)
 - Libros infantiles › Libros de actividades › Colorear
+- Libros infantiles › Fiestas y celebraciones › Navidad
 - Libros infantiles › Animales › Gatos
-- Libros infantiles › Temas sociales › Autoestima (o Amistad, si aparece)
 
 ## Precio
-8,99 €, igual que los volúmenes II y III (mismas 80 páginas). Comprueba la regalía exacta en la calculadora de KDP.
+8,99 €, igual que el resto de la serie (80 páginas). Para un libro de Navidad, lo ideal es publicarlo antes de mediados de noviembre.
 
 ## Notas
-- Robin: gatita blanca y negra, muy menuda, de pelo corto, con una mancha negra en el ojo y la oreja izquierdos y otra en el lomo, sin colmillos de arriba. En las ilustraciones se ve con la lengüita asomando.
+- Lo que se cuenta de los erizos es cierto: hibernan en invierno y despertarlos les hace gastar fuerzas. La guía lo explica y pide avisar a un adulto si se ve uno herido o en el suelo de día en pleno invierno.
 - No pongas en la ficha que el libro "trata" o "cura" nada.
-- La portadilla solo dice "Alex Berruezo", sin "Texto e ilustraciones". Decisión pendiente del autor sobre cómo acreditar la serie (variable `CREDITO` en `libro.py`).
+- La portadilla solo dice "Alex Berruezo", sin "Texto e ilustraciones". Decisión pendiente del autor.
