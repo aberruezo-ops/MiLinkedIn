@@ -160,7 +160,7 @@ Apretó otra vez. Lo agitó. Me miró con los labios de un color que no era el s
 
 Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y un calcetín, porque al repartidor se le había salido un zapato.
 
-No había adónde correr. Bruno no podía y Nora no se tenía en pie. Yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta la farmacia de la rotonda, la de la cruz verde que había contado al venir. Doscientos veinticinco minutos. No iba a despertar.
+No había adónde correr. Bruno no podía y Nora no se tenía en pie. Yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta la farmacia de la esquina, la de la cruz verde que había contado al venir. Doscientos veinticinco minutos. No iba a despertar.
 
 Entonces me acordé del autobús de Garrucha. De la pulsera diciendo SIN SEÑAL mientras yo sumaba matrículas.
 
@@ -170,7 +170,7 @@ Nora lo entendió a la primera. «Ventanas», susurró, con los ojos clavados en
 
 Bruno no podía hablar. Le cogí la mano y le fui dando golpecitos en la palma con el dedo, uno, dos, tres, y él movía los labios con cada golpe, sin aire, contándolos. Yo me agarré a la matrícula del coche sin ruedas. La sumé, la multipliqué, le di la vuelta y la volví a sumar. Noté la puerta muy cerca, a un palmo, y no la abrí.
 
-En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también.
+En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también. A Nora no la habían encontrado nunca.
 
 Salieron los cuatro y se quedaron en la boca del cierre con la cabeza ladeada, esperando. El del chaleco miró los contenedores, el coche sin ruedas, a nosotros. Estábamos a tres metros. Nos miró igual que se mira una pared.
 
@@ -200,7 +200,7 @@ Llegó hasta nosotros y se agachó con un crujido de rodillas. Miró a Bruno, qu
 
 «Dadme la mano. Los tres».
 
-Se la di. Bruno puso la suya encima, Nora la suya. Las manos de mi abuelo eran enormes y ásperas y estaban calientes. Demasiado. Olían a aceite de relojes y a jabón Lagarto, y el pulgar le temblaba encima del mío.
+Sabía lo que costaba. Lo había visto en don Nicanor, en su silla. Bruno se moría. Se la di. Bruno puso la suya encima, Nora la suya. Las manos de mi abuelo eran enormes y ásperas y estaban calientes. Demasiado. Olían a aceite de relojes y a jabón Lagarto, y el pulgar le temblaba encima del mío.
 
 «Medio minuto», dijo. «No da para más. Lo que tengas que hacer, hazlo deprisa».
 
@@ -224,13 +224,13 @@ Bruno cogió aire. Un aire entero, con ruido. Otro. Nora se puso de pie sola, se
 
 A mí no me dolía la cabeza. No me pitaban los oídos. Mi cuerpo lo entendió antes que yo: aquel tiempo no era mío. Alguien lo estaba pagando.
 
-Pero en cuanto volviera el ruido, Bruno volvería a ahogarse. Y la farmacia de la rotonda estaba a doscientos metros.
+Pero en cuanto volviera el ruido, Bruno volvería a ahogarse. Y la farmacia de la esquina estaba a cincuenta metros.
 
 Corrí.
 
-Callejón abajo, por la calle, entre la gente quieta. Un hombre con una caja. Una señora con un carro. Una moto con el humo del tubo de escape colgado en el aire, como un algodón. Iba contando los pasos, porque cuento todo, y la cruz verde de la farmacia estaba encendida y no parpadeaba. Dentro, la farmacéutica tenía una caja de pastillas a medio camino entre la estantería y el mostrador. Detrás de ella, en un cajón abierto, había un inhalador azul igual que el de Bruno. Lo cogí, dejé en el mostrador los cinco euros que llevaba y el ticket del autobús con el nombre de Bruno escrito por detrás, para que nadie pensara que era un robo, y volví corriendo.
+Callejón abajo, hasta la esquina, entre la gente quieta. Un hombre con una caja. Una señora con un carro. Una moto con el humo del tubo de escape colgado en el aire, como un algodón. Iba contando los pasos, porque cuento todo, y la cruz verde de la farmacia estaba encendida y no parpadeaba. Dentro, la farmacéutica tenía una caja de pastillas a medio camino entre la estantería y el mostrador. Detrás de ella, en un cajón abierto, había un inhalador azul igual que el de Bruno. Lo cogí, dejé en el mostrador los cinco euros que llevaba y volví corriendo.
 
-Doce. Trece. Catorce.
+Veinte. Veintiuno. Veintidós.
 
 Cuando llegué al callejón, mi abuelo seguía de rodillas, con las manos extendidas y los ojos cerrados. Segundero, en el suelo, a su lado, con las alas un poco abiertas.
 
@@ -358,8 +358,6 @@ Se encogió de hombros. Tenía los ojos rojos.
 
 Se fue antes de que yo pudiera contestar. Mejor. No habría sabido.
 
-Por encima de su hombro, al fondo del cementerio, junto a la verja, había un coche gris aparcado a la sombra de un ciprés, y al lado un hombre alto y muy recto, de traje gris, con el pelo blanco peinado hacia atrás. Con aquel sol a mí se me pegaba la camisa, y él no tenía ni una gota de sudor en la frente. Le conocí de la tienda. El señor sin reloj. Aurelio. No miraba la caja. Me miraba a mí. Parpadeé, y junto al coche gris ya no había nadie.
-
 Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el callejón del polígono casi no nos habíamos hablado.
 
 Bajaron la caja con cuerdas. Yo miraba la madera y pensaba una tontería: que dentro no cabía. Que unas manos como las suyas no podían caber en algo tan estrecho.
@@ -396,7 +394,7 @@ Entre las tumbas de la izquierda venía andando una chica alta, de catorce o as�
 
 «Lía, hija, deja de apuntar un rato», dijo Pilar. «Que esto es un entierro».
 
-Lía cerró la libreta. La volvió a abrir, apuntó otra cosa, más corta, arrancó la hoja con mucho cuidado y me la puso en el bolsillo de la chaqueta, sin una palabra. Luego me enteré de lo que era: las horas exactas de todas las trece que había dado la torre desde hacía dos años, con los segundos.
+Lía cerró la libreta.
 
 Por la derecha, saltando una lápida de un solo salto, llegó un chaval rapado al cero, moreno de sol, con la medalla de la Virgen del Carmen por fuera de la camiseta. Iván. El de la lonja. Se plantó a tres metros y me miró de arriba abajo.
 
@@ -464,17 +462,7 @@ Rosa se había desanudado el metro de costurera que lleva siempre al cuello y lo
 
 «A mí desde los nueve años», dijo entre hipos. «Por el corazón. Venía a la mercería a comprar un botón que no necesitaba, y yo sabía a qué venía».
 
-Me fijé entonces en que cada uno tenía un reloj en la mano. Pilar, el suyo de colgar. Don Ernesto, uno de acero, grande. Rosa, uno pequeño con correa roja, que había sacado del bolsillo del abrigo. Los tres parados en la misma hora que el mío y abiertos por detrás. En la tapa del de Pilar había una letra grabada a mano, dos palos y un techo, como una puerta.
-
-«Una pe en griego», dijo. «A tu abuelo le hacía gracia. Así no nos confundía con los relojes de los clientes».
-
-Le di la vuelta al mío. La K.
-
-«Esa te la grabó el día que naciste», dijo Pilar. «Nunca nos dijo por qué una ka».
-
-«Yo no me llamo con ka».
-
-«Ya lo sé».
+Me fijé entonces en que cada uno tenía un reloj en la mano. Pilar, el suyo de colgar. Don Ernesto, uno de acero, grande. Rosa, uno pequeño con correa roja, que había sacado del bolsillo del abrigo. Los tres parados en la misma hora que el mío.
 
 «El mío lo abrió cuando lo del pulmón», dijo don Ernesto, y se sonó con un pañuelo de cuadros grande como un mantel. «Arreglaba lo que se paraba. Era lo que sabía hacer».
 
@@ -482,11 +470,9 @@ Conté sin querer. Pilar, don Ernesto, Rosa. La chica de la trenza, el rapado, M
 
 Pilar miró a los chicos uno por uno, a la trenza, al rapado, a Marcos, a Nora, y luego a mí. Por primera vez le vi la edad entera, detrás de los ojos.
 
-«Este rato es lo último que le quedaba. Se lo guardó para hoy, para que nos viéramos las caras». Se ajustó el pañuelo en la manga. «Cuando se me murió mi hermana, tu abuelo subió a mi casa con un sobre de reparación, de los suyos, de los numerados. Dentro estaba el reloj de ella, que yo le había dejado y no me atrevía a recoger. Lo abrió encima de mi mesa y me enseñó la tarjeta: *Entregado el 12 de mayo*. "Mira, Pilar", me dijo. "El reloj ya no está en el cajón, pero aquel mayo sigue apuntado en su sitio. Lo de hoy no borra lo de ayer, se escribe debajo". Y se quedó a tomar café hasta las once».
+«Este rato es lo último que le quedaba. Se lo guardó para hoy, para que nos viéramos las caras». Se ajustó el pañuelo en la manga.
 
 Miré la caja, allí abajo, con la luz de oro encima.
-
-Pensé en los novecientos doce sobres del mueble de la tienda, cada nombre escrito a lápiz de carpintero. Él también estaba apuntado así: la rebeca gris, el termo de cuadros, la tienda a las cinco menos diez. Lo escrito no se iba a ir a ningún sitio.
 
 Tenía un nudo en la garganta que no era solo de pena. Era como llegar tarde a un cumpleaños, convencido de que ya se ha ido todo el mundo, abrir la puerta y que estén todos.
 
@@ -649,7 +635,7 @@ Pantalla blanca. La compuerta dentro del círculo. Y debajo, en letras limpias:
 
 Y más abajo, más pequeño, con su puntito de escribiendo:
 
-*Sigo sin poder calcularte, Eduardo. Ya no me hace falta. Ahora solo tengo que esperar a que alguien a quien quieres se quede sin tiempo.*
+*Sigo sin poder calcularte, Eduardo. Ya no me hace falta. Vendrás tú solo en cuanto alguien a quien quieres se quede sin tiempo.*
 
 «¿Cómo que lo debes tú?», dijo Bruno.
 
@@ -665,7 +651,7 @@ La aguja de los minutos se había movido un paso. Ya no marcaba la hora de siemp
 
 Marcaba las 4:18.
 
-Segundero entró volando por la puerta del cuartucho, que estaba cerrada, y se me posó en el hombro.
+Segundero, que no sé cuándo había entrado, se me posó en el hombro.
 
 Nora estaba asustada, y era la primera vez que me dejaba verlo.
 
@@ -704,7 +690,7 @@ Y en la línea de abajo del todo, a máquina, más pequeño:
 
 El móvil vibró otra vez. El tono grave.
 
-*Los veintiún días son para todos, Eduardo. Pero alguien tiene que ser la primera. He pensado que te ayudaría empezar por ella. Así sabrás enseguida si sabes hacerlo.*
+*No pienso esperar veintiún días, Eduardo. Empezamos por ella.*
 
 Bruno tenía la esquela en la mano y no respiraba.
 

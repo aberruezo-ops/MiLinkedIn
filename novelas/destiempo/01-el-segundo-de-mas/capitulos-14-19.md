@@ -716,7 +716,9 @@ Pasaron dos curvas. En la pantalla del hombre, supongo, mi corazón se volvió l
 
 El hombre se puso de pie. En la siguiente parada, en la puerta de una venta de carretera, se bajó la señora con su caja. El hombre se bajó detrás de ella, con el dedo en la oreja, y la siguió por el arcén a dos pasos, muy serio, mientras ella le contaba a nadie que la gallina estaba rara.
 
-Nora volvió a mirar por la ventana.
+«No miran», dijo Nora. «Les dictan dónde estás. Si la voz no te encuentra, aunque te tengan delante, no te ven».
+
+Volvió a mirar por la ventana.
 
 «Ya no te mareas», dijo.
 

@@ -178,3 +178,11 @@ Cada capítulo debe tocar al menos dos de estos cinco registros, y ninguno puede
 - **Capítulo 26.** Ibarra ya no da la lección de la sequía y la Junta. Edu deduce el reparto de horas a partir del cuaderno de su padre y de la merienda con Pilar. La máquina se explica en tres frases.
 - **Mitología.** La Junta sale del libro I y queda reservada para el II. En el I quedan Cronos, las tandas como imagen, la Vera de 1518 y el código RM.
 - **Clímax (capítulo 27).** Lo resuelve Edu. En el callejón hace contar a Nora y a Bruno, Cronos los pierde y los cuatro pasan a tres metros sin verlos. Tomás regala medio minuto y Edu lo usa para ir a la farmacia a por el inhalador de Bruno. El abuelo da, Edu actúa.
+
+## Ajustes tras la lectura del editor y de Álex (capítulos 25 a 29)
+
+- **Callejón.** El inhalador casi vacío queda anunciado en el 25 («Le quedan dos, como mucho»). En el 18, Nora explica que a quien Cronos no encuentra, los del auricular no lo ven. La farmacia está en la esquina, a cincuenta metros. Edu acepta el regalo sabiendo lo que cuesta. Fuera el ticket.
+- **Capítulo 28.** Fuera Aurelio en el cementerio, que queda solo en la grada del 19. Fuera la K y la pe griega, la hoja de Lía y la historia de la hermana de Pilar.
+- **Capítulo 29.** El mensaje de Cronos ya no se contradice: no piensa esperar los veintiún días. Segundero ya no atraviesa una puerta cerrada. La tanda, el préstamo de tiempo y el 141 quedan explicados.
+- **Costura.** En el 26, «treinta y seis minutos».
+- **Se mantienen las dos esquelas.** *Deja siete* da título al 28 y cierra la serie de esquelas. La de Pilar es el gancho final.

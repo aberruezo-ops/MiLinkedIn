@@ -425,7 +425,7 @@ En la calle cinco nos salió un perro sin collar de detrás de unos palés, ladr
 
 Al fondo de la calle once, el utilitario gris de la doctora, con su abollón en la puerta, estaba aparcado delante de una nave blanca de dos plantas. No tenía cartel ni número, y sí ventanas de espejo y una puerta de metal sin pomo. En la acera, ni una colilla. Eso fue lo que me puso los pelos de punta: en una calle así siempre hay colillas.
 
-Nos escondimos detrás de un contenedor. Bruno apretó dos veces el inhalador. La doctora salió del coche y se quedó un momento mirando la nave con las llaves en la mano, sin moverse. Acercó la muñeca a un lector y entró.
+Nos escondimos detrás de un contenedor. Bruno apretó dos veces el inhalador, lo agitó junto a la oreja y puso mala cara. «Le quedan dos, como mucho». La doctora salió del coche y se quedó un momento mirando la nave con las llaves en la mano, sin moverse. Acercó la muñeca a un lector y entró.
 
 «El lector lee la pulsera», dijo Bruno, que ya tecleaba. «Os pongo a los tres SIN SEÑAL. Y a la tuya, Edu, le copio el identificador de la doctora. Tienes unos diez minutos antes de que el sistema note que hay dos doctoras Ibarra».
 
@@ -583,7 +583,7 @@ Tardó en contestar. Miró la silla de cocina, delante del aparato.
 
 «Alguien se sienta ahí y abre. Un minuto entero. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
 
-«Seis segundos me costaron media hora», dije.
+«Seis segundos me costaron treinta y seis minutos», dije.
 
 Bruno ya movía los dedos en el aire, contando. Se paró. «Son días», dijo. «Edu, son días. Y a lo mejor no despiertas».
 
