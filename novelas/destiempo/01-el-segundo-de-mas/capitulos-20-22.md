@@ -210,16 +210,6 @@ Su habitación es exactamente lo que uno espera, hasta que abre el armario. Fuer
 
 Era sábado. Yo llevaba dos días con un dolor de cabeza que no se iba y un mechón blanco que ya no cabía debajo de ninguna mentira. A mi madre le había dicho que eran mechas, una apuesta con Bruno. Había dicho «ya hablaremos» y se había ido al turno con la mandíbula apretada.
 
-«Antes de nada», dijo Bruno, «cuéntame lo del puerto. Nora no me deja preguntarte, dice que te cansa, pero Nora no está».
-
-Se lo conté. La luz verdosa. El mar duro. La ola colgada contra el espigón. La niña con el helado. El reloj de la lonja parado en esa hora. Y la figura al final del espigón, con la mano levantada.
-
-«O sea, que hay otro sitio», dijo. «Como el nuestro, pero parado. Un nivel oculto».
-
-«No es un videojuego, Bruno».
-
-«Ya lo sé. Por eso da más miedo». Se rascó la nuca. «En los videojuegos, cuando encuentras un nivel oculto, es porque alguien lo ha puesto ahí para que lo encuentres».
-
 Llamaron a la puerta del cuarto. Bruno cerró el armario con el cuerpo, en un movimiento tan rápido que pensé que el que tenía el don era él.
 
 Era su madre. Con una bandeja. Dos vasos de leche con cacao y un plato de galletas de las de la caja azul, como si tuviéramos seis años.
@@ -238,19 +228,13 @@ Se fue.
 
 «Gracias».
 
-«De nada. Tu móvil y tu pulsera hablan con un servidor cada noche, a las 23:14, y cada vez que te pasa algo. Yo me meto en medio». Señaló el router del armario. «Esa wifi soy yo».
-
-«¿Y eso es legal?».
-
-«Con tu móvil y con tu permiso, bastante. Con el del instituto entero, que es lo que hice anoche, pues menos».
+«De nada. Tu pulsera le cuenta a un servidor todo lo que te pasa. Yo escucho lo que le cuenta. Lo tuyo y, desde anoche, lo de todo el instituto».
 
 «¡Bruno!».
 
 «Solo miré. No toqué nada». Giró la pantalla. «Mira».
 
-«Esto es lo normal. Pulsaciones, pasos, horas de sueño. Lo manda todo el mundo, novecientos y pico chavales. Datos normales». Bajó con el dedo. «Y esto es lo tuyo».
-
-Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una tabla de fechas. La del jueves del balón, 11:52. La de esa misma noche, 23:14. Tres filas de un viernes por la mañana, un segundo cada una, el estuche, la papelera y el balón de los de segundo, con una sola factura apuntada a las nueve y media de la noche: tres minutos. Yo lo había llamado cansancio. Seis filas seguidas el sábado de la libreta roja. Cada fila llevaba dos cifras y un código: lo que abres, en segundos, y lo que cuesta, en minutos.
+Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una lista con todas las veces que había abierto. El balón. El estuche. Las seis del sábado de la libreta roja. Cada una con lo que abrí y lo que me costó.
 
 «Es tu libreta roja», dijo Bruno, «pero escrita por ellos. Con decimales».
 
@@ -258,7 +242,7 @@ Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A
 
 «Todas las filas llevan el mismo», dijo Bruno. «Tú eres el 0412, el que se desmaya. Ese RM es otra persona. Alguien que paga lo tuyo».
 
-La fila del vaso de leche decía un minuto. Fueron doce. «Los otros once no los ha cobrado nadie», dijo Bruno, «o los pasaste donde ellos no miran». Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza.
+La del vaso de leche decía un minuto. Fueron doce. Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza.
 
 En la última fila no había cobro. Había una fecha: *CITA · 25/11 · 16:17.* Faltaban diez días.
 
@@ -266,11 +250,9 @@ En la última fila no había cobro. Había una fecha: *CITA · 25/11 · 16:17.* 
 
 Bruno se encogió de hombros. «No pone qué. Pone la hora. Como las esquelas».
 
-Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador rojo. *«El segundo no se pide. Se presta. Hay que saber a quién».* Más adelante había una tabla como la del servidor, a mano, con su letra de máquina de escribir. Tres columnas: *Apertura. Lo que cuesta. Quién lo paga.* Debajo ponía:
+Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador rojo. *«El segundo no se pide. Se presta. Hay que saber a quién».* Debajo, con su letra de máquina de escribir:
 
-*El que abre no paga el segundo. Paga lo que cuesta pedirlo: el apagón. El segundo en sí sale siempre de otra persona. Se le quita a alguien y se le queda debiendo. Si T. presta, sale de T. Si nadie presta...*
-
-La frase se acababa en una mancha de café, y luego, con otra tinta: *Si nadie presta, alguien tiene que dar la cara.*
+*El que abre solo paga el apagón. El segundo sale siempre de otra persona. Si nadie presta, alguien tiene que dar la cara.*
 
 «Es el fiado», dijo Bruno, muy bajito. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
 
@@ -278,11 +260,7 @@ Miré las dos letras del código, RM, de lado, para no verlas, como miraba a Mar
 
 Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que es mi amigo. Cerré el cuaderno y me senté encima de las manos para que no se notara que temblaban.
 
-«Hay otra cosa», dijo después de un rato. «Los mensajitos de las 23:14. "Hemos notado tantos minutos de tensión". Yo creía que la app medía y luego avisaba. Pero mira las horas. El mensaje sale a las 23:14:00. La subida de pulsaciones es a las 23:14:20. Primero el mensaje. Luego los nervios».
-
-«¿Y?».
-
-«Que no te avisa de que estás nervioso. Te lo...». Negó con la cabeza. «Dame tiempo».
+«Hay otra cosa», dijo después de un rato. «El mensaje de las 23:14 sale veinte segundos antes de que te suban las pulsaciones. Primero el mensaje. Luego los nervios». Tragó saliva. «Edu, el que te pone nervioso es él».
 
 Entonces se encendió mi móvil. Estaba en el suelo, entre los dos, conectado a la wifi del armario.
 

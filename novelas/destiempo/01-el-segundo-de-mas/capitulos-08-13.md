@@ -794,7 +794,7 @@ Olía a él. A la colonia barata de bote grande, a café, a goma de borrar. Tres
 
 Su letra era pequeña y recta, de ingeniero, con unos números como de máquina de escribir. Gráficas, ecuaciones, dibujos de relojes con un círculo de cristal en el centro. Entre dos páginas había una tira de fotomatón, de cuatro: mi padre, Íñigo y yo, con seis años o así, apretujados en la cabina de la feria de Mojácar. En la cuarta, mi padre no miraba a la cámara. Me miraba a mí, con una cara que yo no recordaba que se le pusiera. Me la guardé en el bolsillo del pijama.
 
-Había una página entera titulada *LEVANTE*, con una tabla. Fechas, sitios, objetos. *14 de marzo, balcón de la señora Pilar: llave de buzón (perdida en 1994). 2 de abril, terraza del bar de la plaza: un zapato de bebé. 30 de abril, maceta de casa: el anillo de la abuela Julia.* Y así, dos páginas. En la columna de la hora ponía siempre la misma, la del reloj del abuelo, o un minuto después. Abajo, en rojo:
+Había una página entera titulada *LEVANTE*, con una tabla. Fechas, sitios, objetos. *14 de marzo, balcón de la señora Pilar: llave de buzón (perdida en 1994). 30 de abril, maceta de casa: el anillo de la abuela Julia.* Y así, dos páginas. En la columna de la hora, siempre la misma. Abajo, en rojo:
 
 *«El aire no trae las cosas. Las devuelve. ¿Quién?».*
 
@@ -810,15 +810,11 @@ Y más abajo, con otra tinta, subrayado dos veces:
 
 *Yo creo que lo sé.*
 
-En una esquina, con letra apretada: *Mina Rica (Pulpí). 60 m. El cristal dobla el tiempo como el agua dobla una cuchara.* Me acordé de la pregunta de Nora en el cerro, la que nadie hace por preguntar.
-
 Más adelante había un plano de las acequias viejas de Vera, con flechas, horas y una compuerta dibujada en el margen, una de esas planchas de hierro que se suben y se bajan para dejar pasar el agua a un bancal o a otro. *Tandas de agua: veintiún días. Cada bancal tiene su turno y su hora, y el que no riega a su hora pierde el agua hasta la tanda siguiente. El agua no es de nadie, se reparte. Manda el que tiene la llave de la compuerta.* Y debajo, en rojo, rodeado tres veces:
 
 *¿Y si alguien reparte así otra cosa?*
 
-Había también una lista de nombres, cinco o seis, con fechas al lado. Uno era *Marcos I.*, con una fecha de hacía cuatro años.
-
-Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.* Y entendí lo de don Nicanor. No había envejecido de golpe. Le habían quitado de golpe los años que alguien le había prestado. Pensé en la hoja de cinta de embalar que había visto pegada en la farola, la de don Nicanor, y en que había desaparecido a las 17:22 en punto.
+Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.* Y entendí lo de don Nicanor. No había envejecido de golpe. Le habían quitado de golpe los años que alguien le había prestado.
 
 Y entonces crujió la escalera.
 
@@ -926,7 +922,7 @@ Yo sabía que era mentira por una razón muy sencilla. A los quince días, Íñi
 
 ---
 
-No volví a dormir esa noche. Leí el cuaderno entero sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M., que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo. En una página, con rotulador rojo: *«El segundo no se pide. Se presta. Hay que saber a quién».* En una esquina, con la letra más apretada que el resto, dos frases sueltas. *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.*
+No volví a dormir esa noche. Leí el cuaderno entero sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M., que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo. En una página, con rotulador rojo: *«El segundo no se pide. Se presta. Hay que saber a quién».* En una esquina, con la letra más apretada que el resto, dos frases sueltas. *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.* Había una lista de nombres con fechas, y uno era *Marcos I.*, de hacía cuatro años. Y en una esquina: *Mina Rica (Pulpí). 60 m. El cristal dobla el tiempo como el agua dobla una cuchara.* Me acordé de la pregunta de Nora en el cerro, la que nadie hace por preguntar.
 
 A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recortaba negra contra un cielo color melocotón, y abajo los primeros coches iban hacia la autovía con los faros encendidos.
 
