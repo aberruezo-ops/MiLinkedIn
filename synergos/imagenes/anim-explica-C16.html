@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:#F4F6F6;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+</style></head><body>
+<canvas id="c" width="1080" height="1350"></canvas>
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const INK='#1F1D1A',GREEN='#2C6D3F',LIGHT='#8FC9A0',GREY='#C9D0CF',TERRA='#B5512A',ALB='#C89A2A',MUTED='#56606A';
+const logo=new Image(); logo.src='logo-synergos.svg';
+const COLS=20,ROWS=10,SP=44,X0=100+22,Y0=470;
+let s=7; function rnd(){s=(s*16807)%2147483647; return s/2147483647}
+const N=COLS*ROWS, dots=[];
+const pilot=new Set(); for(let c=5;c<15;c++) pilot.add(4*COLS+c);
+for(let i=0;i<N;i++) dots.push({i,x:X0+(i%COLS)*SP,y:Y0+Math.floor(i/COLS)*SP,pop:rnd(),fade:rnd(),keep:false,back:rnd(),pil:pilot.has(i)});
+// los que se quedan al cabo de tres meses: 14 (10 del piloto, 4 más)
+const keepIdx=new Set([...pilot].slice(0,10)); let extra=0; for(const d of dots){ if(!d.pil && extra<4 && rnd()<0.03){keepIdx.add(d.i);extra++} } while(extra<4){const k=Math.floor(rnd()*N); if(!keepIdx.has(k)){keepIdx.add(k);extra++}}
+for(const d of dots) d.keep=keepIdx.has(d.i);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3), lerp=(a,b,t)=>a+(b-a)*t;
+function mix(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const A=p(a),B=p(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')'}
+function text(t,x,y,size,color,font,alpha=1,align='left',weight=''){ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.font=`${weight} ${size}px '${font}'`;ctx.textAlign=align;ctx.fillText(t,x,y);ctx.globalAlpha=1}
+function rr(x,y,w,h,r,fill,stroke,lw){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||2;ctx.stroke()}}
+// cronología
+const T1=1.6,T2=7.4,T3=15.4,T4=22.6,T5=30.0; window.TOTAL=33.2; window.FPS=30;
+function head(kick,lines,t0,accent){ // kicker + titular con entrada
+  const e=ease((t-t0)/0.5); // t global se pasa por cierre
+}
+let t=0;
+function header(kick,h1,h2,t0,t1,col2){const a=clamp(Math.min((t-t0)/0.45,(t1-t)/0.35)); if(a<=0)return; const dy=(1-ease((t-t0)/0.5))*14;
+  text(kick.toUpperCase(),90,112+dy,26,GREEN,'DejaVu Sans',a); text(h1,90,200+dy,64,INK,'DejaVu Serif',a); if(h2) text(h2,90,278+dy,64,col2||GREEN,'DejaVu Serif',a)}
+function dot(d,color,r,alpha=1){ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.beginPath();ctx.arc(d.x,d.y,r,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1}
+function drawGrid(mode){
+  for(const d of dots){ // casillas vacías
+    dot(d,'#E3E8E7',4.5,1);
+  }
+  for(const d of dots){
+    let col=null,r=0,al=1;
+    if(t<T2){ // fase 1: solo el piloto
+      if(d.pil){const e=ease((t-(T1+0.3+d.pop*1.6))/0.5); r=15*e; col=GREEN}
+    } else if(t<T3){ // fase 2: se extiende
+      if(d.pil){r=15;col=GREEN} else {const e=ease((t-(T2+0.2+d.pop*3.6))/0.5); r=15*e; col=LIGHT}
+    } else if(t<T4){ // fase 3: tres meses, se apagan
+      const k=ease((t-(T3+0.6+d.fade*5.2))/0.9);
+      if(d.keep){r=15;col=GREEN} else {r=lerp(15,9,k); col=mix(LIGHT,GREY,k)}
+    } else { // fase 4: con las tres cosas por escrito, reaparecen
+      const k=ease((t-(T4+2.4+d.back*3.4))/0.7);
+      if(d.keep){r=15;col=GREEN} else {r=lerp(9,15,k); col=mix(GREY,LIGHT,k)}
+      if(t>T4+7.4 && !d.keep) {col=LIGHT}
+    }
+    if(col&&r>0.3) dot(d,col,r,al);
+  }
+}
+function countUsers(){ // cuenta de dots activos por fase
+  let n=0;
+  for(const d of dots){
+    if(t<T2){ if(d.pil){ if(ease((t-(T1+0.3+d.pop*1.6))/0.5)>0.5) n++ } }
+    else if(t<T3){ if(d.pil) n++; else if(ease((t-(T2+0.2+d.pop*3.6))/0.5)>0.5) n++ }
+    else if(t<T4){ if(d.keep) n++; else if(ease((t-(T3+0.6+d.fade*5.2))/0.9)<0.5) n++ }
+    else { if(d.keep) n++; else if(ease((t-(T4+2.4+d.back*3.4))/0.7)>0.5) n++ }
+  } return n;
+}
+function counter(t0,t1,compact){
+  const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.3)); if(a<=0) return;
+  let n=countUsers();
+  if(t>=T4) n=Math.min(n,168);
+  if(compact){ text(n+' de 200',90,420,36,GREEN,'DejaVu Serif',a,'left'); text('lo usan',90+ctx.measureText(n+' de 200').width+14,420,28,MUTED,'DejaVu Sans',a,'left'); }
+  else { text(String(n),90,1070,150,t>=T3?TERRA:GREEN,'DejaVu Serif',a); const w=ctx.measureText(String(n)).width; text('personas lo usan',90+w+24,1070,36,MUTED,'DejaVu Sans',a) }
+}
+function chart(t0,t1){ // línea que sube en la fase 1: «resultados buenos»
+  const a=clamp(Math.min((t-t0)/0.5,(t1-t)/0.4)); if(a<=0) return;
+  const p=ease((t-t0-0.3)/2.4); ctx.globalAlpha=a; ctx.strokeStyle=GREEN; ctx.lineWidth=7; ctx.lineCap='round'; ctx.beginPath();
+  const x0=620,y0=1180,x1=990,y1=950, pts=[[0,0],[0.25,0.12],[0.5,0.45],[0.75,0.7],[1,1]];
+  ctx.moveTo(x0,y0); for(let i=1;i<pts.length;i++){ if(p>=pts[i][0]){ctx.lineTo(lerp(x0,x1,pts[i][0]),lerp(y0,y1,pts[i][1]))} else { const q=(p-pts[i-1][0])/(pts[i][0]-pts[i-1][0]); if(q>0) ctx.lineTo(lerp(x0,x1,lerp(pts[i-1][0],pts[i][0],q)),lerp(y0,y1,lerp(pts[i-1][1],pts[i][1],q))); break } }
+  ctx.stroke(); ctx.globalAlpha=1; text('resultados buenos',x0,y0+50,28,MUTED,'DejaVu Sans',a)
+}
+function chips(t0){
+  const items=[['Qué deja de hacer',0],['Quién le enseña',1],['Cómo se sabe que lo usa bien',2]];
+  items.forEach(([lab,i],k)=>{
+    const st=t0+0.4+k*1.7, e=ease((t-st)/0.6); if(e<=0) return;
+    const w=290,h=300,x=90+i*(w+25),y=940+(1-e)*30; ctx.globalAlpha=e;
+    rr(x,y,w,h,18,'#fff','#D5DCDA',2);
+    const cx=x+w/2, cy=y+110;
+    ctx.lineCap='round';
+    if(i===0){ // tarea tachada
+      rr(cx-60,cy-48,120,86,10,'#F8E9E1',TERRA,3); ctx.strokeStyle='#E0B9A8';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-38,cy-18);ctx.lineTo(cx+38,cy-18);ctx.moveTo(cx-38,cy+8);ctx.lineTo(cx+20,cy+8);ctx.stroke();
+      const p=ease((t-st-0.5)/0.6); ctx.strokeStyle=TERRA;ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(cx-72,cy+52);ctx.lineTo(lerp(cx-72,cx+72,p),lerp(cy+52,cy-62,p));ctx.stroke();
+    } else if(i===1){ // maestro a aprendiz
+      ctx.fillStyle=GREEN;ctx.beginPath();ctx.arc(cx-62,cy,26,0,7);ctx.fill();
+      const p=ease((t-st-0.5)/0.7); ctx.strokeStyle=GREEN;ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(cx-30,cy);ctx.lineTo(lerp(cx-30,cx+28,p),cy);ctx.stroke();
+      if(p>0.9){ctx.fillStyle=GREEN;ctx.beginPath();ctx.moveTo(cx+38,cy);ctx.lineTo(cx+20,cy-12);ctx.lineTo(cx+20,cy+12);ctx.fill()}
+      ctx.fillStyle=LIGHT;ctx.beginPath();ctx.arc(cx+66,cy,16*ease((t-st-0.9)/0.5)+0.01,0,7);ctx.fill();
+    } else { // medidor
+      ctx.strokeStyle='#E3E8E7';ctx.lineWidth=16;ctx.beginPath();ctx.arc(cx,cy+30,62,Math.PI,2*Math.PI);ctx.stroke();
+      const p=ease((t-st-0.5)/1.0); ctx.strokeStyle=ALB;ctx.beginPath();ctx.arc(cx,cy+30,62,Math.PI,Math.PI+Math.PI*0.78*p);ctx.stroke();
+      const ang=Math.PI+Math.PI*0.78*p; ctx.strokeStyle=INK;ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(cx,cy+30);ctx.lineTo(cx+44*Math.cos(ang),cy+30+44*Math.sin(ang));ctx.stroke();
+      ctx.fillStyle=INK;ctx.beginPath();ctx.arc(cx,cy+30,8,0,7);ctx.fill();
+    }
+    ctx.globalAlpha=e; const words=lab.split(' '); const mid=Math.ceil(words.length/2); const l1=words.slice(0,mid).join(' '), l2=words.slice(mid).join(' ');
+    text(l1,cx,y+222,27,INK,'DejaVu Sans',e,'center','bold'); text(l2,cx,y+256,27,INK,'DejaVu Sans',e,'center','bold');
+  });
+}
+window.renderFrame=function(tt){
+  t=tt; ctx.clearRect(0,0,1080,1350); ctx.fillStyle='#F4F6F6'; ctx.fillRect(0,0,1080,1350);
+  // barra de marca
+  ctx.fillStyle=GREEN; ctx.beginPath(); ctx.moveTo(0,0); ctx.lineTo(320,0); ctx.arcTo(320,36,284,36,36); ctx.lineTo(0,36); ctx.fill();
+  if(t<T1){ const a=ease(t/0.8)*clamp((T1-t)/0.3); ctx.globalAlpha=a; const w=620,h=w*(logo.naturalHeight/logo.naturalWidth||0.25); ctx.drawImage(logo,(1080-w)/2,(1350-h)/2,w,h); ctx.globalAlpha=1; return; }
+  if(t>=T5){ const a=ease((t-T5)/0.6); ctx.globalAlpha=a; const w=620,h=w*(logo.naturalHeight/logo.naturalWidth||0.25); ctx.drawImage(logo,(1080-w)/2,520,w,h); ctx.globalAlpha=1; text('Crecer a la vez.',540,520+h+110,50,GREEN,'DejaVu Serif',a,'center'); return; }
+  header('El piloto','Diez voluntarios lo prueban.','',T1,T2);
+  header('El despliegue','Se extiende a',  'doscientas personas.',T2,T3);
+  header('Tres meses después','Casi nadie',  'lo usa.',T3,T4,TERRA);
+  header('Antes de escalar','Para la persona once,','tres cosas por escrito.',T4,T5);
+  drawGrid();
+  if(t<T4){ counter(T1+1.2,T4-0.2,false); chart(T1+1.0,T2-0.3); }
+  else { counter(T4+0.4,T5-0.3,true); text('ejemplo ilustrativo',990,420,24,MUTED,'DejaVu Sans',clamp(Math.min((t-T4)/0.5,(T5-0.3-t)/0.3)),'right'); chips(T4); }
+};
+</script></body></html>
