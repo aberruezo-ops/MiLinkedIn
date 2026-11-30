@@ -50,7 +50,7 @@ La serie recorre el método por vueltas: cada semana el artículo es de un pilar
 
 | Semana | Elemento | Artículo del lunes | Hijos |
 |---|---|---|---|
-| 30 nov (sin artículo) | Sin artículo | Descanso del lunes (AR6 pasa al 7 dic; no estaba redactado) | Mar 1 dic tecnología: C16 ¿cuántos pilotos has visto escalar?, en versión opinión con pregunta fácil (A18: qué aporta la IA y qué tiene que ser cierto) / Jue 3 dic el orden: B10 ángulo áureo |
+| 30 nov (sin artículo) | Sin artículo | Descanso del lunes (AR6 pasa al 7 dic; no estaba redactado) | Mar 1 dic tecnología: C16 ¿cuántos pilotos has visto escalar?, en versión opinión con pregunta fácil (A18: qué aporta la IA y qué tiene que ser cierto) (REDACTADO el 30 nov 2026: posts/2026-12-01-C16.md con vídeo anim-infografia-C16.mp4; pendiente de aprobación) / Jue 3 dic el orden: B10 ángulo áureo |
 | 7 dic | Conocimiento | AR6 El conocimiento que vive en los equipos: Trist y Bamforth, 75 años avisando (se redacta el jueves 3 dic) | Mar 8 dic personas / Jue 10 dic el orden |
 | 14 dic (sin artículo) | Sin artículo | Descanso del lunes | Mar 15 dic conocimiento: B2 minas de carbón y pilotos de IA o C14 ¿qué sabe hacer tu equipo junto que nadie sabe por separado? / Jue 17 dic el orden (ese día, a las 17:41, balance de A24) |
 | 21 dic | Personas | AR7 Lo que preguntasteis: participar, liderar, el miedo (sin nombres) | Mar 22 dic tecnología / Jue 24 dic el orden (Nochebuena: decidir en la semana del 14 dic si se mueve al 23 o se omite) |
