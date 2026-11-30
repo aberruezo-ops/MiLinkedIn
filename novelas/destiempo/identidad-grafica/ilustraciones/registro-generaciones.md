@@ -51,3 +51,5 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | caras/tomas-retrato-v7.png | 6b772cef-5364-4fe1-91c5-5c60517193db | Rebeca gris, bigote, gafas de lupa con cadenita, reloj abierto, Segundero al hombro y luz de oro. Sin boina. |
 | caras/ibarra-retrato-v7.png | 89c51902-6b7f-4be9-bc2f-bd8e13865e12 | Rizos con canas, gafas en la cabeza, jersey verde, anillo en el pulgar y mandarina. Detrás, la sombra de Marcos con el reloj azul. |
 | caras/reparto-v7.png | (montaje) | Los cuatro juntos. 8 créditos en total. |
+| caras/nora-retrato-v7.png (retocado) | 92c275a9-ddc7-499f-97e3-e81e787efdc1 | Piel morena, cicatriz visible en la barbilla y reloj reflejado en la pupila. 2 créditos. |
+| caras/bruno-retrato-v7.png (retocado) | 506635a3-5d11-4604-b61c-3348acedd436 | Pelo rubio rojizo, aunque sale algo rosado. 2 créditos. |

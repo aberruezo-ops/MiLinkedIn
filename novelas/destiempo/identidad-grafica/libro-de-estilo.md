@@ -199,4 +199,4 @@ El autor ha elegido `ilustraciones/portadas-v6/portada-1-v7-b.png` (job 9e88df43
 
 ## Retratos del reparto (noviembre de 2026)
 
-Nora, Bruno, Tomás e Ibarra están rehechos en el estilo de la portada elegida y sustituyen a los de `ilustraciones/caras/` y `ilustraciones/personajes/` de versiones anteriores. Están en `ilustraciones/caras/*-retrato-v7.png`, con un montaje en `reparto-v7.png`. Diferencias con la ficha: Nora debería tener la piel más morena y la cicatriz visible, y Bruno el pelo más rubio rojizo que pelirrojo.
+Nora, Bruno, Tomás e Ibarra están rehechos en el estilo de la portada elegida y sustituyen a los de `ilustraciones/caras/` y `ilustraciones/personajes/` de versiones anteriores. Están en `ilustraciones/caras/*-retrato-v7.png`, con un montaje en `reparto-v7.png`. Nora y Bruno están retocados para que coincidan con la ficha. El pelo de Bruno sale algo rosado: el ilustrador debe llevarlo a rubio rojizo.
