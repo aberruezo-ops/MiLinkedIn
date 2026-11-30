@@ -529,25 +529,19 @@ Nos quedamos. No sé por qué. Creo que porque ella no se había movido del últ
 
 Se sentó allí mismo, con la bata arrugada contra las rodillas, y sacó una mandarina del bolsillo. Debía de llevarlas siempre. Empezó a pelarla sin mirarla, con el pulgar, y la piel se le fue quedando en trocitos naranjas sobre el escalón, uno detrás de otro, en fila, hasta que de la mandarina ya no quedó nada que se pudiera comer y ella siguió pelando.
 
-«Los del auricular no son míos», dijo. «No son de nadie. Cronos les habla al oído y ellos creen que se les ha ocurrido a ellos. Cronos es solo una voz. La que manda es la Junta».
+«Los del auricular no son míos», dijo. «Una voz les habla al oído y ellos creen que se les ha ocurrido a ellos».
 
-«¿Qué junta?», preguntó Bruno, con el inhalador ya en la mano.
+«Cronos», dijo Bruno, con el inhalador ya en la mano.
 
-«Los que reparten». Miró los trocitos de piel. «Tu padre lo apuntó, Edu. Las tandas».
+No lo negó.
 
-Me acordé de la página de las acequias, con su compuerta dibujada en el margen. *Cada bancal tiene su turno y su hora. El agua no es de nadie, se reparte.*
+Me acordé de la página de las acequias del cuaderno de mi padre, con su compuerta dibujada en el margen. *Cada bancal tiene su turno y su hora.* Y de Pilar partiendo la torta en la merienda: el que tenía la tanda a las tres de la madrugada se levantaba a las tres.
 
-«Hubo una sequía», siguió ella, muy bajito y muy deprisa, como una lección que se había repetido muchas veces delante del espejo. «Hace mucho, la que se llevó media huerta. El pueblo se estaba acabando. Se mataban por el agua. Y entonces unas cuantas personas buenas, ¿me oyes?, buenas, se sentaron con un cuaderno y repartieron. Una hora para ti, una hora para ti, y el que no riega a su hora la pierde. Y el pueblo se salvó. Eso es verdad, Edu. Repartir salvó al pueblo».
-
-«Pero ahora no reparten agua», dije.
-
-«Horas», dijo Nora desde la pared, con los ojos cerrados.
-
-«O sea», dijo Bruno despacio, «que es lo mismo que las acequias. Pero con minutos de gente en vez de agua».
+«Reparten», dije. «Como el agua. Pero con horas de gente».
 
 La doctora dio una vuelta al anillo del pulgar, y otra, y otra.
 
-«Hay minutos que sobran. De gente que no los usa, que se pasa la tarde...». Se le partió la frase por la mitad y no fue a buscar la otra mitad. «Y una señora de Antas llega a ver nacer a su nieta. Y un niño de Huércal, con el corazón mal...». Recogió los trocitos de piel con la palma, uno a uno, y se los quedó en la mano sin saber dónde ponerlos. «Yo lo creí. Años. Algunos días todavía lo creo».
+«Hay minutos que nadie usa», dijo al fin. «Y con ellos una señora de Antas llega a ver nacer a su nieta». Recogió los trocitos de piel con la palma, uno a uno, y se los quedó en la mano sin saber dónde ponerlos. «Yo lo creí. Años. Algunos días todavía lo creo».
 
 «¿Y quién decide quién no los usa?», dijo Bruno.
 
@@ -585,15 +579,15 @@ Asintió sin mirarme. «Está en el filo de ese minuto. Y tú lo ves. Por eso er
 
 «Hoy», dijo Bruno de pronto. «La cita es hoy. Van a hacer sonar la trece hoy».
 
-Tardó en contestar.
+Tardó en contestar. Miró la silla de cocina, delante del aparato.
 
-«La máquina sujeta la campanada. En vez de un segundo, la mantiene abierta un minuto entero, y por esa rendija puede salir lo que está en el filo. Pero tiene que abrir alguien desde este lado». Me miró por fin. «Eso fue lo que me ofrecieron. Tu padre y mi hijo, a cambio de que abras tú. Y dije que sí. Dije que sí antes de conocerte, Edu. Y luego te conocí, y ya no supe cómo dar marcha atrás».
+«Alguien se sienta ahí y abre. Un minuto entero. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
 
-«Seis segundos me dejaron en el suelo del baño», dije. «Y me costaron media hora. ¿Un minuto entero?».
+«Seis segundos me costaron media hora», dije.
 
-Bruno ya movía los dedos en el aire, contando. Se paró. «Son días», dijo. «Edu, son días».
+Bruno ya movía los dedos en el aire, contando. Se paró. «Son días», dijo. «Edu, son días. Y a lo mejor no despiertas».
 
-«Dos y medio, dormido. Y una posibilidad entre tres de que despiertes». Y como no sabía mentir del todo: «Después de eso, cómo, no lo sabe nadie».
+Ella no le corrigió.
 
 «Ni de coña», dijo Bruno. «Edu. Vámonos».
 

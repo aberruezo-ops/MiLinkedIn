@@ -172,3 +172,9 @@ Cada capítulo debe tocar al menos dos de estos cinco registros, y ninguno puede
 **Capítulos que piden una inyección:** 3, 14, 19 y 22 (el 23 se queda como remanso).
 
 **Hecho (noviembre de 2026).** 3: al decir Ibarra su nombre, las doscientas pulseras vibran a la vez y todas las cabezas se giran hacia Edu un segundo (miedo, thriller). 14: a la salida, el hombre del auricular graba, pero no a Edu: a Nora (thriller, intriga). 19: el padre de Dani lleva auricular cuando grita el mote (intriga, miedo). 22: en el Salar, pasos en la pasarela sin nadie, olor a colonia y alguien que cuenta «uno, dos, tres» antes de que aparezca el cronómetro (miedo, emoción).
+
+## Cambios estructurales tras el panel 5
+
+- **Capítulo 26.** Ibarra ya no da la lección de la sequía y la Junta. Edu deduce el reparto de horas a partir del cuaderno de su padre y de la merienda con Pilar. La máquina se explica en tres frases.
+- **Mitología.** La Junta sale del libro I y queda reservada para el II. En el I quedan Cronos, las tandas como imagen, la Vera de 1518 y el código RM.
+- **Clímax (capítulo 27).** Lo resuelve Edu. En el callejón hace contar a Nora y a Bruno, Cronos los pierde y los cuatro pasan a tres metros sin verlos. Tomás regala medio minuto y Edu lo usa para ir a la farmacia a por el inhalador de Bruno. El abuelo da, Edu actúa.

@@ -31,3 +31,4 @@ Las originales (hasta 2.688 px) siguen en la cuenta de Higgsfield. Para impresi�
 | portadas-v6/portada-1-lluvia-b.png | 1cb2a32e-2df6-4225-8f3f-e1e4e311a617 | Primer plano, dedo con la gota hacia el lector. Más impacto, pero la calle parece europea genérica y los ojos no llevan el reloj. |
 
 gpt_image_2_6, high, 2k, 2:3. 4 créditos.
+| portadas-v6/portada-1-lluvia-a-vera.png | ee978289-4b66-40bf-a189-82e3b622768c | Retoque de la A: Edu gira la cabeza y se le ve el ojo-reloj en ámbar. La calle pasa a ser Vera: casas encaladas, rejas, campanario y el cerro con murallas. 2 créditos. Candidata final. |

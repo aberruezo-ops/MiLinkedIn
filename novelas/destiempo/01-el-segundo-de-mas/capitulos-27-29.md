@@ -160,49 +160,51 @@ Apretó otra vez. Lo agitó. Me miró con los labios de un color que no era el s
 
 Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y un calcetín, porque al repartidor se le había salido un zapato.
 
-Bruno se ahogaba. Nora no se tenía en pie. Y yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta una farmacia. Doscientos veinticinco minutos. No iba a despertar.
+No había adónde correr. Bruno no podía y Nora no se tenía en pie. Yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta la farmacia de la rotonda, la de la cruz verde que había contado al venir. Doscientos veinticinco minutos. No iba a despertar.
 
-La mano se me fue sola al bolsillo.
+Entonces me acordé del autobús de Garrucha. De la pulsera diciendo SIN SEÑAL mientras yo sumaba matrículas.
 
-Y la saqué. Me la saqué yo, con la otra, de un tirón, como se saca una mano de una puerta. Mi abuelo me lo había dicho por teléfono: *nada*.
+«Contad», dije. «Lo que sea. Sin parar».
 
-Conté. Dos, tres, cuatro.
+Nora lo entendió a la primera. «Ventanas», susurró, con los ojos clavados en la nave de enfrente. «Una. Dos. Tres...».
 
-«Bien hecho», dijo mi abuelo.
+Bruno no podía hablar. Le cogí la mano y le fui dando golpecitos en la palma con el dedo, uno, dos, tres, y él movía los labios con cada golpe, sin aire, contándolos. Yo me agarré a la matrícula del coche sin ruedas. La sumé, la multipliqué, le di la vuelta y la volví a sumar. Noté la puerta muy cerca, a un palmo, y no la abrí.
 
----
+En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también.
 
-Estaba en la boca del callejón. Lo oí antes de verlo: el silbido de fuelle de siempre, cada vez más cerca, y los zapatos de los domingos arrastrándose sobre la gravilla.
+Salieron los cuatro y se quedaron en la boca del cierre con la cabeza ladeada, esperando. El del chaleco miró los contenedores, el coche sin ruedas, a nosotros. Estábamos a tres metros. Nos miró igual que se mira una pared.
 
-Luego supe que había llamado a don Ernesto, el de Bédar, y que don Ernesto, con ochenta y dos años, había venido desde la plaza saltándose los dos semáforos que hay en Vera. Yo solo vi a un viejo con una rebeca gris, sin abrigo y sin bastón, con una paloma gris en el hombro, andando hacia nosotros más derecho de lo que lo había visto nunca.
+La mujer de las zapatillas echó a andar hacia el coche. Le seguía sonando la canción de gimnasio en el otro oído. Pum, pum. Se paró a un metro de Bruno, que silbaba al respirar, y yo apreté los golpecitos en su palma, siete, ocho, nueve, diez. Ella ladeó la cabeza hacia el auricular. No le llegó nada.
 
-«Abuelo, vete, que son...».
+Lejos, una sirena. Las cuatro cabezas se giraron a la vez hacia la calle y los cuatro echaron a andar callejón abajo, sin prisa, sin mirarse.
 
-«Ya sé lo que son».
+En la boca del callejón, recortado contra la luz, había un viejo con una rebeca gris.
 
-Pasó a mi lado. Me puso la mano en la cabeza, encima del mechón blanco, sin pararse, y se plantó entre nosotros y los cuatro.
+Lo oí antes de reconocerlo: el silbido de fuelle de siempre y los zapatos de los domingos arrastrándose sobre la gravilla. Luego supe que había llamado a don Ernesto, el de Bédar, y que don Ernesto, con ochenta y dos años, lo había traído desde la plaza saltándose los dos semáforos que hay en Vera. Venía sin abrigo y sin bastón, con una paloma gris en el hombro, más derecho de lo que lo había visto nunca.
 
-Los cuatro se detuvieron. Ladearon la cabeza. Escucharon.
+Los cuatro se detuvieron delante de él.
 
 «Tomás Moral», dijo la voz, por las cuatro bocas a la vez, un poco descompasadas, como un coro malo. «Hay una ficha tuya de 1971 escrita a máquina».
 
 «Y tú hablas mucho para ser un despertador».
 
-«Tu abuelo eligió a quién salvar, Eduardo», dijo el señor de la boda, mirándome a mí. «La Junta no elige. Reparte».
+La sirena sonó más cerca. Los cuatro ladearon la cabeza, escucharon y pasaron a su lado, uno detrás de otro, sin tocarle. Mi abuelo no se apartó ni un centímetro.
 
-Mi abuelo ni se volvió.
+Yo seguí contando hasta que el último zapato dobló la esquina. Luego solté la mano de Bruno.
 
-«Repartir lo de otros es muy fácil», dijo.
+«Bien hecho», dijo mi abuelo.
 
-Se agachó con un crujido de rodillas hasta quedar a nuestra altura. Miró a Bruno, que estaba gris. A Nora. A mí.
+Bruno ya no movía los labios. Tenía la boca abierta y no le entraba nada.
+
+Llegó hasta nosotros y se agachó con un crujido de rodillas. Miró a Bruno, que estaba gris. A Nora. A mí.
 
 «Dadme la mano. Los tres».
 
 Se la di. Bruno puso la suya encima, Nora la suya. Las manos de mi abuelo eran enormes y ásperas y estaban calientes. Demasiado. Olían a aceite de relojes y a jabón Lagarto, y el pulgar le temblaba encima del mío.
 
-«Diez para cada uno», dijo. «No dan para más. Así que no os paréis a mirar».
+«Medio minuto», dijo. «No da para más. Lo que tengas que hacer, hazlo deprisa».
 
-«¿Diez qué?».
+«¿Medio minuto de qué?».
 
 Me sonrió con toda la cara. Hacía años que no le veía los dientes.
 
@@ -214,7 +216,7 @@ Esta vez no hubo zumbido ni aire espeso. Alguien me echó una manta por los homb
 
 Y el mundo se paró.
 
-Los cuatro, con un pie en el aire. El cierre, a medio subir. La gente del fondo, quieta sobre sus móviles. Una hoja seca clavada a un metro del suelo, dorada por aquella luz.
+Un gato, con una pata en el aire encima de un contenedor. La gente del fondo, quieta sobre sus móviles. Una hoja seca clavada a un metro del suelo, dorada por aquella luz.
 
 Nosotros no.
 
@@ -222,9 +224,15 @@ Bruno cogió aire. Un aire entero, con ruido. Otro. Nora se puso de pie sola, se
 
 A mí no me dolía la cabeza. No me pitaban los oídos. Mi cuerpo lo entendió antes que yo: aquel tiempo no era mío. Alguien lo estaba pagando.
 
-Me giré.
+Pero en cuanto volviera el ruido, Bruno volvería a ahogarse. Y la farmacia de la rotonda estaba a doscientos metros.
 
-Mi abuelo seguía de rodillas, con las manos extendidas y los ojos cerrados. Segundero, en el suelo, a su lado, con las alas un poco abiertas.
+Corrí.
+
+Callejón abajo, por la calle, entre la gente quieta. Un hombre con una caja. Una señora con un carro. Una moto con el humo del tubo de escape colgado en el aire, como un algodón. Iba contando los pasos, porque cuento todo, y la cruz verde de la farmacia estaba encendida y no parpadeaba. Dentro, la farmacéutica tenía una caja de pastillas a medio camino entre la estantería y el mostrador. Detrás de ella, en un cajón abierto, había un inhalador azul igual que el de Bruno. Lo cogí, dejé en el mostrador los cinco euros que llevaba y el ticket del autobús con el nombre de Bruno escrito por detrás, para que nadie pensara que era un robo, y volví corriendo.
+
+Doce. Trece. Catorce.
+
+Cuando llegué al callejón, mi abuelo seguía de rodillas, con las manos extendidas y los ojos cerrados. Segundero, en el suelo, a su lado, con las alas un poco abiertas.
 
 Y mi abuelo se estaba gastando.
 
@@ -232,23 +240,19 @@ El pelo de los lados, que se peinaba hacia atrás con agua, se le iba poniendo f
 
 «¡Para!», grité. «¡Abuelo, para!».
 
-Ya le habíamos soltado. No hacía falta tocarle. Ya estaba dado.
+Ya no hacía falta tocarle. Ya estaba dado.
 
-«¡Edu, ha dicho que no nos paremos!», gritó Nora, tirándome del brazo.
+Le puse a Bruno el inhalador en la mano. «Cuando vuelva el ruido, aprietas. ¿Me oyes? Aprietas».
 
-«¡No le voy a dejar aquí!».
+Bruno asintió con los ojos.
 
-«¡Pues cógele!».
+Veintiocho. Veintinueve.
 
-Lo cogimos entre los tres. No pesaba nada, como un abrigo vacío. Corrimos por el callejón con él en brazos y la paloma volando delante, entre gente quieta, un hombre con una caja, una señora con un carro, y yo contaba. Ocho. Nueve.
+Treinta.
 
-Diez.
+El ruido volvió de golpe. El gato saltó. Bruno apretó, una vez, dos, y el aire le entró con un silbido largo y luego sin silbido. Nora se echó a llorar.
 
-El ruido volvió poco a poco, primero un coche, luego una sirena.
-
-Estábamos a dos manzanas, delante de un bar cerrado. No nos seguía nadie. La gente del polígono se miraba entre sí, preguntándose qué hacía en la calle.
-
-Lo sentamos en un banco. Se nos escurría. Me senté yo y le puse la cabeza en mis piernas.
+Mi abuelo se dobló hacia delante. Lo cogí antes de que diera con la cara en la gravilla. No pesaba nada, como un abrigo vacío. Lo recostamos entre los tres contra la pared del callejón. Se nos escurría. Me senté en el suelo y le puse la cabeza en mis piernas.
 
 Parecía tener más de cien años.
 
@@ -300,7 +304,7 @@ Asintió, muy poco. Se le fue la mirada por encima de mi hombro, hacia Nora, hac
 
 Y se quedó quieto. Cada vez más despacio, como un reloj al que se le acaba la cuerda, y luego ya no.
 
-Pasó un coche, y la luz de sus faros nos barrió un segundo: en el cristal de un bar cerrado nos vi a los cuatro, el banco, la rebeca gris, la cabeza sobre mis piernas. Segundero se posó en el respaldo.
+Pasó un coche, y la luz de sus faros nos barrió un segundo: en el cristal del coche sin ruedas nos vi a los cuatro, la pared, la rebeca gris, la cabeza sobre mis piernas. Segundero se posó en el respaldo.
 
 En mi bolsillo algo dejó de latir. Saqué el reloj. Las agujas, que aquel otoño habían vuelto a andar, se habían parado en las 4:17. En la torre de la iglesia que asomaba al fondo de la calle era exactamente esa hora.
 
@@ -356,7 +360,7 @@ Se fue antes de que yo pudiera contestar. Mejor. No habría sabido.
 
 Por encima de su hombro, al fondo del cementerio, junto a la verja, había un coche gris aparcado a la sombra de un ciprés, y al lado un hombre alto y muy recto, de traje gris, con el pelo blanco peinado hacia atrás. Con aquel sol a mí se me pegaba la camisa, y él no tenía ni una gota de sudor en la frente. Le conocí de la tienda. El señor sin reloj. Aurelio. No miraba la caja. Me miraba a mí. Parpadeé, y junto al coche gris ya no había nadie.
 
-Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el banco del polígono casi no nos habíamos hablado.
+Bruno estaba a mi lado, con un inhalador nuevo en cada bolsillo. Nora, al otro, con un abrigo gris que le venía grande y los auriculares puestos. Desde el callejón del polígono casi no nos habíamos hablado.
 
 Bajaron la caja con cuerdas. Yo miraba la madera y pensaba una tontería: que dentro no cabía. Que unas manos como las suyas no podían caber en algo tan estrecho.
 

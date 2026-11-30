@@ -812,7 +812,7 @@ En una esquina, con letra apretada: *Mina Rica (Pulpí). 60 m. El cristal dobla 
 
 Más adelante había un plano de las acequias viejas de Vera, con flechas, horas y una compuerta dibujada en el margen, una de esas planchas de hierro que se suben y se bajan para dejar pasar el agua a un bancal o a otro. *Tandas de agua: veintiún días. Cada bancal tiene su turno y su hora, y el que no riega a su hora pierde el agua hasta la tanda siguiente. El agua no es de nadie, se reparte. Manda el que tiene la llave de la compuerta.* Y debajo, en rojo, rodeado tres veces:
 
-*¿Y si alguien reparte así otra cosa? La Junta.*
+*¿Y si alguien reparte así otra cosa?*
 
 Había también una lista de nombres, cinco o seis, con fechas al lado. Uno era *Marcos I.*, con una fecha de hacía cuatro años.
 
