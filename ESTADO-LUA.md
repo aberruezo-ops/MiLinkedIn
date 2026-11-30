@@ -31,8 +31,14 @@ Cuentos para colorear de 4 a 8 años, firmados como Alex Berruezo. Descripción 
 - Personaje nuevo: Robin (`kind='robin'` en `animales.py`). Bicho escondido: Tato, el caracol.
 - Pendiente: que el autor lea y apruebe el cuento; confirmar que Robin es de pelo corto (se supuso); volumen VI, todavía sin escribir.
 
+## Volumen VI · «Lúa y Linda» (`libro-lua6/`)
+- Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
+- Personaje nuevo: Linda (`kind='linda'` y `wave=True` en `animales.py`). Bicho escondido: Mica, la hormiga.
+- Suposiciones del autor sin confirmar: Linda es de pelo corto; el tema (decir que no con cariño) lo eligió el asistente a partir de que Linda es muy buena y sale a saludar.
+- Pendiente: que el autor lea y apruebe el cuento.
+
 ## Personajes
-Lúa, gatita gris. Raspi, gata parda atigrada. Neu, gata blanca de pelo corto. Hera, labradora color chocolate con el hocico canoso y collar rojo. Tilo, erizo (volumen III). Robin, gatita blanca y negra muy menuda, de pelo corto, mancha negra en el ojo y la oreja izquierdos y en el lomo, sin colmillos de arriba (se presenta en el volumen V). Tato, caracol escondido (V).
+Lúa, gatita gris. Raspi, gata parda atigrada. Neu, gata blanca de pelo corto. Hera, labradora color chocolate con el hocico canoso y collar rojo. Tilo, erizo (volumen III). Robin, gatita blanca y negra muy menuda, de pelo corto, mancha negra en el ojo y la oreja izquierdos y en el lomo, sin colmillos de arriba (se presenta en el volumen V). Tato, caracol escondido (V). Linda, gatita de pelo corto parda muy clarita, con pecas y un corazón en el pecho, que sale a saludar (volumen VI).
 
 ## Preferencias del autor
 Español, tono conversacional y directo, sin rayas «—» ni iconos. Decir siempre la verdad y avisar del coste en créditos. No afirmar que lo hecho con IA es humano.

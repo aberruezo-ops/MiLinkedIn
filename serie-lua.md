@@ -33,5 +33,9 @@ Trata: regalar con cariño, no compararse, no dejar a nadie solo y cuidar a quie
 Llega al jardín Robin, una gatita blanca y negra, muy menuda, sin colmillos de arriba, independiente y monísima. Lo hace todo ella sola, hasta que las bellotas de Nuez ruedan bajo el cobertizo, por una rendija donde solo cabe alguien muy pequeña. Robin entra con un hilo atado a Lúa y con la ayuda del olfato de Tilo, y descubre que ser independiente no es hacerlo todo sola.
 Trata: ser pequeño sin ser menos, la autonomía, ayudar sin quitar y dejarse querer. 21 escenas, un caracol escondido en cada una y 20 páginas de pasatiempos. 80 páginas.
 
+**Volumen VI. Lúa y Linda**
+Linda es una gatita parda muy clarita que sale a saludar a todo el que llega al jardín, y no sabe decir que no. Raspi le pide el cojín, Neu que sea su público, Nuez que cargue sus bellotas, y Linda dice «¡sí!» a todo hasta que llegan las golondrinas y está tan cansada que no puede recibirlas. Hera y Lúa le enseñan que se puede ser muy buena y decir que no con cariño.
+Trata: ser amable sin agotarse, decir que no con cariño, pedir por favor y aceptar un no. 21 escenas, una hormiga escondida en cada una, un semáforo de las ganas y 20 páginas de pasatiempos. 80 páginas.
+
 ## Texto corto para redes o tienda
 Lúa es gris, y por eso nadie la deja jugar. Hasta que descubre todo lo que vale. Una serie de cuentos para colorear sobre ser distintos, esperar, equivocarse y crecer juntos. Para leer y pintar en familia, de 4 a 8 años.

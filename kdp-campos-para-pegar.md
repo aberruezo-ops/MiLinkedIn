@@ -1,6 +1,6 @@
 # KDP: campos para copiar y pegar, serie Lúa
 
-Cinco libros, 8,5 x 11 in, interior en blanco y negro, papel blanco, cubierta mate, sin sangrado, precio 8,99 €.
+Seis libros, 8,5 x 11 in, interior en blanco y negro, papel blanco, cubierta mate, sin sangrado, precio 8,99 €.
 
 ## Lista de comprobación (igual para cada libro)
 
@@ -255,6 +255,53 @@ Volumen V de la serie Lúa. Se puede leer sin haber leído los anteriores.
 - Libros infantiles > Libros de actividades > Colorear
 - Libros infantiles > Animales > Gatos
 - Libros infantiles > Temas sociales > Autoestima (o Amistad, si aparece)
+
+**Precio:** 8,99 €
+
+## Volumen VI: Lúa y Linda
+
+- Título: Lúa y Linda
+- Subtítulo: Cuento para colorear sobre ser buena, saber decir que no y cuidarse. Con pasatiempos y guía para familias. De 4 a 8 años
+- Serie: Lúa  ·  Número: 6  ·  Edición: 1
+- Autor: Alex Berruezo
+- Páginas: 80
+- Manuscrito: `libro-lua6/interior-KDP.pdf`
+- Cubierta: `libro-lua6/cubierta-KDP-papel-blanco.pdf` (o `-papel-crema.pdf`)
+
+**Descripción** (pegar tal cual)
+
+Linda es una gatita buena. Tan buena que sale a saludar a todo el que llega al jardín, y tan buena que no sabe decir que no.
+
+Raspi le pide que lleve su cojín. Neu, que sea su público. Nuez, que cargue sus bellotas. Linda siempre responde «¡sí!», aunque tenga otra cosa que hacer, y cada sí le pesa un poquito más. Hasta que un día llegan las golondrinas, después de un viaje larguísimo, y Linda está tan cansada que por primera vez no puede salir a recibirlas. Con la ayuda de Lúa y de Hera, descubre que se puede ser muy buena y decir que no con cariño, y que un sí vale mucho más cuando se puede elegir.
+
+Un cuento para colorear con muy poco texto, para leer y pintar en familia.
+
+Dentro encontrarás:
+- 21 escenas para colorear con una historia de final feliz
+- Mica, la hormiga, escondida en cada escena
+- Actividades para ensayar frases con cariño, un semáforo de las ganas, un círculo del tiempo y un diploma
+- 20 páginas de pasatiempos: laberinto, sopa de letras, diferencias, sudoku de dibujos, mandala y más
+- Guía para madres, padres y docentes con frases y preguntas para conversar
+
+Un libro para hablar de la amabilidad sin agotarse, de pedir por favor y de aceptar un no.
+
+Volumen VI de la serie Lúa. Se puede leer sin haber leído los anteriores.
+
+**Palabras clave** (una por casilla)
+
+1. cuentos con valores límites empatía asertividad
+2. libro infantil golondrinas primavera animales
+3. actividades niños laberintos sopa de letras
+4. regalo niño niña 5 6 7 años cumpleaños
+5. educación emocional infantil autoestima
+6. cuento sobre decir que no a los niños
+7. cuento de gatos y perros para niños pequeños
+
+**Categorías** (hasta tres)
+
+- Libros infantiles > Libros de actividades > Colorear
+- Libros infantiles > Animales > Gatos
+- Libros infantiles > Temas sociales > Emociones y sentimientos (o Autoestima, si aparece)
 
 **Precio:** 8,99 €
 
