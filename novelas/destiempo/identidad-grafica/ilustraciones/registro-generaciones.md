@@ -85,3 +85,44 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 10 créditos.
 | portadas-v6/portada-1-v9b.png → portada-libro-1.png | b6f736ce-3540-4f4f-ba42-6750ccb987dc | Mechón blanco visible. Por el ángulo cae en la sien derecha de Edu, y el texto dice izquierda. 2 créditos. |
 | hojas/hoja-edu-v3.png → hoja-edu.png | 844ab728-106b-47c0-af74-40d4bcfc9de8 | Mechón en la sien derecha en las tres vistas (frente, tres cuartos y perfil derechos), igual que en la portada. 2 créditos. |
+
+## Cabeceras de capítulo (30) y retoques, tras el panel 8
+
+Referencias: portada (b6f736ce) y hojas de personaje. Formato 3:2, en el código de color del libro: ámbar, verde resina y oro.
+
+| Archivo | Job |
+|---|---|
+| cabeceras/cap-01.png | effb7aba-8f3b-4718-b776-0c1008f06f7d |
+| cabeceras/cap-02.png | 4e3d3caf-aaf4-4841-a2e0-8875515292ba |
+| cabeceras/cap-03.png | 74684979-3a25-40f7-8944-61918eae7e2b |
+| cabeceras/cap-04.png | b50e7a9d-9a88-4e8e-955c-46717d25585b |
+| cabeceras/cap-05.png | ab028b6c-b4f9-4b17-aa86-db2c79e18856 |
+| cabeceras/cap-06.png | d2009de0-fcd3-4080-8378-081b504a294c |
+| cabeceras/cap-07.png | 90510756-42a9-4385-8404-1bb2d875a571 |
+| cabeceras/cap-08.png | ee33b2b0-84c5-469d-89fa-a5dcc865c214 |
+| cabeceras/cap-09.png | 68d7b5e6-6a44-46ac-bde5-6cf9a1dc89d1 |
+| cabeceras/cap-10.png | 30101c81-db7a-49e3-bbd1-676ca0a3f975 |
+| cabeceras/cap-11.png | 5c0567f8-f717-4612-9694-3e1a3472017e |
+| cabeceras/cap-12.png | 029d76a1-3bc7-4133-a8b8-b0203ceeef39 |
+| cabeceras/cap-13.png | 048f2346-b197-443a-bc92-b0bdb79809e7 |
+| cabeceras/cap-14.png | 8c77e011-e65e-4d00-ba7d-9f903ae7effd |
+| cabeceras/cap-15.png | fae736a6-2b44-4e84-86fe-b9969009354a |
+| cabeceras/cap-16.png | 04518607-039a-479e-9455-22b0569862a9 |
+| cabeceras/cap-17.png | 35f99150-ca3c-4e04-938c-0887feed1e24 |
+| cabeceras/cap-18.png | d774cfdf-883f-4667-bc21-deb5b93976de |
+| cabeceras/cap-19.png | 0617e066-d48c-42cb-9ce3-17d597bbe808 |
+| cabeceras/cap-20.png | d3e8563d-7112-4f89-85ea-ab87365c03a3 |
+| cabeceras/cap-21.png | 6fa75d4d-a3df-42d2-a5ab-8750fd8a5487 |
+| cabeceras/cap-22.png | e414c4ba-807f-4c3d-b8ad-a691028b4e0d |
+| cabeceras/cap-23.png | 59387404-bb8a-4ccc-80c4-369c35350b63 |
+| cabeceras/cap-24.png | dafef169-f4e5-4f1b-8c82-69743d81e779 |
+| cabeceras/cap-25.png | fb3d16dd-c0ac-4035-9bbf-97b98668f2a9 |
+| cabeceras/cap-26.png | ec535faa-98d8-42e3-9c4c-2944b8024cb7 |
+| cabeceras/cap-27.png | c062fab7-b24d-4e1a-bdd9-6be24e0d9826 |
+| cabeceras/cap-28.png | b93cfa2a-4ba3-43f0-9d1a-86479c72c49d |
+| cabeceras/cap-29.png | 8a0bb9d2-5724-4270-a977-0dc2dd03a3eb |
+| cabeceras/cap-30.png | c3b357f3-6a3e-4f0b-973b-d0b3f376f404 |
+| hojas/hoja-nora.png (sin pecas) | 0cb3376f-e649-4f0e-a8a7-fdf79fdb0cb0 |
+| portadas-v6/portada-1-v9c.png → portada-libro-1.png (Segundero con la pata torcida) | 3230a16f-b2e5-4663-b06f-554144a4899a |
+
+64 créditos.
