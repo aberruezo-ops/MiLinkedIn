@@ -22,3 +22,12 @@ Modelos usados: **GPT Image 2.6** (portadas y escenas, calidad alta, 2k) y **Nan
 Las portadas II y III usan la ficha de Edu (y la de Nora en la II) como imagen de referencia para mantener el parecido.
 
 Las originales (hasta 2.688 px) siguen en la cuenta de Higgsfield. Para impresión conviene regenerar las portadas a 4k. Las imágenes de esta carpeta son versiones comprimidas.
+
+## Portada I · la lluvia detenida (cap. 13), tras panel 5
+
+| Archivo | Job | Notas |
+|---|---|---|
+| portadas-v6/portada-1-lluvia-a.png | d9bcdc5e-b75b-4324-b10e-91119e426d3b | Plano general desde el portal. Edu de espaldas toca una gota, perro congelado a medio sacudirse, chica con la bolsa en la cabeza. Reloj a las 4:17 en ámbar. Recomendada. |
+| portadas-v6/portada-1-lluvia-b.png | 1cb2a32e-2df6-4225-8f3f-e1e4e311a617 | Primer plano, dedo con la gota hacia el lector. Más impacto, pero la calle parece europea genérica y los ojos no llevan el reloj. |
+
+gpt_image_2_6, high, 2k, 2:3. 4 créditos.
