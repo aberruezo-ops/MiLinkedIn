@@ -423,6 +423,14 @@ El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera 
 
 Se fue antes de que Bruno doblara la esquina.
 
+El sábado, al salir de la tienda, el del mono de invernadero me estaba esperando en el portal. No disimuló. Me cogió del brazo, por encima del codo, y apretó hasta que me dolió el hueso. Olía a tierra roja y a abono. Se inclinó con la cabeza ladeada y me habló al oído con una voz demasiado educada para aquella cara:
+
+«El martes, Eduardo. A las cuatro y diecisiete. No faltes, que hay gente esperando».
+
+No me salía ningún número. Fue Segundero quien bajó del dintel y se le tiró a la cara a aletazos, y el hombre me soltó para taparse los ojos. Me metí en el portal y cerré con las dos manos. Al otro lado del cristal se quedó un rato mirando la puerta, sin prisa, con un arañazo en la mejilla que no se tocó.
+
+Esa noche tenía en el brazo cuatro moratones redondos, uno por dedo.
+
 El domingo tuvimos la conversación que mi madre había prometido, en la mesa de la cocina, sin que ninguno se levantara. Se lo conté casi todo: el balón, el vaso de leche, las pruebas, el cerro, el autobús, el mechón, el señor del traje gris. Ella no me interrumpió ni una vez. Lloró en lo de las pruebas y apretó los dientes en lo de Aurelio. Al final se quedó mirando el mechón un rato largo.
 
 «Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Me hizo prometer que no abriría ninguna puerta sin decírselo antes. Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.

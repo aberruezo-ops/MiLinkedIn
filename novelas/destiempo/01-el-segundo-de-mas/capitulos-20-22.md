@@ -254,6 +254,10 @@ Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador 
 
 *El que abre solo paga el apagón. El segundo sale siempre de otra persona. Si nadie presta, alguien tiene que dar la cara.*
 
+Dos páginas más allá había un plano de las acequias viejas de Vera, con flechas, horas y una compuerta dibujada en el margen, la misma del logotipo del contrato de mi madre, una de esas planchas de hierro que se suben y se bajan para dejar pasar el agua a un bancal o a otro. *Tandas de agua: veintiún días. Cada bancal tiene su turno y su hora, y el que no riega a su hora pierde el agua hasta la tanda siguiente. El agua no es de nadie, se reparte. Manda el que tiene la llave de la compuerta.* Y debajo, en rojo, rodeado tres veces:
+
+*¿Y si alguien reparte así otra cosa?*
+
 «Es el fiado», dijo Bruno. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
 
 Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que es mi amigo. Cerré el cuaderno y me senté encima de las manos para que no se notara que temblaban.

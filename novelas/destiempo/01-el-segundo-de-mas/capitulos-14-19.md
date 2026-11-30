@@ -348,6 +348,8 @@ La excursión llevaba un mes en el tablón de corcho del pasillo: *SALIDA DE CON
 
 Luego bajas sesenta metros bajo tierra y entiendes el cartel.
 
+Yo llevaba en el bolsillo una frase copiada del cuaderno de mi padre, de una esquina con la letra muy apretada: *Mina Rica (Pulpí). 60 m. El cristal dobla el tiempo como el agua dobla una cuchara.*
+
 ---
 
 El autobús salió a las ocho y media. Tres clases de primero, la tutora, Salcedo con un silbato que nadie le había pedido que trajera y, sentada delante, al lado del conductor, con un forro polar verde, la doctora Ibarra.
@@ -1019,6 +1021,10 @@ Dejé de contar.
 «¿Y a cambio?».
 
 «A cambio, nada que tú vayas a echar de menos».
+
+Se inclinó un poco hacia mí, y le vi algo de prisa en los ojos.
+
+«Tú abres sin firmar, Eduardo. Sin deberle nada a nadie. Eso no lo he visto en cincuenta años. Yo llevo todo ese tiempo viviendo de lo que cobro, minuto a minuto, igual que un viejo que no puede dejar de comer». Se tocó otra vez la muñeca vacía. «Contigo podría parar. Piénsalo así: si me ayudas, no tendré que cobrarle a nadie más».
 
 Mi abuelo soltó una risa corta, sin gracia, que acabó en tos.
 

@@ -581,6 +581,10 @@ Por la tarde me mandó llamar el orientador nuevo, el de la barba. Se llamaba An
 
 «Ya sé quién estaba antes en este despacho», dijo. «Lo que hacía ella no es lo que hacemos los demás. No sé qué te ha pasado este otoño, y no hace falta que me lo cuentes hoy. Vengo los jueves. Si un día quieres hablar de tu abuelo, o de nada, la silla es incómoda, pero es tuya».
 
+Ya en la puerta, me dijo otra cosa.
+
+«Me han contado que cuentas. Matrículas, escalones. Está bien tener un sitio donde esconderse, Edu. Lo que me gustaría es que no fuera el único».
+
 No le prometí nada. El jueves siguiente volví.
 
 ---

@@ -802,10 +802,6 @@ Y más abajo, con otra tinta, subrayado dos veces:
 
 *Yo creo que lo sé.*
 
-Más adelante había un plano de las acequias viejas de Vera, con flechas, horas y una compuerta dibujada en el margen, una de esas planchas de hierro que se suben y se bajan para dejar pasar el agua a un bancal o a otro. *Tandas de agua: veintiún días. Cada bancal tiene su turno y su hora, y el que no riega a su hora pierde el agua hasta la tanda siguiente. El agua no es de nadie, se reparte. Manda el que tiene la llave de la compuerta.* Y debajo, en rojo, rodeado tres veces:
-
-*¿Y si alguien reparte así otra cosa?*
-
 Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Mira siempre la hora.*
 
 Y entonces crujió la escalera.
@@ -842,7 +838,7 @@ Pasé a su lado con el cuaderno ardiendo contra la barriga. Él se quedó de pie
 
 En mi cuarto abrí el cuaderno por la tapa de atrás. Había un papel doblado en cuatro, pegado con celo al cuero.
 
-Un membrete azul. Un logotipo: la misma compuerta de acequia del margen, dentro de un círculo. Un título: **ACUERDO DE COLABORACIÓN · PROGRAMA CRONOS**. Dos páginas de letra pequeña que no entendí. Y abajo, en el espacio para la firma, un nombre escrito a boli azul con una letra redonda que conocía de memoria, la de un millón de justificantes y de notas en la nevera.
+Un membrete azul. Un logotipo: una compuerta de acequia, de las de hierro, dentro de un círculo. Un título: **ACUERDO DE COLABORACIÓN · PROGRAMA CRONOS**. Dos páginas de letra pequeña que no entendí. Y abajo, en el espacio para la firma, un nombre escrito a boli azul con una letra redonda que conocía de memoria, la de un millón de justificantes y de notas en la nevera.
 
 *Marta Valdés.*
 
@@ -914,7 +910,7 @@ Yo sabía que era mentira por una razón muy sencilla. A los quince días, Íñi
 
 ---
 
-No volví a dormir esa noche. Leí el cuaderno entero sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M., que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo. En una página, con rotulador rojo: *«El segundo no se pide. Se presta. Hay que saber a quién».* En una esquina, con la letra más apretada que el resto, dos frases sueltas. *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.* Había una lista de nombres con fechas, y uno era *Marcos I.*, de hacía cuatro años. Y en una esquina: *Mina Rica (Pulpí). 60 m. El cristal dobla el tiempo como el agua dobla una cuchara.* Me acordé de la pregunta de Nora en el cerro, la que nadie hace por preguntar.
+No volví a dormir esa noche. Leí el cuaderno entero sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M., que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo. En una página, con rotulador rojo: *«El segundo no se pide. Se presta. Hay que saber a quién».* En una esquina, con la letra más apretada que el resto, dos frases sueltas. *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.* Había una lista de nombres con fechas, y uno era *Marcos I.*, de hacía cuatro años.
 
 A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recortaba negra contra un cielo color melocotón, y abajo los primeros coches iban hacia la autovía con los faros encendidos.
 
