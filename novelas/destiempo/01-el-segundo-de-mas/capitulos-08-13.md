@@ -133,7 +133,7 @@ A las cinco y veinte pasé por la calle Mayor, camino de casa, sin decidirlo. Do
 
 Me quedé parado en la acera de enfrente. Conté. Cuando la aguja marcó las 17:22, don Nicanor dejó de reírse a mitad de frase.
 
-Siguió sentado, y eso fue lo peor. El pelo se le puso blanco de raíz a punta, la piel de la cara se le pegó a los huesos, las manos se le llenaron de manchas, y se quedó sentado con la boca abierta y el periódico resbalándole de la rodilla, como un hombre de cien años al que acaban de despertar. El vecino gritó. Salió gente de la farmacia. Alguien llamó a una ambulancia.
+Siguió sentado. El pelo se le puso blanco de raíz a punta, la piel de la cara se le pegó a los huesos, las manos se le llenaron de manchas, y se quedó sentado con la boca abierta y el periódico resbalándole de la rodilla, como un hombre de cien años al que acaban de despertar. El vecino gritó. Salió gente de la farmacia. Alguien llamó a una ambulancia.
 
 Yo no me moví. Miré la farola de la esquina. La hoja de cinta de embalar ya no estaba.
 
@@ -541,8 +541,6 @@ Ahí estaba. Cuatro dedos por encima de la sien izquierda, entre el pelo castañ
 
 Un solo pelo blanco.
 
-Blanco como el de una persona de setenta años.
-
 ---
 
 ### 11. Lentejas
@@ -892,7 +890,7 @@ Durante tres años he pensado que lo de la mañana y lo de la tarde iban juntos.
 
 Cerré los ojos. Conté.
 
-Lo oí levantarse. Oí sus pasos bajando y la puerta del portal. Y después, muy lejos, un ruido que no he sabido nombrar nunca: un chasquido enorme, de metal, como un golpe a una campana desde muy lejos.
+Lo oí levantarse. Oí la puerta del portal. Y después, muy lejos, un ruido que no he sabido nombrar nunca: un chasquido enorme, de metal, como un golpe a una campana desde muy lejos.
 
 Setenta. Setenta y uno.
 
@@ -908,7 +906,7 @@ Saqué la mano. Una gota se me quedó en la punta del dedo, fría, redonda, sin 
 
 Y entonces el mundo soltó el aire. La lluvia cayó toda de golpe, con un ruido enorme. La vecina terminó su zancada. El perro se sacudió.
 
-Me pasé años diciéndome que aquello lo soñé, que un niño de nueve años asustado ve cosas. Hasta aquel otoño. Hasta el balón.
+Me pasé tres años diciéndome que aquello lo había soñado, tan convencido que ni con el balón me acordé de la lluvia, que un niño de nueve años asustado ve cosas. Hasta aquel otoño. Hasta el balón.
 
 Mi madre llegó una hora más tarde, empapada, con la cara de alguien que ha visto algo sin nombre. Me abrazó tan fuerte que me hizo daño. No me preguntó nada. Dijo que papá había tenido que irse. Que no sabía cuándo volvía. Que no era culpa mía.
 
@@ -926,7 +924,7 @@ A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recorta
 
 Y entonces me acordé de la fecha.
 
-El martes. El martes de la semana pasada había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en don Nicanor y en la doctora, y no me había acordado.
+El veintiuno. El veintiuno de octubre, la semana pasada, había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en don Nicanor y en la doctora, y no me había acordado.
 
 Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj de estación se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
 

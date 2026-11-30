@@ -282,7 +282,7 @@ Cuando volví, mi madre ya se había ido al turno. Había dejado la cena en el m
 
 Me quedé un rato en el pasillo, mirando el cuenco de las llaves y contando las veces que mi madre me había mentido en la vida. Eran muy pocas. Por eso supe que la de la psicóloga era una.
 
-Cené solo, mirando el patio de luces. Arriba, la señora Pilar regaba sus geranios. En la ventana de enfrente, tres pisos más arriba, había luz. Nora estaba sentada en el alféizar, con las piernas recogidas y la libreta en las rodillas.
+Cené solo, mirando el patio de luces. Arriba, la señora Pilar regaba sus geranios. En la ventana de enfrente, tres pisos más arriba, había luz. Es el bloque de atrás, el que comparte patio con el nuestro y tiene el portal en la otra calle. Nora estaba sentada en el alféizar, con las piernas recogidas y la libreta en las rodillas.
 
 Levantó la vista. Me vio.
 
@@ -554,7 +554,7 @@ Después sonrió. Le salió una sonrisa enorme, de payaso al que le han dicho qu
 
 «Sí», dijo. «Un montaje. ¿A que quedó de locos?».
 
-Todos se rieron. Dani soltó un «¡qué cabrón!» con admiración. Alguien le dio a Bruno una palmada en la espalda.
+Todos se rieron. Dani soltó un «¡qué crack!» con admiración. Alguien le dio a Bruno una palmada en la espalda.
 
 Y en ese mismo momento vibraron los Pulsos.
 

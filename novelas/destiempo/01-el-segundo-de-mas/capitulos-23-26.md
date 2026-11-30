@@ -262,7 +262,7 @@ Esa noche llamé a Nora desde el fijo de mi abuelo, uno de color crema con cable
 
 «Lo del cerro», dije. «Lo que te dije. Fue muy injusto».
 
-«Un poco». Se oía su respiración. «Fue un poco verdad también. Eso es lo que más me jodió».
+«Un poco». Se oía su respiración. «Fue un poco verdad también. Eso es lo que más me dolió».
 
 «Mi abuelo dice que te has pasado la noche en el banco».
 
@@ -363,13 +363,31 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 ### 25. Una nave sin cartel
 
-Al taller fuimos al día siguiente, los tres. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
+Al taller fuimos al día siguiente, los tres. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón, despacio, sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
 
-El domingo tuvimos la conversación que mi madre había prometido, en la mesa de la cocina, sin que ninguno se levantara. Se lo conté casi todo: el balón, el vaso de leche, las pruebas, el cerro, el autobús, el mechón, el señor del traje gris. Ella no me interrumpió ni una vez. Lloró en lo de las pruebas y apretó los dientes en lo de Aurelio. Al final se quedó mirando el mechón un rato largo.
+En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tamaño de una tostadora, con un cristal redondo en el centro y, detrás del cristal, ruedas de relojería soldadas a una placa verde llena de chips. En la tapa, con rotulador: CRONÓGRAFO.
 
-«Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Me hizo prometer que no abriría ninguna puerta sin decírselo antes. Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.
+Bruno le dio vueltas una hora con las manos a la espalda, sin tocarlo. Al final acercó la linterna del móvil al cristal. La luz entró por un lado y salió por tres, partida.
 
-Bueno, casi. El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
+«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se quedó mirándolo con la boca abierta. «Acho, tu padre estaba fatal. En el buen sentido».
+
+Catorce veces había bajado mi padre a la geoda. No bajaba a mirar. Bajaba a buscar un trozo.
+
+Nora había venido, como dijo por teléfono. Antes de saludar me dio una página arrancada de su libreta, con su letra pequeña de lápiz:
+
+*Edu, jueves: naranja con borde azul, muy roto.*
+*Edu, viernes: igual, con una raya blanca en el medio. Me da miedo.*
+*Edu, hoy: tienes que perdonarme algo que todavía no te he dicho.*
+
+«¿Cuándo me lo vas a decir?».
+
+«Cuando sepa decirlo sin que te pase nada. Lo he apuntado para que no se me olvide que te lo debo».
+
+Me guardé el papel al lado del cronómetro.
+
+Después, nada. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
+
+El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
 
 A las ocho y media sonó la campanilla de la tienda.
 
@@ -405,33 +423,15 @@ El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera 
 
 Se fue antes de que Bruno doblara la esquina.
 
-El domingo por la noche la pulsera me recordó la cita: dos días.
+El domingo tuvimos la conversación que mi madre había prometido, en la mesa de la cocina, sin que ninguno se levantara. Se lo conté casi todo: el balón, el vaso de leche, las pruebas, el cerro, el autobús, el mechón, el señor del traje gris. Ella no me interrumpió ni una vez. Lloró en lo de las pruebas y apretó los dientes en lo de Aurelio. Al final se quedó mirando el mechón un rato largo.
 
-La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
+«Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Me hizo prometer que no abriría ninguna puerta sin decírselo antes. Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.
 
-Aquel lunes, antes de la semana de silencio, nos habíamos reunido los tres en el taller de mi padre. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón, despacio, sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
-
-En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tamaño de una tostadora, con un cristal redondo en el centro y, detrás del cristal, ruedas de relojería soldadas a una placa verde llena de chips. En la tapa, con rotulador: CRONÓGRAFO.
-
-Bruno le dio vueltas una hora con las manos a la espalda, sin tocarlo. Al final acercó la linterna del móvil al cristal. La luz entró por un lado y salió por tres, partida.
-
-«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se quedó mirándolo con la boca abierta. «Acho, tu padre estaba fatal. En el buen sentido».
-
-Catorce veces había bajado mi padre a la geoda. No bajaba a mirar. Bajaba a buscar un trozo.
-
-Nora había venido, como dijo por teléfono. Antes de saludar me dio una página arrancada de su libreta, con su letra pequeña de lápiz:
-
-*Edu, jueves: naranja con borde azul, muy roto.*
-*Edu, viernes: igual, con una raya blanca en el medio. Me da miedo.*
-*Edu, hoy: tienes que perdonarme algo que todavía no te he dicho.*
-
-«¿Cuándo me lo vas a decir?».
-
-«Cuando sepa decirlo sin que te pase nada. Lo he apuntado para que no se me olvide que te lo debo».
-
-Me guardé el papel al lado del cronómetro.
+Esa misma noche la pulsera me recordó la cita: dos días.
 
 ---
+
+La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
 
 Seguirla a pie era una tontería, y Bruno tenía una idea mejor. Si las pulseras chivaban dónde estaba cada uno, la de la doctora también chivaba. A él.
 

@@ -76,7 +76,7 @@ Me costó más que sacar a Bruno de aquel autobús. Me arrodillé delante de Nor
 
 «Un reloj», dijo, con los dientes apretados.
 
-«Otro reloj. Son todos relojes, ya lo sé, este sitio es una mierda. Una mandarina».
+«Otro reloj. Son todos relojes, ya lo sé, este sitio es un asco. Una mandarina».
 
 Se le escapó algo entre risa y sollozo.
 
@@ -170,7 +170,7 @@ Nora lo entendió a la primera. «Ventanas», susurró, con los ojos clavados en
 
 Bruno no podía hablar. Le cogí la mano y le fui dando golpecitos en la palma con el dedo, uno, dos, tres, y él movía los labios con cada golpe, sin aire, contándolos. Yo me agarré a la matrícula del coche sin ruedas. La sumé, la multipliqué, le di la vuelta y la volví a sumar. Noté la puerta ahí mismo, y no la abrí.
 
-En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también. A Nora no la habían encontrado nunca.
+En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también. A Nora la voz no la había encontrado nunca.
 
 Salieron los cuatro y se quedaron en la boca del cierre con la cabeza ladeada, esperando. El del chaleco miró los contenedores, el coche sin ruedas, a nosotros. Estábamos a tres metros. Nos miró igual que se mira una pared.
 
@@ -676,7 +676,7 @@ Me senté en el suelo.
 
 «Estoy bien», dije. No lo estaba, pero lo dije, y Bruno se sentó a mi lado en el suelo sin decir nada.
 
-Fue entonces cuando sonaron los móviles. Los tres a la vez. El mío, que estaba apagado en un cajón desde el funeral. El de Bruno. El de Nora, que no había tenido nunca la aplicación.
+Fue entonces cuando sonaron los móviles. Los tres a la vez. El mío, que llevaba días bocabajo en un cajón. El de Bruno. El de Nora, que no había tenido nunca la aplicación.
 
 La campanita de spa no sonó. Sonó un tono grave, uno solo.
 
@@ -696,7 +696,7 @@ Y más abajo, más pequeño, con su puntito de escribiendo:
 
 Y yo no sabía dar. Solo sabía estirar. Y dos personas me habían dicho que el segundo de más no era mío.
 
-Veintiún días. Lo ponía en el cuaderno de mi padre, en la página de las acequias: una tanda es lo que tarda el agua en dar la vuelta a todos los bancales y volver al primero. Si en ese tiempo a un bancal no le llega su agua, se seca. Y los más secos no aguantan ni la vuelta. Pensé en Pilar, que llevaba dos semanas viviendo de la última cuerda que le dio mi abuelo.
+Veintiún días. Lo ponía en el cuaderno de mi padre, en la página de las acequias: una tanda es lo que tarda el agua en dar la vuelta a todos los bancales y volver al primero. Si en ese tiempo a un bancal no le llega su agua, se seca.
 
 En el bolsillo de la sudadera noté un golpe pequeño. Saqué el reloj.
 
@@ -732,6 +732,8 @@ Bruno abrió y la cogió antes de que se volara. La pusimos bajo el flexo.
 Una esquela para una muerte que todavía no había pasado.
 
 Bruno tenía la esquela en la mano y no respiraba.
+
+«La tanda es tu plazo», dijo Bruno, despacio, con la cuenta hecha en la cara. «Pero a cada uno le quedaba un trozo de la última cuerda de tu abuelo. Cuanto más viejo, menos le dura. A ella no le llega ni a mañana».
 
 «Ciento doce años», dijo Nora. «Si se los cobran de golpe...».
 

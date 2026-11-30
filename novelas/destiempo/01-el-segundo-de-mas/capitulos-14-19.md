@@ -372,7 +372,7 @@ Nos dieron cascos blancos y nos pusieron en grupos de quince. Nos tocó una guí
 
 Dani levantó la mano, la bajó, y se rio para disimular.
 
-La doctora Ibarra no se había quedado con los de tercero. Estaba en nuestro grupo, al final de la fila, detrás de Nora.
+La doctora Ibarra había venido a la excursión. Estaba en nuestro grupo, al final de la fila, detrás de Nora.
 
 ---
 
@@ -584,7 +584,7 @@ Abrí. Bruno entró, echó el pestillo él mismo y se quedó mirándome, con ese
 
 «No eres tonto».
 
-«Ya lo sé. Por eso me jodió».
+«Ya lo sé. Por eso me dolió».
 
 Goteaba un grifo. Lo conté: once gotas.
 

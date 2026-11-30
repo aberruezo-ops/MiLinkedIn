@@ -11,7 +11,7 @@ Mi escalera tiene doce escalones entre cada piso. Los he contado desde que sé c
 
 Una vez salieron trece.
 
-Fue un martes de octubre, a las 4:17 de la tarde. Yo tenía nueve años, un paraguas verde que no era mío y la mano de mi padre, que contaba bajito, uno, dos, tres, mientras yo lo copiaba. Se paró en un rellano. Se arrodilló. Me dijo una cosa, con la voz rota, que no voy a repetir todavía, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
+Fue un martes de octubre, a las 4:17 de la tarde. Yo tenía nueve años, un paraguas verde que no era mío y la mano de mi padre, que contaba bajito, uno, dos, tres, mientras yo lo copiaba. Se paró en un rellano. Se arrodilló. Me dijo una cosa, con la voz rota, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
 
 Abrí los ojos en el setenta y uno.
 
@@ -48,7 +48,7 @@ Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarm
 
 «Tú tranqui, Edu», me susurró mientras se colocaba el inhalador en el bolsillo izquierdo, como hacía siempre, como otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
 
-Esa era mi táctica desde cuarto de primaria. Quedarme atrás, hacer como que corría y jugar con las matrículas.
+Esa era mi táctica desde tercero de primaria. Quedarme atrás, hacer como que corría y jugar con las matrículas.
 
 Lo explico, porque si no parece una locura, y lo es, pero es mi locura. Las matrículas de los coches en España tienen cuatro números y tres letras, y las letras nunca son vocales. Cada mañana, de camino al instituto, me guardo cinco en la cabeza. Luego, cuando me pongo nervioso, saco una. Primero sumo los cuatro números: si sale múltiplo de cuatro, el día puede salir bien. Después le doy la vuelta al número y lo sumo con el de antes, y repito hasta que me sale un capicúa. Casi siempre sale en uno o dos pasos, y cuando tarda me pongo peor. Y a las tres letras les invento lo que significan, siglas de mentira.
 
