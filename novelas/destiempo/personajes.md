@@ -4,6 +4,8 @@ La pregunta de la trilogía es *¿cuánto vale tu tiempo y a quién se lo das?* 
 
 De cada uno se cuenta su historia, su trauma, su miedo, su virtud, el error que comete y por qué, su contradicción, su cara y su arco en los tres libros. Hay una regla que vale para todos: nadie existe solo para ayudar a Edu. Cada uno quiere algo suyo, y a veces eso choca con lo que Edu necesita.
 
+**Ajustes de noviembre de 2026 (libro I).** La Junta no se nombra en el libro I: allí solo existen Cronos, el reparto de horas como las tandas de riego y el código RM. La Junta, Aurelio como su cabeza y la historia de la sequía se presentan en el II. En el libro I Aurelio aparece dos veces, sin nombre en la segunda: en la tienda (cap. 4, el señor sin reloj) y solo en la grada del partido (cap. 19). Ibarra se despide en el 29 con una tarjeta y una mandarina.
+
 Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Programa Cronos» se queda en Bienestar+, la app, y Cronos pasa a ser una herramienta de la Junta, no un villano aparte. Los capítulos van con la numeración actual (29 y tres interludios). Encarna se funde con Pilar. Los adultos que hacen daño tienen motivos que se entienden.
 
 ---

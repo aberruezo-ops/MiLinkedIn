@@ -894,7 +894,7 @@ Así que era de ahí.
 
 Entonces el padre de Dani ladeó la cabeza hacia la derecha, como si escuchara algo, y le vi el auricular blanco en la oreja. Gritó otra vez la misma palabra, un poco más alto. No supe si esas palabras eran suyas o se las estaban poniendo en la boca. Lo peor fue pensar que daba igual. Las decía él.
 
-Unas filas más arriba, solo, había un señor mayor de traje gris. No miraba el partido. Me miraba a mí. Se pasó un pañuelo por la frente, aunque la tenía seca, lo dobló en cuatro y se lo guardó. Cuando volví a mirar, ya no estaba.
+Unas filas más arriba, solo, había un señor de traje gris, con el pelo blanco peinado hacia atrás. No miraba el partido. Me miraba a mí. Se pasó un pañuelo por la frente, aunque la tenía seca, lo dobló en cuatro y se lo guardó. Cuando volví a mirar, ya no estaba.
 
 Y noté el aire. Se me espesó de golpe, con el zumbido de piscina y el latido largo. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó junto a su boca.
 

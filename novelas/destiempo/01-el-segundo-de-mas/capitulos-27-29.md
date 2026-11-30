@@ -324,6 +324,12 @@ Mi madre llegando con el uniforme puesto y la coleta deshecha. Le cogió las man
 
 La doctora Ibarra no volvió al instituto. En su despacho pusieron a un orientador joven con barba. Del cuenco de mandarinas no quedó ni el cuenco.
 
+El viernes, en el buzón, había un sobre sin sello y sin remite. Dentro venía una mandarina envuelta en papel de cocina y una tarjeta con su letra redonda, la de las notas de las sesiones:
+
+*Lo de ponerle nombre al miedo era verdad. Lo demás no te pido que lo perdones. Digo su nombre en voz alta todas las noches, por si sirve. Tú también lo dijiste, y nadie más lo había hecho.*
+
+No ponía dónde estaba. Me comí la mandarina sentado en el peldaño trece, despacio, gajo a gajo, y no supe si estaba enfadado con ella o si la echaba de menos. Creo que las dos cosas, como ella había dicho.
+
 A la semana, el repartidor del chaleco naranja me trajo un paquete de mi madre. Silbaba. Me pidió que firmara en su pantalla y me deseó buen día. No me reconoció. Le temblaba un poco el pulso y no sabía por qué.
 
 Esa noche, a las 23:14:
