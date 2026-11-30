@@ -436,7 +436,19 @@ Me levanté, con las piernas tiesas de frío. El coche ya doblaba hacia Garrucha
 
 Llegué a mil cuatrocientos doce antes de quedarme dormido.
 
-Me desperté una vez, de madrugada, con frío.
+Me desperté una vez, de madrugada, con frío. Me había despertado un ruido.
+
+Un tablón de la pasarela crujió, allá donde empieza, junto a la orilla. Luego otro, más cerca. Luego otro. Despacio, con el ritmo de alguien que anda sin prisa y pesa lo que pesa un hombre.
+
+Me incorporé. La pasarela estaba vacía. La luna daba en la costra de sal, a los dos lados, y no había nadie: ni una sombra, ni una huella. Y los tablones seguían crujiendo, uno detrás de otro, hacia mí.
+
+No pude moverme. No era el don. Era el miedo de siempre, el que te deja pegado al suelo. El Pulso ni siquiera vibró. Marcaba SIN SEÑAL.
+
+Los crujidos se pararon a un metro. Olía a colonia de bote grande.
+
+Y alguien, muy bajito, contó: «Uno. Dos. Tres».
+
+Cerré los ojos. Cuando los abrí, ya no se oía nada.
 
 El levante había parado. El salar estaba liso como un espejo, con todas las estrellas dentro, y no se oía nada. Miré el reloj de bolsillo, que tenía en la mano. Marcaba esa hora, la del reloj del abuelo, la de siempre. Pero andaba.
 

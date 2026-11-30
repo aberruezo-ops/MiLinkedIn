@@ -394,6 +394,8 @@ Sonrió con la boca cerrada.
 
 Alguien me dio un codazo.
 
+En ese momento, todas las pulseras del salón vibraron a la vez. Un zumbido corto, de doscientas muñecas. Y doscientas cabezas se giraron hacia mí al mismo tiempo, con el mismo ángulo, como si alguien hubiera tirado de un hilo. Un segundo. Después cada uno volvió a lo suyo, riéndose, sin acordarse de haber mirado.
+
 Yo no había dicho mi nombre a nadie en esa sala. Mi nombre no estaba en ninguna lista de bienvenida, porque había sido una asamblea de última hora. El director ni siquiera lo había dicho todavía.
 
 Detrás de mí, muy baja, tan baja que casi no la oí, Nora susurró:

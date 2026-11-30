@@ -170,3 +170,5 @@ Cada capítulo debe tocar al menos dos de estos cinco registros, y ninguno puede
 | 29 | E, I, M | La esquela de Pilar |
 
 **Capítulos que piden una inyección:** 3, 14, 19 y 22 (el 23 se queda como remanso).
+
+**Hecho (noviembre de 2026).** 3: al decir Ibarra su nombre, las doscientas pulseras vibran a la vez y todas las cabezas se giran hacia Edu un segundo (miedo, thriller). 14: a la salida, el hombre del auricular graba, pero no a Edu: a Nora (thriller, intriga). 19: el padre de Dani lleva auricular cuando grita el mote (intriga, miedo). 22: en el Salar, pasos en la pasarela sin nadie, olor a colonia y alguien que cuenta «uno, dos, tres» antes de que aparezca el cronómetro (miedo, emoción).

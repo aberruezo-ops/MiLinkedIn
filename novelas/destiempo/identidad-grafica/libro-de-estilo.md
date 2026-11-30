@@ -156,7 +156,7 @@ Lo que distingue una cara de Destiempo de cualquier otro manga está en los ojos
 
 1. **Iris de esfera.** El iris es una esfera de reloj: un anillo de doce marcas de minuto, sin números.
 2. **El brillo es una aguja.** En vez del brillo redondo habitual, el reflejo del ojo es una aguja fina en ámbar.
-3. **Ojos a destiempo.** En los intervalos (Edu, Nora, Tomás, Marcos, Lía, Iván) las dos agujas no coinciden: un ojo va un punto por detrás del otro. Es la única pista visual de quién tiene don.
+3. **Un ojo marca la hora crítica.** En los personajes con don (Edu, Nora, Tomás, Marcos, Lía, Iván), uno de los dos ojos es una esfera de reloj cuyas agujas ámbar marcan su hora crítica, la que les partió la vida. Edu: las 4:17 (la escalera). Marcos: las 11:15 (la noche que se borró). Tomás: las 4:17. Nora, Lía e Iván: su hora se fija en el libro II. El otro ojo es normal. Es la única pista visual de quién tiene don, y el texto nunca la describe.
 4. **Personas sin don** (Bruno, Marta, Dani): iris de esfera con brillo blanco redondo normal, sin ámbar.
 5. **Aurelio:** ojos vacíos, sin marcas ni brillo. Vive de tiempo ajeno, no tiene hora propia.
 6. **Ojeras de trama.** Todas las caras llevan la ojera como media luna de puntos de trama, nunca sombreado liso.
@@ -164,7 +164,7 @@ Lo que distingue una cara de Destiempo de cualquier otro manga está en los ojos
 
 En el libro I esto delata a Nora desde su primera ilustración sin que el texto lo diga. Es coherente con el final: el lector atento puede haberlo visto.
 
-Añadir a los prompts: *irises drawn as tiny watch dials with twelve minute tick marks, catchlight is a thin amber clock hand, the two eyes slightly out of sync, crescent dark circles in halftone dots.*
+Añadir a los prompts (personajes con don): *one eye drawn as a tiny watch dial with twelve minute tick marks and two thin glowing amber hands pointing to their critical hour (Edu: seventeen minutes past four), the other eye normal, crescent dark circles in halftone dots.*
 Pruebas: `ilustraciones/caras/`. Jobs: 34fa3734-77a7-4623-9fda-5904d275da80 (Edu), 6dfb0e56-917a-42ee-b68f-238f82a9bef9 (reparto).
 
 ## 14. Personajes españoles (rige sobre la sección 7 en lo que choque)

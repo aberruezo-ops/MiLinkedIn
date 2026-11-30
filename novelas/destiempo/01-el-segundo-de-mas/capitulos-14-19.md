@@ -157,6 +157,22 @@ En el móvil vibró Bienestar+, con su campanita de spa:
 
 Tres caritas esperaban en la pantalla. Las dejé sonreír solas.
 
+A la salida, Nora me esperaba en la verja. Íbamos a cruzar cuando me agarró de la manga.
+
+En la acera de enfrente, apoyado en un coche, había un hombre con un auricular blanco y la cabeza ladeada a la derecha. El de la calle Mayor, o uno igual. Tenía el móvil levantado, en vertical, grabando.
+
+Me empezó a subir el pulso. Me puse a buscar matrículas.
+
+«No te está grabando a ti», dijo Nora, muy bajo.
+
+Tenía razón. El móvil no me apuntaba a mí. Apuntaba un palmo a mi derecha. A ella.
+
+Nora no se movió. Se le quedaron las manos quietas a los lados y se recolocó los auriculares sin música, despacio.
+
+«Vámonos», dijo. «Por la otra calle. Y no corras».
+
+No corrimos. Cuando doblamos la esquina, miré atrás. El hombre seguía apuntando al sitio donde ella había estado.
+
 ---
 
 ### 15. Cinco minutos y una mandarina
@@ -875,6 +891,8 @@ Y en el silencio se oyó al padre de Dani.
 No voy a poner lo que dijo. Me acuerdo de cada palabra. No lo pongo porque era el mote. El mío. El de mi padre. La misma palabra que llevaba cuatro años oyendo en el pasillo de las taquillas, dicha con la misma voz grande, desde una grada, a un niño de doce años sentado en un césped falso.
 
 Así que era de ahí.
+
+Entonces el padre de Dani ladeó la cabeza hacia la derecha, como si escuchara algo, y le vi el auricular blanco en la oreja. Gritó otra vez la misma palabra, un poco más alto. No supe si esas palabras eran suyas o se las estaban poniendo en la boca. Lo peor fue pensar que daba igual. Las decía él.
 
 Y noté el aire. Se me espesó de golpe, con el zumbido de piscina y el latido largo. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó junto a su boca.
 
