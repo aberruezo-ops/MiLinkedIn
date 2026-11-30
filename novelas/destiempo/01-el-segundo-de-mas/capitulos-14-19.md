@@ -998,4 +998,72 @@ Esa noche, a las once y catorce, me llegó la pregunta de Bienestar+.
 
 Miré la pulsera. Brillaba en la oscuridad con su lucecita verde, latiendo a mi ritmo. Pensé en quitármela. Y me di cuenta de que no sabía qué pasaría si lo hacía, y de que ellos tampoco querían que lo averiguara.
 
+---
+
+El lunes por la tarde bajé a la tienda a las cinco menos diez, como siempre. Segundero ya estaba en el dintel. Mi abuelo tenía abierto un despertador de cliente y me pasó la pinza de punta curva sin mirarme, que es su manera de decir hola.
+
+A las cinco y cuatro sonó la campanilla.
+
+Segundero se ahuecó entero, hasta parecer el doble. Mi abuelo dejó la pinza encima del banco, muy despacio, y se levantó. No dijo nada. Se puso entre la puerta y yo.
+
+«Buenas tardes, Tomás». El traje gris. El pelo blanco peinado hacia atrás. Ni una gota de sudor, y eso que la estufa de la tienda estaba encendida. «Buenas tardes, Eduardo. Te vi ayer en el campo. Juegas mejor desde la grada que tu amigo en el césped».
+
+«Aquí no tienes nada que hacer, Aurelio».
+
+«Vengo a hablar con tu nieto. Con tu permiso, que ya sé que no me lo vas a dar». Cogió el taburete de los clientes, lo puso delante del mostrador y se sentó, con las piernas cruzadas, sin arrugarse el pantalón. «Cinco minutos. Los voy a pagar yo».
+
+Mi abuelo no se movió. Yo, detrás de él, empecé a contar. Las matrículas no me servían allí dentro, así que conté relojes. Uno, dos, tres. La puerta se me acercó, a la altura de la mano.
+
+Aurelio sonrió.
+
+«Cuenta, cuenta. Te sale muy bien. A la pulsera la dejas ciega». Se tocó la muñeca izquierda, la vacía. «Yo no llevo. No me hace falta. Te veo igual».
+
+Dejé de contar.
+
+«Tu padre está en un sitio muy incómodo, Eduardo. Ni aquí ni allí. Cada vez que tú estiras un segundo, a él le duele. Lo sabes, ¿verdad? Lo has notado. Los golpes en la madera». Hablaba bajito, con mucha paciencia, de profesor bueno. «Yo puedo hacer que deje de dolerle. Puedo hacer que vuelva. El martes veinticinco, a las cuatro y diecisiete, abres una puerta un minuto, solo uno, en un sitio que yo te diré. Y tu padre sube la escalera y llama al timbre. Así de fácil».
+
+«¿Y a cambio?».
+
+«A cambio, nada que tú vayas a echar de menos».
+
+Mi abuelo soltó una risa corta, sin gracia, que acabó en tos.
+
+«Eso mismo me dijiste a mí en 1971».
+
+«Y mira qué bien te ha ido». Aurelio miró las paredes, los doscientos y pico relojes, cada uno a su hora. «Tienes los años que pone tu carné, Tomás, y bastantes más en las manos. Lo que les das a tus viejos te sale de ahí. Yo de eso no te cobro nada. Todavía».
+
+Se levantó. Me tendió la mano, igual que el primer día.
+
+No se la di.
+
+Entonces me cogió él la muñeca. Sin fuerza, con dos dedos fríos, encima de la pulsera.
+
+Y el corazón se me paró.
+
+No es una forma de hablar. Se me paró. Noté el último latido en el cuello y luego nada, un hueco donde tenía que venir el siguiente y no venía. No podía respirar. No podía moverme. Los doscientos relojes de la tienda se callaron a la vez. Segundero se quedó con un ala abierta. Y Aurelio me miraba desde muy cerca, con aquellos ojos claros, sin ninguna prisa.
+
+Uno. Dos. Tres. Los conté sin corazón.
+
+Me soltó.
+
+El latido volvió de golpe, con un dolor que me dobló por la mitad. Me agarré al mostrador. Los relojes arrancaron todos a la vez, con un ruido de lluvia.
+
+«Eso es lo que cuesta un segundo cuando no lo presta nadie», dijo Aurelio, mientras se colocaba el puño de la camisa. «Tres. Y eres joven. Piénsalo. No hace falta que me contestes hoy. La cita ya la tienes».
+
+En la puerta se dio la vuelta.
+
+«Saluda a tu madre de mi parte, Eduardo. Firma muy bonito».
+
+La campanilla sonó al cerrarse. Por el cristal le vi subirse al coche gris. *1518 JTV.* Esta vez no lo sumé.
+
+Mi abuelo tardó en volverse. Cuando lo hizo, tenía la cara del color del papel de las esquelas. Me cogió de los hombros con las dos manos y me miró la cara, los ojos, el mechón, como se mira un reloj después de una caída.
+
+«No vuelvas a quedarte a solas con ese hombre. Nunca. ¿Me oyes?».
+
+«¿Quién es, abuelo?».
+
+Tardó mucho en contestar.
+
+«El que reparte», dijo. Y se sentó en el taburete que había dejado Aurelio, y se levantó enseguida, como si quemara.
+
 Al día siguiente dejaron de disimular.

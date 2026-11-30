@@ -140,7 +140,7 @@ Antes de agacharme saqué el móvil. Me temblaba tanto el dedo que le di dos vec
 
 «¿Edu?».
 
-«Abuelo. Estamos en el polígono. Calle once. La nave blanca de dos plantas, la que tiene delante el coche gris con el abollón en la puerta. No vengas por delante, que hay gente. Por detrás, por el callejón de los contenedores. Hay un coche sin ruedas. Ahí».
+«Abuelo. Estamos en el polígono. Calle once. La nave blanca de dos plantas, la que tiene delante la furgoneta blanca con el abollón en la puerta. No vengas por delante, que hay gente. Por detrás, por el callejón de los contenedores. Hay un coche sin ruedas. Ahí».
 
 No me preguntó nada. Ni qué hacía yo allí, ni qué gente.
 
@@ -188,7 +188,7 @@ Los cuatro se detuvieron delante de él.
 
 «Y tú hablas mucho para ser un despertador».
 
-La sirena sonó más cerca. Los cuatro ladearon la cabeza, escucharon y pasaron a su lado, uno detrás de otro, sin tocarle. Mi abuelo no se apartó ni un centímetro.
+La sirena sonó más cerca. Los cuatro ladearon la cabeza, escucharon y pasaron a su lado, uno detrás de otro, sin tocarle. Mi abuelo no se apartó ni un centímetro. Al fondo de la calle, en la esquina, arrancó sin prisa un coche gris que yo conocía, y se fue detrás de ellos.
 
 Yo seguí contando hasta que el último zapato dobló la esquina. Luego solté la mano de Bruno.
 
@@ -396,7 +396,7 @@ Detrás de ella, don Ernesto se quitaba la boina y se rascaba la calva. Se moví
 
 Entre las tumbas de la izquierda venía andando una chica alta, de catorce o así, con una trenza castaña hasta la cintura y una libreta apretada contra el pecho. La conocía. Era la del fondo del autobús de Garrucha, la que escribía. La del escalón del mercado. Se paró delante de mí, abrió la libreta y apuntó algo sin dejar de mirarme.
 
-«Tú eres el de la plaza», dijo. «El que se dio cuenta de la trece».
+«Otra vez tú», dijo. «El de la plaza».
 
 «Lía, hija, deja de apuntar un rato», dijo Pilar. «Que esto es un entierro».
 
@@ -438,7 +438,11 @@ No contesté.
 
 Tragó. Miró la libreta de colores que llevaba en el bolsillo del abrigo, buscando allí lo que venía ahora.
 
-«Hay más. Lo de mis amigos de Zaragoza, los que te conté. Se llamaban Pablo y Leyre. No te dije que eran como nosotros. Sus padres dijeron que se habían mudado y la policía, que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso me vine a vivir con mi tía a Vera. Por eso me puse en la ventana. Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
+«Hay más. Lo de mis amigos de Zaragoza, los que te conté. Se llamaban Pablo y Leyre. No te dije que eran como nosotros. Sus padres dijeron que se habían mudado y la policía, que se habían escapado». Se le iba la voz. «En verano encontré una foto de la geoda de Pulpí. En el suelo había una pulsera igual que la de Leyre. Por eso me vine a vivir con mi tía a Vera. Por eso me puse en la ventana». Sacó del bolsillo del abrigo una pulsera Pulso, gris de polvo rosado, con la correa rota. «El miércoles volví sola a la mina. Me colé con un grupo de jubilados. Estaba debajo de la escalera de hierro, enterrada. Es la de Leyre, Edu. Tiene su nombre por dentro, que se lo escribió con rotulador. Yo estaba delante».
+
+La dejó en mi mano. No pesaba nada.
+
+«Te oí la primera noche y pensé que eras como yo, y que si me pegaba a ti me ibas a llevar hasta ellos».
 
 Me acordé de la geoda. De lo rápido que había bajado ella. De cómo miraba el suelo y no el cristal.
 

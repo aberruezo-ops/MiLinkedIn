@@ -371,7 +371,45 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 
 ### 25. Una nave sin cartel
 
-Al taller fuimos al día siguiente, los tres, y no encontramos nada que no hubiéramos visto ya. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo. El domingo por la noche la pulsera me recordó la cita: dos días.
+Al taller fuimos al día siguiente, los tres, y no encontramos nada que no hubiéramos visto ya. Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasó una semana, que es lo peor que puede pasar cuando esperas algo.
+
+Bueno, casi. El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
+
+A las ocho y media sonó la campanilla de la tienda.
+
+Era ella. Traía las zapatillas blancas manchadas de un polvo rosado que yo conocía, el de los sesenta metros bajo tierra, y arañazos en el dorso de las dos manos. Tenía el puño derecho cerrado, apretado contra el estómago.
+
+«Tu tía ha llamado tres veces», le dije.
+
+«Ya. Ahora voy». Se sentó en el taburete que cojea. Le temblaban las piernas. «He ido a Almería. Al oculista».
+
+Miré el polvo de sus zapatillas. Ella vio que lo miraba. No lo explicó.
+
+«¿Qué llevas en la mano?».
+
+Apretó más el puño. Mi abuelo, desde el banco, dejó la pinza y se puso a mirar un reloj que no tenía nada que mirar, para no estar.
+
+«Todavía no, Edu».
+
+«Es la segunda vez», dije. «La goma de la geoda y el oculista».
+
+Se levantó. En la puerta se dio la vuelta, y por un momento pensé que iba a abrir la mano.
+
+«Cuando te lo enseñe», dijo, «vas a querer no haberme conocido. Déjame una semana más de que no quieras».
+
+Se fue corriendo hacia su calle, con el puño cerrado.
+
+El viernes, a medianoche, esperé a Bruno en la plaza. La torre dio las doce, y luego otra. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado como la otra vez, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
+
+«Tú también la oyes», dijo. No era una pregunta.
+
+«¿Quién eres?».
+
+«Lía. De Antas». Pasó una página. Estaba llena de horas, con los segundos. «Llevo dos años apuntándolas. Esta ha llegado cuatro segundos tarde. Desde octubre llegan todas tarde». Cerró la libreta y se colgó la mochila. «Desde que tú estás».
+
+Se fue antes de que Bruno doblara la esquina.
+
+El domingo por la noche la pulsera me recordó la cita: dos días.
 
 La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
 
@@ -582,6 +620,10 @@ Asintió sin mirarme. «Está en el filo de ese minuto. Y tú lo ves. Por eso er
 Tardó en contestar. Miró la silla de cocina, delante del aparato.
 
 «Alguien se sienta ahí y abre. Un minuto entero. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
+
+«El señor del traje gris me ofreció lo mismo», dije. «Sin lo de su hijo».
+
+Cerró los ojos. «A todos nos ofrece lo mismo. Solo cambia el nombre».
 
 «Seis segundos me costaron treinta y seis minutos», dije.
 

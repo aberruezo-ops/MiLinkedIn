@@ -166,7 +166,7 @@ Olía a pescado y a gasoil. Tenía la cabeza sobre algo blando, que resultó ser
 
 «Te faltan tres». Le temblaba la barbilla. «No vuelvas a hacerme esto nunca».
 
-Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de cera, y le temblaban. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. Había atrancado la puerta con dos cajas de pescado. Los del auricular habían vuelto al puerto a los diez minutos, con un tercero, un pescador con botas de agua, y habían pasado dos veces por delante.
+Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de cera, y le temblaban. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. El cuarto se lo había abierto un chaval de la lonja, rapado, con la medalla de la Virgen por fuera de la camiseta, el mismo de las rocas. No les preguntó nada. Señaló la puerta, dijo «ahí no entra ni mi padre», y se fue a seguir descargando cajas. Nora atrancó la puerta con dos cajas de pescado. Los del auricular habían vuelto al puerto a los diez minutos, con un tercero, un pescador con botas de agua, y habían pasado dos veces por delante.
 
 «Y no han entrado», dijo Bruno, que estaba sentado en un cubo dado la vuelta, pálido como una pared. «Porque ella ha hecho una cosa».
 
