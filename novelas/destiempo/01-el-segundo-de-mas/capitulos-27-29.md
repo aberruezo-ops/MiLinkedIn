@@ -1,6 +1,6 @@
 ### 27. Hoy es tu cita
 
-Eran cuatro, y no había visto a ninguno antes. Un repartidor con chaleco naranja. Un hombre con mono de invernadero y botas de goma manchadas de tierra roja. Una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito. Y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y al llegar abajo se abrieron, sin mirarse, cada uno a su sitio, como si alguien les hubiera pintado una cruz en el suelo. Sus zapatos no hacían ruido, o los relojes se lo comían. Solo se oía una respiración, la mía, rápida y corta, la de Bruno con su silbido, y debajo el tic de las paredes, que era lo único que no tenía ninguna prisa.
+Eran cuatro. A dos los conocía del autobús de Garrucha: el repartidor del chaleco naranja y el hombre del mono de invernadero y botas de goma manchadas de tierra roja. Una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito. Y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y al llegar abajo se abrieron, sin mirarse, cada uno a su sitio, como si alguien les hubiera pintado una cruz en el suelo. Sus zapatos no hacían ruido, o los relojes se lo comían. Solo se oía una respiración, la mía, rápida y corta, la de Bruno con su silbido, y debajo el tic de las paredes, que era lo único que no tenía ninguna prisa.
 
 Los cuatro llevaban el auricular blanco en la oreja derecha. Los cuatro ladeaban un poco la cabeza hacia ese lado antes de moverse. Y a la mujer de las zapatillas le seguía sonando en el otro oído, el del móvil, una canción de gimnasio, de esas alegres con mucho bombo, que se oía bajita en mitad del sótano, entre los relojes. Me dio más miedo que sus caras. Una canción para sudar, para ir a por tu mejor marca, sonando en el oído de alguien que bajaba a quitarnos el tiempo.
 
@@ -400,7 +400,7 @@ Por la derecha, saltando una lápida de un solo salto, llegó un chaval rapado a
 
 En lo que yo parpadeaba ya había traído una silla de la capilla y se la había puesto a la señora Pilar detrás de las rodillas. Ella se sentó sin darle las gracias, como si la silla hubiera estado ahí desde siempre.
 
-Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo tapándole un ojo. Levantó dos dedos. Un saludo pequeño. Pensé en su madre sola en un despacho sin relojes, y no supe si decirle que la había visto hacía una semana.
+Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo tapándole un ojo. Levantó dos dedos. Un saludo pequeño. Pensé en su madre sola en un despacho sin relojes, y no supe si decirle que la había visto hacía dos días.
 
 Me faltaba el aire. En la libreta roja tenía escrita una pregunta, la número tres. *¿A quién más le pasa?* Semanas creyendo que la respuesta era a nadie.
 
@@ -473,6 +473,8 @@ Le di la vuelta al mío. La K.
 «Ya lo sé».
 
 «El mío lo abrió cuando lo del pulmón», dijo don Ernesto, y se sonó con un pañuelo de cuadros grande como un mantel. «Arreglaba lo que se paraba. Era lo que sabía hacer».
+
+Conté sin querer. Pilar, don Ernesto, Rosa. La chica de la trenza, el rapado, Marcos. Nora. Siete.
 
 Pilar miró a los chicos uno por uno, a la trenza, al rapado, a Marcos, a Nora, y luego a mí. Por primera vez le vi la edad entera, detrás de los ojos.
 
@@ -600,7 +602,7 @@ Nadie dijo nada. En la tienda, uno de los últimos relojes hizo tic.
 
 Tenía el cronómetro apretado en la mano sin saber cuándo lo había sacado. Era su voz. Tres años intentando acordarme de cómo sonaba, y sonaba así, un poco ronca al final de las frases.
 
-Y yo lo había entendido todo al revés. Los golpes en la madera, al otro lado del picaporte, en el sótano. La mano levantada en el cristal de mi cuarto, la de la geoda, el dedo en los labios en la ventana del taller. Nunca me llamaba. Me paraba. Cada apagón que yo había apuntado como una multa lo había pagado él, segundo a segundo, desde un sitio donde no podía hacer otra cosa que pedirme por favor que dejara de pedírselo. No me estaba esperando. Estaba pagando. Y cuando yo abría, a él le dolía el doble.
+Y yo lo había entendido todo al revés. Los golpes en la madera, al otro lado del picaporte, en el sótano. La mano levantada en el cristal de mi cuarto, la de la geoda, el dedo en los labios en la ventana del taller. Nunca me llamaba. Me paraba. Cada apagón que yo había apuntado como una multa lo había pagado él, segundo a segundo, desde un sitio donde no podía hacer otra cosa que pedirme por favor que dejara de pedírselo. Mientras yo abría, él pagaba, y le dolía el doble.
 
 «Hay más», dijo Nora, muy bajito.
 

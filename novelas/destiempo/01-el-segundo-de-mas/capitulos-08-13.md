@@ -57,7 +57,7 @@ Lo noté al segundo, porque yo miro dónde está la hora como otros miran dónde
 
 Era más pequeña de lo que esperaba, casi de mi altura. Tenía el pelo oscuro y rizado, con canas que no se molestaba en teñir, y unas gafas subidas encima de los rizos que no se bajó en toda la hora. Llevaba un jersey verde de punto, del mismo verde que el sofá, a juego. Se sentó enfrente, en una butaca más baja que la mía, y esa fue la primera cosa que hizo bien: ponerse por debajo de mí.
 
-«Lo que hablemos es tuyo», dijo. Tenía la voz baja y muy clara, de las que no necesitan subir. «Si una pregunta no te gusta, dices "paso" y pasamos».
+«Lo que hablemos es tuyo», dijo. Tenía la voz baja y muy clara, de radio de madrugada. «Si una pregunta no te gusta, dices "paso" y pasamos».
 
 En el bolsillo de la sudadera noté el reloj de mi abuelo, frío y callado, y repasé las órdenes de los últimos días. De mi abuelo, *no se lo enseñes a nadie*. De mi madre, *no contestes si te preguntan por tu padre*. De Nora, *no le cuentes lo del salto*. Tres personas que me querían me habían dado la misma instrucción. Eso, por sí solo, ya era sospechoso.
 
@@ -129,11 +129,11 @@ En el instituto todos sabían lo de mi padre, pero nadie decía su nombre. Decí
 
 Me metí en el baño de chicos, me senté en la tapa del váter y conté hasta sesenta sin mover los labios.
 
-A las cinco y veinte pasé por la calle Mayor, camino de casa, sin decidirlo. Don Nicanor estaba en su silla, a la puerta del estanco, con la camiseta del Almería y el periódico doblado en la rodilla, riéndose de algo con un vecino. Tenía sesenta y tantos años, o lo parecía, porque a don Nicanor se le veía fuerte y se le oía desde la esquina. Saqué el reloj de bolsillo. Las 17:21.
+A las cinco y veinte pasé por la calle Mayor, camino de casa, sin decidirlo. Don Nicanor estaba en su silla, a la puerta del estanco, con la camiseta del Almería y el periódico doblado en la rodilla, riéndose de algo con un vecino. La esquela decía setenta y nueve, pero don Nicanor parecía de sesenta y tantos: se le veía fuerte y se le oía desde la esquina. Saqué el reloj de bolsillo. Las 17:21.
 
 Me quedé parado en la acera de enfrente. Conté. Cuando la aguja marcó las 17:22, don Nicanor dejó de reírse a mitad de frase.
 
-No se cayó. Fue peor. El pelo se le puso blanco de raíz a punta, la piel de la cara se le pegó a los huesos, las manos se le llenaron de manchas, y se quedó sentado con la boca abierta y el periódico resbalándole de la rodilla, como un hombre de cien años al que acaban de despertar. El vecino gritó. Salió gente de la farmacia. Alguien llamó a una ambulancia.
+Siguió sentado, y eso fue lo peor. El pelo se le puso blanco de raíz a punta, la piel de la cara se le pegó a los huesos, las manos se le llenaron de manchas, y se quedó sentado con la boca abierta y el periódico resbalándole de la rodilla, como un hombre de cien años al que acaban de despertar. El vecino gritó. Salió gente de la farmacia. Alguien llamó a una ambulancia.
 
 Yo no me moví. Miré la farola de la esquina. La hoja de cinta de embalar ya no estaba.
 
@@ -185,7 +185,7 @@ Me senté. Se quedó mirando el mar un rato largo. Le costaba empezar. Y a mí t
 
 «Vale».
 
-Se lo conté. El balón, el aire espeso, el silencio, el latido. El vaso de leche. El reloj del abuelo, los doce minutos, la puerta que noto. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la cara de pena, o lo de «tienes que ir a un médico».
+Se lo conté. Don Nicanor envejeciendo en su silla. El balón, el aire espeso, el silencio, el latido. El vaso de leche. El reloj del abuelo, los doce minutos, la puerta que noto. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la cara de pena, o lo de «tienes que ir a un médico».
 
 Nora escuchó con los ojos cerrados. Cuando terminé, abrió uno.
 
@@ -295,7 +295,7 @@ Contó con los dedos, sin prisa. «Cuatro. En tres años. Cuatro grupos de clase
 
 «Por trabajo». Y después de un silencio tan largo que pensé que ya no iba a decir nada más: «Y porque a veces es mejor irse antes de que te echen de menos».
 
-No entendí la frase. La entendí mucho después.
+Tardé mucho en entender aquella frase.
 
 «Pues aquí no te vayas», le dije, y me puse rojo hasta el cuello.
 
@@ -323,7 +323,7 @@ Me sudaban las manos. El Pulso vibró otra vez: *Tu pulso es alto.* Y entendí c
 
 No corrí. Hice lo único que se me da bien. Miré matrículas. Un Seat gris, 5127 KDL: cinco, uno, dos, siete, quince. Un furgón, 0841 FHB: cero, ocho, cuatro, uno, trece. KDL: *Kilos De Lentejas*. Respiré largo, más largo fuera que dentro, y seguí con las matrículas, una tras otra, hasta que las siglas me ocuparon la cabeza entera.
 
-A la tercera calle el Pulso parpadeó, marcó 0 y puso su palabra de pantalla barata: SIN SEÑAL.
+A la tercera calle el Pulso parpadeó, marcó 0 y puso su palabra de pantalla barata: SIN SEÑAL. Ahí entendí la regla. Estar tranquilo no bastaba: en la sesión con la doctora estaba tranquilo y la pulsera me leía sin problema. Era otra cosa. Cuando cuento así, notando la puerta cerca sin abrirla, la pulsera deja de encontrarme.
 
 El hombre se paró en mitad de la acera. Ladeó la cabeza hacia el otro lado, como un perro al que han quitado el olor. Se tocó el auricular. «Repite», dijo, bajito, a nadie. Se quedó mirando a su alrededor, buscando a alguien que ya no estaba.
 
@@ -348,6 +348,8 @@ Subí a casa. Mi madre se había ido a la guardia y me había dejado una tortill
 Esa noche me quedé despierto pensando en la vela.
 
 ---
+
+### 10. Dos al cuadrado
 
 El viernes, en Matemáticas, la profesora dejó caer en su mesa un atlas que alguien se había olvidado, y sonó como un disparo.
 
@@ -386,8 +388,6 @@ Esa noche, cenando solo, se me apagó todo. No me enteré de irme. Me desperté 
 Me dije que era cansancio. Me había levantado a las siete y me había reído más que en todo el mes, y la gente cansada se duerme encima de la tortilla. No quise quedarme en casa. Cogí una bolsa de pipas para bajar a la plaza, y al cerrar la puerta vi por la rendija que la lámpara de la cocina parpadeaba otra vez, dos golpes cortos, de nudillos.
 
 ---
-
-### 10. Dos al cuadrado
 
 El sábado por la noche, solo en mi habitación, con un cronómetro de móvil y una libreta de pastas rojas, me puse a averiguar cuánto cuesta lo que hacía. Se me ocurrió que nadie me había dicho que lo hiciera, y también que nadie me iba a decir que parase.
 
@@ -788,7 +788,7 @@ Me subí a una silla y pasé los dedos por el borde de la esfera. Noté una rend
 
 Y en el hueco, un cuaderno.
 
-Tapas de cuero negro, gastadas, con una goma elástica. Era el cuaderno de mi padre, el que llevaba en el bolsillo de la chaqueta mientras me enseñaba a contar segundos en la escalera. El que yo había buscado por toda la casa durante meses, el año que se fue.
+Tapas de cuero negro, gastadas, con una goma elástica. Era el cuaderno de mi padre, el que llevaba siempre en el bolsillo de la chaqueta. El que yo había buscado por toda la casa durante meses, el año que se fue.
 
 Olía a él. A la colonia barata de bote grande, a café, a goma de borrar. Tres años en el hueco de un reloj y seguía oliendo a mi padre. Tuve que apoyar la frente en la pared un momento.
 
@@ -816,7 +816,7 @@ Más adelante había un plano de las acequias viejas de Vera, con flechas, horas
 
 Había también una lista de nombres, cinco o seis, con fechas al lado. Uno era *Marcos I.*, con una fecha de hacía cuatro años.
 
-Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.* Pensé en la hoja de cinta de embalar que había visto pegada en la farola, la de don Nicanor, y en que había desaparecido a las 17:22 en punto.
+Debajo, con la misma letra pero más apretada: *Las esquelas sin cruz no avisan de una muerte. Avisan de un cobro. Mira siempre la hora.* Y entendí lo de don Nicanor. No había envejecido de golpe. Le habían quitado de golpe los años que alguien le había prestado. Pensé en la hoja de cinta de embalar que había visto pegada en la farola, la de don Nicanor, y en que había desaparecido a las 17:22 en punto.
 
 Y entonces crujió la escalera.
 
@@ -828,7 +828,7 @@ Mi abuelo estaba en el umbral, en pijama, con la lámpara en una mano y el bast�
 
 Miró la silla, el reloj con la esfera torcida, mi sudadera abultada.
 
-«Tu padre lo escondió ahí», dijo al fin, muy despacio. «Hace tres años y un día. Yo lo vi hacerlo. No lo he abierto».
+«Tu padre lo escondió ahí», dijo al fin, muy despacio. «Hace tres años. La víspera de la lluvia. Yo lo vi hacerlo. No lo he abierto».
 
 «¿Por qué?».
 
@@ -868,7 +868,7 @@ Lo recuerdo todo. Esa es la mala noticia.
 
 La noche antes fue una noche normal. Eso es lo que más rabia me da: que no hubo aviso, que nadie tocó un violín de fondo para que yo supiera que tenía que fijarme bien.
 
-Mi padre subió a cenar con Íñigo, como casi todos los lunes, con una bandeja de berenjenas con miel que olían desde la escalera. Mi madre libraba. Pusieron Mecano muy alto en el altavoz de la cocina y los tres cantaron *Hijo de la luna* a gritos, con los brazos abiertos, desafinando cada uno por un lado, mientras yo me tapaba los oídos y me moría de vergüenza y de felicidad a la vez, que es una mezcla que solo se tiene a los nueve años. Íñigo hacía la voz de Ana Torroja poniendo morritos. Mi madre se reía tanto que se tuvo que sentar en el suelo.
+Mi padre subió a cenar, como todas las noches, y esa vez con Íñigo, como casi todos los lunes, con una bandeja de berenjenas con miel que olían desde la escalera. Mi madre libraba. Pusieron Mecano muy alto en el altavoz de la cocina y los tres cantaron *Hijo de la luna* a gritos, con los brazos abiertos, desafinando cada uno por un lado, mientras yo me tapaba los oídos y me moría de vergüenza y de felicidad a la vez, que es una mezcla que solo se tiene a los nueve años. Íñigo hacía la voz de Ana Torroja poniendo morritos. Mi madre se reía tanto que se tuvo que sentar en el suelo.
 
 Después del postre, mi padre sacó el cronómetro. Era su juego. Medíamos cosas absurdas y las apuntábamos en una hoja pegada en la puerta de la nevera: cuánto tardaba una gota de miel en caer de la cuchara al plato (cuatro segundos y treinta y una centésimas), cuánto aguantaba Íñigo sin parpadear (cuarenta y ocho segundos, récord absoluto), cuánto tardaba mi madre en decir «Raúl, ya» (nunca más de un minuto).
 
@@ -878,7 +878,7 @@ Nunca lo apuntó nadie. La hoja sigue en la nevera, con la última casilla en bl
 
 A la mañana siguiente, en el desayuno, mi padre me propuso ir el sábado a Garrucha, los dos solos, a ver entrar los barcos. Le dije que no. Le dije que siempre que íbamos nos miraba todo el mundo. Él removió el café un rato largo, dijo «vale, campeón» y no dijo nada más.
 
-Era un martes de octubre, y por la tarde llovía, que aquí es noticia. Yo volvía del cole con un paraguas verde que me había prestado una niña que se llamaba Sofía. Mi madre estaba de guardia. Mi padre me esperaba en la puerta del portal con la chaqueta empapada y el cuaderno negro en el bolsillo.
+Era un martes de octubre, y por la tarde llovía, que aquí es noticia. Yo volvía del cole con un paraguas verde que me había prestado una niña que se llamaba Sofía. Mi madre estaba de guardia. Mi padre me esperaba en la puerta del portal con la chaqueta empapada.
 
 No me dijo nada. Me cogió de la mano y subimos las escaleras muy despacio, contando. Él contaba bajito y yo lo copiaba. «Uno. Dos. Tres». En el tercer piso se arrodilló delante de mí, con las rodillas mojadas, y me miró de cerca, con los ojos muy abiertos, aprendiéndome.
 

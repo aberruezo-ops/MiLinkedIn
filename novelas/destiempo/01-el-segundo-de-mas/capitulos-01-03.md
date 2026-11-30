@@ -15,7 +15,7 @@ Fue un martes de octubre, a las 4:17 de la tarde. Yo tenía nueve años, un para
 
 Abrí los ojos en el setenta y uno.
 
-El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. No había pasos. No había olor a chaqueta mojada. Solo se oía, muy lejos, un golpe de metal enorme, como de una campana a kilómetros de allí, y después el silencio de un edificio donde nadie respira.
+El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. Ya no se oían sus pasos. No había olor a chaqueta mojada. Solo se oía, muy lejos, un golpe de metal enorme, como de una campana a kilómetros de allí, y después el silencio de un edificio donde nadie respira.
 
 Bajé a buscarlo. Fui contando los escalones sin querer, que es lo que hago cuando algo no me cabe en la cabeza. En el último tramo salieron trece.
 
@@ -400,5 +400,5 @@ Yo no había dicho mi nombre a nadie en esa sala. Mi nombre no estaba en ninguna
 
 Detrás de mí, muy baja, tan baja que casi no la oí, Nora susurró:
 
-«Te lo he dicho».
+«¿Ves? Te lo dije. Es esa».
 

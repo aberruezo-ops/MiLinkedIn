@@ -144,7 +144,7 @@ Me di la vuelta. Seguía inclinado sobre el banco, de espaldas.
 
 «Los que te faltan».
 
-No se lo había contado a nadie. Solo lo sabía Nora, y a ella tampoco se lo había contado nadie.
+No se lo había contado a nadie. Solo parecía saberlo Nora, y a ella no se lo había contado nadie.
 
 Le oí toser otra vez, bajito, contra la manga.
 

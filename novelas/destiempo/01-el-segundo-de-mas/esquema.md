@@ -3,7 +3,7 @@
 
 **Regla de oro del libro I: Edu cree que es el único.** No conoce a nadie con un don como el suyo y se lo cuestiona todo: ¿estoy enfermo, estoy loco? Esa soledad es el motor emocional. Solo en el funeral descubre que hay más, y ese descubrimiento desencadena el golpe que abre el libro II.
 
-Narrador: Edu Moral, 12 años. Lugar: Vera (Almería), con Garrucha, el mar y los invernaderos de fondo. Extensión: unas 58.600 palabras. Partes: I (1-7), II (8-13), III (14-24), IV (25-29). Archivos: `capitulos-01-03`, `04-07`, `08-13`, `14-19`, `20-22`, `23-26`, `27-29`.
+Narrador: Edu Moral, 12 años. Lugar: Vera (Almería), con Garrucha, el mar y los invernaderos de fondo. Extensión: unas 59.200 palabras. Partes: I (1-7), II (8-13), III (14-24), IV (25-29). Archivos: `capitulos-01-03`, `04-07`, `08-13`, `14-19`, `20-22`, `23-26`, `27-29`.
 
 **Numeración.** Este esquema usa la numeración actual de 29 capítulos, igual que `personajes.md` (versión 3), `biblia-de-serie.md` y los paneles. Los documentos anteriores a noviembre de 2026 (y algunas notas de `trilogia.md`) usan la antigua de 24. Equivalencias: antiguos 1-5 son 1-5; 6 es 7; 7-14 son 8-15; 15 es 17; 16-19 son 20-23; 20-24 son 25-29. Son nuevos el 6, el 16, el 18, el 19 y el 24.
 

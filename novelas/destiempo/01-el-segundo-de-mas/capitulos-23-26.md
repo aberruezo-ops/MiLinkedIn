@@ -228,7 +228,7 @@ El récord que mi padre no llegó a apuntar lo había apuntado mi abuelo.
 
 Antes de bajar al taller entré en el cuarto de mi padre, la puerta del fondo del pasillo. Mi abuelo no la cerraba nunca. Es que no entraba.
 
-Dentro estaba todo como en una foto. La cama con su colcha de cuadros. Un póster de Almodóvar, todo rojo, y una foto de mi padre e Íñigo en una playa, quemados por el sol. Un vaso en la mesilla con la marca del agua seca en el fondo, de hace tres años. Y en la silla del escritorio, colgada del respaldo, la chaqueta de aquella tarde. Se había secado ahí, con la forma de sus hombros.
+Dentro estaba todo como en una foto. La cama con su colcha de cuadros. Un póster de Almodóvar, todo rojo, y una foto de mi padre e Íñigo en una playa, quemados por el sol. Un vaso en la mesilla con la marca del agua seca en el fondo, de hace tres años. Y en la silla del escritorio, colgada del respaldo, su otra chaqueta, la de pana de los domingos. Tenía todavía la forma de sus hombros.
 
 Metí la mano en el bolsillo. No sé qué esperaba. Una pista, como en las películas.
 
@@ -353,7 +353,7 @@ Mamá
 ```
 sujeto_0412  · estado: INESTABLE · claridad: ALTA
               · recomendación: aumentar presión ambiental
-              · cita: martes 25/11 · 16:17 · faltan 2 días
+              · cita: martes 25/11 · 16:17 · faltan 9 días
 
 sujeto_0388  · estado: activo (receptor) · no intervenir
 
@@ -370,6 +370,8 @@ sujeto_0027  · T. M. · sin lecturas desde 1971 · no calculable
 ---
 
 ### 25. Una nave sin cartel
+
+Pasó una semana sin que pasara nada, que es lo peor que puede pasar cuando esperas algo. El domingo por la noche la pulsera me recordó la cita: dos días.
 
 La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Bruno lo había averiguado sin hackear nada, preguntándoselo a Fermín mientras le alababa el periódico.
 
@@ -517,7 +519,7 @@ La doctora Ibarra bajaba despacio, con una mano en la barandilla. Llevaba una ba
 
 Se paró en el último escalón.
 
-«O podéis quedaros cinco minutos, y os enseño por qué llevo cuatro años y once meses sin dormir».
+«O podéis quedaros cinco minutos, y os enseño por qué llevo casi cinco años sin dormir».
 
 ---
 
@@ -557,7 +559,7 @@ Señaló el aparato con la barbilla. «Tu padre lo construyó para medir. Medir,
 
 No terminó. Yo ya lo había visto en la geoda: la mano levantada, de espaldas, en un pueblo que se quedó quieto hace quinientos años.
 
-«Llevo tres semanas comiéndome sus mandarinas», dije. Me sorprendió lo tranquila que me salió la voz.
+«Llevo un mes comiéndome sus mandarinas», dije. Me sorprendió lo tranquila que me salió la voz.
 
 «Sí». No levantó la cabeza. «Y también te enseñé a respirar y a ponerle nombre al miedo, y eso era verdad. Las dos cosas las hice yo. Ojalá pudiera quedarme con una».
 
@@ -581,7 +583,7 @@ Cerró los ojos. «Dilo otra vez».
 
 Asintió sin mirarme. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
 
-«El viernes», dijo Bruno de pronto. «A las doce. La trece».
+«Hoy», dijo Bruno de pronto. «La cita es hoy. Van a hacer sonar la trece hoy».
 
 Tardó en contestar.
 

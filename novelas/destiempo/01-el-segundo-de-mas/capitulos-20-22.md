@@ -10,7 +10,7 @@ Cada día alguien distinto. Cada día la misma postura.
 
 «Me está siguiendo gente», le escribí a Nora. «Gente normal. Pero rara».
 
-*ya*, contestó. *desde el lunes. son los del auricular. no vayas solo a ningún sitio*
+*ya*, contestó. *desde hace semanas. pero ahora ni disimulan. son los del auricular. no vayas solo a ningún sitio*
 
 *tú cómo lo sabes*
 
@@ -260,7 +260,11 @@ Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A
 
 La fila del vaso de leche decía un minuto. Fueron doce. «Los otros once no los ha cobrado nadie», dijo Bruno, «o los pasaste donde ellos no miran». Pensé en la silla de mi padre, separada de la mesa, tibia, y lo aparté de la cabeza.
 
-En la última fila no había cobro. Había una fecha: *CITA · 25/11 · 16:17.* Faltaban once días.
+En la última fila no había cobro. Había una fecha: *CITA · 25/11 · 16:17.* Faltaban diez días.
+
+«¿Qué cita?», dije.
+
+Bruno se encogió de hombros. «No pone qué. Pone la hora. Como las esquelas».
 
 Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador rojo. *«El segundo no se pide. Se presta. Hay que saber a quién».* Más adelante había una tabla como la del servidor, a mano, con su letra de máquina de escribir. Tres columnas: *Apertura. Lo que cuesta. Quién lo paga.* Debajo ponía:
 

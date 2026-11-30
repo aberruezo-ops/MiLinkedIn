@@ -153,7 +153,7 @@ Nadie le había hablado a aquella mujer de mi libreta roja.
 
 En el móvil vibró Bienestar+, con su campanita de spa:
 
-*Hola, Edu. Hemos notado 6 minutos de tensión esta mañana. ¿Quieres contarnos cómo te sientes? Recuerda tu cita de bienestar: faltan 25 días.*
+*Hola, Edu. Hemos notado 6 minutos de tensión esta mañana. ¿Quieres contarnos cómo te sientes? Recuerda tu cita de bienestar: faltan 32 días.*
 
 Tres caritas esperaban en la pantalla. Las dejé sonreír solas.
 
@@ -290,7 +290,7 @@ Se me cerró la garganta.
 Debajo, un formulario. Leí a saltos, porque los ojos no me obedecían.
 
 *Sujeto: E. M. · Parentesco con colaborador R. M.: hijo.*
-*Fecha de apertura de expediente: 14 de octubre.* De hacía tres años. Cuatro días antes del martes de la lluvia.
+*Fecha de apertura de expediente: 17 de octubre.* De hacía tres años. Cuatro días antes del martes de la lluvia.
 *Estado: latente.*
 *Ventana de apertura estimada: 11 a 14 años.*
 *Desencadenante probable: susto físico o pérdida.*
@@ -470,19 +470,17 @@ Quince chavales de doce años, una guía y una psicóloga, a sesenta metros bajo
 
 La geoda latía como el reloj de una torre, y cada latido caía a la vez que el de mi sudadera. La puerta seguía ahí, y tuve la certeza de que la cueva esperaba a ver si la abría.
 
-Cinco cosas que veas.
+Me obligué a mirar.
 
 Los cristales. Las linternas. La cara de Nora. La cara de Bruno, que me miraba a mí y no a la geoda. La cara de la doctora Ibarra, al fondo, verde por la luz de los cristales, con lágrimas cayéndole despacio.
 
-Cuatro que toques. La mano helada de Nora. Mi casco. La correa de la mochila. El reloj, a través de la tela.
+Toqué lo que tenía cerca. La mano helada de Nora. Mi casco. La correa de la mochila. El reloj, a través de la tela.
 
-Tres que oigas. El latido. Alguien llorando. Mi respiración.
+Escuché. El latido. Alguien llorando. Mi respiración.
 
-Dos que huelas. Piedra mojada. Y ese olor dulce que no sabía qué era, y que de pronto supe: la colonia de mi padre.
+Olía a piedra mojada. Y a algo dulce que no sabía qué era, y que de pronto supe: la colonia de mi padre.
 
-Una que saborees.
-
-Sal. Me estaba cayendo una lágrima y no me había dado cuenta.
+Y en la boca, sal. Me estaba cayendo una lágrima y no me había dado cuenta.
 
 Solté el picaporte.
 
@@ -504,7 +502,7 @@ Antes de irnos me asomé otra vez a la abertura. Cristales. Mi cara repetida vei
 
 ---
 
-Subimos en silencio. Doscientos cuarenta escalones. Doscientos doce. Ciento ochenta y siete. Fuera, la luz del sol hacía daño y el calor de octubre parecía un milagro. Lucía se tiró al suelo de grava y dijo que no pensaba volver a bajar a ningún sitio en su vida.
+Subimos en silencio. Doscientos cuarenta escalones. Doscientos doce. Ciento ochenta y siete. Fuera, la luz del sol hacía daño y el sol de noviembre parecía un milagro. Lucía se tiró al suelo de grava y dijo que no pensaba volver a bajar a ningún sitio en su vida.
 
 La doctora Ibarra se puso a mi lado en el aparcamiento, mirando el monte y no a mí. Tenía los ojos secos ya.
 
@@ -710,23 +708,23 @@ En una parada de la carretera se subió un hombre. Unos cuarenta años, vaqueros
 
 «No te des la vuelta», dijo sin mover los labios.
 
-En la muñeca, el Pulso vibró. Lo tapé con la manga. *Hemos notado un aumento en tu pulso. ¿Necesitas un respiro?* La pantalla se iluminó dentro de la manga como una linterna debajo de una sábana.
+En la muñeca, el Pulso vibró. *Hemos notado un aumento en tu pulso. ¿Necesitas un respiro?* Intenté lo de siempre. Busqué una matrícula, conté curvas. No hubo manera. Con el mareo, las cifras se me caían de la cabeza antes de sumarlas y el estómago me subía y me bajaba con cada curva. El Pulso volvió a vibrar: 128. 131. Detrás, el hombre se inclinó hacia delante, muy despacio.
 
-El hombre ladeó más la cabeza. No me miraba a mí. Escuchaba algo.
+Nora no dijo nada. Me cogió la muñeca por debajo del asiento, me soltó la pulsera con dos dedos, sin mirarla, y la dejó caer por la rendija de la caja de cartón de la señora, la de la gallina. Desde dentro se oyó un cacareo ofendido.
 
-Entendí lo que pasaba cuando lo entendió él: yo tenía miedo, y el miedo se me veía desde fuera. Cuanto más me asustaba, más fácil era seguirme. Me puse a contar curvas y a sumar la matrícula del coche que nos adelantaba: 6280 HGP, seis, dos, ocho, cero, dieciséis, múltiplo de cuatro. Veintiuna curvas. Veintidós. Respiré largo, más largo fuera que dentro. La señora de la gallina suspiró. Veintitrés. El Pulso parpadeó, marcó 0 y puso su palabra: SIN SEÑAL.
+Pasaron dos curvas. En la pantalla del hombre, supongo, mi corazón se volvió loco: una gallina asustada late a trescientos.
 
-Detrás de nosotros no se oyó nada. Luego, un clic muy pequeño, de alguien que se toca el auricular. «Repite», dijo el hombre, bajito. Y esperó una respuesta que supongo que no llegó.
+El hombre se puso de pie. En la siguiente parada, en la puerta de una venta de carretera, se bajó la señora con su caja. El hombre se bajó detrás de ella, con el dedo en la oreja, y la siguió por el arcén a dos pasos, muy serio, mientras ella le contaba a nadie que la gallina estaba rara.
 
-En la siguiente parada se bajó, con el dedo en la oreja, hablando con nadie, y se quedó en la acera mirando el autobús hasta que se perdió en la curva.
+Nora volvió a mirar por la ventana.
 
-«Se te da bien», murmuró Nora.
+«Ya no te mareas», dijo.
 
-«¿El qué?».
+Era verdad. Se me había olvidado.
 
-«Esconderte. Cuando no te asustas, no te ve nadie».
+«Mi pulsera...».
 
-Lo apunté en la cabeza, junto a las matrículas.
+«Tu pulsera se ha ido a poner huevos», dijo. Y se le escapó la risa por la nariz, la corta, la de siempre.
 
 ---
 
@@ -800,7 +798,7 @@ No lo sabía. Me lo guardé con los números.
 
 A la vuelta subió la señora de la gallina. La misma. Me reconoció.
 
-«¿Ya no te mareas, rey?». Me dio otro caramelo y nos miró a Nora y a mí con la sonrisa de quien ya ha decidido una cosa. «Yo con mi Paco empecé así. Él se mareaba en el coche de línea y yo le daba caramelos. Cincuenta y dos años». Le dio una palmadita a la caja. «Esta es Paquita. Por él. Que en paz descanse. Y pone unos huevos que dan gloria».
+«¿Ya no te mareas, rey?». Me dio un caramelo y, con él, mi pulsera, llena de paja. «Esto se lo llevó mi Paquita, rey. Un señor muy raro me ha seguido hasta la venta y luego se ha ido sin comprar nada». Nos miró a Nora y a mí con la sonrisa de quien ya ha decidido una cosa. «Yo con mi Paco empecé así. Él se mareaba en el coche de línea y yo le daba caramelos. Cincuenta y dos años». Le dio una palmadita a la caja. «Esta es Paquita. Por él. Que en paz descanse. Y pone unos huevos que dan gloria».
 
 Nora se tapó la cara con las manos. Le temblaban los hombros de una risa que no podía sacar porque si la sacaba no iba a parar. La gallina la miró. Nora se rio más. Fue la primera vez que la oí reírse de verdad.
 
@@ -893,6 +891,8 @@ No voy a poner lo que dijo. Me acuerdo de cada palabra. No lo pongo porque era e
 Así que era de ahí.
 
 Entonces el padre de Dani ladeó la cabeza hacia la derecha, como si escuchara algo, y le vi el auricular blanco en la oreja. Gritó otra vez la misma palabra, un poco más alto. No supe si esas palabras eran suyas o se las estaban poniendo en la boca. Lo peor fue pensar que daba igual. Las decía él.
+
+Unas filas más arriba, solo, había un señor mayor de traje gris. No miraba el partido. Me miraba a mí. Se pasó un pañuelo por la frente, aunque la tenía seca, lo dobló en cuatro y se lo guardó. Cuando volví a mirar, ya no estaba.
 
 Y noté el aire. Se me espesó de golpe, con el zumbido de piscina y el latido largo. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó junto a su boca.
 
@@ -998,4 +998,4 @@ Esa noche, a las once y catorce, me llegó la pregunta de Bienestar+.
 
 Miré la pulsera. Brillaba en la oscuridad con su lucecita verde, latiendo a mi ritmo. Por primera vez pensé en quitármela. Y me di cuenta de que no sabía qué pasaría si lo hacía, y de que ellos tampoco querían que lo averiguara.
 
-Al día siguiente empezaron a seguirme.
+Al día siguiente dejaron de disimular.
