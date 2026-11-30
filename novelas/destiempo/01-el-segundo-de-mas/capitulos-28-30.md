@@ -140,7 +140,7 @@ Antes de agacharme saqué el móvil. Me temblaba tanto el dedo que le di dos vec
 
 «¿Edu?».
 
-«Abuelo. Estamos en el polígono. Calle once. La nave blanca de dos plantas, la que tiene delante el utilitario gris de la doctora, el del abollón en la puerta. No vengas por delante, que hay gente. Por detrás, por el callejón de los contenedores. Hay un coche sin ruedas. Ahí».
+«Abuelo. Estamos en el polígono. Calle once. La nave blanca de dos plantas, la que tiene delante el utilitario blanco de la doctora, el del abollón en la puerta. No vengas por delante, que hay gente. Por detrás, por el callejón de los contenedores. Hay un coche sin ruedas. Ahí».
 
 No me preguntó nada. Ni qué hacía yo allí, ni qué gente.
 
@@ -160,7 +160,7 @@ Apretó otra vez. Lo agitó. Me miró con los labios de otro color.
 
 Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y un calcetín, porque al repartidor se le había salido un zapato.
 
-No había adónde correr. Bruno no podía y Nora no se tenía en pie. Yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta la farmacia de la esquina, la de la cruz verde que había contado al venir. Doscientos veinticinco minutos. No iba a despertar.
+No había adónde correr. Bruno no podía y Nora no se tenía en pie. Yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta la farmacia de la esquina, la de la cruz verde que había contado al venir. Doscientos veinticinco minutos, casi cuatro horas. Con cuarenta y nueve ya me había faltado poco. Con eso no iba a despertar.
 
 Entonces me acordé del autobús de Garrucha. De la pulsera diciendo SIN SEÑAL mientras yo sumaba matrículas.
 
@@ -414,7 +414,7 @@ Por la derecha, saltando una lápida de un solo salto, llegó un chaval rapado a
 
 En lo que yo parpadeaba ya había traído una silla de la capilla y se la había puesto a la señora Pilar detrás de las rodillas. Ella se sentó sin darle las gracias, como si la silla hubiera estado ahí desde siempre.
 
-Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo tapándole un ojo. Levantó dos dedos. Un saludo pequeño. Pensé en su madre, en aquel grito en el pasillo de la nave, y no supe qué decirle de ella, porque no sabía nada.
+Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo recogido detrás de las orejas y un mechón suelto sobre un ojo. Levantó dos dedos. Un saludo pequeño. Pensé en su madre, en aquel grito en el pasillo de la nave, y no supe qué decirle de ella, porque no sabía nada.
 
 Me faltaba el aire. En la libreta roja tenía escrita una pregunta, la número tres. *¿A quién más le pasa?* Semanas creyendo que la respuesta era a nadie.
 
@@ -448,7 +448,7 @@ Conté sin querer. Pilar, don Ernesto, Rosa. La chica de la trenza, el rapado, M
 
 Pilar miró a los chicos uno por uno, a la trenza, al rapado, a Marcos, a Nora, y luego a mí. Le vi la edad entera, detrás de los ojos.
 
-«Este rato es lo último que le quedaba. Se lo guardó para hoy, para que nos viéramos las caras. Tres viejos que vivíamos de lo suyo y cuatro chicos que tenéis lo mismo que tú». Se ajustó el pañuelo en la manga.
+«Este rato es lo último que le quedaba. Se lo guardó para hoy, para que nos viéramos las caras. Tres que vivíamos de lo suyo y cuatro chicos que tenéis lo mismo que tú». Se ajustó el pañuelo en la manga.
 
 Miré la caja, allí abajo, con la luz de oro encima.
 

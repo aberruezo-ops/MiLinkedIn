@@ -19,7 +19,7 @@ El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. 
 
 Bajé a buscarlo. Fui contando los escalones sin querer, que es lo que hago cuando algo no me cabe en la cabeza. En el último tramo salieron trece.
 
-Hace casi tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
+Hace tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
 
 Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Solo que no se paró del todo: yo seguía dentro. Ese día empezó una cuenta atrás de cuarenta días. Yo todavía no sabía que existía.
 
@@ -374,7 +374,7 @@ Allí estaba el director, que parecía un globo con corbata. Estaban dos técnic
 
 Mientras hablaba, los dos técnicos del polo azul recorrieron las filas repartiendo pulseras negras, finas como una goma de pelo, con una pantalla del tamaño de una uña. «Pulso», decían. «Para que veáis cómo estáis. Se sincroniza con la aplicación Bienestar+ y ya está». En dos minutos el salón de actos era una competición. Dani se puso tres y gritó que tenía ciento cuarenta, que era una máquina. Bruno ya estaba intentando abrir la suya con la uña, con la lengua fuera, para ver qué llevaba dentro.
 
-Yo me abroché la mía. La pantalla marcó 78. Después 0. Después una palabra que no entendí: SIN SEÑAL.
+Yo me abroché la mía mientras contaba las sillas de la fila, sin darme cuenta, como siempre. La pantalla marcó 78. Después 0. Después una palabra que no entendí: SIN SEÑAL.
 
 Detrás de mí, Nora no se puso la suya. La dejó encima de las rodillas, apagada, y no volvió a tocarla.
 

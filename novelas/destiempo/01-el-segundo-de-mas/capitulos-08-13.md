@@ -313,7 +313,7 @@ Nora se rio por la nariz, una risa corta que le salió sin permiso.
 
 Pero le hice caso, y la vela se vino conmigo todo el camino de bajada.
 
-Bajamos juntos hasta la primera curva, sin hablar. Ella tiró hacia la carretera y yo hacia el centro. No se giró. Se puso los auriculares, que no tenían música.
+Bajamos juntos hasta la primera curva, sin hablar. Ella tiró hacia su calle, la de detrás de mi bloque, y yo hacia el centro. No se giró. Se puso los auriculares, que no tenían música.
 
 Volví por la plaza. La iglesia ya tenía los focos encendidos y las torres parecían más de castillo que nunca. En los bancos de la fuente había chicas de cuarto con patinetes y una bolsa de pipas, grabándose un baile, repitiendo el mismo paso veinte veces hasta que salía. Una me reconoció del vídeo y le dio un codazo a la de al lado. No me dijeron nada. Me hicieron una foto. Seguí andando.
 
@@ -401,7 +401,7 @@ Empecé escribiendo en el buscador cosas que me daba vergüenza escribir incluso
 
 Al final hice lo que se hace cuando ya no sabes a quién preguntar: se lo pregunté a la inteligencia artificial del móvil, con los pulgares sudados. Me contestó, larguísima y amable, que el estrés y la adrenalina alteran la percepción del tiempo, y que hablara con un adulto de confianza.
 
-No contesté. Era buena idea, de las que aún no se pueden hacer: pero yo tendría que sentarme delante de alguien y mentirle en lo único que importaba. Lo apunté en la libreta, en la columna de «más adelante», y borré la conversación.
+No contesté. Era buena idea, pero de las que aún no se pueden hacer: tendría que sentarme delante de alguien y mentirle en lo único que importaba. Lo apunté en la libreta, en la columna de «más adelante», y borré la conversación.
 
 A nadie, pensé. No le pasa a nadie.
 
@@ -916,7 +916,7 @@ A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recorta
 
 Y entonces me acordé de la fecha.
 
-El veintiuno. El veintiuno de octubre, la semana pasada, había hecho tres años exactos desde la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en don Nicanor y en la doctora, y no me había acordado.
+La semana pasada se habían cumplido tres años de la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en don Nicanor y en la doctora, y no me había acordado.
 
 Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj de estación se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
 

@@ -411,7 +411,7 @@ Se levantó. En la puerta se dio la vuelta, y por un momento pensé que iba a ab
 
 Se fue corriendo hacia su calle, con el puño cerrado.
 
-El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza. La torre dio las doce, y luego otra. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado como la otra vez, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
+El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza, que me iba a traer en el portátil los horarios de la doctora. La torre dio las doce, y luego otra. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado como la otra vez, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
 
 «Tú también la oyes», dijo.
 
@@ -481,7 +481,7 @@ En la calle cinco nos salió un perro sin collar de detrás de unos palés, ladr
 
 «Nada. Tenía miedo. Se lo he quitado».
 
-Al fondo de la calle once, el utilitario gris de la doctora, con su abollón en la puerta, estaba aparcado delante de una nave blanca de dos plantas. No tenía cartel ni número, y sí ventanas de espejo y una puerta de metal sin pomo. En la acera, ni una colilla. Eso fue lo que me puso los pelos de punta: en una calle así siempre hay colillas.
+Al fondo de la calle once, el utilitario blanco de la doctora, con su abollón en la puerta, estaba aparcado delante de una nave blanca de dos plantas. No tenía cartel ni número, y sí ventanas de espejo y una puerta de metal sin pomo. En la acera, ni una colilla. Eso fue lo que me puso los pelos de punta: en una calle así siempre hay colillas.
 
 Nos escondimos detrás de un contenedor. Bruno apretó dos veces el inhalador, lo agitó junto a la oreja y puso mala cara. «Le quedan dos, como mucho». La doctora salió del coche y se quedó un momento mirando la nave con las llaves en la mano, sin moverse. Acercó la muñeca a un lector y entró.
 
@@ -635,11 +635,11 @@ Cerró los ojos. «Dilo otra vez».
 
 Asintió. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
 
-«Hoy», dijo Bruno. «La cita era hoy, y la hemos adelantado nosotros. Van a hacer sonar la trece hoy».
+«Hoy», dijo Bruno. «La cita era hoy, y la hemos adelantado nosotros. Van a hacer sonar la trece hoy, aunque sea martes».
 
 Miró la silla de cocina, delante del aparato.
 
-«Alguien se sienta ahí y abre. Un minuto entero. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
+«Alguien se sienta ahí y abre», dijo la doctora. «Un minuto entero. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
 
 «El señor del traje gris me ofreció lo mismo», dije. «Sin lo de su hijo».
 

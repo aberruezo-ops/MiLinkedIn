@@ -71,3 +71,15 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | portadas-v6/portada-1-v8b.png | 3c9eff09-a764-461d-aeb0-5c5465b149bc | Retoque con el mechón en el lado izquierdo de Edu. **Portada oficial**, copiada como portada-libro-1.png. |
 
 24 créditos en total.
+
+## Tras el panel 8 (crítica de Javi)
+
+| Archivo | Job | Notas |
+|---|---|---|
+| hojas/hoja-edu-v2.png → hoja-edu.png | 6ecf0d10-e462-4911-b01a-f20e0cf23f20 | Mechón en la sien izquierda en las tres vistas (perfil izquierdo), orejas de soplillo, sin pecas, brazos sueltos y reloj de bolsillo. |
+| hojas/hoja-dani-v2.png → hoja-dani.png | ede3b7c5-7e71-4b09-ade5-4d5923932c50 | Dani grande y cuadrado, con la nariz torcida y sin pecas. Ya no se parece a Edu. |
+| hojas/hoja-nora-v2.png → hoja-nora.png | 87e7e7bf-55bb-4b60-abcb-8b4a162cb69d | Más alta, cicatriz en la barbilla, cable de los cascos y cara de cansancio seco. |
+| hojas/hoja-ibarra-marta-v2.png | d376d692-1553-4aff-8fc7-d665feb4f4cd | Ibarra con gafas pequeñas, anillo en el pulgar y cara cansada. Marta con ojeras, coleta deshecha y sonrisa real. |
+| portadas-v6/portada-1-v9.png → portada-libro-1.png | a56193f2-7bf8-4e85-b1c7-8713a92aea6e | **Portada oficial.** Edu más pequeño, de 12 años. Escalera de terrazo con el peldaño de madera mojada abajo, Segundero en el pasamanos y reloj a las 4:17. Iglesia fortaleza almenada, Sagrado Corazón y cielo libre para el título. El mechón no se ve desde este ángulo. |
+
+10 créditos.

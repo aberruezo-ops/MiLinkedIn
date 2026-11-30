@@ -45,11 +45,11 @@ Me puso el gorro otra vez, un poco torcido, y se le quedó la mano encima un mom
 
 Se quedó mirándome entre el orgullo y el susto. Creo que nunca me había oído razonar como alguien a quien le pasan cosas.
 
-Me guardé la servilleta en el bolsillo, me calé el gorro y fui. En el grupo, Bruno había escrito *suerte con la psico*. Debajo, Nora: *no le cuentes nada*. Y Bruno otra vez: *eso no hace falta decírselo. no contar nada es su personalidad*.
+Me calé el gorro y fui. En el grupo, Bruno había escrito *suerte con la psico*. Debajo, Nora: *no le cuentes nada*. Y Bruno otra vez: *eso no hace falta decírselo. no contar nada es su personalidad*.
 
 ---
 
-El despacho olía a mandarina y a papel viejo. El clavo vacío seguía en la pared. La doctora Ibarra llevaba el jersey verde, o uno gemelo, y las gafas encima de los rizos. Tenía los ojos de haber llorado hace poco y haberse lavado la cara con agua fría. En la estantería, al lado del lomo azul, había un marco pequeño bocabajo. La otra vez no estaba.
+El despacho olía a mandarina y a papel viejo. El clavo vacío seguía en la pared. La doctora Ibarra llevaba el jersey verde, o uno gemelo, y las gafas encima de los rizos. Tenía los ojos de haber llorado hace poco y haberse lavado la cara con agua fría. En la estantería, al lado de un archivador azul, había un marco pequeño bocabajo. La otra vez no estaba.
 
 «Te veo cansado», dijo.
 
@@ -800,7 +800,7 @@ Nora se tapó la cara con las manos. Le temblaban los hombros de una risa que no
 
 ---
 
-Nora se bajó en la parada de la gasolinera. Yo seguí a pie, con la frase de Íñigo dando vueltas. *Que contando se llega.* Conté los pasos hasta casa por si acaso: cuatrocientos doce, y solo llegué al portal.
+Nora se bajó en la parada de la gasolinera, que le queda más cerca de su portal. Yo seguí a pie, con la frase de Íñigo dando vueltas. *Que contando se llega.* Conté los pasos hasta casa por si acaso: cuatrocientos doce, y solo llegué al portal.
 
 Y en el portal estaba mi abuelo, con su rebeca gris y una bolsa de papel en la mano.
 
