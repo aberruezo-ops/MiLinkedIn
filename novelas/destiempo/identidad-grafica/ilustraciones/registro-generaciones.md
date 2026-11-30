@@ -32,3 +32,4 @@ Las originales (hasta 2.688 px) siguen en la cuenta de Higgsfield. Para impresi�
 
 gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 | portadas-v6/portada-1-lluvia-a-vera.png | ee978289-4b66-40bf-a189-82e3b622768c | Retoque de la A: Edu gira la cabeza y se le ve el ojo-reloj en ámbar. La calle pasa a ser Vera: casas encaladas, rejas, campanario y el cerro con murallas. 2 créditos. Candidata final. |
+| portadas-v6/portada-1-lluvia-a-pupila.png | 032c2a49-c709-4e64-8a82-5c23a6605a08 | Retoque con los ojos normales y el reloj reflejado en la pupila. En plano general el ojo mide unos 15 px y el reflejo no se ve. 2 créditos. |
