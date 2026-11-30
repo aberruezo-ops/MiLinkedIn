@@ -86,8 +86,8 @@ def cobweb(x, y, k=1.0):
 def e1():
     s = sun(90, 90, 36) + cloud(500, 50, 150) + hill(705, W, H, 15)
     s += wall(0, 380, 640, 110) + fence(400, 745, 640, 80)
-    s += robin(205, 530, 0.5, 'worried', look=1)
-    s += csit(580, 730, 0.78, mood='open', look=-1)
+    s += robin(205, 530, 0.5, 'happy', look=1)
+    s += csit(580, 730, 0.78, mood='smile', look=-1)
     s += butterfly(350, 300, 0.6) + flowers([(60, 765, 0.9), (330, 770, 0.8)]) + tufts([(460, 770, 1.3)])
     return s
 
@@ -332,8 +332,8 @@ HIDDEN = {0: (680, 330), 1: (690, 300), 2: (700, 300), 3: (700, 300), 4: (620, 4
           16: (720, 450), 17: (700, 440), 18: (700, 300), 19: (700, 400), 20: (60, 300)}
 
 TEXTOS = [
-    "Una mañana de primavera, una gatita blanca y negra apareció sentada en el muro del jardín de todos. Era tan pequeña que cabía en un cesto de la compra. Se llamaba Robin.",
-    "Los amigos se juntaron a mirarla. «¡Qué monísima!», dijo Neu. Robin levantó la barbilla: «Soy pequeña, pero no soy un bebé».",
+    "Robin había llegado al jardín de todos en pleno invierno, y esa primavera ya conocía cada rincón. Era tan pequeña que cabía en un cesto de la compra, pero se sentaba en lo alto del muro como si fuera la reina del jardín.",
+    "Los amigos la querían mucho. «¡Qué monísima!», decía Neu a todas horas. Robin levantaba la barbilla: «Soy pequeña, pero no soy un bebé».",
     "Robin quería subir a la cesta para beber agua. Raspi le ofreció una pata. «Yo sola», dijo Robin. Tardó un buen rato, pero lo consiguió.",
     "Neu se fijó en algo. «Robin, no tienes colmillos de arriba». «Nací así», dijo ella, con la lengua fuera. «Por eso nunca pincho. Solo hago cosquillas».",
     "Salieron a pasear. Raspi daba pasos enormes y Robin, con sus patitas, trotaba para alcanzarla. Se quedó atrás sin decir nada.",

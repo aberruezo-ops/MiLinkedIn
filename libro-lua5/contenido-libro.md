@@ -10,9 +10,9 @@ Portadilla para colorear, «Para las familias», «Frases y preguntas» y «Cono
 
 ## Páginas 7 a 47 · El cuento (21 escenas, una por página impar)
 
-**1.** Una mañana de primavera, una gatita blanca y negra apareció sentada en el muro del jardín de todos. Era tan pequeña que cabía en un cesto de la compra. Se llamaba Robin.
+**1.** Robin había llegado al jardín de todos en pleno invierno, y esa primavera ya conocía cada rincón. Era tan pequeña que cabía en un cesto de la compra, pero se sentaba en lo alto del muro como si fuera la reina del jardín.
 
-**2.** Los amigos se juntaron a mirarla. «¡Qué monísima!», dijo Neu. Robin levantó la barbilla: «Soy pequeña, pero no soy un bebé».
+**2.** Los amigos la querían mucho. «¡Qué monísima!», decía Neu a todas horas. Robin levantaba la barbilla: «Soy pequeña, pero no soy un bebé».
 
 **3.** Robin quería subir a la cesta para beber agua. Raspi le ofreció una pata. «Yo sola», dijo Robin. Tardó un buen rato, pero lo consiguió.
 

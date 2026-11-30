@@ -25,7 +25,7 @@ Cuentos para colorear de 4 a 8 años, firmados como Alex Berruezo. Descripción 
 - Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
 - Bicho escondido: Rojillo, el petirrojo. Tilo aparece dormido (los erizos hibernan; la guía lo explica).
 - Pendiente: que el autor lea y apruebe el cuento. Para una Navidad es mejor publicarlo antes de mediados de noviembre, así que si no entra este año, dejarlo para el siguiente.
-- Continuidad: Robin sale en este libro (IV), ya publicado, pero el V cuenta su llegada al jardín. Solución propuesta, sin tocar el IV: ajustar los dos primeros textos del V para que Robin ya viviera en el jardín desde el invierno. Pendiente de OK del autor.
+- Continuidad: Robin sale en este libro (IV), ya publicado, pero el V cuenta su llegada al jardín. Resuelto sin tocar el IV: los dos primeros textos y la primera escena del V (interior regenerado) cuentan que Robin llegó en invierno y ya conoce el jardín.
 
 ## Volumen V · «Lúa y Robin, la más pequeña» (`libro-lua5/`)
 - Escrito, maquetado y con cubierta en acuarela (Higgsfield, 5,5 créditos). Listo para KDP: `interior-KDP.pdf` (80 páginas), `cubierta-KDP-papel-blanco.pdf` y `-papel-crema.pdf`. Ficha en `ficha-amazon.md`, contenido en `contenido-libro.md` y `.pdf`.
