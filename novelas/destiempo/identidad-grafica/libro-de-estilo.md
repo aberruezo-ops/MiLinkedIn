@@ -186,3 +186,8 @@ Lo que corregir al maquetar: la portada I maquetada antigua (`cronofotografia/po
 Truco de composición que ha funcionado: pedir que el 35 % superior sea negro liso sin nada dibujado. Códigos de las letras griegas de las portadas: `codigo-kairos.md`.
 
 **Pendiente de rehacer** con los rasgos de la sección 7: los retratos y fichas de `ilustraciones/caras/` y `ilustraciones/personajes/` son de la versión anterior (Tomás con rebeca verde, Bruno con rizos rubios, Nora con media melena). Los retratos de Edu, Nora, Bruno, Tomás e Ibarra se rehacen primero.
+
+
+## Cara de referencia de Edu (noviembre de 2026)
+
+Edu tiene el aire de una foto de infancia del autor: pelo castaño oscuro y liso, cortado en casco con el flequillo entero y un poco ladeado, cara todavía redonda, cejas rectas y bastante pobladas, ojos marrones grandes con la mirada seria y algo triste, boca pequeña y orejas algo despegadas. Le sienta bien el jersey de punto oscuro con zigzag blanco sobre un cuello vuelto granate. La referencia es `ilustraciones/caras/edu-retrato-v6.png`. La foto original no se sube a ningún generador.
