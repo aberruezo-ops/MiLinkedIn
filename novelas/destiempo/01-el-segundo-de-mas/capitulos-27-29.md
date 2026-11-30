@@ -538,7 +538,7 @@ Mi madre se acercó y leyó. Miró el cronómetro en mi mano y no preguntó de d
 
 Y se rio, y se le vio el colmillo torcido, y luego lloró con la cara contra el hombro de Íñigo, y yo con ellos, los tres de pie delante de la nevera, en una cocina que olía a miel y a lavavajillas. Era la primera vez en tres años que llorábamos todos a la vez en vez de por turnos.
 
-El lunes volví al instituto. En el grupo de clase alguien había puesto *te acompañamos en el sentimiento edu*, y debajo había veintitrés corazones negros. Lucía me dejó una chocolatina en la mesa. Sergio me dibujó unas zapatillas en el margen del libro de Geografía. En el pasillo de las taquillas, Dani se apartó un paso para dejarme sitio, y cuando Hugo abrió la boca, Dani le dio un codazo sin mirarlo.
+El lunes volví al instituto. En el grupo de clase alguien había puesto *te acompañamos en el sentimiento edu*, y debajo había veintitrés corazones negros. Lucía me dejó una chocolatina en la mesa y, pegado encima, un pósit con su letra de puntos redondos: *lo del gimnasio. el salto del vídeo. lo he mirado doscientas veces. no se lo he enseñado a nadie y no se lo voy a enseñar.* Cuando la miré, estaba de espaldas, hablando de otra cosa con su amiga, con las orejas rojas. Sergio me dibujó unas zapatillas en el margen del libro de Geografía. En el pasillo de las taquillas, Dani se apartó un paso para dejarme sitio, y cuando Hugo abrió la boca, Dani le dio un codazo sin mirarlo.
 
 ---
 

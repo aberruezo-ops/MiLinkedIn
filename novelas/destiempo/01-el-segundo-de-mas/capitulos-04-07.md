@@ -108,13 +108,11 @@ Mi abuelo se había puesto blanco de rabia aguantada.
 
 Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza, de camarero de hotel, y se fue. Segundero no le siguió con la cabeza. Se le había ahuecado todo el plumaje.
 
-Por el cristal le vi subirse a un coche gris, limpio de concesionario. Le saqué la matrícula sin querer, que es lo que hago con todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. Mil quinientos dieciocho más ocho mil ciento cincuenta y uno, nueve mil seiscientos sesenta y nueve: capicúa a la primera, que no compensaba. JTV: *Jamás Tuvo Verano*.
+Por el cristal le vi subirse a un coche gris, limpio de concesionario. Le saqué la matrícula sin querer, que es lo que hago con todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. JTV: *Jamás Tuvo Verano*.
 
 «¿Quién era?».
 
 «Un cliente». Mi abuelo cogió por fin una pinza. «De los que no pagan».
-
-No entendí nada, y tampoco le di más vueltas. Bastante tenía con el despertador.
 
 Me quedé a ayudarle, que es lo que hacemos juntos desde que mi padre se fue. Él arregla relojes que nadie le ha pedido y yo le paso las pinzas: la de punta fina, la de punta curva, la que lleva cinta aislante en el mango desde que se le rompió en 1987. No hablamos de mi padre.
 
@@ -212,7 +210,7 @@ Me estaba echando de casa con una cremallera. Me guardé el pantalón bajo el br
 
 ---
 
-La mercería de Rosa está en la calle Mayor, entre la farmacia y una tienda de móviles, y por dentro es todo cajoncitos con botones, carretes y gomas. Rosa es amiga de mi madre desde el colegio. Es redonda, rubia de bote con dos dedos de raíz oscura, y lleva siempre un metro de costurera al cuello y unas gafas colgadas de un cordón que se pone para mirar y se quita para hablar.
+La mercería de Rosa está en la calle Mayor, entre la farmacia y una tienda de móviles, y por dentro es todo cajoncitos con botones, carretes y gomas. Rosa es amiga de mi madre desde el colegio y lleva siempre un metro de costurera al cuello y unas gafas colgadas de un cordón, que se pone para mirar y se quita para hablar.
 
 «Eduardo Moral», dijo al ver el pantalón. «Dile a tu madre que deje de pelearse con el uniforme, que lo revienta».
 
@@ -226,13 +224,7 @@ Abrió un cajón, sacó tres cremalleras y las midió con el metro contra la rot
 
 «Un poco».
 
-Se le paró la mano encima del cajón. Se puso las gafas, aunque no tenía nada que mirar, y me miró a mí.
-
-«¿Desde cuándo? ¿Come? ¿Le ves más cansado de lo normal?».
-
-«No sé. Es mi abuelo. Siempre está igual».
-
-«Ya». Se quitó las gafas. Dejó la cremallera en el mostrador y se miró la muñeca, un reloj pequeñito de correa roja, con prisa por algo que no era cerrar. «Pues dile que pase un día. Que hace mucho que no le veo. Dile que se lo digo yo».
+Se le paró la mano encima del cajón. Se puso las gafas, aunque no tenía nada que mirar, y me miró a mí. Luego se las quitó. Dejó la cremallera en el mostrador y se miró la muñeca, un reloj pequeñito de correa roja, con prisa por algo que no era cerrar. «Pues dile que pase un día. Que hace mucho que no le veo. Dile que se lo digo yo».
 
 No me cobró. Dijo que ya se lo apuntaba a mi madre. Desde la puerta me giré a decir adiós, y ella seguía mirando su reloj.
 
@@ -262,15 +254,7 @@ El aire empezaba a espesarse. Me subió desde el estómago el frío de siempre, 
 
 Cinco cosas que veas, había dicho mi madre.
 
-La torre de la iglesia. Un chicle pegado al suelo. La zapatilla izquierda de Dani, con el cordón desatado. Una paloma que no era Segundero. El reloj de la farmacia, en rojo: las ocho y veinte.
-
-Cuatro que toques. El respaldo frío del banco. La correa de la mochila. La bolsa de la cremallera en el bolsillo. La mano de Dani, caliente.
-
-Tres que oigas. Una moto. La reja de una tienda que cerraba. Mi propia respiración.
-
-Dos que huelas. Churros de algún sitio y la colonia de Dani, que se echa demasiada.
-
-Una que saborees. La sangre de la uña, que todavía me sabía en la boca.
+La torre de la iglesia. Un chicle pegado al suelo. El cordón desatado de Dani. Una paloma que no era Segundero. El reloj rojo de la farmacia. Luego cuatro que toques, tres que oigas, dos que huelas. Las fui diciendo por dentro, una detrás de otra, hasta la última: la sangre de la uña, que todavía me sabía en la boca.
 
 Y el aire volvió a ser aire. El zumbido se fue. Dani seguía hablando a su velocidad normal.
 
@@ -310,7 +294,7 @@ Lo hice con ella. Desde mi cocina, con el tenedor en la otra mano, respiré tres
 
 Después asintió, como un médico que da el visto bueno, y volvió a su libreta. Yo no sabía que alguien pudiera calmarte desde tres pisos de distancia sin decir una palabra, ni que eso diera tanta vergüenza y tanto alivio a la vez.
 
-Cuando bajé la vista para cerrar la ventana, había un hombre parado en la acera de enfrente, con un auricular blanco en la oreja y la cabeza ladeada a la derecha. Miraba nuestro portal. No miraba el piso: miraba la puerta. Cuando volví a mirar, ya no estaba.
+Cuando bajé la vista para cerrar la ventana, había un hombre parado en la acera de enfrente, con un auricular blanco en la oreja y la cabeza ladeada a la derecha. Miraba nuestro portal. La puerta, no las ventanas. Cuando volví a mirar, ya no estaba.
 
 ---
 
