@@ -154,7 +154,7 @@ Le oí toser otra vez, bajito, contra la manga.
 
 Los días que mi madre sale del turno de noche duerme hasta media tarde y se levanta con la cara de quien ha ganado una pelea sin querer.
 
-Cuando subí de la tienda estaba en el sofá con el uniforme azul todavía puesto, despierta a medias, con la coleta baja deshecha sobre el hombro. Marta Valdés es delgada, más alta que mi padre, y tiene unas ojeras que ya no se le van ni en vacaciones. Es enfermera de Urgencias en el hospital de Huércal-Overa. Sabe coger una vía con la mano izquierda mientras habla por teléfono con la derecha. Desde hace tres años no sabe qué hacer conmigo.
+Cuando subí de la tienda estaba en el sofá con el uniforme azul todavía puesto, despierta a medias, con la coleta baja deshecha sobre el hombro. Marta Valdés es delgada, más alta que mi padre, y tiene unas ojeras que ya no se le van ni en vacaciones. Sabe coger una vía con la mano izquierda mientras habla por teléfono con la derecha. Desde hace tres años no sabe qué hacer conmigo.
 
 «Ven», dijo sin abrir los ojos del todo.
 
@@ -166,7 +166,7 @@ Me senté a su lado. Me cogió la mano sin preguntar, con las suyas rojas y seca
 
 «Esto es nuevo, Eduardo».
 
-Cuando me llama Eduardo es que va en serio. Pero no me soltó un sermón.
+Cuando me llama Eduardo es que va en serio.
 
 «Te voy a enseñar lo que hago con los pacientes que se asustan en las pruebas. Cuando notes que se te dispara todo, buscas cinco cosas que veas. Luego cuatro que toques, tres que oigas, dos que huelas y una que saborees. Despacio. La cabeza va corriendo, y así tiene que pararse a contar».
 
@@ -174,7 +174,7 @@ Cuando me llama Eduardo es que va en serio. Pero no me soltó un sermón.
 
 «Ya lo sé. Por eso te lo digo».
 
-Llevaba prendido en el pecho del uniforme su reloj de enfermera, uno de esos pequeños que se cuelgan bocabajo para mirarlos sin soltar lo que tienes en las manos. No hacía ruido. El segundero estaba quieto en el nueve.
+Llevaba prendido en el pecho del uniforme su reloj de enfermera, de los que se cuelgan bocabajo. No hacía ruido. El segundero estaba quieto en el nueve.
 
 Le solté la mano para levantarme, y me pareció que el segundero daba un salto. Uno. Pensé que sería la pila.
 
@@ -186,11 +186,9 @@ Le solté la mano para levantarme, y me pareció que el segundero daba un salto.
 
 Me quedé quieto.
 
-En el instituto me preguntan por mi padre todas las semanas, pero mi madre no hablaba de eso. De eso nunca hemos necesitado hablar en voz baja.
+Lo cuento ya, porque es corto. Mi padre es gay. Se lo dijo a mi madre cuando yo tenía cinco años, y a mí me lo contaron los dos juntos a los seis, en esta misma casa, con un bizcocho en medio por si la cosa se torcía. No se torció. Pregunté si eso quería decir que papá se iba y me dijeron que bajaba un piso, a casa del abuelo, y que subiría a cenar todas las noches. Subió todas las noches. Algunas subía también Íñigo, que traía el postre y perdía al parchís a propósito.
 
-Lo cuento ya, porque es corto. Mi padre es gay. Se lo dijo a mi madre cuando yo tenía cinco años, y a mí me lo contaron los dos juntos a los seis, en esta misma casa, con un bizcocho en medio por si la cosa se torcía. No se torció. Pregunté si eso quería decir que papá se iba y me dijeron que bajaba un piso, a casa del abuelo, y que subiría a cenar todas las noches. Subió todas las noches. Algunas subía también Íñigo, que traía el postre y perdía al parchís a propósito. Después de cenar ponían a Mecano y mi padre cantaba encima, fatal, con una cuchara de micrófono, hasta que mi madre le tiraba una servilleta.
-
-Mis padres no se divorciaron. Una vez le pregunté a mi madre por qué y me dijo: «Porque no hemos encontrado un motivo». Cuando tienen que presentarse no dicen «mi marido» ni «mi ex». Dicen «mi persona». La gente pone cara de no entender y ellos hace mucho que no lo explican. He estado en casa de Bruno, donde sus padres siguen juntos y no se hablan, y he pensado muchas veces que lo raro era lo suyo.
+Mis padres no se divorciaron. Una vez le pregunté a mi madre por qué y me dijo: «Porque no hemos encontrado un motivo». Cuando tienen que presentarse no dicen «mi marido» ni «mi ex». Dicen «mi persona». He estado en casa de Bruno, donde sus padres siguen juntos y no se hablan, y he pensado muchas veces que lo raro era lo suyo.
 
 En mi casa se podía hablar de todo. Por eso me quedé clavado: mi madre nunca me había pedido que no hablara de algo.
 
@@ -206,11 +204,11 @@ Yo no le había dicho nada. Ni de la asamblea, ni de la doctora Ibarra, ni de la
 
 «Una que viene por ahí. Lo han dicho en el hospital». Se levantó, rebuscó en la bolsa y sacó un pantalón del uniforme con la cremallera reventada. «Anda, bájate a la mercería de Rosa antes de que cierre y tráeme una como esta. Dile que es para mí, que ya sabe».
 
-Me estaba echando de casa con una cremallera. Me guardé el pantalón bajo el brazo y fui igual.
+Me estaba echando de casa con una cremallera.
 
 ---
 
-La mercería de Rosa está en la calle Mayor, entre la farmacia y una tienda de móviles, y por dentro es todo cajoncitos con botones, carretes y gomas. Rosa es amiga de mi madre desde el colegio y lleva siempre un metro de costurera al cuello y unas gafas colgadas de un cordón, que se pone para mirar y se quita para hablar.
+La mercería de Rosa está en la calle Mayor. Rosa es amiga de mi madre desde el colegio y lleva siempre un metro de costurera al cuello y unas gafas colgadas de un cordón, que se pone para mirar y se quita para hablar.
 
 «Eduardo Moral», dijo al ver el pantalón. «Dile a tu madre que deje de pelearse con el uniforme, que lo revienta».
 
@@ -260,7 +258,7 @@ Y el aire volvió a ser aire. El zumbido se fue. Dani seguía hablando a su velo
 
 Pero en ese rato de calma, justo detrás del miedo, noté otra cosa. Noté el picaporte. No sé explicarlo mejor: una puerta tibia a un palmo de mi mano, con un picaporte redondo, y la certeza de que si lo giraba el mundo se pararía.
 
-No lo giré. Ya sabía lo que costaba, y con Dani delante me pareció un precio absurdo.
+No lo giré.
 
 «...¿me estás escuchando?».
 
@@ -280,11 +278,11 @@ Se fue casi corriendo, con la bolsa golpeándole las piernas. Comprendí con muc
 
 ---
 
-Cuando volví, mi madre ya se había ido al turno. Había dejado la cena en el microondas, una nota con tres corazones y el pantalón roto encima de una silla, esperando una cremallera que no le corría ninguna prisa.
+Cuando volví, mi madre ya se había ido al turno. Había dejado la cena en el microondas, una nota con tres corazones y el pantalón roto encima de una silla.
 
 Me quedé un rato en el pasillo, mirando el cuenco de las llaves y contando las veces que mi madre me había mentido en la vida. Eran muy pocas. Por eso supe que la de la psicóloga era una.
 
-Cené solo, mirando el patio de luces. Arriba, la señora Pilar regaba sus geranios, que a esa hora empezaban a abrirse. En la ventana de enfrente, tres pisos más arriba, había luz. Nora estaba sentada en el alféizar, con las piernas recogidas y la libreta en las rodillas.
+Cené solo, mirando el patio de luces. Arriba, la señora Pilar regaba sus geranios. En la ventana de enfrente, tres pisos más arriba, había luz. Nora estaba sentada en el alféizar, con las piernas recogidas y la libreta en las rodillas.
 
 Levantó la vista. Me vio.
 
@@ -292,7 +290,7 @@ Nora no saludó: se puso la mano abierta en el pecho y respiró hondo, exagerand
 
 Lo hice con ella. Desde mi cocina, con el tenedor en la otra mano, respiré tres veces a la vez que una chica a la que conocía desde hacía doce horas.
 
-Después asintió, como un médico que da el visto bueno, y volvió a su libreta. Yo no sabía que alguien pudiera calmarte desde tres pisos de distancia sin decir una palabra, ni que eso diera tanta vergüenza y tanto alivio a la vez.
+Después asintió, como un médico que da el visto bueno, y volvió a su libreta.
 
 Cuando bajé la vista para cerrar la ventana, había un hombre parado en la acera de enfrente, con un auricular blanco en la oreja y la cabeza ladeada a la derecha. Miraba nuestro portal. La puerta, no las ventanas. Cuando volví a mirar, ya no estaba.
 
@@ -300,27 +298,25 @@ Cuando bajé la vista para cerrar la ventana, había un hombre parado en la acer
 
 ### 6. La ola que no me tocó
 
-El sábado mi madre volvió del turno y, en vez de acostarse, dijo que nos íbamos a Garrucha a comprar pescado. Yo supe que no íbamos a comprar pescado.
+El sábado mi madre volvió del turno y, en vez de acostarse, dijo que nos íbamos a Garrucha a comprar pescado.
 
-Mi madre no compra pescado. Le da asco limpiarlo y dice que los ojos la miran. Cuando dice «vamos a comprar pescado» quiere decir «vamos a estar juntos en un sitio donde no podamos escaparnos», que es el coche. En el coche hay que mirar hacia delante, que es la mejor postura para decir cosas difíciles sin verse la cara.
+Mi madre no compra pescado. Cuando dice «vamos a comprar pescado» quiere decir «vamos a estar juntos en un sitio donde no podamos escaparnos», que es el coche.
 
-Yo también le escondía cosas: una psicóloga que decía mi nombre por un micrófono, un reloj que se movía. Y su mentira del viernes, «lo han dicho en el hospital», pegada como un chicle en la suela.
-
-Durante cinco minutos no habló nadie. Pasamos la rotonda, el polígono, los primeros invernaderos, que brillaban tanto que mi madre tuvo que bajar la visera. Luego puso Estopa.
+Durante cinco minutos no habló nadie. Luego puso Estopa.
 
 Y cantó.
 
-Mi madre canta Estopa como si le fuera la vida. Con los ojos medio cerrados en los semáforos, golpeando el volante, haciendo las dos voces de los hermanos a la vez, la grave y la aguda, y fallando las dos. Yo me hundí en el asiento. En la rotonda de entrada a Garrucha paramos al lado de un coche con cuatro chavales de Bachillerato que nos miraron con la boca abierta. Mi madre bajó la ventanilla y les cantó el estribillo a ellos.
+Mi madre canta Estopa como si le fuera la vida, haciendo las dos voces de los hermanos a la vez, la grave y la aguda, y fallando las dos. Yo me hundí en el asiento. En la rotonda de entrada a Garrucha paramos al lado de un coche con cuatro chavales de Bachillerato que nos miraron con la boca abierta. Mi madre bajó la ventanilla y les cantó el estribillo a ellos.
 
 «Mamá. Que nos están grabando».
 
 «Pues que nos graben. Que se vea que en esta familia se canta bien».
 
-Me reí. No quería, pero me reí, con la mano en la boca, como hago cuando me río de verdad. Ella me miró de reojo y sonrió con toda la cara, con el colmillo torcido al aire, ese que tapa en las fotos. Durante un momento se nos olvidó a los dos que íbamos a comprar pescado.
+Me reí. No quería, pero me reí, con la mano en la boca, como hago cuando me río de verdad. Ella me miró de reojo y sonrió con toda la cara, con el colmillo torcido al aire, ese que tapa en las fotos.
 
 ---
 
-Garrucha un sábado de octubre no tiene nada que ver con Garrucha en verano: viejos en los bancos con la gorra calada, gatos en la escollera y el olor a pescado y a gasoil que sale del puerto y que a mí me gusta aunque no lo diga. Soplaba levante.
+Garrucha un sábado de octubre no tiene nada que ver con Garrucha en verano: viejos en los bancos con la gorra calada, gatos en la escollera y el olor a pescado y a gasoil que sale del puerto. Soplaba levante.
 
 Mi madre compró dos kilos de gambas que no íbamos a saber pelar y una bolsa de churros que sí, y nos sentamos en la baranda del malecón, de cara al mar.
 
@@ -398,13 +394,13 @@ Y fue a por más churros.
 
 Mientras ella hacía cola, me fui hasta el final del espigón, que es lo que hago cuando me duele algo: andar en línea recta hasta que se acaba el suelo.
 
-El espigón de Garrucha es un brazo de piedras grandes metido en el mar, con un camino de cemento por encima y una luz verde al final. A un lado, el puerto quieto. Al otro, el mar de verdad. Con levante, las olas venían con ganas.
+El espigón de Garrucha es un brazo de piedras grandes metido en el mar, con un camino de cemento por encima. Con levante, las olas venían con ganas.
 
 Y el levante me quitó la gorra.
 
-Era la de mi madre, la que me había prestado en el coche para el sol. Una gorra azul del hospital, con letras blancas. La vi irse volando por encima de las rocas, dar dos vueltas en el aire y caer en una piedra plana, tres metros más abajo, justo donde rompían las olas.
+Era la de mi madre, una gorra azul del hospital, con letras blancas. La vi irse volando por encima de las rocas y caer en una piedra plana, tres metros más abajo, justo donde rompían las olas.
 
-No lo pensé. Ese es mi problema y a la vez lo contrario de mi problema: o lo pienso todo o no pienso nada. Bajé por las rocas.
+No lo pensé. Bajé por las rocas.
 
 Estaban verdes de verdín y resbalaban. A la segunda piedra ya me arrepentía, a la tercera ya no podía volver. Llegué a la piedra plana. Cogí la gorra. Me di la vuelta para subir.
 
@@ -440,7 +436,7 @@ Volví por el espigón. Mi madre venía corriendo hacia mí con una bolsa de chu
 
 «Era una ola grande».
 
-Me olió, como hacen las madres, buscando el peligro por el olor. Luego me puso la bolsa de churros en la mano y me quitó la gorra.
+Me puso la bolsa de churros en la mano y me quitó la gorra.
 
 «Te has jugado la vida por mi gorra del hospital. Que sepas que es la más fea que tengo». Me la puso en la cabeza, mojada y todo. «Vámonos antes de que te salpique otra».
 
@@ -454,15 +450,15 @@ Volvimos a casa los dos con un secreto más y dos kilos de gambas que acabaron e
 
 ---
 
-El domingo por la tarde bajé a la tienda. Mi abuelo tenía puesta la radio, un partido que no escuchaba, y me dio las pinzas sin preguntar nada.
+El domingo por la tarde bajé a la tienda. Mi abuelo tenía puesta la radio y me dio las pinzas sin preguntar nada.
 
-Antes de cerrar entró la señora Pilar, la del piso de arriba, con una maceta pequeña envuelta en papel de periódico. Es muy pequeña y muy encorvada, con un moño blanco sujeto con horquillas negras, unos ojos negros vivísimos y un relojito de señora colgado del cuello. Huele a colonia y a tierra de maceta. Dejó la maceta en el mostrador, entre dos despertadores destripados. Era un esqueje de geranio.
+Antes de cerrar entró la señora Pilar, la del piso de arriba, con una maceta pequeña. Es muy pequeña y muy encorvada, con un moño blanco, unos ojos negros vivísimos y un relojito de señora colgado del cuello. Dejó la maceta en el mostrador. Era un esqueje de geranio.
 
 «Para la ventana de la trastienda», dijo. «Que esto está muy triste, Tomás. Tanto reloj y ni una flor».
 
 «Los relojes no necesitan flores, Pilar».
 
-«Los relojes no. Tú sí». Luego me miró a mí, despacio, mirándolo de arriba abajo, como en el mercado. «Este niño está creciendo muy deprisa».
+«Los relojes no. Tú sí». Luego me miró a mí de arriba abajo, como en el mercado. «Este niño está creciendo muy deprisa».
 
 «Es lo que hacen los niños», dijo mi abuelo.
 
