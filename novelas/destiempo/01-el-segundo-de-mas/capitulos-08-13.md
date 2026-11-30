@@ -535,7 +535,7 @@ Me llevó a la cama. Me tapó. Salió dejando la puerta entreabierta, y oí cóm
 
 Esperé a que estuviera lejos. Entonces me levanté y me acerqué al espejo del armario.
 
-Ahí estaba. Cuatro dedos por encima de la sien izquierda, entre el pelo castaño oscuro, tan fino que casi no se veía: un solo pelo blanco.
+Ahí estaba. Cuatro dedos por encima de la sien derecha, entre el pelo castaño oscuro, tan fino que casi no se veía: un solo pelo blanco.
 
 ---
 

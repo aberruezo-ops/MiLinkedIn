@@ -28,7 +28,7 @@ Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Prog
 
 **Mentira que se cuenta.** «Si soy tranquilo y no molesto, nadie se va».
 
-**Cara.** Delgado, más bajo que la media de la clase, con las rodillas siempre más grandes que el resto de la pierna. Pelo castaño oscuro, liso, que le cae sobre la frente y que se aparta con dos dedos. Ojos marrones, grandes, que miran de lado. Tiene las orejas un poco de soplillo, como Raúl, y lo sabe. Las uñas mordidas hasta la carne. Desde el capítulo 9, un pelo blanco encima de la oreja izquierda que se tapa con la capucha. Se ríe tapándose la boca.
+**Cara.** Delgado, más bajo que la media de la clase, con las rodillas siempre más grandes que el resto de la pierna. Pelo castaño oscuro, liso, que le cae sobre la frente y que se aparta con dos dedos. Ojos marrones, grandes, que miran de lado. Tiene las orejas un poco de soplillo, como Raúl, y lo sabe. Las uñas mordidas hasta la carne. Desde el capítulo 9, un pelo blanco encima de la oreja derecha que se tapa con la capucha. Se ríe tapándose la boca.
 
 **Detalles.** Suma las matrículas buscando múltiplos de cuatro, las convierte en capicúas sumándolas al revés, inventa siglas con las letras y evita las que llevan 417. Cuenta escalones. Lleva el cronómetro de su padre en la mochila desde el capítulo 22.
 

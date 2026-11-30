@@ -143,7 +143,7 @@ Me había pasado dos semanas temiendo esa palabra, y cuando llegó me dolió peo
 
 «No me contestes hoy. Habla con tu madre, si quieres. Ella y yo nos conocemos».
 
-En la puerta me tocó el gorro con dos dedos, justo encima de la sien izquierda.
+En la puerta me tocó el gorro con dos dedos, justo encima de la sien derecha.
 
 «Y Edu. Lo de los mareos. Deja de hacer pruebas tú solo». Bajó la voz hasta que fue casi aire. «Cada vez que lo haces, alguien lo anota. Y no soy yo».
 

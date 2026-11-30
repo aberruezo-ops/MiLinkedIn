@@ -194,7 +194,7 @@ Respiré. El gorro se había caído, y Bruno lo sostenía entre las manos y no m
 
 Me acercó el móvil con la cámara de selfis puesta.
 
-El mechoncito se había convertido en un mechón entero, ancho como un dedo, blanco de arriba abajo, encima de la sien izquierda.
+El mechoncito se había convertido en un mechón entero, ancho como un dedo, blanco de arriba abajo, encima de la sien derecha.
 
 ---
 

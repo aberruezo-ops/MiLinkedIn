@@ -84,3 +84,4 @@ gpt_image_2_6, high, 2k, 2:3. 4 créditos.
 
 10 créditos.
 | portadas-v6/portada-1-v9b.png → portada-libro-1.png | b6f736ce-3540-4f4f-ba42-6750ccb987dc | Mechón blanco visible. Por el ángulo cae en la sien derecha de Edu, y el texto dice izquierda. 2 créditos. |
+| hojas/hoja-edu-v3.png → hoja-edu.png | 844ab728-106b-47c0-af74-40d4bcfc9de8 | Mechón en la sien derecha en las tres vistas (frente, tres cuartos y perfil derechos), igual que en la portada. 2 créditos. |
