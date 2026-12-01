@@ -332,19 +332,27 @@ No me contestó a eso.
 
 «Te lo prometo».
 
-Asintió, muy poco. Se le fue la mirada por encima de mi hombro, hacia Nora, hacia Bruno, hacia el cielo de noviembre entre los tejados, y luego un poco más lejos, hacia alguien que yo no veía y que debía de estar riéndose delante de un Seiscientos.
+Asintió, muy poco. Se le fue la mirada por encima de mi hombro, hacia Nora, hacia Bruno, hacia el cielo de noviembre entre los tejados, y luego un poco más lejos, hacia alguien que yo no veía y que debía de estar riéndose delante de un Seiscientos. Se le estiró la cara. Con aquella piel de cien años, por un momento tuvo veinte.
 
 «Ya voy, mujer», dijo. «Qué prisa».
 
-Y se quedó quieto. Cada vez más despacio, como un reloj al que se le acaba la cuerda, y luego ya no.
+Esperé lo peor. Nora me agarró del hombro.
+
+No pasó. Siguió respirando, con su silbido de fuelle, bajito. La sonrisa se le quedó puesta, y la mirada fue volviendo de aquel sitio lejano al callejón, a la pared, a mí. Me miró la cara entera, con atención, con la sonrisa educada que les ponía en la tienda a los turistas que entraban a preguntar la hora.
+
+«¿Y tú de quién eres, criatura?».
 
 Pasó un coche, y la luz de sus faros nos barrió un segundo: en el cristal del coche sin ruedas nos vi a los cuatro, la pared, la rebeca gris, la cabeza sobre mis piernas. Segundero se posó en el respaldo.
 
 En mi bolsillo algo dejó de latir. Saqué el reloj. Las agujas, que aquel otoño habían vuelto a andar, se habían parado en las 4:17. En la torre de la iglesia que asomaba al fondo de la calle era exactamente esa hora.
 
-Nora se tapaba la boca con las dos manos. Bruno lloraba sin esconderse, con el inhalador de la farmacia en el puño.
+Nora se tapaba la boca con las dos manos. Bruno lloraba sin esconderse, con el sobre vacío en el puño y los labios, poco a poco, otra vez de su color.
 
-Yo me quedé con la cabeza de mi abuelo en las piernas, contando. No sé qué contaba. Creo que para que no se acabara.
+«Tuyo, abuelo», le dije. «Soy tuyo».
+
+«Ah», dijo él, conforme, igual que si le hubiera dicho la calle, y cerró los ojos para descansar.
+
+Yo me quedé con su cabeza en las piernas, contando. No sé qué contaba. Creo que las cosas que se le iban, para que alguien llevara la cuenta.
 
 ---
 
