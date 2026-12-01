@@ -518,9 +518,13 @@
   "tipo": "Post",
   "pieza": "jue 26 nov · Post · La escala de autonomía: antes de actuar sola, la IA tiene que ganárselo",
   "pilar": "Tecnología",
-  "estado": "por confirmar",
-  "falta": "Lo pegabas tú a mano el jueves (no sale en Publora). Confirma si salió",
+  "estado": "publicado",
+  "falta": "",
   "enlaces": [
+   {
+    "t": "En LinkedIn",
+    "u": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531626481656205312"
+   },
    {
     "t": "Texto",
     "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-11-26-B21.md"
@@ -534,14 +538,18 @@
  {
   "fecha": "2026-12-01",
   "tipo": "Post",
-  "pieza": "mar 1 dic · Post · ¿Cuántos pilotos has visto escalar?",
+  "pieza": "mar 1 dic · Post · Un piloto que sale bien no demuestra que el despliegue saldrá bien",
   "pilar": "Tecnología",
-  "estado": "por redactar",
-  "falta": "La rutina del lunes 30 a las 8:47 te presenta el borrador. Sin artículo esta semana. Sale con el cupo de diciembre",
+  "estado": "programado",
+  "falta": "Sale hoy a las 8:30 con vídeo de 48 s y primer comentario con la fuente. Tú envías a mano el mensaje a tu red",
   "enlaces": [
    {
-    "t": "Banco y calendario de posts",
-    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md"
+    "t": "Texto",
+    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-12-01-C16.md"
+   },
+   {
+    "t": "Vídeo",
+    "u": "https://media.publora.com/videos/1796074525672-anim-explica-C16.mp4"
    }
   ]
  },

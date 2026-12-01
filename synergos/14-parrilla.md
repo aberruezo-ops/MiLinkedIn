@@ -1,6 +1,6 @@
 # Parrilla LinkedIn
 
-Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 29 nov 2026, 8:30. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
+Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 1 dic 2026, 8:35. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
 
 Cómo se llama cada pieza (regla del 15 nov 2026): tipo, un punto y el título tal como lo leerá la gente, por ejemplo «Artículo · La bola negra: quién decide quién cabe». La fecha va en su columna. Los códigos internos del cuaderno (AR3, B11, C4...) no se usan en esta página; la equivalencia está en la tabla de abajo.
 
@@ -8,12 +8,11 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es domingo 29 nov. Publora confirma que todo hasta el miércoles 25 está publicado y que no hay nada programado. Desde el lunes 30 rige la estrategia de alcance: artículo quincenal (el siguiente, el lunes 7 dic), dos posts a la semana (martes y jueves) y sin cierre de viernes. La semana del 30 nov no lleva artículo.
+Hoy es martes 1 dic. A las 8:30 sale el post de los pilotos que no escalan (programado en Publora, con vídeo y primer comentario con la fuente). El post del jueves 3 dic te lo presento mañana a las 8:47. Esta semana no hay artículo; el siguiente es el lunes 7 dic. El B21 del jueves 26 salió (confirmado en LinkedIn).
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
-| Jue 26 nov | Post · La escala de autonomía: antes de actuar sola, la IA tiene que ganárselo | Tecnología | por confirmar | Lo pegabas tú a mano el jueves (no sale en Publora). Confirma si salió | [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-11-26-B21.md) · [Vídeo](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/imagenes/anim-infografia-B21.mp4) |
-| Mar 1 dic | Post · ¿Cuántos pilotos has visto escalar? | Tecnología | por redactar | La rutina del lunes 30 a las 8:47 te presenta el borrador. Sin artículo esta semana. Sale con el cupo de diciembre | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Mar 1 dic | Post · Un piloto que sale bien no demuestra que el despliegue saldrá bien | Tecnología | programado | Sale hoy a las 8:30 con vídeo de 48 s y primer comentario con la fuente. Tú envías a mano el mensaje a tu red | [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-12-01-C16.md) · [Vídeo](https://media.publora.com/videos/1796074525672-anim-explica-C16.mp4) |
 | Jue 3 dic | Post · El ángulo áureo | El orden | idea | La rutina del miércoles 2 a las 8:47 te presenta el borrador | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Lun 7 dic | Artículo · El conocimiento que vive en los equipos | Conocimiento | por redactar | La rutina del jueves 3 dic lo redacta. Lo pegas tú a mano | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 8 dic | Post · Personas (por concretar) | Personas | idea | Por concretar el lunes 7 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
@@ -65,22 +64,23 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov y 9 nov, con s
 
 ## Cupo de Publora
 
-Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 5 dic.
+Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 8 dic.
 
-A 28 nov, Publora cuenta 15 posts usados de 15 y 0 programados. El cupo se repone el 1 dic. Con dos posts a la semana, diciembre queda holgado: del 1 al 21 dic caben 7 posts y artículos a mano. Previstos sin programar: los de los días 1 y 3 dic. Faltan: 0.
+A 1 dic, Publora cuenta 1 post usado de 15 (el de hoy) y 1 programado de 3. Quedan 14. Previstos sin programar: el del jueves 3 dic. Faltan: 0. Comentarios de hoy: 2 de 5 publicados más el primer comentario del post de hoy.
 
 ## Decisiones pendientes de Alejandro
 
-1. Post del jueves 26 (escala de autonomía): confirma si lo pegaste a mano y salió. Si no salió, dime y lo pasamos a otra fecha
-2. Estrategia de alcance (A24, 27 nov): desde el lunes 30 hay artículo quincenal (7 dic, 21 dic), dos posts a la semana (martes y jueves), sin miércoles de pregunta ni cierre de viernes. El 17 dic se evalúa. Nada que decidir salvo que quieras cambiar algo antes
-3. Cupo de Publora: 15 de 15 en noviembre y 0 programados. El cupo se repone el 1 dic (el horizonte de programación llega hasta el 5 dic). Los posts del 1 y 3 dic se programan tras tu aprobación
-4. Comentarios en posts ajenos: del 19 al 24 nov se han publicado veintiuno con tus recomendaciones (el 24: Fairen, Zurek, Tayar y Moya). El de Jorge García lo publicaste tú a mano. Mira si responden y decide si contestas a mano
-5. Parrilla: confirma si ya se ven los enlaces de Material en la página tras la corrección del 19 nov. Si no, dime qué pestaña miras
-6. Método 2.1: 229 páginas. El consejo de seis perspectivas (25 nov) dice que no se lleva tal cual a un primer programa: núcleo corto, un ámbito, cliente real, fecha y horquilla de esfuerzo. Pregunta clave: ¿hay ya un cliente real dispuesto? Decide si empiezo por la versión de una página con la horquilla (synergos/consejo/2026-11-25-metodo-2.1.md)
-7. Gestor Synergós y manual Synergós Champion: al día con el método 2.1 desde el 21 nov (objetivo de negocio, valor y dueño del beneficio, dos deltas, alertas nuevas). Revísalos y dime qué sobra. Decide también si se lo enseñas a alguien: hoy solo lo ves tú. Remotion para los vídeos sigue sin instalar; propuesta pendiente de tu respuesta
-8. Réplicas a mano: Jorge García (artículo «¿Acelera, automatiza o aumenta?»), Rafael Gonzalez, Ana López Ranz y las respuestas a tus comentarios en los hilos de Alex Lopez y Rocio Tallarico. Infografía de los tres verbos: decidir fecha (recomendado: publicarla a mano)
-9. Candidaturas: enviar Wolters Kluwer (lista) y decidir Santander y Capgemini Invent. El curso de gobierno de IA: AEC (27 nov), Chief AI Officer de UNIR y ISO 42001 de PECB (1 a 4 dic). Plugins Website Design, Codesign y Humanizer: instalar desde el ordenador si los quieres usar
-10. Paneles del método: la ronda 1 (cuatro roles) y la 2 (seis empresas) están en panel/. Decide cuatro cosas de la ronda 1 (piezas no retirables, dos deltas con regla del mínimo o media, declaración de plantilla, 2.2 con las propuestas 1 a 8) y si preparo un borrador de la versión de una página con una horquilla de esfuerzo, que piden tres empresas de las seis
+1. Hoy sale el post de los pilotos (programado a las 8:30). Envía a mano el mensaje a 10 o 15 contactos cuando salga (texto en posts/2026-12-01-C16.md)
+2. Comentario a Jaime Bárcenas: dio un error temporal y no se sabe si se publicó. Mira en su post si aparece el tuyo; si no, dime y lo reintento o lo pegas tú. Falta también la reacción APPRECIATION
+3. Post del jueves 3 dic (el orden): te lo presento mañana, miércoles, a las 8:47. Cupo de diciembre: 14 de 15 libres
+4. Estrategia de alcance (A24, 27 nov): desde el lunes 30 hay artículo quincenal (7 dic, 21 dic), dos posts a la semana (martes y jueves), sin miércoles de pregunta ni cierre de viernes. El 17 dic se evalúa. Nada que decidir salvo que quieras cambiar algo antes
+5. Comentarios en posts ajenos: del 19 al 24 nov se han publicado veintiuno con tus recomendaciones (el 24: Fairen, Zurek, Tayar y Moya). El de Jorge García lo publicaste tú a mano. Mira si responden y decide si contestas a mano
+6. Parrilla: confirma si ya se ven los enlaces de Material en la página tras la corrección del 19 nov. Si no, dime qué pestaña miras
+7. Método 2.1: 229 páginas. El consejo de seis perspectivas (25 nov) dice que no se lleva tal cual a un primer programa: núcleo corto, un ámbito, cliente real, fecha y horquilla de esfuerzo. Pregunta clave: ¿hay ya un cliente real dispuesto? Decide si empiezo por la versión de una página con la horquilla (synergos/consejo/2026-11-25-metodo-2.1.md)
+8. Gestor Synergós y manual Synergós Champion: al día con el método 2.1 desde el 21 nov (objetivo de negocio, valor y dueño del beneficio, dos deltas, alertas nuevas). Revísalos y dime qué sobra. Decide también si se lo enseñas a alguien: hoy solo lo ves tú. Remotion para los vídeos sigue sin instalar; propuesta pendiente de tu respuesta
+9. Réplicas a mano: Jorge García (artículo «¿Acelera, automatiza o aumenta?»), Rafael Gonzalez, Ana López Ranz y las respuestas a tus comentarios en los hilos de Alex Lopez y Rocio Tallarico. Infografía de los tres verbos: decidir fecha (recomendado: publicarla a mano)
+10. Candidaturas: enviar Wolters Kluwer (lista) y decidir Santander y Capgemini Invent. El curso de gobierno de IA: AEC (27 nov), Chief AI Officer de UNIR y ISO 42001 de PECB (1 a 4 dic). Plugins Website Design, Codesign y Humanizer: instalar desde el ordenador si los quieres usar
+11. Paneles del método: la ronda 1 (cuatro roles) y la 2 (seis empresas) están en panel/. Decide cuatro cosas de la ronda 1 (piezas no retirables, dos deltas con regla del mínimo o media, declaración de plantilla, 2.2 con las propuestas 1 a 8) y si preparo un borrador de la versión de una página con una horquilla de esfuerzo, que piden tres empresas de las seis
 
 ## Equivalencia con los códigos internos
 
