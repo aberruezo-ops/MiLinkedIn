@@ -106,9 +106,9 @@ El del mono estaba ya en la acera, de perfil, con la mano yendo hacia mí. Pasé
 
 *Cinco. Seis.*
 
-Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. Me quedaba el del chaleco, que seguía dentro, pero no podía con él. Así que hice una cosa más sencilla: le desaté un zapato (llevaba un calcetín con un agujero en el dedo gordo, y alguien le había ordenado ladear la cabeza pero no coserlo) y le até el cordón a la barra del autobús.
+Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. El del chaleco seguía dentro, con su pie en el aire. Lo dejé donde estaba.
 
-Doble nudo. Uno más para el cordón, el séptimo.
+*Siete.* Le junté a Bruno la mano con la de Nora y les cerré los dedos, uno encima del otro, para que al volver lo primero que notaran fuera al otro. Doble nudo.
 
 Me senté en el suelo con mis amigos. Ya me zumbaban los oídos. Hice la cuenta sin querer. La hago siempre.
 
@@ -120,7 +120,7 @@ Cerré.
 
 Clic.
 
-El ruido entró como un camión. Oí el pitido, las puertas, un grito, un golpe de alguien que se cae de boca dentro de un autobús que arranca. Oí a Bruno decir «¿qué?, ¿qué?, ¿cómo...?» y a Nora decir mi nombre.
+El ruido entró como un camión. Oí el pitido, las puertas, un grito, el autobús que arrancaba con el del chaleco dentro. Oí a Bruno decir «¿qué?, ¿qué?, ¿cómo...?» y a Nora decir mi nombre.
 
 Y después no oí nada más, porque el suelo del paseo se abrió.
 
@@ -166,7 +166,7 @@ Olía a pescado y a gasoil. Tenía la cabeza sobre algo blando, que resultó ser
 
 «Te faltan tres». Le temblaba la barbilla. «No vuelvas a hacerme esto nunca».
 
-Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de cera, y le temblaban. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. El cuarto se lo había abierto un chaval de la lonja, rapado, con la medalla de la Virgen por fuera de la camiseta, el mismo de las rocas. No les preguntó nada. Señaló la puerta, dijo «ahí no entra ni mi padre», y se fue a seguir descargando cajas. Nora atrancó la puerta con dos cajas de pescado. Los del auricular habían vuelto al puerto a los diez minutos, con un tercero, un pescador con botas de agua, y habían pasado dos veces por delante.
+Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de cera, y le temblaban. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. El cuarto se lo había abierto un chaval de la lonja, rapado, con la medalla de la Virgen por fuera de la camiseta, el mismo de las rocas. No les preguntó nada. Me miró a mí, tirado en el suelo, y dijo «acho, cómo ha bajado hoy, como la marea de septiembre. Ya subirá», con la misma cara con que mi abuelo dice que va a llover. Luego señaló la puerta, dijo «ahí no entra ni mi padre», y se fue a seguir descargando cajas. Nora atrancó la puerta con dos cajas de pescado. Los del auricular habían vuelto al puerto a los diez minutos, con un tercero, un pescador con botas de agua, y habían pasado dos veces por delante.
 
 «Y no han entrado», dijo Bruno, que estaba sentado en un cubo dado la vuelta, pálido como una pared. «Porque ella ha hecho una cosa».
 
@@ -234,13 +234,13 @@ Se fue.
 
 «Solo miré. No toqué nada». Giró la pantalla. «Mira».
 
-Mi nombre no salía. Salía un número, *sujeto_0412*, y debajo una lista con todas las veces que había abierto. El balón. El estuche. Las seis del sábado de la libreta roja. Cada una con lo que abrí y lo que me costó.
+Mi nombre no salía entero. Salía un turno, igual que en un libro de tandas de riego, *TANDA 412 · MORAL VALDÉS, E.*, y debajo una lista con todas las veces que había abierto. El balón. El estuche. Las seis del sábado de la libreta roja. Cada una con lo que abrí y lo que me costó.
 
 «Es tu libreta roja», dijo Bruno, «pero escrita por ellos. Con decimales».
 
 Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A las dos y doce de los jueves estamos en el comedor, y ese jueves había lentejas. Ahí estaba mi risa, apuntada, y al lado un código que no era el mío: RM-0001. Alguien había pagado para que veinte chavales se rieran de un niño manchado de yogur. Me entraron ganas de vomitar el zumo.
 
-«Todas las filas llevan el mismo», dijo Bruno. «Tú eres el 0412, el que se desmaya. El RM no sé quién es».
+«Todas las filas llevan el mismo», dijo Bruno. «Tú eres la tanda 412, el que se desmaya. El RM no sé quién es».
 
 R. M. Lo aparté de la cabeza igual que aparto una matrícula que suma lo que no quiero que sume.
 
@@ -260,13 +260,17 @@ Dos páginas más allá había un plano de las acequias viejas de Vera, con flec
 
 *¿Y si alguien reparte así otra cosa?*
 
-En la misma página, en una esquina, con la letra más apretada: *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.* Pensé en una muñeca vacía, sin reloj, tocada con dos dedos, y no dije nada.
+En la misma página, en una esquina, con la letra más apretada: *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.* Pensé en una llave de hierro colgada de un cuello, acariciada con el pulgar, y no dije nada.
 
 «Es el fiado», dijo Bruno. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
 
 Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que es mi amigo. Cerré el cuaderno y me senté encima de las manos para que no se notara que temblaban.
 
 «Hay otra cosa», dijo después de un rato. «El mensaje de las 23:14 sale veinte segundos antes de que te suban las pulsaciones. Primero el mensaje. Luego los nervios». Tragó saliva. «Edu, el que te pone nervioso es él».
+
+«¿Y para qué quiere asustarme antes de medirme?».
+
+Bruno no lo sabía. Yo miré el cuaderno, abierto todavía por la página de las acequias. *El agua no es de nadie, se reparte.* Para repartir el agua, primero hay que hacerla caer. Medirme les daba igual. Lo que querían era que, del susto, se me cayera algo, y que abajo hubiera alguien con la compuerta abierta para recogerlo.
 
 Entonces se encendió mi móvil. Estaba en el suelo, entre los dos, conectado a la wifi del armario.
 
@@ -296,7 +300,7 @@ Me senté. No me quité el gorro. Ella no me lo pidió.
 
 Comimos un rato en silencio. La tortilla estaba buena. Eso lo hacía todo más difícil.
 
-«Mamá. El papel que firmaste. El de Cronos. ¿Qué te dan por él?».
+«Mamá. El papel que firmaste. El del Partidor. ¿Qué te dan por él?».
 
 No dejó caer el tenedor ni nada de eso. Mi madre lleva catorce años en Urgencias: no se le caen las cosas. Lo dejó en el plato con mucho cuidado, alineado con el cuchillo.
 
@@ -310,7 +314,7 @@ En mi casa se podía hablar de todo: de que papá quería a un hombre, de por qu
 
 Por eso me dolió tanto ver a mi madre de espaldas, buscando cómo no decirme algo.
 
-«El día diez de cada mes», dijo, sin volverse, «me entra un dinero en la cuenta. Cuatrocientos euros. Desde hace tres años. El concepto pone "Ayuda familiar, programa C."». Se rio un poco, sin aire. «Ayuda familiar».
+«El día diez de cada mes», dijo, sin volverse, «me entra un dinero en la cuenta. Cuatrocientos euros. Desde hace tres años. El concepto pone "Ayuda familiar, programa P."». Se rio un poco, sin aire. «Ayuda familiar».
 
 «¿Y lo coges?».
 

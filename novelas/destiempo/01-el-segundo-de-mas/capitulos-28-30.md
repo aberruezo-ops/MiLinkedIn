@@ -24,7 +24,7 @@ Contestó la mujer de las zapatillas.
 
 Y siguió el señor de la boda, sin cambiar el tono, como si fueran la misma boca.
 
-«Me llaman Cronos. Soy quien te da las buenas noches a las 23:14».
+«Me llaman el Partidor. Soy quien te da las buenas noches a las 23:14».
 
 Y el del mono:
 
@@ -58,11 +58,11 @@ Yo tenía el picaporte en la mano.
 
 Lo notaba más cerca que nunca. Y delante, colgado de su viga, el trozo de campana vibraba al ritmo del reloj de mi sudadera, cada vez más fuerte. Era muy fácil. Giro, saco a Nora, saco a Bruno. O mejor: giro, me siento en la silla un minuto, y que salga mi padre y lo arregle todo.
 
-En la muñeca, la pulsera, que llevaba muda desde que bajamos, se encendió: 141 pulsaciones. Con tanto miedo había dejado de contar, y Cronos volvía a encontrarme.
+En la muñeca, la pulsera, que llevaba muda desde que bajamos, se encendió: 141 pulsaciones. Con tanto miedo había dejado de contar, y el Partidor volvía a encontrarme.
 
 «Eso es», dijo el del chaleco. «Así. Asústate un poco más».
 
-Y lo entendí. Los cuatro, la calle, el dolor de Nora, todo era para mí. Cronos no podía abrirme la puerta, pero empujaba: me ponía el miedo delante, entero, para que yo no tuviera otra cosa que hacer que girar. Y al otro lado, lo noté, alguien golpeaba la madera con los nudillos, con insistencia. Mi padre. Me llamaba. Y parecía de verdad.
+Y lo entendí. Los cuatro, la calle, el dolor de Nora, todo era para mí. El Partidor no podía abrirme la puerta, pero empujaba: me ponía el miedo delante, entero, para que yo no tuviera otra cosa que hacer que girar. Y al otro lado, lo noté, alguien empujaba la puerta sin parar, como empuja el agua una compuerta cerrada. Mi padre. Me llamaba. Y parecía de verdad.
 
 Solté el picaporte.
 
@@ -118,7 +118,7 @@ El del chaleco tenía la cabeza inclinada hacia el auricular. Esperaba. No le ll
 
 Los cuatro echaron a andar hacia nosotros, ahora con las manos fuera de los bolsillos.
 
-Yo ya estaba mirando el fondo de la nave. Al bajar había contado las puertas, porque cuento todo: la de la escalera, una de chapa con un candado y otra al fondo con un cartel verde de salida. Por debajo de esa entraba aire frío, y olía a gasoil y a goma quemada. Olía a garaje.
+Yo ya estaba mirando el fondo del sótano. Al bajar había contado las puertas, porque cuento todo: la de la escalera, una de chapa con un candado y otra al fondo con un cartel verde de salida. Por debajo de esa entraba aire frío, y olía a gasoil y a goma quemada. Olía a garaje.
 
 «¡Doctora! ¿Esa puerta da a la calle?».
 
@@ -140,7 +140,7 @@ Antes de agacharme saqué el móvil. Me temblaba tanto el dedo que le di dos vec
 
 «¿Edu?».
 
-«Abuelo. Estamos en el polígono. Calle once. La nave blanca de dos plantas, la que tiene delante el utilitario blanco de la doctora, el del abollón en la puerta. No vengas por delante, que hay gente. Por detrás, por el callejón de los contenedores. Hay un coche sin ruedas. Ahí».
+«Abuelo. Estamos en el polígono. Calle once. La casa vieja del Sindicato de Riegos, la que tiene delante el utilitario blanco de la doctora, el del abollón en la puerta. No vengas por delante, que hay gente. Por detrás, por el callejón de los contenedores. Hay un coche sin ruedas. Ahí».
 
 No me preguntó nada. Ni qué hacía yo allí, ni qué gente.
 
@@ -148,15 +148,11 @@ No me preguntó nada. Ni qué hacía yo allí, ni qué gente.
 
 Colgó.
 
-Salimos a gatas. Me dio en la cara un aire de verdad, con olor a basura caliente y a sol, y nunca me había alegrado tanto de oler un contenedor. Era un callejón entre dos naves, con contenedores y un coche sin ruedas, vacío. Al fondo se veía la calle de verdad, llena de gente parada en la acera, mirando el móvil, mirando el edificio, sin saber qué hacían allí.
+Nos tiramos al suelo y pasamos por debajo a rastras. Me dio en la cara un aire de verdad, con olor a basura caliente y a sol, y nunca me había alegrado tanto de oler un contenedor. Era un callejón entre la casa y la nave de al lado, con contenedores y un coche sin ruedas, vacío. Al fondo se veía la calle de verdad, llena de gente parada en la acera, mirando el móvil, mirando el edificio, sin saber qué hacían allí.
 
-Bruno se dejó caer contra un contenedor, con los ojos cerrados, y el pecho le subía a tirones, con un pitido al final de cada subida, un fuelle con un agujero. Sacó el inhalador y apretó.
+Bruno se dejó caer contra un contenedor, con los ojos cerrados, y el pecho le subía a tirones, con un pitido al final de cada subida, un fuelle con un agujero. Sacó el inhalador. Tenía la carcasa partida y el cartucho suelto: se le había roto al tirarse al suelo para pasar bajo el cierre. Lo encajó como pudo y apretó. No salió nada. Me miró con los labios de otro color.
 
-No sonó.
-
-Apretó otra vez. Lo agitó. Me miró con los labios de otro color.
-
-«Vacío», dijo, sin aire.
+«Roto», dijo, sin aire.
 
 Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y un calcetín, porque al repartidor se le había salido un zapato.
 
@@ -188,15 +184,15 @@ Los cuatro se detuvieron delante de él.
 
 «Y tú hablas mucho para ser un despertador».
 
-Al fondo de la calle se abrió la puerta de un coche gris. Aurelio bajó, se abrochó la chaqueta y vino andando por el centro del callejón. Los cuatro se apartaron para dejarle pasar, igual que se apartan los muebles en un sueño.
+Al fondo de la calle se abrió la puerta de un coche verde oscuro. Aurelio bajó, con su chaqueta de pana del color del agua de balsa y la llave de hierro colgada por fuera de la camisa, y vino andando por el centro del callejón. Los cuatro se apartaron para dejarle pasar, igual que se apartan los muebles en un sueño.
 
 Se paró delante de mi abuelo. Por encima de su hombro me miró a mí, a tres metros, detrás del coche sin ruedas. Me miró de verdad. Yo seguía contando.
 
-«A ellos los has dejado ciegos, Eduardo», dijo. «Cronos es mío. Mide para mí, y a un niño que cuenta no lo puede medir. Yo no necesito medir. Yo cobro». Volvió a mirar a mi abuelo. «Hola, Tomás».
+«A ellos los has dejado ciegos, Eduardo», dijo. «A un niño que cuenta no lo pueden medir». Acarició la llave con el pulgar. «El Partidor es mío. Mide para mí. Yo no necesito medir. Yo tengo la llave». Volvió a mirar a mi abuelo. «Hola, Tomás».
 
 «Ya los has visto. Ahora vete».
 
-«Tu nieto tenía una cita hoy. A las cuatro y diecisiete». Se miró la muñeca vacía. «Alguien me la tiene que pagar».
+«Tu nieto tenía una cita hoy. A las cuatro y diecisiete». Acarició la llave con el pulgar. «Alguien me la tiene que pagar».
 
 «Pues te la pago yo», dijo mi abuelo. «Como en 1971. Apúntamela a mí».
 
@@ -204,7 +200,7 @@ Aurelio le miró mucho rato. Se le veían las ganas en la cara.
 
 «Como quieras», dijo al fin. «Pero hoy no te la cobro yo. Te la vas a cobrar tú solo. Te conozco».
 
-La sirena sonó más cerca. Aurelio dio media vuelta y se fue por donde había venido, con los cuatro detrás, en fila. Mi abuelo no se apartó ni un centímetro hasta que el coche gris dobló la esquina.
+La sirena sonó más cerca. Aurelio dio media vuelta y se fue por donde había venido, con los cuatro detrás, en fila. Mi abuelo no se apartó ni un centímetro hasta que el coche verde dobló la esquina.
 
 Yo seguí contando hasta que el último zapato dobló la esquina. Luego solté la mano de Bruno.
 
@@ -324,7 +320,7 @@ Pasó un coche, y la luz de sus faros nos barrió un segundo: en el cristal del 
 
 En mi bolsillo algo dejó de latir. Saqué el reloj. Las agujas, que aquel otoño habían vuelto a andar, se habían parado en las 4:17. En la torre de la iglesia que asomaba al fondo de la calle era exactamente esa hora.
 
-Nora se tapaba la boca con las dos manos. Bruno lloraba sin esconderse, con el inhalador vacío en el puño.
+Nora se tapaba la boca con las dos manos. Bruno lloraba sin esconderse, con el inhalador de la farmacia en el puño.
 
 Yo me quedé con la cabeza de mi abuelo en las piernas, contando. No sé qué contaba. Creo que para que no se acabara.
 
@@ -410,11 +406,11 @@ Lía cerró la libreta, la volvió a abrir por la última página y me la enseñ
 
 Por la derecha, saltando una lápida de un solo salto, llegó un chaval rapado al cero, moreno de sol, con la medalla de la Virgen del Carmen por fuera de la camiseta. Iván. El de la lonja. Se plantó a tres metros y me miró de arriba abajo.
 
-«¿Este es? Acho, qué canijo». Luego miró la caja, se besó la medalla y se santiguó deprisa, al revés, de un hombro al otro, como si le diera vergüenza que lo viera alguien. «Y la próxima vez que bajes por las rocas, avisa, que me pillaste con las cajas a medias».
+«¿Este es? Acho, qué canijo». Luego miró la caja, se besó la medalla y se santiguó deprisa, al revés, de un hombro al otro, como si le diera vergüenza que lo viera alguien. «Y la próxima vez que bajes por las rocas, avisa, que noté subir el tiempo como la marea y no sabía de dónde venía».
 
-En lo que yo parpadeaba ya había traído una silla de la capilla y se la había puesto a la señora Pilar detrás de las rodillas. Ella se sentó sin darle las gracias, como si la silla hubiera estado ahí desde siempre.
+Luego fue a por una silla de la capilla y se la había puesto a la señora Pilar detrás de las rodillas. Ella se sentó sin darle las gracias, como si la silla hubiera estado ahí desde siempre.
 
-Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo recogido detrás de las orejas y un mechón suelto sobre un ojo. Levantó dos dedos. Un saludo pequeño. Pensé en su madre, en aquel grito en el pasillo de la nave, y no supe qué decirle de ella, porque no sabía nada.
+Junto al ciprés de Íñigo, apoyado en el tronco, estaba Marcos, con el pelo recogido detrás de las orejas y un mechón suelto sobre un ojo. Levantó dos dedos. Un saludo pequeño. Pensé en su madre, en aquel grito en el pasillo del sótano, y no supe qué decirle de ella, porque no sabía nada.
 
 Me faltaba el aire. En la libreta roja tenía escrita una pregunta, la número tres. *¿A quién más le pasa?* Semanas creyendo que la respuesta era a nadie.
 
@@ -596,7 +592,7 @@ Había empezado a bajar todas las tardes. Mi madre me dio permiso sin que se lo 
 
 Y subía a ver a la señora Pilar, todos los días, como me había pedido mi abuelo. Me daba torta y no me dejaba hablar de lo que iba a pasar.
 
-Segundero seguía viniendo. A las cinco menos diez se posaba en el dintel de dentro. No sé por dónde entraba. Yo le dejaba migas.
+Segundero seguía viniendo. A media tarde, por costumbre, entraba por el ventanuco del patio y se posaba en el dintel de dentro. Yo le dejaba migas.
 
 Aquel martes estábamos los tres. Bruno, en el suelo, con el portátil. Nora, sentada en la mesa de trabajo, con los pies colgando y la libreta abierta, sin auriculares. Decía que en ese cuarto no le hacían falta. Lo nuestro seguía sin arreglar del todo. Había días que se me olvidaba y días que no. Pero ella venía todas las tardes, y yo le abría todas las tardes.
 
@@ -650,7 +646,7 @@ Nadie dijo nada. En la tienda, uno de los últimos relojes hizo tic.
 
 Tenía el cronómetro apretado en la mano sin saber cuándo lo había sacado. Era su voz. Tres años intentando acordarme de cómo sonaba, y sonaba así, un poco ronca al final de las frases.
 
-Y yo lo había entendido todo al revés. Los golpes en la madera, al otro lado del picaporte, en el sótano. La mano levantada en el cristal de mi cuarto, la de la geoda, el dedo en los labios en la ventana del taller. Todas esas veces, lo que intentaba era pararme. Cada apagón que yo había apuntado como una multa lo había pagado él, segundo a segundo, desde un sitio donde no podía hacer otra cosa que pedirme por favor que dejara de pedírselo. Mientras yo abría, él pagaba, y le dolía el doble.
+Y yo lo había entendido todo al revés. La puerta que empujaban desde el otro lado del picaporte, en el sótano. La mano levantada en el cristal de mi cuarto, la de la geoda, el dedo en los labios en la ventana del taller. Todas esas veces, lo que intentaba era pararme. Cada apagón que yo había apuntado como una multa lo había pagado él, segundo a segundo, desde un sitio donde no podía hacer otra cosa que pedirme por favor que dejara de pedírselo. Mientras yo abría, él pagaba, y le dolía el doble.
 
 «Hay más», dijo Nora.
 
@@ -691,7 +687,7 @@ Pantalla blanca. La compuerta dentro del círculo. Y debajo, en letras limpias:
 **LO QUE ÉL DABA, DESDE HOY LO DEBE SU NIETO: EDUARDO MORAL.**
 **PLAZO: UNA TANDA. 21 DÍAS.**
 
-Y más abajo, más pequeño, con su puntito de escribiendo:
+Y más abajo, más pequeño, con su puntito de escribiendo, la voz del Partidor:
 
 *Sigo sin poder calcularte, Eduardo. Ya no me hace falta. Vendrás tú solo en cuanto alguien a quien quieres se quede sin tiempo.*
 
@@ -762,7 +758,7 @@ Abrí la puerta del cuartucho. El patio estaba oscuro y olía a flores muertas. 
 
 «Ya lo sé».
 
-Segundero echó a volar desde mi hombro, cruzó el patio en línea recta y se posó en la barandilla del balcón de Pilar. Se quedó mirándome con su ojo naranja, esperando, igual que esperaba cada tarde en el dintel a las cinco menos diez.
+Segundero echó a volar desde mi hombro, cruzó el patio en línea recta y se posó en la barandilla del balcón de Pilar, donde ella le echaba migas todas las mañanas. Se quedó allí, con su ojo naranja, ahuecando las plumas.
 
 *Sube a ver a Pilar. Todos los días. Aunque te diga que no hace falta.*
 
