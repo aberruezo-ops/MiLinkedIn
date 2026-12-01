@@ -72,7 +72,7 @@ Lo dijo así, *por tu madre*, en el mismo tono con que se dice «por favor».
 
 El autobús frenaba. La parada del puerto. Por el parabrisas vi el paseo, las palmeras, la baranda blanca del malecón. El del mono esperaba ya junto a la puerta de delante, para bajar el primero y cortarnos.
 
-Bruno respiraba mal, silbando. Nora me agarró la manga.
+Bruno respiraba muy deprisa, por la boca. Nora me agarró la manga.
 
 «Edu, no», dijo. «Sé lo que estás pensando. No».
 
@@ -194,7 +194,7 @@ Respiré. El gorro se había caído, y Bruno lo sostenía entre las manos y no m
 
 Me acercó el móvil con la cámara de selfis puesta.
 
-El mechoncito se había convertido en un mechón entero, ancho como un dedo, blanco de arriba abajo, encima de la sien derecha.
+Los pelos blancos de la ceja derecha se habían comido toda la cola, un tercio de ceja junto a la sien, blanco de punta a punta, como si me hubieran puesto un poco de cal.
 
 ---
 
@@ -208,17 +208,17 @@ Su habitación es exactamente lo que uno espera, hasta que abre el armario. Fuer
 
 «Ya».
 
-Era sábado. Yo llevaba dos días con un dolor de cabeza que no se iba y un mechón blanco que ya no cabía debajo de ninguna mentira. A mi madre le había dicho que eran mechas, una apuesta con Bruno. Había dicho «ya hablaremos» y se había ido al turno con la mandíbula apretada.
+Era sábado. Yo llevaba dos días con un dolor de cabeza que no se iba y un trozo de ceja blanco que ya no cabía debajo de ninguna mentira. A mi madre le había dicho que era un tinte que se iba con el agua, una apuesta con Bruno. Había dicho «ya hablaremos» y se había ido al turno con la mandíbula apretada.
 
 Llamaron a la puerta del cuarto. Bruno cerró el armario con el cuerpo, en un movimiento tan rápido que pensé que el que tenía el don era él.
 
 Era su madre. Con una bandeja. Dos vasos de leche con cacao y un plato de galletas de las de la caja azul, como si tuviéramos seis años.
 
-«Para que merendéis», dijo. Se le quedaron los ojos en mi mechón un buen rato. «Edu, hijo. ¿Y ese pelo?».
+«Para que merendéis», dijo. Se le quedaron los ojos en mi ceja un buen rato. «Edu, hijo. ¿Y esa ceja?».
 
 «Es tinte», dijo Bruno, antes de que yo abriera la boca. «Lo lleva todo el mundo en los vídeos. Hasta los futbolistas».
 
-Su madre me miró a mí. Luego a Bruno. Luego otra vez al mechón.
+Su madre me miró a mí. Luego a Bruno. Luego otra vez a la ceja.
 
 «Pues a ti ni se te ocurra», le dijo a Bruno. Y luego, a mí, más suave: «A ti te queda bien. Pareces mayor. Como un abuelito interesante».
 
@@ -258,7 +258,7 @@ Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador 
 
 Dos páginas más allá había un plano de las acequias viejas de Vera, con flechas, horas y una compuerta dibujada en el margen, la misma del logotipo del contrato de mi madre, una de esas planchas de hierro que se suben y se bajan para dejar pasar el agua a un bancal o a otro. *Tandas de agua: veintiún días. Cada bancal tiene su turno y su hora, y el que no riega a su hora pierde el agua hasta la tanda siguiente. El agua no es de nadie, se reparte. Manda el que tiene la llave de la compuerta.* Y debajo, en rojo, rodeado tres veces:
 
-*¿Y si alguien reparte así otra cosa?*
+*¿Y si alguien lleva así la cuenta de otra cosa?*
 
 En la misma página, en una esquina, con la letra más apretada: *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.* Pensé en una llave de hierro colgada de un cuello, acariciada con el pulgar, y no dije nada.
 
@@ -270,7 +270,7 @@ Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que e
 
 «¿Y para qué quiere asustarme antes de medirme?».
 
-Bruno no lo sabía. Yo volví a abrir el cuaderno por la página de las acequias. *El agua no es de nadie, se reparte.* Para repartir el agua, primero hay que hacerla caer. Medirme le daba igual. Lo que quería era que, del susto, se me cayera algo, y que abajo hubiera alguien con la compuerta abierta para recogerlo.
+Bruno no lo sabía. Yo volví a abrir el cuaderno por la página de las acequias. *Manda el que tiene la llave de la compuerta.* Para que el agua baje, primero hay que hacerla caer. Medirme le daba igual. Lo que quería era que, del susto, se me cayera algo, y que abajo hubiera alguien con la compuerta abierta para recogerlo.
 
 Entonces se encendió mi móvil. Estaba en el suelo, entre los dos, conectado a la wifi del armario.
 
@@ -334,7 +334,7 @@ No dije nada. Ella siguió, ya sin frenar.
 
 «No, hijo...».
 
-«Sí lo sabes. Te pagan para que yo esté aquí, quieto, en el mismo piso, yendo al mismo instituto, con la aplicación puesta, hasta que me pase lo que me tenía que pasar». Me había levantado sin darme cuenta. «Tengo una carpeta, mamá. En el despacho de esa mujer. Con una foto mía con el paraguas verde. Llevan tres años esperándome. Y tú llevas tres años cobrando el alquiler».
+«Sí lo sabes. Te pagan para que yo esté aquí, quieto, en el mismo piso, yendo al mismo instituto, con la aplicación puesta, hasta que me pase lo que me tenía que pasar». Me había levantado sin darme cuenta. «Salgo en un libro, mamá. En el despacho de esa mujer. Una línea con mi nombre y, al lado, una fecha escrita a mano, de cuatro días antes de lo de papá. La semana que firmaste tú. Y tú llevas tres años cobrando el alquiler».
 
 Me di cuenta a mitad de frase de que era lo más cruel que había dicho nunca. Y la terminé.
 
@@ -342,7 +342,7 @@ Mi madre no lloró. Habría sido mejor.
 
 «Puede que sí», dijo. «Puede que eso es lo que he hecho».
 
-Me quité el gorro y lo dejé encima de la mesa, al lado de la tortilla. El mechón blanco cogió la luz del fluorescente.
+Me quité el gorro y lo dejé encima de la mesa, al lado de la tortilla. El trozo blanco de la ceja cogió la luz del fluorescente.
 
 «Pues mira lo que has comprado».
 
@@ -374,7 +374,7 @@ Se lo conté de pie, andando de un lado a otro. Ella escuchaba con los ojos cerr
 
 «Sé lo que...».
 
-«¡No, no sabes! ¡Te lo imaginas todo!». Me había salido a gritos. Un señor que paseaba un perro cambió de acera. «Nada te sorprende, nunca. Abro una carpeta con mi vida dentro y tú pones cara de haberla leído ya».
+«¡No, no sabes! ¡Te lo imaginas todo!». Me había salido a gritos. Un señor que paseaba un perro cambió de acera. «Nada te sorprende, nunca. Abro un libro con mi nombre dentro y tú pones cara de haberlo leído ya».
 
 Nora se había quedado muy quieta.
 
@@ -390,7 +390,7 @@ Le cambió la cara. Fue como ver romperse algo detrás de un cristal, sin ruido.
 
 «Entonces dime qué eres».
 
-Abrió la boca. La vi querer. La vi con toda la frase ahí, lista, y vi cómo miraba el mechón blanco, y las luces del pueblo, y otra vez a mí, y cómo algo más viejo y más asustado que ella le ganaba.
+Abrió la boca. La vi querer. La vi con toda la frase ahí, lista, y vi cómo miraba mi ceja blanca, y las luces del pueblo, y otra vez a mí, y cómo algo más viejo y más asustado que ella le ganaba.
 
 «No puedo», dijo. «Edu, hay gente a la que le he contado cosas y luego...». Se tapó las orejas con las manos, por encima de los auriculares. «Todavía no. Por favor».
 

@@ -126,7 +126,7 @@ Vino hacia mí muy deprisa, y por un segundo creí que me iba a dar una bofetada
 
 «Ni mamá ni nada. Toda la noche, Edu. Toda la noche pensando que me había pasado otra vez».
 
-Y entonces me abrazó tan fuerte que me hizo daño en las costillas, y se echó a llorar contra mi pelo, y me besó el mechón blanco.
+Y entonces me abrazó tan fuerte que me hizo daño en las costillas, y se echó a llorar contra mi pelo, y me besó en la ceja, en el trozo blanco.
 
 «Perdona lo del alquiler», dije contra su hombro. «Era mentira. Y lo sabía mientras lo decía».
 
@@ -339,13 +339,14 @@ Mamá
 **REGISTRO INTERNO** *(fragmento capturado por Bruno desde el router del armario, formato original)*
 
 ```
-TANDA 0412 · MORAL VALDÉS, E. · estado: INESTABLE · claridad: ALTA
-              · recomendación: aumentar presión ambiental
+TANDA 0412 · MORAL VALDÉS, E. · saldo: EN CONTRA · abre sin compuerta
+              · lo abierto lo paga: RM
+              · aviso: apretar
               · cita: martes 25/11 · 16:17 · faltan 9 días
 
-TANDA 0388  · estado: activo (receptor) · no intervenir
+TANDA 0388  · al corriente · exenta · no paga
 
-TANDA 0027  · T. M. · sin lecturas desde 1971 · no calculable
+TANDA 0027  · T. M. · sin apuntes desde 1971 · cuenta propia · no calculable
 ```
 
 *(A mano, en el margen de la impresión, con la letra de Bruno:)* 0388 = ¿quién? Preguntar a Edu. NO. Preguntar a Nora.
@@ -431,13 +432,13 @@ El domingo tuvimos la conversación que mi madre había prometido. Puso dos vaso
 
 Empecé por el balón. Luego el vaso de leche, las doce gotas, la silla tibia. Ella no dijo nada. Cuando llegué a las pruebas de la libreta roja, a los seis segundos y los treinta y seis minutos en el suelo del baño, se tapó la boca con la mano y siguió sin decir nada, pero se le mojó la mano.
 
-«¿Y el pelo?».
+«¿Y la ceja?».
 
 «Eso fue en Garrucha. En el autobús».
 
 Le enseñé los moratones del brazo. Le conté lo del señor de la llave, que me había parado el corazón con dos dedos en la tienda del abuelo. Ahí apretó tanto los dientes que se le marcó un músculo en la mejilla que yo no sabía que tenía.
 
-Cuando terminé, se quedó un rato mirándome el mechón.
+Cuando terminé, se quedó un rato mirándome la ceja.
 
 «Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Se bebió el agua de un trago. «Una cosa te pido. Antes de abrir ninguna puerta, me lo dices. Aunque sea por el móvil. Aunque sea un mensaje con una letra».
 
@@ -479,7 +480,7 @@ En la calle cinco nos salió un perro sin collar de detrás de unos palés, ladr
 
 Al fondo de la calle once, el utilitario blanco de la doctora, con su abollón en la puerta, estaba aparcado delante de una casa vieja de dos plantas, encalada, metida entre dos naves. En la fachada todavía se leía, en azulejos desconchados, SINDICATO DE RIEGOS, y encima de la puerta de chapa alguien había pintado hacía mucho una compuerta que ya casi no se veía. Las ventanas estaban tapadas con tablones. En la acera, ni una colilla. Eso fue lo que me puso los pelos de punta: en una calle así siempre hay colillas.
 
-Nos escondimos detrás de un contenedor. Bruno apretó una vez el inhalador y se lo guardó. La doctora salió del coche y se quedó un momento mirando la casa con las llaves en la mano, sin moverse. Acercó la muñeca a un lector nuevo, atornillado junto a la puerta de chapa, y entró.
+Nos escondimos detrás de un contenedor. Bruno miró el número del sensor en el móvil. Iba bajando, y no había merendado. Se comió una pastilla de glucosa de la cajita y se guardó el móvil. La doctora salió del coche y se quedó un momento mirando la casa con las llaves en la mano, sin moverse. Acercó la muñeca a un lector nuevo, atornillado junto a la puerta de chapa, y entró.
 
 «El lector lee la pulsera», dijo Bruno, que ya tecleaba. «Os pongo a los tres SIN SEÑAL. Y a la tuya, Edu, le copio el identificador de la doctora. Tienes unos diez minutos antes de que el sistema note que hay dos doctoras Ibarra».
 
@@ -491,7 +492,7 @@ En mi muñeca, la pantalla parpadeó. SIN SEÑAL. En la de Bruno, igual. Nora no
 
 Cruzamos la calle. Acerqué la muñeca al lector. Luz verde. La puerta se abrió sin ruido.
 
-Dentro hacía fresco, y de casa vieja no quedaba nada. Nuestras zapatillas chirriaban sobre el linóleo con un sonido de goma que se oía demasiado, y Bruno, que respiraba por la boca, silbaba al final de cada aire, bajito, como una tetera lejos del fuego. Yo iba pegado a la pared y contaba pasos para no escucharlo. El pasillo era blanco y largo, con luces que se encendían según avanzabas. Olía a hospital nuevo. La primera puerta daba a una sala de espera vacía, con sofás de colores, juguetes en un cesto y un mural con un arcoíris: *AQUÍ CADA UNO VA A SU RITMO*.
+Dentro hacía fresco, y de casa vieja no quedaba nada. Nuestras zapatillas chirriaban sobre el linóleo con un sonido de goma que se oía demasiado. Yo iba pegado a la pared y contaba pasos para no escucharlo. El pasillo era blanco y largo, con luces que se encendían según avanzabas. Olía a hospital nuevo. La primera puerta daba a una sala de espera vacía, con sofás de colores, juguetes en un cesto y un mural con un arcoíris: *AQUÍ CADA UNO VA A SU RITMO*.
 
 La segunda, a un almacén. Estanterías metálicas del suelo al techo, y en cada balda, cajas de plástico transparente con una etiqueta impresa. Un guante de niño, de lana roja: *Vera, balcón. Devuelto. No reclamado.* Una llave de buzón: *Garrucha. Devuelto. No reclamado.* Una dentadura postiza. Un chupete. Una carta sin abrir, con sellos de hace cuarenta años. Un zapato de bebé.
 
@@ -585,25 +586,41 @@ Se sentó allí mismo, con la bata arrugada contra las rodillas, y sacó una man
 
 «Los del auricular no son míos», dijo. «Una voz les habla al oído y ellos creen que se les ha ocurrido a ellos».
 
-«El Partidor», dijo Bruno, con el inhalador ya en la mano.
+«El Partidor», dijo Bruno. Tenía el móvil en la mano y miraba el número del sensor, no a ella.
 
 No lo negó.
 
-Me acordé de la página de las acequias del cuaderno de mi padre, con su compuerta dibujada en el margen. *Cada bancal tiene su turno y su hora.* Y de Pilar partiendo la torta en la merienda: el que tenía la tanda a las tres de la madrugada se levantaba a las tres.
+Me acordé de la página de las acequias del cuaderno de mi padre, con su compuerta dibujada en el margen. *Cada bancal tiene su turno y su hora.* *Manda el que tiene la llave de la compuerta.* Me acordé del fiado de la abuela de Bruno, la barra que alguien acaba pagando a final de mes, y de Pilar partiendo la torta en la merienda: el que tenía la tanda a las tres de la madrugada se levantaba a las tres. *Si nadie presta, alguien tiene que dar la cara.* Y me acordé de la trece, que sonaba cada viernes después de las doce, como si a la campana le hubiera quedado un golpe por dar.
 
-«Reparten», dije. «Como el agua. Pero con horas de gente».
+«Cobran», dije. «Como una tanda que nunca se acaba de pagar».
 
-La doctora dio una vuelta al anillo del pulgar, y otra, y otra.
+La doctora levantó la cabeza. Dio una vuelta al anillo del pulgar, y otra, y otra.
 
-«Cada vez que alguien se queda helado de miedo, se le cae un segundo», dijo al fin. «No se pierde. Corre por debajo del pueblo como el agua por las acequias, y el que tiene la llave de la compuerta lo manda adonde quiere. Por eso la aplicación os pone nerviosos antes de mediros: para que se os caigan. Y con esos segundos una señora de Antas llega a ver nacer a su nieta». Me miró. «Tú eres distinto. Tú abres sin compuerta. Lo que estiras no sale de esa agua, y alguien lo paga por ti». Recogió los trocitos de piel con la palma, uno a uno, y se los quedó en la mano sin saber dónde ponerlos. «Yo lo creí. Años. Algunos días todavía lo creo».
+«Tu padre usó esa misma palabra», dijo al fin. Tenía la voz de la consulta, pero gastada, como si la hubiera usado entera antes de llegar. «Os lo cuento una vez, que para dos no tengo fuerzas. En 1518 hubo un terremoto. Vera estaba arriba, en el cerro. Fue de noche, y el campanero empezó a tocar a rebato. El partidor de aguas, el que tenía la llave de las compuertas del pueblo, cerró una que no era de agua. Cerró aquel minuto para que no se acabara, y a la gente le dio tiempo a salir de las casas antes de que se hundiera todo». Señaló el trozo de campana con la barbilla. «Esa campana se quedó a medio toque. Y ahí sigue».
 
-«¿Y quién decide a quién hay que asustar?», dijo Bruno.
+«La trece», dije. «Es lo que le falta al toque».
+
+Asintió. «Los que salieron vivieron con un minuto prestado. Ellos, sus hijos, los hijos de sus hijos. Vosotros. Y la Vera que se quedó abajo, la que no salió, se quedó parada en ese minuto, esperando. Desde aquella noche este pueblo le debe un minuto a la Vera de abajo, y lo va pagando». Miró la mandarina que tenía en la mano, que ya no era mandarina. «Cada vez que alguien se queda helado de miedo, se le cae un segundo. Ese segundo corre por debajo del pueblo como el agua por las acequias y baja a pagar la deuda. El que tiene la llave de la compuerta lleva la cuenta. Quién ha pagado. Cuánto falta».
+
+«Aurelio».
+
+«El último partidor. Lleva la llave desde siempre y está cansado. Quiere terminar de cobrar para poder soltarla y descansar, y por eso tiene prisa. Por eso la aplicación os pone nerviosos antes de mediros: para que se os caigan más segundos y la deuda baje antes». Recogió los trocitos de piel con la palma, uno a uno, y se los quedó en la mano sin saber dónde ponerlos. «Lo malo es que cobra a quien no lo sabe. Y al que se le caen demasiados juntos se le borra entero».
+
+«¿Y yo?».
+
+«Tú abres sin compuerta. Lo que tú estiras no paga la deuda, la hace más grande. Cada segundo tuyo lo tiene que pagar otro». No hizo falta que dijera quién. RM. Y mi abuelo, lo que pudiera. «A ti solo te llega la factura del apagón».
+
+Se quedó mirando la piel de mandarina que tenía en la palma.
+
+«Yo creía que era justo», dijo. «Que una deuda es una deuda y alguien la tiene que pagar. Lo creí años. Algunos días todavía lo creo».
+
+«¿Y quién decide a quién hay que asustar para que pague?», dijo Bruno.
 
 No contestó. Miró el trozo de campana verde y se tapó la boca con la mano libre, y por debajo de la mano le salió muy flojito:
 
 «Se lo pregunté yo una vez. Una sola».
 
-Señaló el aparato con la barbilla. «Tu padre lo construyó para medir. Medir, nada más. Otros lo hicieron crecer. Cuando se dio cuenta, vino aquí una tarde con su cuaderno, y...».
+Señaló el aparato con la barbilla. «Tu padre lo construyó para medir. Para llevar la cuenta, nada más. Otros lo engancharon a la compuerta. Cuando se dio cuenta, vino aquí una tarde con su cuaderno, y...».
 
 No terminó. Yo ya lo había visto en la geoda: la mano levantada, de espaldas, en un pueblo que se quedó quieto hace quinientos años.
 
@@ -629,13 +646,13 @@ Cerró los ojos. «Dilo otra vez».
 
 «Y alguien muy educado le dijo que aquí se lo devolverían», dije, y pensé en mi madre, en una llamada de número oculto. *Os lo devolveremos.*
 
-Asintió. «Está en el filo de ese minuto. Y tú lo ves. Por eso eres tú».
+Asintió. «Está en el filo de ese minuto. Y tú lo ves. Yo vine a Vera por él, Edu. No por ti. Tú eras una línea más del libro hasta que abriste aquel vaso de leche».
 
 «Hoy», dijo Bruno. «La cita era hoy, y la hemos adelantado nosotros. Van a hacer sonar la trece hoy, aunque sea martes».
 
 Miró la silla de cocina, delante del aparato.
 
-«Alguien se sienta ahí y abre», dijo la doctora. «Un minuto entero. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
+«Alguien se sienta ahí y abre desde dentro», dijo la doctora. «Un minuto entero, sesenta segundos seguidos. Desde esa silla, lo que se abre no se le carga a nadie. Lo paga el que abre, y con eso el minuto de 1518 se cierra. La deuda queda pagada de una vez. La campana termina de tocar, los de abajo descansan, Aurelio suelta la llave. Y lo que está en el filo sale». Me miró por fin. «Tu padre y mi hijo, a cambio de que abras tú. Dije que sí antes de conocerte, Edu. Y luego te conocí».
 
 «El señor de la llave me ofreció lo mismo», dije. «Sin lo de su hijo».
 
@@ -655,7 +672,7 @@ Ella no le corrigió.
 
 Nora tardó en contestar. «Marcos no está dentro. Está fuera, en el filo. Muy cerca».
 
-La doctora la miró. «Tú eres la niña de la mudanza. La de Zaragoza. Creíamos que...».
+La doctora la miró. «Tú eres la de Zaragoza. La 0388. La única de todo el libro que no paga».
 
 «Yo no soy nadie».
 

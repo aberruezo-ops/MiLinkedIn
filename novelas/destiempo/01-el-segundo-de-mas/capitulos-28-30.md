@@ -1,6 +1,6 @@
 ### 28. Hoy es tu cita
 
-Eran cuatro. A dos los conocía del autobús de Garrucha: el repartidor del chaleco naranja y el hombre del mono de invernadero y botas de goma manchadas de tierra roja. Una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito. Y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y al llegar abajo se abrieron cada uno a su sitio, como si alguien les hubiera pintado una cruz en el suelo. Sus zapatos no hacían ruido, o los relojes se lo comían. Solo se oía una respiración, la mía, rápida y corta, la de Bruno con su silbido, y debajo el tic de las paredes, que era lo único que no tenía ninguna prisa.
+Eran cuatro. A dos los conocía del autobús de Garrucha: el repartidor del chaleco naranja y el hombre del mono de invernadero y botas de goma manchadas de tierra roja. Una mujer de unos cuarenta años con ropa de correr y unas zapatillas fosforito. Y un señor mayor con traje y corbata, como recién salido de una boda. Bajaron la escalera en fila y al llegar abajo se abrieron cada uno a su sitio, como si alguien les hubiera pintado una cruz en el suelo. Sus zapatos no hacían ruido, o los relojes se lo comían. Solo se oía una respiración, la mía, rápida y corta, la de Bruno, por la boca, y debajo el tic de las paredes, que era lo único que no tenía ninguna prisa.
 
 Los cuatro llevaban el auricular blanco en la oreja derecha. Los cuatro ladeaban un poco la cabeza hacia ese lado antes de moverse. Y a la mujer de las zapatillas le seguía sonando en el otro oído, el del móvil, una canción de gimnasio, de esas alegres con mucho bombo, que se oía bajita en mitad del sótano, entre los relojes. Me dio más miedo que sus caras. Una canción para sudar, para ir a por tu mejor marca, sonando en el oído de alguien que bajaba a quitarnos el tiempo.
 
@@ -38,7 +38,7 @@ Y otra vez el del chaleco:
 
 La canción de gimnasio seguía sonando. Pum, pum, pum.
 
-Bruno se llevó la mano al inhalador. La doctora Ibarra miraba el móvil que le asomaba del bolsillo de la bata con asco, como a un bicho.
+Bruno miró el número del móvil, lo volvió a mirar y se metió una pastilla en la boca. La doctora Ibarra miraba el móvil que le asomaba del bolsillo de la bata con asco, como a un bicho.
 
 No me senté. Los cuatro dieron un paso. A la vez.
 
@@ -80,7 +80,7 @@ Me costó más que sacar a Bruno de aquel autobús. Me arrodillé delante de Nor
 
 Se le escapó algo entre risa y sollozo.
 
-«Una mandarina. Tu pelo blanco. Bruno».
+«Una mandarina. Tu ceja blanca. Bruno».
 
 «Estoy aquí», dijo Bruno, y se arrodilló al otro lado.
 
@@ -96,7 +96,7 @@ Se le escapó algo entre risa y sollozo.
 
 Cerró los ojos. Yo cerré los míos y respiré con ella, y noté que mi corazón también bajaba, aunque no lo estaba intentando para mí.
 
-«Tu voz», dijo. «Bruno, que silba. Y uno que hace tic. Uno solo. Lo llevas en el bolsillo».
+«Tu voz», dijo. «Bruno, que mastica. Y uno que hace tic. Uno solo. Lo llevas en el bolsillo».
 
 «Dos que huelas».
 
@@ -132,7 +132,7 @@ La doctora corrió hasta el fondo y tiró de la barra. La puerta se abrió a un 
 
 «¡Que corráis!».
 
-Corrimos. Bruno delante, silbando al respirar. Yo detrás, con Nora colgada del hombro. Nuestras pisadas rebotaban en el hormigón y sonaban a seis personas. Atrás, la doctora gritaba algo que no entendí, y luego un golpe seco de cerámica, y un grito ya suyo, de dolor o de rabia. Me ardían los pulmones. Nora pesaba lo que pesa una chaqueta mojada y me clavaba las uñas en el hombro sin saberlo. Al pasar junto al pedestal vi a Marcos, de pie, mirando a su madre pelearse con un hombre el doble de grande que ella. Tenía los puños apretados y no podía tocar nada.
+Corrimos. Bruno delante, con la cajita de las pastillas sonándole en el bolsillo como una maraca. Yo detrás, con Nora colgada del hombro. Nuestras pisadas rebotaban en el hormigón y sonaban a seis personas. Atrás, la doctora gritaba algo que no entendí, y luego un golpe seco de cerámica, y un grito ya suyo, de dolor o de rabia. Me ardían los pulmones. Nora pesaba lo que pesa una chaqueta mojada y me clavaba las uñas en el hombro sin saberlo. Al pasar junto al pedestal vi a Marcos, de pie, mirando a su madre pelearse con un hombre el doble de grande que ella. Tenía los puños apretados y no podía tocar nada.
 
 El pasillo. Una rampa. Al final, un cierre metálico a medio subir, con una raya de luz de tarde por debajo.
 
@@ -150,9 +150,11 @@ Colgó.
 
 Nos tiramos al suelo y pasamos por debajo a rastras. Me dio en la cara un aire de verdad, con olor a basura caliente y a sol, y nunca me había alegrado tanto de oler un contenedor. Era un callejón entre la casa y la nave de al lado, con contenedores y un coche sin ruedas, vacío. Al fondo se veía la calle de verdad, llena de gente parada en la acera, mirando el móvil, mirando el edificio, sin saber qué hacían allí.
 
-Bruno se dejó caer contra un contenedor, con los ojos cerrados, y el pecho le subía a tirones, con un pitido al final de cada subida, un fuelle con un agujero. Sacó el inhalador. Tenía la carcasa partida y el cartucho suelto: se le había roto al tirarse al suelo para pasar bajo el cierre. Lo encajó como pudo y apretó. No salió nada. Me miró con los labios de otro color.
+Bruno se dejó caer contra un contenedor, con los ojos cerrados. Estaba gris. Le caían gotas por las sienes aunque en el callejón no hacía calor, y le temblaban las rodillas dentro del pantalón. Se palpó el bolsillo y sacó la cajita de las pastillas, abierta y vacía. Se le había abierto al tirarse al suelo para pasar bajo el cierre. Las pastillas estaban junto a la rejilla del sumidero, o ya no estaban: mientras mirábamos, la última rodó entre los hierros y se oyó caer al agua de abajo. Se llevó la mano al bolsillo de atrás. El zumo pequeño, el que llevaba siempre, era un cartón aplastado y reventado, con la pajita todavía pegada y el pantalón empapado de melocotón.
 
-«Roto», dijo, sin aire.
+Sacó el móvil. Le temblaba tanto que se lo tuve que sujetar yo. En la pantalla había un número en rojo y una flecha que apuntaba hacia abajo: 51. Mientras lo mirábamos, pasó a 48.
+
+«No he merendado», dijo, como si pidiera perdón. «Con lo de seguirla...».
 
 Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y las zapatillas rotas del repartidor.
 
@@ -164,13 +166,15 @@ Entonces me acordé del autobús de Garrucha. De la pulsera diciendo SIN SEÑAL 
 
 Nora lo entendió a la primera. «Ventanas», susurró, con los ojos clavados en la nave de enfrente. «Una. Dos. Tres...».
 
-Bruno no podía hablar. Le cogí la mano y le fui dando golpecitos en la palma con el dedo, uno, dos, tres, y él movía los labios con cada golpe, sin aire, contándolos. Yo me agarré a la matrícula del coche sin ruedas. La sumé, la multipliqué, le di la vuelta y la volví a sumar. Noté la puerta ahí mismo, y no la abrí.
+Bruno ya no sabía contar solo. Lo intentó, «uno, dos, cuatro», y se perdió. Le cogí la mano y le fui dando golpecitos en la palma con el dedo, uno, dos, tres, y él movía los labios con cada golpe, tarde, contándolos. Yo me agarré a la matrícula del coche sin ruedas. La sumé, la multipliqué, le di la vuelta y la volví a sumar. Noté la puerta ahí mismo, y no la abrí.
 
 En mi muñeca, la pulsera parpadeó: SIN SEÑAL. En la de Bruno, también. A Nora la voz no la había encontrado nunca.
 
-Salieron los cuatro y se quedaron en la boca del cierre, esperando. El del chaleco miró los contenedores, el coche sin ruedas, a nosotros. Estábamos a tres metros. Nos miró igual que se mira una pared.
+Salieron los cuatro y se quedaron en la boca del cierre, esperando.
 
-La mujer de las zapatillas echó a andar hacia el coche. Le seguía sonando la canción de gimnasio en el otro oído. Pum, pum. Se paró a un metro de Bruno, que silbaba al respirar, y yo apreté los golpecitos en su palma, siete, ocho, nueve, diez. Ella ladeó la cabeza hacia el auricular. No le llegó nada. Y entonces Nora dejó de contar ventanas y cerró los ojos, igual que en el cuarto de las redes. A la mujer se le arrugó la cara. Se llevó la mano al pecho, dijo «aquí no hay nadie», con una pena repentina, de las que no se saben de dónde vienen, y dio un paso atrás. Nora abrió los ojos, blanca, y volvió a contar.
+En el bolsillo de Bruno, el móvil pitó. Tres pitidos agudos, los de la bajada. Bruno lo sacó con las dos manos, falló el botón una vez, otra, y a la tercera lo silenció, temblando tanto que el móvil le bailaba entre los dedos. Si vuelve a sonar, pensé, nos encuentran. El del chaleco miró los contenedores, el coche sin ruedas, a nosotros. Estábamos a tres metros. Nos miró igual que se mira una pared.
+
+La mujer de las zapatillas echó a andar hacia el coche. Le seguía sonando la canción de gimnasio en el otro oído. Pum, pum. Se paró a un metro de Bruno, que temblaba entero con el móvil apretado contra la tripa, y yo apreté los golpecitos en su palma, siete, ocho, nueve, diez. Ella ladeó la cabeza hacia el auricular. No le llegó nada. Y entonces Nora dejó de contar ventanas y cerró los ojos, igual que en el cuarto de las redes. A la mujer se le arrugó la cara. Se llevó la mano al pecho, dijo «aquí no hay nadie», con una pena repentina, de las que no se saben de dónde vienen, y dio un paso atrás. Nora abrió los ojos, blanca, y volvió a contar.
 
 Lejos, una sirena. Las cuatro cabezas se giraron hacia la calle y los cuatro echaron a andar callejón abajo.
 
@@ -180,7 +184,7 @@ Lo oí antes de reconocerlo: el silbido de fuelle de siempre y los zapatos de lo
 
 Los cuatro se detuvieron delante de él.
 
-«Tomás Moral», dijo la voz, por las cuatro bocas a la vez, un poco descompasadas, como un coro malo. «Hay una ficha tuya de 1971 escrita a máquina».
+«Tomás Moral», dijo la voz, por las cuatro bocas a la vez, un poco descompasadas, como un coro malo. «Tienes una línea en el libro desde 1971, escrita a máquina».
 
 «Y tú hablas mucho para ser un despertador».
 
@@ -206,7 +210,7 @@ Yo seguí contando hasta que el último zapato dobló la esquina. Luego solté l
 
 «Bien hecho», dijo mi abuelo.
 
-Bruno ya no movía los labios. Tenía la boca abierta y no le entraba nada.
+Bruno ya no movía los labios. Tenía los ojos medio cerrados y la frente empapada, y cuando le dije su nombre tardó en mirarme, como si le llamaran desde otra habitación.
 
 Llegó hasta nosotros y se agachó con un crujido de rodillas. Miró a Bruno, que estaba gris. A Nora. A mí.
 
@@ -232,15 +236,15 @@ Un gato, con una pata en el aire encima de un contenedor. La gente del fondo, qu
 
 Nosotros no.
 
-Bruno cogió aire. Un aire entero, con ruido. Otro. Nora se puso de pie sola, se tocó las orejas y dijo: «No se oye nada. Edu, no se oye nada».
+Bruno abrió los ojos. Seguía gris y le castañeteaban los dientes, pero me miró y esta vez me vio. Nora se puso de pie sola, se tocó las orejas y dijo: «No se oye nada. Edu, no se oye nada».
 
 A mí no me dolía la cabeza. No me pitaban los oídos. Mi cuerpo lo entendió antes que yo: aquel tiempo no era mío. Alguien lo estaba pagando.
 
-Pero en cuanto volviera el ruido, Bruno volvería a ahogarse. Y la farmacia de la esquina estaba a cincuenta metros.
+Pero el medio minuto no arreglaba a Bruno. Solo nos daba tiempo. Y la farmacia de la esquina estaba a cincuenta metros.
 
 Corrí.
 
-Callejón abajo, hasta la esquina, entre la gente quieta. Un hombre con una caja. Una señora con un carro. Una moto con el humo del tubo de escape colgado en el aire, como un algodón. Iba contando los pasos, y la cruz verde de la farmacia estaba encendida y no parpadeaba. Dentro, la farmacéutica tenía una caja de pastillas a medio camino entre la estantería y el mostrador. Detrás de ella, en un cajón abierto, había un inhalador azul igual que el de Bruno. Lo cogí, dejé en el mostrador los cinco euros que llevaba y volví corriendo.
+Callejón abajo, hasta la esquina, entre la gente quieta. Un hombre con una caja. Una señora con un carro. Una moto con el humo del tubo de escape colgado en el aire, como un algodón. Iba contando los pasos, y la cruz verde de la farmacia estaba encendida y no parpadeaba. Dentro, la farmacéutica tenía una caja de pastillas a medio camino entre la estantería y el mostrador. Junto a la caja registradora, en un expositor, había sobres de glucosa en gel, los mismos que llevaba la madre de Bruno en el bolso cuando íbamos de excursión. Cogí tres, dejé en el mostrador los cinco euros que llevaba y volví corriendo.
 
 Veinte. Veintiuno. Veintidós.
 
@@ -248,21 +252,29 @@ Cuando llegué al callejón, mi abuelo seguía de rodillas, con las manos extend
 
 Y mi abuelo se estaba gastando.
 
-El pelo de los lados, que se peinaba hacia atrás con agua, se le iba poniendo fino como el de un bebé. La piel de la cara se le pegaba a los huesos. Los hombros se le hundían dentro de la rebeca. De las puntas de los dedos le salía un polvo dorado, finísimo, que se quedaba flotando en la luz de oro sin caer. Envejecía un año por cada segundo que nos daba, y nos estaba dando treinta.
+El pelo de los lados, que se peinaba hacia atrás con agua, se le iba poniendo fino como el de un bebé, y se le caía: pelos grises que se quedaban flotando en la luz de oro, quietos, sin llegar al suelo. La piel de la cara se le pegaba a los huesos. Se encogía dentro de la rebeca, que de pronto le venía grande, como prestada. De las puntas de los dedos le salía un polvo dorado, finísimo, que se quedaba flotando sin caer. Envejecía un año por cada segundo que nos daba, y nos estaba dando treinta.
+
+Abrió los ojos un momento. Miró a Bruno, que temblaba a su lado, y arrugó la frente con la cara amable que ponía en la tienda cuando entraba alguien a preguntar por una calle.
+
+«¿Y este chico?».
+
+«Es Bruno, abuelo. Bruno. El de los ordenadores».
+
+No dijo nada. Volvió a cerrar los ojos, y el polvo dorado le salió más deprisa.
 
 «¡Para!», grité. «¡Abuelo, para!».
 
 Ya no hacía falta tocarle. Ya estaba dado.
 
-Le puse a Bruno el inhalador en la mano. «Cuando vuelva el ruido, aprietas. ¿Me oyes? Aprietas».
+Le puse a Bruno un sobre en la mano. «Cuando vuelva el ruido, te lo tomas. Entero. ¿Me oyes? Entero».
 
-Bruno asintió con los ojos.
+Intentó abrirlo y no pudo. Los dedos no le obedecían. Se lo quité, rasgué la esquina con los dientes y se lo volví a poner en la mano, cerrándole los dedos encima.
 
 Veintiocho. Veintinueve.
 
 Treinta.
 
-El ruido volvió de golpe. El gato saltó. Bruno apretó, una vez, dos, y el aire le entró con un silbido largo y luego sin silbido. Nora se echó a llorar.
+El ruido volvió de golpe. El gato saltó. Bruno se apretó el sobre contra la boca y tragó con cara de asco, y yo le abrí el segundo y también se lo tomó. Nora se echó a llorar.
 
 Mi abuelo se dobló hacia delante. Lo cogí antes de que diera con la cara en la gravilla. No pesaba nada, como un abrigo vacío. Lo recostamos entre los tres contra la pared del callejón. Se nos escurría. Me senté en el suelo y le puse la cabeza en mis piernas.
 
@@ -270,9 +282,17 @@ Parecía tener más de cien años.
 
 «Abuelo».
 
-Abrió los ojos. Seguían siendo los suyos, grises y claros. Me buscó y me encontró.
+Abrió los ojos. Seguían siendo los suyos, grises y claros. Me buscó, me encontró y se le iluminó la cara entera.
 
-«¿Cuántos?», dijo, con un hilo de voz.
+«Raúl», dijo. «¿Qué haces tú aquí, tan pequeño?».
+
+Se me heló todo.
+
+«Soy Edu, abuelo. Edu. Tu nieto».
+
+Parpadeó. Lo vi buscarme por dentro, igual que se busca una llave en un bolsillo lleno de cosas, y encontrarme.
+
+«Edu», dijo. «Claro. Perdona, hijo, que se me están yendo las cosas por el desagüe». Le temblaba la barbilla. «¿Cuántos? Dímelo deprisa, antes de que se me vaya esto también».
 
 «¿Cuántos qué?».
 
@@ -288,17 +308,19 @@ Me eché a llorar. A lo bruto, con mocos.
 
 «Porque lo habrías querido aprender». Tosió sin taparse, ya no podía levantar la mano. «He tenido una vida muy larga, Edu. Más de lo que pone el carné. Voy bien de hora».
 
-«No vas bien. Tengo la puerta aquí, puedo girar, puedo darte...».
+«No vas bien. Tengo la puerta aquí, puedo girar, puedo devolvértelo...».
 
 Me apretó los dedos. No tenía fuerza, y aun así es el apretón más firme que me han dado nunca.
 
-«Escucha. Una cosa que ya sabes y dos encargos».
+A mi lado, Bruno chupaba el último sobre con los ojos cerrados. Seguía gris.
+
+«Escucha. Una cosa que ya sabes y dos encargos. Y date prisa en oírlos, que no sé cuánto me duras».
 
 «Abuelo...».
 
 «Las cosas que llegan a destiempo no llegan mal». Sonrió. «Llegan cuando les toca».
 
-Me miró el mechón blanco y luego el bolsillo de la sudadera, donde latía el reloj. Se le puso la cara seria, con una prisa que no le había visto nunca.
+Me miró el trozo blanco de la ceja y luego el bolsillo de la sudadera, donde latía el reloj. Se le puso la cara seria, con una prisa que no le había visto nunca.
 
 «No uses el segundo de más. No es tuyo».
 
