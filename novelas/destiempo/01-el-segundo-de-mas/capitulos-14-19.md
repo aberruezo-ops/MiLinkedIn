@@ -27,7 +27,7 @@ Se rio con los ojos mojados.
 
 «El muy pesado. Siempre tenía razón en las cosas que no servían para nada».
 
-Luego alargó la mano y me quitó el gorro, como había hecho el abuelo, y me miró el pelo blanco. Le conocía esa cara. Era la de contar pastillas, o gotas de un suero.
+Luego alargó la mano y me subió el gorro, como había hecho el abuelo, y me miró la ceja blanca. Le conocía esa cara. Era la de contar pastillas, o gotas de un suero.
 
 «¿Cuántos hay?».
 
@@ -37,7 +37,7 @@ Luego alargó la mano y me quitó el gorro, como había hecho el abuelo, y me mi
 
 «Tres».
 
-Me puso el gorro otra vez, un poco torcido, y se le quedó la mano encima un momento, sujetándome la cabeza en el sitio.
+Me bajó el gorro otra vez hasta las cejas, un poco torcido, y se le quedó la mano encima un momento, sujetándome la cabeza en el sitio.
 
 «Hoy tienes sesión con esa mujer. No vayas».
 
@@ -101,7 +101,7 @@ Funcionaba. Eso fue lo que más me fastidió.
 
 Levanté la cabeza.
 
-«Hay cosas que no sé y cosas que no me dejan decir. Pero te voy a decir una, y me juego bastante diciéndotela». Se inclinó hacia delante, con los codos en las rodillas. «Lo que te pasa tiene nombre. No es una enfermedad y no estás loco. Hay gente que lo estudia desde hace muchos años. El programa para el que trabajo no se llama Bienestar. Eso es lo que pone en la puerta. Se llama Partidor».
+«Hay cosas que no sé y cosas que no me dejan decir. Pero te voy a decir una, y me juego bastante diciéndotela». Se inclinó hacia delante, con los codos en las rodillas. «Lo que te pasa tiene nombre. No es una enfermedad y no estás loco. Hay gente que lleva la cuenta desde hace muchos años. El programa para el que trabajo no se llama Bienestar. Eso es lo que pone en la puerta. Se llama Partidor».
 
 Yo la había leído en un membrete, encima de la firma de mi madre. Puse toda mi fuerza en que no se me notara en la cara. En la muñeca se me notó: 112.
 
@@ -143,7 +143,7 @@ Me había pasado dos semanas temiendo esa palabra, y cuando llegó me dolió peo
 
 «No me contestes hoy. Habla con tu madre, si quieres. Ella y yo nos conocemos».
 
-En la puerta me tocó el gorro con dos dedos, justo encima de la sien derecha.
+En la puerta me tocó el gorro con dos dedos, justo encima de la ceja derecha.
 
 «Y Edu. Lo de los mareos. Deja de hacer pruebas tú solo». Bajó la voz hasta que fue casi aire. «Cada vez que lo haces, alguien lo anota. Y no soy yo».
 
@@ -199,11 +199,11 @@ Eso tampoco se lo había contado yo. Se lo habría contado Bruno, que en una sem
 
 «¿Y qué pasó?».
 
-«Que les conté una cosa que sabía de ellos y que ellos no sabían. Pensé que les ayudaba. A la semana fueron a una psicóloga muy amable, que les ofreció ayuda, y dijeron que sí».
+«Que les conté una cosa que sabía de ellos y que ellos no sabían. Pensé que les ayudaba. Les entró un miedo que no se les iba, ni de día ni de noche».
 
 «¿Y dónde están?».
 
-«No lo sé. Un día dejaron de venir. Sus padres dijeron que se habían mudado. A las dos semanas ya nadie hablaba de ellos». Me miró por fin. «Lo de la psicóloga te lo digo, que eso no me lo vuelvo a callar». Se mordió el labio. «Ojo con esta. Con la del jersey verde».
+«No lo sé. Un día dejaron de venir. Fui a sus casas y sus padres no sabían de qué les hablaba. Sus padres no se acuerdan. Nadie se acuerda más que yo». Me miró por fin. «Esto te lo digo, que no me lo vuelvo a callar». Se mordió el labio. «Ojo con esta. Con la del jersey verde».
 
 «¿Qué cosa les contaste?».
 
@@ -273,50 +273,49 @@ El cajón de abajo estaba cerrado con llave. Nora cruzó el despacho, sacó del 
 
 «Es donde la pondría yo».
 
-Dentro había diez o doce carpetas gruesas, de cartón azul, con el dibujo de una compuerta de acequia dentro de un círculo. La mía estaba la tercera.
+Dentro había un libro solo, gordo como una guía de teléfonos, impreso y encuadernado con canutillo. En la portada, la compuerta de acequia dentro del círculo, y debajo, en letras pequeñas: *VERA · LIBRO DE TANDAS*.
 
-MORAL, EDUARDO.
+Lo abrí encima de la moqueta, de rodillas. El reloj de bolsillo, abierto en el suelo, marcaba un minuto y cuarenta.
 
-La abrí encima de la moqueta, de rodillas. El reloj de bolsillo, abierto en el suelo, marcaba un minuto y cuarenta.
+Era el pueblo entero. Una línea por vecino, ordenado por calles como el padrón: nombre, portal, una columna de fechas y otra de cifras pequeñas con decimales. Segundos. Calle del Mar: los Ferrer, con Bruno en medio. Calle Mayor: *Gil, Nicanor*, con una cifra larguísima y una raya a lápiz. Pasé hojas hasta mi calle, hasta mi portal.
 
-La primera hoja era una foto. Yo, con nueve años, con un paraguas verde, saliendo del colegio. Sacada desde lejos, desde un coche.
+*Moral Valdés, Eduardo.*
 
-Se me cerró la garganta.
+Mi línea estaba casi vacía. Solo había, en el margen, una anotación a mano, a boli azul:
 
-Debajo, un formulario. Leí a saltos, porque los ojos no me obedecían.
+*17 oct. · paga: RM.*
 
-*Sujeto: E. M. · Parentesco con colaborador R. M.: hijo.*
-*Fecha de apertura de expediente: 17 de octubre.* De hacía tres años. Cuatro días antes del martes de la lluvia.
-*Estado: latente.*
-*Ventana de apertura estimada: 11 a 14 años.*
-*Desencadenante probable: susto físico o pérdida.*
-*Recomendación: observación pasiva. Asignar recurso de proximidad cuando proceda. NO precipitar.*
+De hacía tres años. Cuatro días antes del martes de la lluvia. El mismo día que firmó mi madre.
 
-Y grapadas detrás, hojas y hojas. El parte de enfermería de cuando me rompí la muñeca en quinto. Las notas de cada trimestre. Una captura de mi perfil de Bienestar+ del primer día de instituto. Una gráfica de semanas con mis noches a las 23:14, llena de huecos donde ponía SIN SEÑAL.
+Se me cerró la garganta. RM. Raúl Moral. Mi padre, apuntado en mi línea como en un recibo.
 
-Llevaban tres años sentados esperando a que el balón llegara.
-
-«Nora. Tres años. Me estaban esperando desde antes de que...».
+«Nora. Pone que paga mi padre. ¿Que paga qué?».
 
 Me volví.
 
 Nora leía por encima de mi hombro, muy tranquila. Parecía estar leyendo el prospecto de una medicina que ya se había tomado.
 
-«Sí», dijo. «Así funcionan. Me lo imaginaba».
+«Es un libro de cuentas», dijo. «Me lo imaginaba».
 
 «Te imaginas muchas cosas tú».
 
 Me miró, y vi algo moverse detrás de sus ojos, algo que quería salir y que ella sujetaba con las dos manos.
 
-Después empujó con el pie el cajón de abajo. Demasiado fuerte. No lo bastante para que yo no viera, dos carpetas por detrás de la mía, una pestaña escrita a rotulador.
+Unas líneas más abajo de la mía, encima de la letra impresa, alguien había escrito con rotulador negro, apretando mucho, con la misma letra de las fichas del cajón de en medio:
 
-MARCOS I.
+MARCOS.
 
-Había otra pegada a esa, y el cajón se cerró antes de que pudiera leerla. *El de la lista de mi padre*, pensé.
+Tachado. Y vuelto a escribir al lado, más grande.
 
-«Hazle fotos y vámonos».
+*El de la lista de mi padre*, pensé.
 
-Fotografié el formulario, la foto del paraguas, la gráfica. Me temblaba tanto el móvil que tuve que repetir dos.
+Nora alargó la mano y la dejó abierta encima de una línea de la página de al lado. No la quitó.
+
+«¿Qué tapas?».
+
+«Nada. Hazle fotos y vámonos».
+
+Fotografié la portada, mi línea, la anotación, el nombre a rotulador. Me temblaba tanto el móvil que tuve que repetir dos. La mano de Nora no se movió de su sitio en ninguna.
 
 Cuatro minutos y medio. Entonces se oyeron pasos en el pasillo.
 
@@ -330,15 +329,15 @@ A Nora le temblaban las manos. Se las metió en los bolsillos antes de que yo pu
 
 «Seis», dijo, sin voz. Le salió solo aire.
 
-Devolvimos la carpeta, la llave bajo la mandarina, el pomo hacia arriba. Salimos por el otro lado del pasillo. Cuando nos alejábamos, oí que la fotocopiadora se paraba y unos pasos que se iban hacia la salida con prisa. En un instituto nadie lleva botas con barro de invernadero.
+Devolvimos el libro, la llave bajo la mandarina, el pomo hacia arriba. Salimos por el otro lado del pasillo. Cuando nos alejábamos, oí que la fotocopiadora se paraba y unos pasos que se iban hacia la salida con prisa. En un instituto nadie lleva botas con barro de invernadero.
 
 En el patio, Nora se quitó un auricular, cosa que hacía muy pocas veces.
 
-«Lo siento. Lo de la foto del paraguas. Que nadie te lo dijera».
+«Lo siento. Lo de tu padre en tu línea. Que nadie te lo dijera».
 
 Sonó el timbre y se fue con la cabeza gacha. Me quedé en mitad del patio con el móvil lleno de pruebas y una piedrecita en el zapato.
 
-Yo había abierto una carpeta con mi vida entera dentro y casi me caigo redondo. Nora, a mi lado, la había leído sin pestañear. Me acordé de eso toda la tarde.
+Yo había abierto un libro con mi nombre dentro y casi me caigo redondo. Nora, a mi lado, lo había leído sin pestañear, con la mano encima de una línea que no me dejó ver. Me acordé de eso toda la tarde.
 
 ---
 
@@ -532,7 +531,7 @@ Le apreté la mano. Ella me la apretó a mí. Con la otra, dentro del bolsillo, 
 
 A Bruno lo perdí por una mentira, lo recuperé a medias por unas lentejas y entero por una pelea.
 
-Esa misma tarde, a la salida, Bruno se había quedado atrás recogiendo el dron de los de Tecnología, y Dani me esperaba en el pasillo de las taquillas, con Hugo y con Lucas. Yo iba con el gorro calado y las fotos del expediente quemándome en el bolsillo.
+Esa misma tarde, a la salida, Bruno se había quedado atrás recogiendo el dron de los de Tecnología, y Dani me esperaba en el pasillo de las taquillas, con Hugo y con Lucas. Yo iba con el gorro calado y las fotos del libro de tandas quemándome en el bolsillo.
 
 «Acho, Moral. El mago».
 
@@ -546,7 +545,7 @@ Hice lo de siempre. Mirar al suelo y sacar una matrícula de la cabeza. La del c
 
 «Tu padre dice muchas cosas desde la grada», dijo una voz detrás de mí. «A ti, sobre todo. Se le oye desde el bar».
 
-Era Bruno. Bajito y ancho, con la sudadera dos tallas grande, las pecas encendidas de rabia y las gafas de pasta azul subidas con el nudillo. La mano izquierda en el bolsillo del inhalador.
+Era Bruno. Bajito y ancho, con la sudadera dos tallas grande, las pecas encendidas de rabia y las gafas de pasta azul subidas con el nudillo. La mano izquierda en el bolsillo de la cajita de glucosa.
 
 A Dani se le fue el color de la cara.
 
@@ -556,7 +555,7 @@ A Dani se le fue el color de la cara.
 
 Dani dio un paso hacia mí, que era lo fácil. Me empujó con las dos manos en el pecho y di con la espalda en las taquillas. Sonó a lata. Alguien dijo «uuuh». Y Hugo, que quería su parte, me quitó el gorro de un tirón.
 
-No pensé. Sentí el aire en la cabeza, *el pelo, van a ver el pelo*, y tenía la puerta a mano.
+No pensé. Sentí el aire en la cabeza, *la ceja, van a ver la ceja*, y tenía la puerta a mano.
 
 Giré.
 
@@ -574,9 +573,9 @@ Cuando volví tenía sangre en el labio y a alguien aporreando la puerta.
 
 «¡Edu! ¡Sé que estás ahí, te he visto los pies por debajo! ¡Abre o la tiro! No la voy a tirar, peso cincuenta kilos, pero me voy a hacer daño y va a ser culpa tuya».
 
-Abrí. Bruno entró, echó el pestillo él mismo y se quedó mirándome, con ese silbidito que le sale cuando corre.
+Abrí. Bruno entró, echó el pestillo él mismo y se quedó mirándome, resoplando, con el móvil en la mano.
 
-«Lo he visto. Y esta vez hablo yo, que la otra vez hablaste tú y me contaste una película». Se dio un toque del inhalador. «Te estaba mirando la cara, tío. Y entre un fotograma y otro ya no había cara».
+«Lo he visto. Y esta vez hablo yo, que la otra vez hablaste tú y me contaste una película». Miró el número del móvil y se metió una pastilla de glucosa en la boca. «Te estaba mirando la cara, tío. Y entre un fotograma y otro ya no había cara».
 
 «Fue un reflejo», dije, por costumbre.
 
@@ -596,7 +595,7 @@ Goteaba un grifo. Lo conté: once gotas.
 
 Y ahí se me acabó la mentira. No me quedaba.
 
-Se lo conté todo en el suelo del baño de profesores, con la espalda en los azulejos. El balón, el vaso, los doce minutos. La libreta roja. El pelo: me quité el gorro y se lo enseñé, cinco o seis juntos, un mechoncito. El cuaderno de mi padre. La firma. El expediente. Lo único que me callé fue lo de Nora y los ruidos que oye, porque eso no era mío.
+Se lo conté todo en el suelo del baño de profesores, con la espalda en los azulejos. El balón, el vaso, los doce minutos. La libreta roja. La ceja: me subí el gorro y le enseñé la ceja, cinco o seis pelos blancos juntos en la cola, al lado de la sien. El cuaderno de mi padre. La firma. El libro de tandas. Lo único que me callé fue lo de Nora y los ruidos que oye, porque eso no era mío.
 
 Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
@@ -604,7 +603,7 @@ Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
 «No lo paro. Lo estiro. Y sale carísimo».
 
-«Mi mejor amigo estira el tiempo, una organización secreta lo espía desde tercero de primaria, su padre está atrapado no se sabe dónde, y a mí me lo cuenta el último».
+«Mi mejor amigo estira el tiempo, una organización secreta lo tiene apuntado en un libro desde tercero de primaria, su padre está atrapado no se sabe dónde, y a mí me lo cuenta el último».
 
 «El segundo. La primera fue Nora».
 
@@ -624,7 +623,7 @@ Me reí. Me dolía el labio.
 
 Lo dejé en un rincón de la cabeza, para más tarde.
 
-Cuando salimos, Dani estaba en la verja de la calle. Solo, con la mochila del fútbol a los pies. Bruno se me puso delante sin pensarlo, medio palmo más bajo que él, con el inhalador en el puño.
+Cuando salimos, Dani estaba en la verja de la calle. Solo, con la mochila del fútbol a los pies. Bruno se me puso delante sin pensarlo, medio palmo más bajo que él, con el móvil en el puño.
 
 Dani me miró por encima del hombro de Bruno. Parecía haber visto un accidente y no haber decidido todavía si lo había visto.
 
@@ -674,7 +673,7 @@ Bruno se sentó en la cama y sacó el móvil. Se quedó un rato con el pulgar en
 
 «¿Eres un hacker?».
 
-«Soy un tío con miedo que ha aprendido a abrir cerraduras porque no sabía hacer otra cosa». Me tendió la mano para que le diera el cuaderno. «Y la próxima vez que desaparezcas, avisa. Que casi me da algo, y el que tiene asma soy yo».
+«Soy un tío con miedo que ha aprendido a abrir cerraduras porque no sabía hacer otra cosa». Se tocó el sensor por encima de la manga. «Y a medirme también estoy acostumbrado». Me tendió la mano para que le diera el cuaderno. «Y la próxima vez que desaparezcas, avisa. Que casi me da algo, y al que se le cae el azúcar del susto es a mí».
 
 Se le encendió el móvil encima de la mesa. *Acceso no reconocido. Dispositivo registrado: GLITCH_0.* Lo giró boca abajo y siguió comiendo como si nada. Pero se le veía el pulso en el cuello.
 
@@ -824,9 +823,9 @@ Me quedé con la torta en la mano. Mi abuelo carraspeó.
 
 Hablaron de una riada y del invierno en que se heló la balsa. Hablaban pisándose las frases, terminando cada uno las del otro, y en algún momento ella dijo «como aquel año que me diste por muerta» y él la cortó con una mirada. Me puse a contar. Si mi abuelo tenía setenta y cuatro y ella hablaba de cuando él era joven como de una época en la que ella ya era mayor, a ella no le salían las cuentas. Se conocían desde hacía demasiado.
 
-Cuando nos íbamos, Pilar me quitó el gorro sin pedir permiso y se quedó mirando el mechón blanco que yo escondía debajo.
+Cuando nos íbamos, Pilar me subió el gorro sin pedir permiso y se quedó mirando los pelos blancos de la ceja que yo escondía debajo.
 
-«La ocasión la pintan calva», dijo. No supe si me lo decía a mí o a mi abuelo. «Y a ti te está saliendo el pelo por delante».
+«La ocasión la pintan calva», dijo. No supe si me lo decía a mí o a mi abuelo. «Y a ti el blanco te está saliendo por delante».
 
 Mi abuelo me volvió a poner el gorro, hasta las cejas, y no dijo nada. Pilar me envolvió en una servilleta el último trozo de torta y me lo puso en las manos.
 
@@ -1024,7 +1023,7 @@ Dejé de contar.
 
 Se inclinó un poco hacia mí, y le vi algo de prisa en los ojos.
 
-«Tú abres sin compuerta, Eduardo. Sin llave y sin deberle nada a nadie. Eso no lo había visto nunca». Volvió a acariciar la llave con el pulgar. «Yo llevo abriendo y cerrando la misma compuerta desde 1518. Cada vez que la abro, me gasto un poco. Mírame las manos». Las tenía blancas y arrugadas en las yemas, de haber pasado mucho rato en el agua. «Contigo podría soltar la llave. Piénsalo así: si me ayudas, por fin podré descansar».
+«Tú abres sin compuerta, Eduardo. Sin llave y sin pedirle permiso a nadie. Eso no lo había visto nunca». Volvió a acariciar la llave con el pulgar. «Yo llevo abriendo y cerrando la misma compuerta desde 1518. Cada vez que la abro, me gasto un poco. Mírame las manos». Las tenía blancas y arrugadas en las yemas, de haber pasado mucho rato en el agua. «Contigo podría soltar la llave. Piénsalo así: si me ayudas, por fin podré descansar».
 
 Mi abuelo soltó una risa corta, sin gracia, que acabó en tos.
 
@@ -1056,12 +1055,12 @@ En la puerta se dio la vuelta.
 
 La campanilla sonó al cerrarse. Por el cristal le vi subirse al coche verde oscuro. *1518 JTV.* Esta vez no lo sumé.
 
-Mi abuelo tardó en volverse. Cuando lo hizo, tenía la cara del color del papel de las esquelas. Me cogió de los hombros con las dos manos y me miró la cara, los ojos, el mechón, como se mira un reloj después de una caída.
+Mi abuelo tardó en volverse. Cuando lo hizo, tenía la cara del color del papel de las esquelas. Me cogió de los hombros con las dos manos y me miró la cara, los ojos, la ceja, como se mira un reloj después de una caída.
 
 «No vuelvas a quedarte a solas con ese hombre. Nunca. ¿Me oyes?».
 
 «¿Quién es, abuelo?».
 
-«El que reparte», dijo. Y se sentó en el taburete que había dejado Aurelio, y se levantó enseguida, como si quemara.
+«El que cobra», dijo. Y se sentó en el taburete que había dejado Aurelio, y se levantó enseguida, como si quemara.
 
 Al día siguiente dejaron de disimular.

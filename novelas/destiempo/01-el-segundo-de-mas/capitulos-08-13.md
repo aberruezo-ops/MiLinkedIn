@@ -535,7 +535,7 @@ Me llevó a la cama. Me tapó. Salió dejando la puerta entreabierta, y oí cóm
 
 Esperé a que estuviera lejos. Entonces me levanté y me acerqué al espejo del armario.
 
-Ahí estaba. Cuatro dedos por encima de la sien derecha, entre el pelo castaño oscuro, tan fino que casi no se veía: un solo pelo blanco.
+Ahí estaba. En la ceja derecha, en la cola, donde la ceja se acaba junto a la sien, entre los pelos castaño oscuro, tan finos que casi no se veían: unos pelos blancos.
 
 ---
 
@@ -549,7 +549,7 @@ El lunes mi madre me llevó al centro de salud. La médica, una mujer joven que 
 
 «Soy enfermera de urgencias», dijo mi madre. «No lo cogí mal».
 
-Hubo un silencio pequeño, de esos que solo se notan si eres hijo de alguien. La médica pidió una analítica por si acaso y dijo «crecimiento», «estrés», «a esta edad pasan cosas». Cuando le enseñé el pelo blanco, se rio con cariño y me dijo que a ella le salió la primera cana a los catorce y que con doce años no se envejece. Mi madre no se rio. En el coche puso la radio. Sonaba Estopa, y ella, que canta Estopa a voces hasta en los semáforos, la apagó antes del estribillo.
+Hubo un silencio pequeño, de esos que solo se notan si eres hijo de alguien. La médica pidió una analítica por si acaso y dijo «crecimiento», «estrés», «a esta edad pasan cosas». Cuando le enseñé los pelos blancos de la ceja, se rio con cariño y me dijo que a ella le salió la primera cana a los catorce y que con doce años no se envejece. Mi madre no se rio. En el coche puso la radio. Sonaba Estopa, y ella, que canta Estopa a voces hasta en los semáforos, la apagó antes del estribillo.
 
 El martes por la tarde subió mi abuelo con un táper de caldo.
 
@@ -563,7 +563,7 @@ El reloj de bolsillo estaba en mi mesilla, callado, como todos los días. En cua
 
 «Ese gorro», dijo, señalando con la barbilla el gorro de lana que llevaba puesto en la cama, a veinticinco grados. «Con este levante te vas a cocer».
 
-Me lo quitó con mucho tiento, como se levanta la tapa de un reloj que no se conoce. Miró el pelo blanco. No dijo nada. Le temblaron un poco los dedos, pero a mi abuelo le tiemblan siempre los dedos cuando no está arreglando un reloj. Me volvió a poner el gorro y me lo ajustó bien, por encima de las orejas.
+Me lo subió con mucho tiento, como se levanta la tapa de un reloj que no se conoce. Miró la ceja blanca. No dijo nada. Le temblaron un poco los dedos, pero a mi abuelo le tiemblan siempre los dedos cuando no está arreglando un reloj. Me volvió a bajar el gorro y me lo ajustó bien, calado hasta las cejas.
 
 «Mejor así. Hay cosas que no hace falta que vea todo el mundo».
 
@@ -988,7 +988,7 @@ Se quedó muy callada, con los labios apretados y la barbilla temblándole, agua
 
 «No».
 
-La palabra me salió muy firme, una palabra que no sabía que tenía. Me levanté y me apoyé en la mesa con las dos manos, con el pelo blanco asomándome por debajo del gorro. Mi madre me miró. Y vi cómo se le caía algo por dentro, algo que llevaba tres años sosteniendo con las dos manos.
+La palabra me salió muy firme, una palabra que no sabía que tenía. Me levanté y me apoyé en la mesa con las dos manos, con los pelos blancos de la ceja asomándome por debajo del gorro. Mi madre me miró. Y vi cómo se le caía algo por dentro, algo que llevaba tres años sosteniendo con las dos manos.
 
 «Mamá. Mírame. No se fue. ¿A que no se fue?».
 
