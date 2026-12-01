@@ -126,3 +126,19 @@ Referencias: portada (b6f736ce) y hojas de personaje. Formato 3:2, en el código
 | portadas-v6/portada-1-v9c.png → portada-libro-1.png (Segundero con la pata torcida) | 3230a16f-b2e5-4663-b06f-554144a4899a |
 
 64 créditos.
+
+## Tras la revisión de originalidad (diciembre de 2026)
+
+Aurelio deja el traje gris (pana verde, llave de compuerta, manos mojadas, huellas de agua). Marcos solo aparece reflejado en agua quieta. La nave pasa a ser la casa del Sindicato de Riegos. Fuera el gag del cordón en el autobús.
+
+| Archivo | Job | Notas |
+|---|---|---|
+| hojas/hoja-aurelio.png | 94dba563-67b4-4673-8c2e-aa0f9fc5a61c | Frente, tres cuartos y perfil. Pana verde, llave al cuello, manos que gotean, zapatos mojados. Sustituye a 28ca070d. |
+| cabeceras/cap-04.png | 079dd2e8-281a-4d47-9425-7eaca1efe9b2 | Aurelio da la mano a Edu (sin gorro ni mechón), huellas de agua, reloj del Sindicato con la compuerta pintada. |
+| cabeceras/cap-07.png | 73b4d6c7-a6e1-462d-a281-d7ca1c9d5abe | Puerta de vestuarios vacía; Marcos solo en el charco de la fregona. |
+| cabeceras/cap-19.png | 71ce2e4d-45ea-4816-ac49-07a5146b6cea | Aurelio, sentado en el taburete, para el corazón de Edu con dos dedos; Tomás le protege. |
+| cabeceras/cap-20.png | ec9e00d1-2ee3-4351-ae5d-fa456e40de45 | Tiempo parado en ámbar: Edu junta las manos de Nora y Bruno. Retoque de 128cff7f. |
+| cabeceras/cap-26.png | 766f8151-c97f-4b29-b948-65eec076d92b | Casa del Sindicato de Riegos, los tres detrás del contenedor. Retoque de a2d00ff6. |
+| cabeceras/cap-28.png | 9bfab1a9-b217-4c21-bc6c-23ce77bbfb6d | Callejón: Tomás frente a Aurelio, los tres contando detrás del coche sin ruedas. Retoque de 25357780 (Nora con pelo liso). |
+
+20 créditos. Pendiente menor: en 20 y 26 la piel de Nora sale algo clara por la luz cálida.
