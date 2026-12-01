@@ -154,7 +154,7 @@ Bruno se dejó caer contra un contenedor, con los ojos cerrados, y el pecho le s
 
 «Roto», dijo, sin aire.
 
-Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y un calcetín, porque al repartidor se le había salido un zapato.
+Detrás de nosotros, el cierre empezó a subir con un chirrido. Cuatro pares de pies: unas botas de goma, unas zapatillas fosforito, unos zapatos de boda y las zapatillas rotas del repartidor.
 
 No había adónde correr. Bruno no podía y Nora no se tenía en pie. Yo tenía la puerta a mano y una cuenta hecha: quince segundos para llevarlos a rastras hasta la farmacia de la esquina, la de la cruz verde que había contado al venir. Doscientos veinticinco minutos, casi cuatro horas. Con cuarenta y nueve ya me había faltado poco. Con eso no iba a despertar.
 

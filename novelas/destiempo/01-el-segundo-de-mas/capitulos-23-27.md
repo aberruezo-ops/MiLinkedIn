@@ -339,7 +339,7 @@ Mamá
 **REGISTRO INTERNO** *(fragmento capturado por Bruno desde el router del armario, formato original)*
 
 ```
-TANDA 412 · MORAL VALDÉS, E. · estado: INESTABLE · claridad: ALTA
+TANDA 0412 · MORAL VALDÉS, E. · estado: INESTABLE · claridad: ALTA
               · recomendación: aumentar presión ambiental
               · cita: martes 25/11 · 16:17 · faltan 9 días
 

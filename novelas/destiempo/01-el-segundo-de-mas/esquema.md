@@ -227,3 +227,8 @@ Cada capítulo debe tocar al menos dos de estos cinco registros, y ninguno puede
   - «sin prisa» baja a 3.
 
 La lista de capítulos de más arriba conserva la numeración anterior; esta nota manda.
+
+
+## Ajustes de originalidad (diciembre de 2026, esta nota manda)
+
+Cronos pasa a ser el Partidor. Aurelio, el señor de la llave: pana verde, llave de compuerta, manos frías y mojadas, coche verde oscuro. Regla del tiempo: el segundo que se cae al quedarse helado de miedo corre bajo el pueblo como el agua y lo desvía quien tiene la llave (se dice una vez, Ibarra, cap. 27). Segundero, paloma corriente con anilla de Garrucha. Marcos solo en agua quieta. Códigos «TANDA 0412». La nave es la casa del Sindicato de Riegos (cap. 26, «La casa de las compuertas»). Fuera el gag del cordón (cap. 20 acaba con «Doble nudo» de manos) y la fuerza de Iván (nota las mareas del tiempo). El cuaderno está en el reloj del Sindicato de Riegos. La campanada trece viene de la campana enterrada de 1518, solo viernes de levante. Títulos actuales: 4 «Doscientos relojes y el señor de la llave», 8 «Una alarma cansada», 25 «Cuatro moratones», 26 «La casa de las compuertas», 27 «Mi hijo, a cambio de ti», 28 «Hoy es tu cita», 29 «Deja siete», 30 «4:18». La Junta se mantiene para el libro II con este mismo vocabulario.

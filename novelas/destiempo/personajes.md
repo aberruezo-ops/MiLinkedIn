@@ -4,6 +4,8 @@ La pregunta de la trilogía es *¿cuánto vale tu tiempo y a quién se lo das?* 
 
 De cada uno se cuenta su historia, su trauma, su miedo, su virtud, el error que comete y por qué, su contradicción, su cara y su arco en los tres libros. Hay una regla que vale para todos: nadie existe solo para ayudar a Edu. Cada uno quiere algo suyo, y a veces eso choca con lo que Edu necesita.
 
+**Ajustes de originalidad (diciembre de 2026, esta nota manda).** Cronos pasa a llamarse el Partidor (Programa Partidor). Aurelio deja el traje gris: pana verde, llave de compuerta, manos frías, olor a légamo. Los segundos que se caen al quedarse helado de miedo corren bajo el pueblo como el agua y los desvía quien tiene la llave. Segundero es una paloma corriente de un club colombófilo de Garrucha, sin poderes. Marcos solo se ve en agua quieta. Los códigos son turnos de tandas (TANDA 0412). La nave es la casa del Sindicato de Riegos. Donde abajo diga otra cosa, manda esto.
+
 **Ajustes de noviembre de 2026 (libro I).** La Junta no se nombra en el libro I: allí solo existen Cronos, el reparto de horas como las tandas de riego y el código RM. La Junta, Aurelio como su cabeza y la historia de la sequía se presentan en el II. En el libro I Aurelio aparece dos veces, sin nombre en la segunda: en la tienda (cap. 4, el señor sin reloj) y solo en la grada del partido (cap. 19). Ibarra se despide en el 29 con una tarjeta y una mandarina.
 
 Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Programa Cronos» se queda en Bienestar+, la app, y Cronos pasa a ser una herramienta de la Junta, no un villano aparte. Los capítulos van con la numeración actual (29 y tres interludios). Encarna se funde con Pilar. Los adultos que hacen daño tienen motivos que se entienden.
@@ -276,13 +278,13 @@ Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Prog
 
 **Miedo.** Morir. Es el único miedo que le queda, y lo esconde detrás de los demás.
 
-**Su debilidad (física del libro).** Aurelio no tiene reloj propio. Vive desatado del tiempo, y por eso no paga ni envejece. Si alguien consigue atarle a un reloj, envejece de golpe todo lo que debe.
+**Su debilidad (física del libro).** La llave. Desde 1518 abre y cierra la compuerta, y cada vez que la abre se gasta un poco. Quiere soltarla, y en Edu, que abre sin compuerta, ve al que podría relevarle. Si la suelta sin relevo, envejece de golpe todo lo que debe.
 
 **Cronos.** La inteligencia artificial de Bienestar+ es suya: la encargó a una empresa de Málaga en 2019 para hacer a escala lo que la Junta hacía a mano. Cronos no tiene planes propios. Es una herramienta que mide, predice y cobra. Habla con la educación de un asistente de atención al cliente, y eso es lo que da miedo.
 
-**Cara.** Parece de cincuenta y pocos. Alto, muy recto, con el pelo blanco y espeso peinado hacia atrás. Traje gris de lana fría en pleno agosto, sin una arruga, sin una gota de sudor. Manos lisas. No lleva reloj. Habla con respeto a los niños y nunca alza la voz. En el libro II, en las salinas de Cabo de Gata, llega andando por el dique sin una mancha de sal en los zapatos.
+**Cara.** Parece de cincuenta y pocos. Alto, muy recto, con el pelo blanco y espeso peinado hacia atrás. Chaqueta de pana de otra época, de un verde de agua de balsa, camisa blanca abotonada hasta el cuello, sin corbata. Al cuello, por fuera, una llave de hierro grande, de las de compuerta de acequia, que acaricia con el pulgar. Manos siempre frías y húmedas. Huele a légamo y lleva los zapatos mojados aunque no llueva. Edu lo llama «el señor de la llave». Coche verde oscuro, 1518 JTV. Habla con respeto a los niños y nunca alza la voz. En el libro II, en las salinas de Cabo de Gata, llega andando por el dique sin una mancha de sal en los zapatos.
 
-**Final.** Envejece noventa años en un minuto cuando por fin le atan a un reloj.
+**Final.** Envejece noventa años en un minuto cuando por fin suelta la llave.
 
 ---
 
@@ -296,7 +298,7 @@ Cambios respecto a la versión 2. El Consejo pasa a llamarse la Junta. El «Prog
 
 **Lo que hay que conseguir.** Que el lector le entienda. No es un monstruo: es lo que Edu sería si se quedara sin nadie.
 
-**Cara.** El pelo completamente blanco. Muy delgado. Las mismas orejas. Un traje gris como el de Aurelio que le queda grande. Las uñas, todavía, mordidas.
+**Cara.** El pelo completamente blanco. Muy delgado. Las mismas orejas. Una chaqueta de pana verde como la de Aurelio que le queda grande, y una llave al cuello. Las uñas, todavía, mordidas.
 
 **Frase.** «Lo hice todo mal. Escuchadme con atención».
 

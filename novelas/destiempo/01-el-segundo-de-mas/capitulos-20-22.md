@@ -234,13 +234,13 @@ Se fue.
 
 «Solo miré. No toqué nada». Giró la pantalla. «Mira».
 
-Mi nombre no salía entero. Salía un turno, igual que en un libro de tandas de riego, *TANDA 412 · MORAL VALDÉS, E.*, y debajo una lista con todas las veces que había abierto. El balón. El estuche. Las seis del sábado de la libreta roja. Cada una con lo que abrí y lo que me costó.
+Mi nombre no salía entero. Salía un turno, igual que en un libro de tandas de riego, *TANDA 0412 · MORAL VALDÉS, E.*, y debajo una lista con todas las veces que había abierto. El balón. El estuche. Las seis del sábado de la libreta roja. Cada una con lo que abrí y lo que me costó.
 
 «Es tu libreta roja», dijo Bruno, «pero escrita por ellos. Con decimales».
 
 Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A las dos y doce de los jueves estamos en el comedor, y ese jueves había lentejas. Ahí estaba mi risa, apuntada, y al lado un código que no era el mío: RM-0001. Alguien había pagado para que veinte chavales se rieran de un niño manchado de yogur. Me entraron ganas de vomitar el zumo.
 
-«Todas las filas llevan el mismo», dijo Bruno. «Tú eres la tanda 412, el que se desmaya. El RM no sé quién es».
+«Todas las filas llevan el mismo», dijo Bruno. «Tú eres la tanda 0412, el que se desmaya. El RM no sé quién es».
 
 R. M. Lo aparté de la cabeza igual que aparto una matrícula que suma lo que no quiero que sume.
 

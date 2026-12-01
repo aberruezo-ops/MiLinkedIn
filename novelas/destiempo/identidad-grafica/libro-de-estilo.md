@@ -76,12 +76,12 @@ Estilo manga con una sensibilidad realista y original. Ropa de calle de hoy, nad
 | **Marta** | 38 años, delgada y alta, pelo castaño claro en coleta baja que se le deshace, ojeras, manos rojas y secas de gel, uniforme azul de urgencias | Un colmillo torcido que asoma cuando sonríe de verdad |
 | **Raúl** | 41 años, moreno, barba de tres días con gris en la barbilla, gafas redondas de metal, las orejas de Edu | Siempre un poco movido en las fotos; en el Destiempo, de espaldas o medio rostro en sombra |
 | **Doctora Ibarra** | 43 años, menuda, pelo oscuro rizado con mechas grises, gafas subidas encima de los rizos, jersey de punto verde salvia, anillo en el pulgar que gira al escuchar | Sin color: la única figura que en las escenas de Nora **no tiene halo** |
-| **Aurelio Quintana** | Aspecto de 50, alto y recto, pelo blanco espeso hacia atrás, traje gris de lana sin una arruga | **Cara joven y manos de noventa años**; sin reloj; no suda |
+| **Aurelio Quintana** | Aspecto de 50, alto y recto, pelo blanco espeso hacia atrás, chaqueta de pana antigua verde agua de balsa, camisa blanca abotonada sin corbata | **Llave de hierro de compuerta al cuello**, que acaricia con el pulgar; manos húmedas; zapatos mojados y huellas de agua; coche verde oscuro 1518 JTV |
 | **Señora Pilar** | 112 años y aparenta 70, diminuta, encorvada, moño blanco con horquillas negras, ojos negros vivísimos, bata de flores | Reloj de señora colgado del cuello; geranios que florecen de noche |
 | **Íñigo** | 39 años, alto, pelo rizado y canoso, barba recortada, camisa de lino arremangada | Dedos manchados de tinta de delineante |
-| **Marcos** | 16 años, muy alto y delgado, pálido, pelo castaño claro largo tras las orejas, sudadera gris corta de mangas | Reloj de plástico azul con velcro parado en las 11:15; sus bordes **se deshacen en trama** |
-| **Segundero** | Paloma gris | Un anillo ámbar en el ojo |
-| **Edu del futuro** | 30 años, mismo rostro, pelo totalmente blanco, traje gris que le queda grande | Una grieta de luz ámbar que le recorre la cara |
+| **Marcos** | 16 años, muy alto y delgado, pálido, pelo castaño claro largo tras las orejas, sudadera gris corta de mangas | Reloj de plástico azul con velcro parado en las 11:15; sus bordes **se corren como tinta mojada**; en tiempo normal solo aparece reflejado en agua quieta |
+| **Segundero** | Paloma gris corriente, pata torcida | Anilla de club colombófilo en la pata; sin poderes ni brillo |
+| **Edu del futuro** | 30 años, mismo rostro, pelo totalmente blanco, chaqueta de pana verde que le queda grande y llave al cuello | Una grieta de luz ámbar que le recorre la cara |
 
 ## 8. Interludios y elementos de pantalla
 
@@ -134,7 +134,7 @@ Estructura fija: logotipo arriba, subtítulo del libro en ámbar, ilustración c
 
 **Aurelio:**
 
-> *Character sheet, elegant tall man with the face of a fifty-year-old and the hands of a ninety-year-old, immaculate grey wool suit without a single crease, thick white hair combed back, no watch, no sweat, unsettling stillness.*
+> *Character sheet, tall very upright man who looks fifty, thick white hair combed back, old-fashioned dark green corduroy jacket the colour of irrigation-pond water, white shirt buttoned to the collar with no tie, a large antique iron sluice-gate key hanging from a cord over his shirt, which he strokes with his thumb, damp pale hands, wet shoes leaving faint water footprints, calm and polite.*
 
 **Portadas v5 y Destiempo.** Los prompts exactos con los que se generaron las portadas v5 (azoteas de Vera con el vórtice de lo que devuelve el levante, la geoda de Pulpí en corte, la acequia de piezas de reloj, el cerro de la campana rota) están en `ilustraciones/registro-generaciones.md`. Receta común: 35 % superior negro liso para el título, tinta y trama, un solo acento ámbar, y algo reconocible de Almería. Para el escenario del Destiempo:
 
@@ -158,7 +158,7 @@ Lo que distingue una cara de Destiempo de cualquier otro manga está en los ojos
 2. **El brillo es una aguja.** En vez del brillo redondo habitual, el reflejo del ojo es una aguja fina en ámbar.
 3. **La pupila refleja la hora crítica.** En los personajes con don (Edu, Nora, Tomás, Marcos, Lía, Iván), en la pupila de uno de los dos ojos se refleja una esfera de reloj, pequeña, como un brillo sobre el ojo mojado, con las agujas ámbar en su hora crítica. El ojo es normal, no se sustituye por un reloj. Esa esfera marca la hora crítica, la que les partió la vida. Edu: las 4:17 (la escalera). Marcos: las 11:15 (la noche que se borró). Tomás: las 4:17. Nora, Lía e Iván: su hora se fija en el libro II. El otro ojo es normal. Es la única pista visual de quién tiene don, y el texto nunca la describe.
 4. **Personas sin don** (Bruno, Marta, Dani): iris de esfera con brillo blanco redondo normal, sin ámbar.
-5. **Aurelio:** ojos vacíos, sin marcas ni brillo. Vive de tiempo ajeno, no tiene hora propia.
+5. **Aurelio:** ojos vacíos, sin marcas ni brillo, y siempre la llave de la compuerta a la vista. Vive de tiempo ajeno, no tiene hora propia.
 6. **Ojeras de trama.** Todas las caras llevan la ojera como media luna de puntos de trama, nunca sombreado liso.
 7. **Evolución.** Tomás al morir: las agujas se paran en 4:17. Edu al renunciar al don (libro III): las dos agujas coinciden por primera vez y pasan de ámbar a blanco.
 
