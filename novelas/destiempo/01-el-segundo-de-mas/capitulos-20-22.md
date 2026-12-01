@@ -108,7 +108,7 @@ El del mono estaba ya en la acera, de perfil, con la mano yendo hacia mí. Pasé
 
 Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. El del chaleco seguía dentro, con su pie en el aire. Lo dejé donde estaba.
 
-*Siete.* Le junté a Bruno la mano con la de Nora y les cerré los dedos, uno encima del otro, para que al volver lo primero que notaran fuera al otro. Doble nudo.
+*Siete.* Le junté a Bruno la mano con la de Nora y les cerré los dedos, una mano dentro de la otra, para que al volver lo primero que notaran fuera al otro. Doble nudo.
 
 Me senté en el suelo con mis amigos. Ya me zumbaban los oídos. Hice la cuenta sin querer. La hago siempre.
 
@@ -270,7 +270,7 @@ Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que e
 
 «¿Y para qué quiere asustarme antes de medirme?».
 
-Bruno no lo sabía. Yo miré el cuaderno, abierto todavía por la página de las acequias. *El agua no es de nadie, se reparte.* Para repartir el agua, primero hay que hacerla caer. Medirme les daba igual. Lo que querían era que, del susto, se me cayera algo, y que abajo hubiera alguien con la compuerta abierta para recogerlo.
+Bruno no lo sabía. Yo volví a abrir el cuaderno por la página de las acequias. *El agua no es de nadie, se reparte.* Para repartir el agua, primero hay que hacerla caer. Medirme le daba igual. Lo que quería era que, del susto, se me cayera algo, y que abajo hubiera alguien con la compuerta abierta para recogerlo.
 
 Entonces se encendió mi móvil. Estaba en el suelo, entre los dos, conectado a la wifi del armario.
 
