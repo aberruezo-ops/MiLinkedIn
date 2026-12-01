@@ -86,11 +86,11 @@ Lucía estaba en el aire. En el aire de verdad. Había saltado para su baile jus
 
 Por los ventanales altos del gimnasio se veía el patio, y el patio también estaba parado. Una bolsa de plástico, quieta en el aire, inflada por el levante. Un profesor con el vaso de café ya en los labios. Una bandada de palomas encima de la canasta, cada una clavada en su aleteo, como un móvil de los que se cuelgan encima de las cunas.
 
-Todas menos una.
+Todas menos una, que no volaba.
 
-Una paloma gris, con una pata torcida, andaba por el alféizar de fuera, de lado a lado, con la cabeza adelantada y sin prisa. Como si para ella fuera un jueves cualquiera. Llegó al final del alféizar, se dio la vuelta y me miró a través del cristal. A mí. Con un ojo naranja, redondo, que no parpadeaba. Se parecía muchísimo a Segundero, la paloma de mi abuelo. Pero Segundero, a esa hora, está siempre en la tienda, en su dintel.
+Una paloma gris, con una pata torcida, se había quedado parada en el alféizar de fuera, con la cabeza girada hacia el cristal. Hacia mí. Tenía un ojo naranja, redondo, que no podía parpadear porque allí no parpadeaba nada. Se parecía muchísimo a Segundero, la paloma de mi abuelo. Pero Segundero, a esa hora, está siempre en la tienda, robándole tornillos.
 
-Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solitario. Y tuve miedo de verdad. Del balón ya no: de ser el único que se movía en un mundo que se había parado. Bueno. Yo y una paloma coja. Y eso, no sé por qué, fue lo peor.
+Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solitario. Y tuve miedo de verdad. Del balón ya no: de ser el único que se movía en un mundo que se había parado. Y eso, no sé por qué, fue lo peor.
 
 Algo hizo clic.
 

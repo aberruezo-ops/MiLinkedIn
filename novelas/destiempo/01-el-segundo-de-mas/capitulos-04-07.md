@@ -1,12 +1,12 @@
-### 4. Doscientos relojes y un señor sin reloj
+### 4. Doscientos relojes y el señor de la llave
 
 La relojería de mi abuelo no tiene cartel. Tiene una persiana verde con una mancha de óxido en forma de Sudamérica y una puerta de cristal donde, con letras doradas medio comidas, pone MORAL E HIJO. El hijo hace tres años que no pasa por allí. Mi abuelo no ha cambiado el cristal. Es la única relojería que queda en la comarca: le traen relojes de Antas, de Turre, de Los Gallardos, y una vez al año baja un señor de Bédar con un despertador que no tiene arreglo, solo para que mi abuelo le diga que no tiene arreglo.
 
 Entré con mi llave a las cinco menos diez del viernes. Venía de la asamblea con la voz de la doctora Ibarra todavía metida en la cabeza. El jueves había pasado por delante sin entrar. El viernes necesitaba un sitio donde todo hiciera tic y nada hiciera preguntas.
 
-Doscientos y pico relojes. Péndulos, cucos, despertadores de latón, relojes de pared con flores pintadas en la esfera, uno de estación enorme que mi abuelo salvó de un derribo. Cada uno marcaba su hora y hacía tic a su aire, y todo junto sonaba como un campo de grillos de metal. Era lo único del día que no me daba miedo.
+Doscientos y pico relojes. Péndulos, cucos, despertadores de latón, relojes de pared con flores pintadas en la esfera, y el viejo reloj del Sindicato de Riegos, grande, con una compuerta pintada en la esfera, que le habían traído para arreglar y que ya no se llevó nadie. Cada uno marcaba su hora y hacía tic a su aire, y todo junto sonaba como un campo de grillos de metal. Era lo único del día que no me daba miedo.
 
-En el dintel de la puerta interior estaba Segundero, la paloma gris de la pata torcida, que llega todos los días a las cinco menos diez aunque los relojes de la tienda marquen las tres o las nueve. Mi abuelo dice que no es suya. Le deja migas de todas formas.
+En el dintel de la puerta interior estaba Segundero, la paloma gris de la pata torcida. La trajo el levante una mañana de hace unos años, empapada, con una anilla de un club colombófilo de Garrucha, y se quedó en la tienda. Mi abuelo llamó al club y nadie la reclamó. Dice que no es suya. Le deja migas de todas formas, y ella le roba tornillos y se posa en el dintel cada tarde a la misma hora, por costumbre.
 
 «Hoy llegas pronto», dijo mi abuelo desde el fondo.
 
@@ -92,13 +92,13 @@ Sonó la campanilla y se fue. Segundero lo siguió con la cabeza hasta que dobl�
 
 Sonó otra vez la campanilla.
 
-El hombre que entró no era de por aquí. En Vera eso se nota antes de que nadie abra la boca. Parecía de cincuenta y pocos, alto y muy recto, con el pelo blanco y espeso peinado hacia atrás y un traje gris de lana sin una arruga. En la calle hacía veinticinco grados y él no tenía ni una gota de sudor, ni en la frente ni en el cuello de la camisa. Yo llevaba la camiseta pegada a la espalda.
+El hombre que entró no era de por aquí. En Vera eso se nota antes de que nadie abra la boca. Parecía de cincuenta y pocos, alto y muy recto, con el pelo blanco y espeso peinado hacia atrás. Llevaba una chaqueta de pana oscura, de un verde de agua de balsa, de las que ya no se ven, y una camisa blanca abotonada hasta el cuello, sin corbata. Al cuello, por fuera de la camisa, le colgaba una llave de hierro grande y antigua, de las que abren las compuertas de las acequias. En Vera no llovía desde septiembre y él traía los zapatos mojados.
 
 «Buenas tardes». Tenía la voz suave, de las que no necesitan subir. Me miró a mí primero y me tendió la mano. A mí no me da la mano nadie. «Tú debes de ser Eduardo. Encantado».
 
-Tenía las manos lisas, sin un callo, más frías que la tienda.
+Tenía la mano fría y húmeda, como recién sacada del agua. Olía a légamo, a musgo de acequia.
 
-«Venía a que me miraran un reloj», le dijo a mi abuelo. Se tocó la muñeca izquierda con dos dedos, buscando. No llevaba nada. Sonrió y se quedó mirando la muñeca vacía, sin ninguna prisa. «Qué despiste. No tengo».
+«Venía a que me miraran un reloj», le dijo a mi abuelo. Se llevó la mano a la llave y la acarició con el pulgar, sin ninguna prisa. Sonrió. «Qué despiste. No tengo».
 
 Mi abuelo se había puesto blanco de rabia aguantada.
 
@@ -106,9 +106,9 @@ Mi abuelo se había puesto blanco de rabia aguantada.
 
 «Nunca se sabe, Tomás». El hombre recorrió las paredes con la vista, los doscientos y pico relojes, cada uno a su hora. «Tienes la tienda preciosa. Igual que siempre».
 
-Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza, de camarero de hotel, y se fue. Segundero no le siguió con la cabeza. Se le había ahuecado todo el plumaje.
+Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza y se fue. En las baldosas quedaron sus huellas mojadas, que tardaron mucho en secarse. Segundero no le siguió con la cabeza. Se le había ahuecado todo el plumaje.
 
-Por el cristal le vi subirse a un coche gris, limpio de concesionario. Le saqué la matrícula sin querer, como a todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. JTV: *Jamás Tuvo Verano*.
+Por el cristal le vi subirse a un coche verde oscuro, limpio de concesionario. Le saqué la matrícula sin querer, como a todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. JTV: *Jamás Tuvo Verano*. Desde ese día, en mi cabeza, fue el señor de la llave.
 
 «¿Quién era?».
 
@@ -416,15 +416,19 @@ Algo me agarró del brazo. Un tirón seco, tan fuerte que me hizo daño en el ho
 
 Delante de mí había un chaval.
 
-Trece o catorce años. Rapado al cero, moreno de sol, con una cazadora roja de las de trabajo y botas de goma blancas, de las de la lonja. Tenía los brazos llenos de arañazos finos, como de redes, y una cadena de plata al cuello con una medalla de la Virgen del Carmen que se le había salido por fuera. Respiraba tranquilo. Como si subir a un crío por tres metros de roca mojada en lo que dura un parpadeo fuera lo mismo que subir una caja.
+Trece o catorce años. Rapado al cero, moreno de sol, con una cazadora roja de las de trabajo y botas de goma blancas, de las de la lonja. Tenía los brazos llenos de arañazos finos, como de redes, y una cadena de plata al cuello con una medalla de la Virgen del Carmen que se le había salido por fuera. Respiraba tranquilo, sin una gota de prisa.
 
 «Acho, qué canijo», dijo. Me miró de arriba abajo. «Mira por dónde pisas, ¿no?».
 
 «¿Cómo has...?».
 
-Pero ya se iba, andando normal hacia la lonja, metiéndose la medalla por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él contestó «¡Voy!» de espaldas. Lo vi coger una caja de pescado de una furgoneta. La dejó en el suelo. Cogió otra. Y durante un segundo me pareció que lo hacía demasiado rápido. Cinco cajas en lo que un hombre normal tarda en coger una.
+Miró el mar con los ojos entornados, igual que miraría el cielo antes de salir a faenar.
 
-Parpadeé. Era un chaval cogiendo cajas.
+«Hoy el tiempo está raro», dijo. «Ha bajado en un momento, como la marea en una vaciante, y luego ha vuelto a subir. ¿No lo has notado? Con levante pasa mucho. Mi padre dice que se nota en los oídos».
+
+Lo dijo con la misma naturalidad con que habría dicho que venía mala mar. Y ya se iba, andando normal hacia la lonja, metiéndose la medalla por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él contestó «¡Voy!» de espaldas.
+
+Me quedé mirando el agua. Las olas iban y venían como siempre. No supe qué había querido decir con lo del tiempo, y no me atreví a ir detrás a preguntárselo.
 
 Volví por el espigón. Mi madre venía corriendo hacia mí con una bolsa de churros en cada mano.
 
@@ -598,33 +602,33 @@ Abrió el vídeo original, el largo, el de antes de recortarlo, y lo pasó fotog
 
 «Mira al fondo», dijo. «En la puerta».
 
-Al fondo del gimnasio estaba la puerta doble de los vestuarios. Y en el hueco, apoyado en el marco, con las manos en los bolsillos de una sudadera gris, había un chico.
+Al fondo del gimnasio estaba la puerta doble de los vestuarios, y delante, en el suelo, el charco que deja siempre la fregona del conserje. El hueco de la puerta estaba vacío. Pero en el charco, reflejado, apoyado en el marco con las manos en los bolsillos de una sudadera gris, había un chico.
 
 Tendría unos dieciséis años. Muy alto y muy delgado, con los hombros caídos y el pelo castaño claro, largo, recogido detrás de las orejas. Estaba muy pálido, como alguien que lleva mucho sin salir al sol. Con todo el lío del balón, de Dani y de Bruno, él me miraba a mí.
 
 «Pasa el siguiente», pedí.
 
-Bruno pasó el siguiente. La puerta estaba vacía.
+Bruno pasó el siguiente. En el charco solo estaba el marco.
 
 «Y el anterior».
 
-La puerta, vacía.
+El marco, solo.
 
-«Sale en un único fotograma», dijo Bruno. «Justo en el trozo que se rompe. Antes y después, no hay nadie». Tragó saliva. «Yo no lo vi. Tú no lo viste. Salcedo no lo vio, y he preguntado a nueve personas que estaban en el gimnasio. Nadie se acuerda de nadie. Una chica de segundo me ha dicho que me estoy inventando a una persona».
+«Sale en un único fotograma», dijo Bruno. «Justo en el trozo que se rompe, y solo en el agua. En la puerta no hay nadie, ni antes ni después». Tragó saliva. «Yo no lo vi. Tú no lo viste. Salcedo no lo vio, y he preguntado a nueve personas que estaban en el gimnasio. Nadie se acuerda de nadie. Una chica de segundo me ha dicho que me estoy inventando a una persona».
 
 «¿Quién es?».
 
 «No lo sé». Me miró con los ojos enormes detrás de las gafas. «Pero llevo toda la noche mirándolo y no hay manera de dejar de verlo. Es como si hubiera estado ahí desde siempre y no lo hubiera visto nadie».
 
-Volví a mirar la pantalla. El chico de la puerta, con las manos en los bolsillos y el gesto quieto.
+Volví a mirar la pantalla. El chico del charco, con las manos en los bolsillos y el gesto quieto.
 
-Y lo que me heló, más que verlo allí sin estar, fue su cara. Me miraba con los ojos muy abiertos. Con alivio.
+Y lo que me heló, más que verlo en el agua sin estar en la puerta, fue su cara. Me miraba con los ojos muy abiertos. Con alivio.
 
 ---
 
 Esa noche no encendí el móvil. Me senté en la cama a oscuras, con el Pulso latiendo verde en la muñeca, y me puse a hacer cuentas para ver si me dormía.
 
-Un vídeo con ochenta mil visitas. Un amigo desde los cuatro años al que había dejado por mentiroso delante de veinte personas, y que había sonreído para que me saliera bien. Y un chico en una puerta, mirándome, al que no recordaba nadie aunque había estado allí todo el rato.
+Un vídeo con ochenta mil visitas. Un amigo desde los cuatro años al que había dejado por mentiroso delante de veinte personas, y que había sonreído para que me saliera bien. Y un chico en un charco, mirándome, al que no recordaba nadie aunque había estado allí todo el rato.
 
 Eso era lo que no me dejaba tumbarme. Nadie se acordaba de él porque nadie había mirado. Con mi padre había pasado lo mismo. El pueblo dijo que se había ido con otro, lo dijo en una frase y dejó de mirar. Mi madre dejó de preguntar. Mi abuelo decía «cuando sea el momento». Y yo llevaba tres años sumando matrículas para no acordarme de la escalera.
 

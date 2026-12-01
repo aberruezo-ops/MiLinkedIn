@@ -16,7 +16,7 @@ Cada día alguien distinto. Cada día la misma postura.
 
 *porque mientras te miran no sienten nada. alguien les va diciendo qué hacer, dónde mirar, cuándo andar. y luego se llenan otra vez y se van a su casa sin acordarse de nada*
 
-Yo ya tenía un nombre para ese alguien, leído en un membrete con una compuerta de acequia: Cronos. La aplicación que nos contaba los pasos tenía también una voz para dictarle gestos a un repartidor.
+Yo ya tenía un nombre para ese alguien, leído en un membrete con una compuerta de acequia: el Partidor. La aplicación que nos contaba los pasos tenía también una voz para dictarle gestos a un repartidor.
 
 El jueves quedamos los tres después de clase. Bruno había pedido «un sitio con wifi que no sea de nadie», así que fuimos a la biblioteca municipal. Desde las lentejas íbamos juntos a casi todas partes, y desde la noche de las croquetas Bruno ya no era un técnico sin manual. Bruno hablaba por los dos. Nora lo miraba como se mira un petardo.
 

@@ -101,7 +101,7 @@ Funcionaba. Eso fue lo que más me fastidió.
 
 Levanté la cabeza.
 
-«Hay cosas que no sé y cosas que no me dejan decir. Pero te voy a decir una, y me juego bastante diciéndotela». Se inclinó hacia delante, con los codos en las rodillas. «Lo que te pasa tiene nombre. No es una enfermedad y no estás loco. Hay gente que lo estudia desde hace muchos años. El programa para el que trabajo no se llama Bienestar. Eso es lo que pone en la puerta. Se llama Cronos».
+«Hay cosas que no sé y cosas que no me dejan decir. Pero te voy a decir una, y me juego bastante diciéndotela». Se inclinó hacia delante, con los codos en las rodillas. «Lo que te pasa tiene nombre. No es una enfermedad y no estás loco. Hay gente que lo estudia desde hace muchos años. El programa para el que trabajo no se llama Bienestar. Eso es lo que pone en la puerta. Se llama Partidor».
 
 Yo la había leído en un membrete, encima de la firma de mi madre. Puse toda mi fuerza en que no se me notara en la cara. En la muñeca se me notó: 112.
 
@@ -183,7 +183,7 @@ Estábamos en el cerro, en el banco. Ella en el respaldo, yo en el asiento, el t
 
 «Ya sé que es una trampa. Pero sabe dónde está mi padre».
 
-«Dice que lo sabe». Apretó el lápiz hasta ponerse blancos los nudillos. «La gente como esa te dice la verdad justa para que vayas tú solo a por la que falta».
+«Dice que lo sabe». Apretó el lápiz hasta que se le pusieron blancos los dedos. «La gente como esa te dice la verdad justa para que vayas tú solo a por la que falta».
 
 «¿Y tú cómo sabes cómo es la gente como esa?».
 
@@ -812,7 +812,7 @@ La señora Pilar vivía en el piso de arriba desde antes de que yo naciera, y yo
 
 La casa olía a café de puchero. Sacó una torta de aceite y tres vasos de leche. Mi abuelo, sin que nadie se lo dijera, fue al armario de la izquierda y sacó el azucarero. Sabía cuál era el armario.
 
-«Cuando yo llegué a Vera», dijo Pilar, partiendo la torta con las manos, «esto era todo huerta. El agua se repartía por horas, y el que tenía la tanda a las tres de la madrugada se levantaba a las tres. Los viernes por la noche las mujeres decíamos que se oía una campana de más, debajo del cerro. La del pueblo viejo, el que se tragó el terremoto». Me miró. «Tú la oyes, ¿verdad?».
+«Cuando yo llegué a Vera», dijo Pilar, partiendo la torta con las manos, «esto era todo huerta. El agua se repartía por tandas, y a mí me tocaba la de las tres de la madrugada. Los viernes me iba al bancal antes de las doce, para no quedarme dormida. Y los viernes de levante, cuando la torre acababa de dar las doce, sonaba otra más. Grave. Esa no venía de la torre, venía de debajo del cerro. La campana de la iglesia vieja, la que se tragó el terremoto. Dicen que estaba tocando a rebato cuando se vino abajo y que todavía no ha terminado». Me miró. «Tú la oyes, ¿verdad?».
 
 Me quedé con la torta en la mano. Mi abuelo carraspeó.
 
@@ -888,7 +888,7 @@ Así que era de ahí.
 
 Entonces el padre de Dani ladeó la cabeza hacia la derecha, como si escuchara algo, y le vi el auricular blanco en la oreja. Gritó otra vez la misma palabra, un poco más alto. No supe si esas palabras eran suyas o se las estaban poniendo en la boca. Lo peor fue pensar que daba igual. Las decía él.
 
-Unas filas más arriba, solo, había un señor de traje gris, con el pelo blanco peinado hacia atrás. No miraba el partido. Me miraba a mí. Se pasó un pañuelo por la frente, aunque la tenía seca, lo dobló en cuatro y se lo guardó. Cuando volví a mirar, ya no estaba.
+Unas filas más arriba, solo, muy recto, había un señor con una chaqueta de pana verde oscuro y el pelo blanco peinado hacia atrás. El señor de la llave. No miraba el partido. Me miraba a mí. Con el pulgar acariciaba la llave de hierro que le colgaba del cuello, por fuera de la camisa. Cuando volví a mirar, ya no estaba. En el cemento, donde había tenido los pies, quedaban dos manchas mojadas.
 
 Y noté el aire. Se me espesó de golpe, con el zumbido de piscina y el latido largo. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó junto a su boca.
 
@@ -1002,7 +1002,7 @@ A las cinco y cuatro sonó la campanilla.
 
 Segundero se ahuecó entero, hasta parecer el doble. Mi abuelo dejó la pinza encima del banco, muy despacio, y se levantó. No dijo nada. Se puso entre la puerta y yo.
 
-«Buenas tardes, Tomás». El traje gris. El pelo blanco peinado hacia atrás. Ni una gota de sudor, y eso que la estufa de la tienda estaba encendida. «Buenas tardes, Eduardo. Te vi ayer en el campo. Juegas mejor desde la grada que tu amigo en el césped».
+«Buenas tardes, Tomás». La chaqueta de pana, del verde del agua de una balsa. La camisa abotonada hasta el cuello y la llave de hierro colgando por fuera. El pelo blanco peinado hacia atrás. Llevaba tres semanas sin llover, y los zapatos le dejaron dos marcas mojadas en las baldosas. La tienda se llenó de olor a légamo, a musgo de acequia. «Buenas tardes, Eduardo. Te vi ayer en el campo. Juegas mejor desde la grada que tu amigo en el césped».
 
 «Aquí no tienes nada que hacer, Aurelio».
 
@@ -1012,11 +1012,11 @@ Mi abuelo no se movió. Yo, detrás de él, empecé a contar. Las matrículas no
 
 Aurelio sonrió.
 
-«Cuenta, cuenta. Te sale muy bien. A la pulsera la dejas ciega». Se tocó la muñeca izquierda, la vacía. «Yo no llevo. No me hace falta. Te veo igual».
+«Cuenta, cuenta. Te sale muy bien. A la pulsera la dejas ciega». Se pasó el pulgar por la llave, arriba y abajo. «Yo no llevo pulsera. No me hace falta. Te veo igual».
 
 Dejé de contar.
 
-«Tu padre está en un sitio muy incómodo, Eduardo. Ni aquí ni allí. Cada vez que tú estiras un segundo, alguien lo nota. Lo sabes, ¿verdad? Lo has notado. Los golpes en la madera». Hablaba bajito, con mucha paciencia, de profesor bueno. «Yo puedo hacer que deje de dolerle. Puedo hacer que vuelva. El martes veinticinco, a las cuatro y diecisiete, abres una puerta un minuto, solo uno, en un sitio que yo te diré. Y tu padre sube la escalera y llama al timbre. Así de fácil».
+«Tu padre está en un sitio muy incómodo, Eduardo. Ni aquí ni allí. Cada vez que tú estiras un segundo, alguien lo nota. Lo sabes, ¿verdad? Lo has notado. Las cosas que te aparecen mojadas en el balcón». Hablaba bajito, con mucha paciencia, de profesor bueno. «Yo puedo hacer que deje de dolerle. Puedo hacer que vuelva. El martes veinticinco, a las cuatro y diecisiete, abres una puerta un minuto, solo uno, en un sitio que yo te diré. Y tu padre sube la escalera y llama al timbre. Así de fácil».
 
 «¿Y a cambio?».
 
@@ -1024,7 +1024,7 @@ Dejé de contar.
 
 Se inclinó un poco hacia mí, y le vi algo de prisa en los ojos.
 
-«Tú abres sin firmar, Eduardo. Sin deberle nada a nadie. Eso no lo he visto en cincuenta años. Yo llevo todo ese tiempo viviendo de lo que cobro, minuto a minuto, igual que un viejo que no puede dejar de comer». Se tocó otra vez la muñeca vacía. «Contigo podría parar. Piénsalo así: si me ayudas, no tendré que cobrarle a nadie más».
+«Tú abres sin compuerta, Eduardo. Sin llave y sin deberle nada a nadie. Eso no lo había visto nunca». Volvió a acariciar la llave con el pulgar. «Yo llevo abriendo y cerrando la misma compuerta desde 1518. Cada vez que la abro, me gasto un poco. Mírame las manos». Las tenía blancas y arrugadas en las yemas, de haber pasado mucho rato en el agua. «Contigo podría soltar la llave. Piénsalo así: si me ayudas, por fin podré descansar».
 
 Mi abuelo soltó una risa corta, sin gracia, que acabó en tos.
 
@@ -1036,7 +1036,7 @@ Se levantó. Me tendió la mano, igual que el primer día.
 
 No se la di.
 
-Entonces me cogió él la muñeca. Sin fuerza, con dos dedos fríos, encima de la pulsera.
+Entonces me cogió él la muñeca. Sin fuerza, con dos dedos fríos y húmedos, recién sacados de una acequia, encima de la pulsera.
 
 Y el corazón se me paró.
 
@@ -1048,13 +1048,13 @@ Me soltó.
 
 El latido volvió de golpe, con un dolor que me dobló por la mitad. Me agarré al mostrador. Los relojes arrancaron todos juntos, con un ruido de lluvia.
 
-«Eso es lo que cuesta un segundo cuando no lo presta nadie», dijo Aurelio, mientras se colocaba el puño de la camisa. «Tres. Y eres joven. Piénsalo. No hace falta que me contestes hoy. La cita ya la tienes».
+«Eso es lo que cuesta un segundo cuando no lo presta nadie», dijo Aurelio, mientras se limpiaba los dedos en la chaqueta. En la pana le quedaron dos rayas oscuras. «Tres. Y eres joven. Piénsalo. No hace falta que me contestes hoy. La cita ya la tienes».
 
 En la puerta se dio la vuelta.
 
 «Saluda a tu madre de mi parte, Eduardo. Firma muy bonito».
 
-La campanilla sonó al cerrarse. Por el cristal le vi subirse al coche gris. *1518 JTV.* Esta vez no lo sumé.
+La campanilla sonó al cerrarse. Por el cristal le vi subirse al coche verde oscuro. *1518 JTV.* Esta vez no lo sumé.
 
 Mi abuelo tardó en volverse. Cuando lo hizo, tenía la cara del color del papel de las esquelas. Me cogió de los hombros con las dos manos y me miró la cara, los ojos, el mechón, como se mira un reloj después de una caída.
 

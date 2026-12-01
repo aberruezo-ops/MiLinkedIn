@@ -115,7 +115,7 @@ Me acompañó hasta la puerta. Con la mano en el pomo, sin darle importancia, di
 
 Se rio. «Todavía no la he hecho». Y entonces, con una voz que no cambió ni una nota: «¿Sigues contando los segundos en voz baja cuando te asustas? Tu padre lo hacía. Raúl contaba segundos».
 
-Se me paró el pulso. En el bolsillo, contra mi muslo, el reloj de mi abuelo dio un tic. Uno solo, seco, como un nudillo en una puerta. En la muñeca, el Pulso parpadeó, marcó 0 y, debajo, apareció una palabra pequeña, de pantalla barata:
+Se me paró el pulso. En el bolsillo, contra mi muslo, el reloj de mi abuelo dio un tic. Uno solo, seco, como una gota que cae en un cubo. En la muñeca, el Pulso parpadeó, marcó 0 y, debajo, apareció una palabra pequeña, de pantalla barata:
 
 SIN SEÑAL.
 
@@ -381,9 +381,9 @@ En el recreo me llevó a la valla de los chicles. Yo no podía dejar de sonreír
 
 El picaporte se fue a la hora de comer, sin avisar.
 
-Esa noche, cenando solo, se me apagó todo. No me enteré de irme. Me desperté con la mejilla en la mesa, al lado del plato y con un pitido en los oídos. En el microondas habían pasado tres minutos. La lámpara del techo parpadeó dos veces sin que nadie tocara el interruptor.
+Esa noche, cenando solo, se me apagó todo. No me enteré de irme. Me desperté con la mejilla en la mesa, al lado del plato y con un pitido en los oídos. En el microondas habían pasado tres minutos. En el alféizar de la cocina, que yo había dejado vacío, había una pinza de la ropa, de madera, mojada como si acabara de llover. Las de mi padre eran así, de madera. Las de mi madre son de plástico.
 
-Me dije que era cansancio. Me había levantado a las siete y me había reído más que en todo el mes, y la gente cansada se duerme encima de la tortilla. No quise quedarme en casa. Cogí una bolsa de pipas para bajar a la plaza, y al cerrar la puerta vi por la rendija que la lámpara de la cocina parpadeaba otra vez, dos golpes cortos, de nudillos.
+Me dije que era cansancio. Me había levantado a las siete y me había reído más que en todo el mes, y la gente cansada se duerme encima de la tortilla. No quise quedarme en casa. Cogí una bolsa de pipas para bajar a la plaza, y al cerrar la puerta vi por la rendija que en el alféizar, al lado de la pinza, había ahora un botón. Grande, marrón, de cuatro agujeros, chorreando. Mi padre tenía una chaqueta con botones así, y le faltaba uno.
 
 ---
 
@@ -407,7 +407,7 @@ A nadie, pensé. No le pasa a nadie.
 
 Lo que me decidió a probar fueron las campanas.
 
-La noche anterior, el viernes, yo estaba en la plaza con una bolsa de pipas, haciendo tiempo para no llegar a casa, cuando el reloj de la iglesia empezó a dar las doce. En Vera los viernes pasa una cosa que a los de fuera les cuesta creer, y que a los de dentro ni se nos ocurre contar porque nos parece de lo más normal: el reloj de la iglesia da trece campanadas. No a las doce. Trece. Siempre ha sido así, dice mi abuelo, desde antes de que él naciera. Los del ayuntamiento lo han mandado arreglar cuatro veces y las cuatro veces el relojero ha bajado de la torre diciendo que la máquina está perfecta. Los viejos dicen otra cosa. Dicen que la que sobra no la da esta torre. Que viene de arriba, del cerro, de una iglesia que ya no está. Lo dicen sin levantar la vista, y siguen jugando al dominó.
+La noche anterior, el viernes, yo estaba en la plaza con una bolsa de pipas, haciendo tiempo para no llegar a casa, cuando el reloj de la iglesia empezó a dar las doce. En Vera, los viernes que sopla levante, pasa una cosa que a los de fuera les cuesta creer, y que a los de dentro ni se nos ocurre contar porque nos parece de lo más normal: la torre da sus doce campanadas, y después suena una más. La trece no sale de la torre. Sale de debajo del cerro, grave, como si alguien tocara una campana metida en la tierra. Los viejos dicen que es la de la iglesia vieja, la de 1518, que se quedó enterrada con el pueblo cuando el terremoto, y que lo que toca es rebato, el aviso que no le dio tiempo a dar. Siempre ha sido así, dice mi abuelo, desde antes de que él naciera. La señora Pilar dice que ella ya la oía de moza, cuando le tocaba la tanda de riego de las tres de la madrugada y bajaba sola a abrir la acequia. Lo dicen sin levantar la vista, y siguen jugando al dominó.
 
 Lo que de verdad merece la pena ver es lo que hace la gente.
 
@@ -417,7 +417,7 @@ Esa noche, mientras esperaba con todos, noté la puerta.
 
 Sin miedo, sin nada. Como si la decimotercera campanada fuera una puerta que el pueblo entero abría una vez por semana sin saberlo, y yo fuera el único que se daba cuenta de que estaba abierta.
 
-¡Dong!, sonó la trece, grave, muy larga.
+¡Dong!, sonó la trece, grave, muy larga, desde debajo de los pies.
 
 Y la plaza siguió. Los vasos, la discusión, la plancha del kebab chisporroteando. Nadie comentó nada. Una señora le dijo a otra «hija, qué frío ha hecho hoy», que en Vera es una frase que se dice a dieciocho grados, y ya.
 
@@ -606,31 +606,31 @@ Me ardían las orejas de rabia. Pero lo oí, y se me quedó dentro como un torni
 
 Pero ya sonaba el timbre. Se puso el auricular y se fue pasillo arriba esquivando mochilas, y yo me quedé con la sensación de que me había leído entero y no me iba a contar lo que había leído.
 
-En el recreo me fui al rincón de la escalera de atrás, junto a la puerta del gimnasio, para no tener que estar con nadie. Me quedé quieto con el bocadillo en la mano, mirando un charco, una hormiga que cargaba una miga como una mudanza. Y fui girando la vista poco a poco, hacia arriba y hacia un lado, como se busca una estrella muy pequeña.
+En el recreo me fui al rincón de la escalera de atrás, junto a la puerta del gimnasio, para no tener que estar con nadie. Me quedé quieto con el bocadillo en la mano, mirando un charco que había dejado la fregona de la limpiadora, y una hormiga que cargaba una miga como una mudanza. El agua estaba tan quieta que en ella se veía la escalera entera, la barandilla verde, el trozo de cielo del ventanal.
 
-Y allí estaba.
+Y en el último escalón del charco había alguien.
 
-Sentado en el último escalón, con las rodillas casi a la altura de la barbilla, de lo largo que era, y las uñas mordidas como las mías. En la muñeca, un reloj de plástico azul. Era el chico del vídeo del balón, el que había visto Bruno, el que no veía nadie más.
+Sentado, con las rodillas casi a la altura de la barbilla, de lo largo que era, y las uñas mordidas como las mías. En la muñeca, un reloj de plástico azul. Era el chico del vídeo del balón, el que había visto Bruno, el que no veía nadie más.
 
-Giré la cabeza para verlo de frente. El escalón estaba vacío.
+Levanté la cabeza para verlo de verdad. El escalón estaba vacío.
 
-Volví a mirar de lado, hacia el charco. Y allí estaba otra vez, con el mismo gesto tranquilo, como si lo único que hiciera falta para verlo fuera no querer verlo.
+Volví a mirar el charco. Y allí estaba otra vez, con el mismo gesto tranquilo, como si solo pudiera estar del otro lado del agua.
 
-En el agua del charco se reflejaba la escalera entera, la barandilla verde, el trozo de cielo del ventanal, y el último escalón, vacío. La hormiga se había parado en el borde con su miga a cuestas. Una mosca, a un palmo de mi bocadillo, estaba quieta en el aire con las alas abiertas, como clavada en un corcho. El ruido del patio seguía, los gritos, el balón contra la valla. Era solo aquel rincón: alrededor del chico el tiempo parecía más espeso.
+La hormiga se había parado en el borde con su miga a cuestas. Una mosca, a un palmo de mi bocadillo, estaba quieta en el aire con las alas abiertas, como clavada en un corcho. El ruido del patio seguía, los gritos, el balón contra la valla. Era solo aquel rincón: alrededor de aquel escalón el tiempo parecía más espeso.
 
-El chico giró la cabeza, muy despacio, y me miró. Tenía cara de alguien que lleva años esperando en una parada y por fin ve llegar el autobús.
+En el agua, el chico giró la cabeza, muy despacio, y me miró. Tenía cara de alguien que lleva años esperando en una parada y por fin ve llegar el autobús.
 
-Se llevó un dedo a los labios. Después, con ese mismo dedo, escribió en el polvo del escalón, en letras grandes y torcidas:
+Se llevó un dedo a los labios. Después tocó con ese mismo dedo el agua, desde su lado, y en la superficie del charco se fueron quedando unas letras grandes y torcidas, sin deshacerse:
 
 *MÍRAME.*
 
 «Te miro», dije en voz baja, hablándole al charco.
 
-Con el rabillo del ojo vi que se le llenaban los ojos de agua.
+En el charco vi que se le llenaban los ojos de agua.
 
 Entonces sonaron tacones en el pasillo.
 
-Él se tensó como un gato. La doctora Ibarra venía con una carpeta contra el pecho y las gafas encima de los rizos, hablando por el móvil. El chico se levantó sin ruido y se pegó a la sombra del pilar, justo detrás de mí. Y dejó de estar. Había un chico en las escaleras, y de pronto había un hueco.
+Él se tensó como un gato. La doctora Ibarra venía con una carpeta contra el pecho y las gafas encima de los rizos, hablando por el móvil. En el charco, el chico se levantó sin ruido y se pegó a la sombra del pilar, justo detrás de mí. Y dejó de estar. En el agua había un chico, y de pronto había un hueco.
 
 La doctora me saludó con la mano libre al pasar. Y se detuvo.
 
@@ -640,7 +640,7 @@ Se quedó un paso más allá, con el móvil todavía en la oreja, sin oír ya lo
 
 Después se dio la vuelta y se fue, rápido, con una mano en la boca.
 
-En el escalón, junto al polvo, alguien había dejado un papel doblado en cuatro.
+En el escalón, junto al charco, alguien había dejado un papel doblado en cuatro.
 
 *GRACIAS POR MIRARME.*
 
@@ -772,9 +772,9 @@ Probé la llave en la puerta del taller. No giraba. Miré por el ojo de la cerra
 
 «Detrás del grande», dijo una voz muy bajita, que sonó por dentro, como un pensamiento ajeno.
 
-Miré a Segundero. Segundero me miró a mí.
+Miré alrededor. No había nadie. Segundero se rascaba la pata torcida con el pico, a lo suyo.
 
-El grande es el reloj de estación que mi abuelo salvó de un derribo, el de esfera blanca con números romanos. Cuelga de la pared del fondo, a dos metros de altura, y llevaba tres años parado a la misma hora que el reloj de bolsillo.
+El grande es el viejo reloj del Sindicato de Riegos, el que marcaba las tandas en la casa de las compuertas. Lo trajeron a la tienda para arreglar hace muchos años y nadie volvió a recogerlo. Tiene la esfera blanca, con números romanos, y en medio una compuerta de acequia pintada, desconchada en una esquina. Cuelga de la pared del fondo, a dos metros de altura, y llevaba tres años parado a la misma hora que el reloj de bolsillo.
 
 Ya no. Lo vi con la linterna y se me heló la sangre. Marcaba las 4:18. Alguien le había adelantado un minuto.
 
@@ -824,7 +824,7 @@ Se acercó con un silbido pequeño en la respiración, de fuelle viejo, y me pus
 
 «Abuelo. ¿Tú sabes dónde está?».
 
-Tardó en contestar. Miró el reloj de estación.
+Tardó en contestar. Miró el reloj del Sindicato.
 
 «Sé dónde no está. No está muerto. Eso lo sé».
 
@@ -834,11 +834,11 @@ Tardó en contestar. Miró el reloj de estación.
 
 «Vuelve a la cama, que es tarde», dijo. Tosió y se tapó con la manga. «Mañana te cuento lo que pueda».
 
-Pasé a su lado con el cuaderno ardiendo contra la barriga. Él se quedó de pie debajo del reloj de estación, con la lámpara colgando, mirando aquel minuto de más con cara de cobrador.
+Pasé a su lado con el cuaderno ardiendo contra la barriga. Él se quedó de pie debajo del reloj del Sindicato, con la lámpara colgando, mirando aquel minuto de más con cara de cobrador.
 
 En mi cuarto abrí el cuaderno por la tapa de atrás. Había un papel doblado en cuatro, pegado con celo al cuero.
 
-Un membrete azul. Un logotipo: una compuerta de acequia, de las de hierro, dentro de un círculo. Un título: **ACUERDO DE COLABORACIÓN · PROGRAMA CRONOS**. Dos páginas de letra pequeña que no entendí. Y abajo, en el espacio para la firma, un nombre escrito a boli azul con una letra redonda que conocía de memoria, la de un millón de justificantes y de notas en la nevera.
+Un membrete azul. Un logotipo: una compuerta de acequia, de las de hierro, dentro de un círculo. Un título: **ACUERDO DE COLABORACIÓN · PROGRAMA PARTIDOR**. Dos páginas de letra pequeña que no entendí. Y abajo, en el espacio para la firma, un nombre escrito a boli azul con una letra redonda que conocía de memoria, la de un millón de justificantes y de notas en la nevera.
 
 *Marta Valdés.*
 
@@ -918,7 +918,7 @@ Y entonces me acordé de la fecha.
 
 La semana pasada se habían cumplido tres años de la lluvia. Y nadie había dicho nada. Mi madre tenía guardia, mi abuelo había estado en la tienda a lo suyo, en el grupo de clase solo se hablaba de un examen. Yo mismo me había pasado el día pensando en don Nicanor y en la doctora, y no me había acordado.
 
-Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj de estación se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
+Me sentí el peor hijo del mundo. Después pensé que a lo mejor era eso lo que hacía mi abuelo cada año: no decir nada para que no doliera. Y que a lo mejor por eso el reloj del Sindicato se había adelantado justo estos días a las 4:18. Como si alguien, desde algún sitio, quisiera que nos acordáramos.
 
 Esperé a mi madre sentado en la cocina, con el cuaderno de mi padre y el papel doblado encima de la mesa.
 
