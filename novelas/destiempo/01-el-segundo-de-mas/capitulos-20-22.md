@@ -380,9 +380,9 @@ Nora se había quedado muy quieta.
 
 «¿Quién eres?», dije. «En serio. Llegas nueva en octubre, la misma semana que la doctora. Te sientas en la ventana de enfrente la noche que me pasa lo del vaso. Sabes quiénes son los del auricular antes que yo. ¿Quién te ha puesto aquí?».
 
-*Asignar recurso de proximidad cuando proceda.* La frase del formulario me pasó por delante, y me dio tanto asco pensarla que la dije:
+Me acordé de la línea que me había tapado con la mano en el despacho, en aquel libro donde el pueblo entero salía apuntado como un huerto. Me dio tanto asco pensarlo que lo dije:
 
-«¿Tú eres el recurso?».
+«¿Tú eres la que me vigila de cerca?».
 
 Le cambió la cara. Fue como ver romperse algo detrás de un cristal, sin ruido.
 

@@ -672,7 +672,7 @@ Ella no le corrigió.
 
 Nora tardó en contestar. «Marcos no está dentro. Está fuera, en el filo. Muy cerca».
 
-La doctora la miró. «Tú eres la de Zaragoza. La 0388. La única de todo el libro que no paga».
+La doctora la miró. «Tú eres la de Zaragoza. La 0388. La exenta. Sales en el libro sin turno, y por eso él no te encuentra».
 
 «Yo no soy nadie».
 
