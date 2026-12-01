@@ -284,3 +284,13 @@ Lo que implica al escribir:
 ## Ajustes de originalidad (diciembre de 2026, esta nota manda)
 
 Cronos pasa a ser el Partidor. Aurelio, el señor de la llave: pana verde, llave de compuerta, manos frías y mojadas, coche verde oscuro. Regla del tiempo: el segundo que se cae al quedarse helado de miedo corre bajo el pueblo como el agua y lo desvía quien tiene la llave (se dice una vez, Ibarra, cap. 27). Segundero, paloma corriente con anilla de Garrucha. Marcos solo en agua quieta. Códigos «TANDA 0412». La nave es la casa del Sindicato de Riegos (cap. 26, «La casa de las compuertas»). Fuera el gag del cordón (cap. 20 acaba con «Doble nudo» de manos) y la fuerza de Iván (nota las mareas del tiempo). El cuaderno está en el reloj del Sindicato de Riegos. La campanada trece viene de la campana enterrada de 1518, solo viernes de levante. Títulos actuales: 4 «Doscientos relojes y el señor de la llave», 8 «Una alarma cansada», 25 «Cuatro moratones», 26 «La casa de las compuertas», 27 «Mi hijo, a cambio de ti», 28 «Hoy es tu cita», 29 «Deja siete», 30 «4:18». La Junta se mantiene para el libro II con este mismo vocabulario.
+
+
+## Ronda 2 de originalidad (diciembre de 2026, esta nota manda sobre todo lo anterior)
+
+- **La deuda de 1518.** El tiempo no se roba ni se reparte: Vera debe el minuto del terremoto a la Vera de abajo. Los segundos que se caen de miedo pagan la deuda. Aurelio es el cobrador y quiere terminar para soltar la llave. Lo que estira Edu aumenta la deuda y lo paga RM. El trato del 27: abrir un minuto entero desde la silla salda la deuda de una vez.
+- **Sin laboratorio.** La app mide a todo el pueblo como un libro de tandas. Ibarra vino por Marcos. Nora es la 0388, la exenta. Pablo y Leyre se borraron de miedo.
+- **Bruno** es diabético tipo 1 (sensor de glucosa, pastillas y zumo). En el clímax tiene una bajada y Edu trae glucosa.
+- **Tomás no muere.** Prestar envejece y se lleva los recuerdos. En el libro I vive sin memoria de los últimos cincuenta años («¿Y tú de quién eres, criatura?»). No hay entierro: los siete se reúnen en la relojería.
+- **La marca de Edu** es un trozo blanco en la cola de la ceja derecha (pelos en el cap. 10, un tercio de ceja en el 20). Lleva el gorro calado hasta las cejas.
+- **Pendiente de imagen:** la portada y algunas cabeceras muestran el mechón en el pelo, y la cabecera 29 muestra un entierro.

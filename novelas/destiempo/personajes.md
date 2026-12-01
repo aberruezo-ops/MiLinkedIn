@@ -423,3 +423,13 @@ Regla visual de la saga (libro de estilo, sección 13) y código de las letras (
 | **Segundero** | Anillo ámbar en el ojo, sin aguja | Ninguna |
 
 Las letras de Pilar, Ernesto, Rosa y Julia son su inicial en griego. La Κ sin nombre es la que Tomás reservó para Edu, y es la primera letra de la palabra que resuelve el código.
+
+
+## Ronda 2 de originalidad (diciembre de 2026, esta nota manda sobre todo lo anterior)
+
+- **La deuda de 1518.** El tiempo no se roba ni se reparte: Vera debe el minuto del terremoto a la Vera de abajo. Los segundos que se caen de miedo pagan la deuda. Aurelio es el cobrador y quiere terminar para soltar la llave. Lo que estira Edu aumenta la deuda y lo paga RM. El trato del 27: abrir un minuto entero desde la silla salda la deuda de una vez.
+- **Sin laboratorio.** La app mide a todo el pueblo como un libro de tandas. Ibarra vino por Marcos. Nora es la 0388, la exenta. Pablo y Leyre se borraron de miedo.
+- **Bruno** es diabético tipo 1 (sensor de glucosa, pastillas y zumo). En el clímax tiene una bajada y Edu trae glucosa.
+- **Tomás no muere.** Prestar envejece y se lleva los recuerdos. En el libro I vive sin memoria de los últimos cincuenta años («¿Y tú de quién eres, criatura?»). No hay entierro: los siete se reúnen en la relojería.
+- **La marca de Edu** es un trozo blanco en la cola de la ceja derecha (pelos en el cap. 10, un tercio de ceja en el 20). Lleva el gorro calado hasta las cejas.
+- **Pendiente de imagen:** la portada y algunas cabeceras muestran el mechón en el pelo, y la cabecera 29 muestra un entierro.
