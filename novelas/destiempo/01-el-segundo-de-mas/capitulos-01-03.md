@@ -42,9 +42,9 @@ Antes de que llegara el profesor, el gimnasio era otro sitio. Lucía y dos de su
 
 Y en el grupo de clase, que vibraba en treinta bolsillos, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Dieciocho votos. Yo no había votado. Lo había visto, que es peor. La tutora ya había pedido dos veces por el grupo que lo dejaran. Lo dejaron, y abrieron otro grupo sin ella.
 
-Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Por cómo juego, me tocaba ir el último. Bruno es bajito y ancho, con pecas hasta en los pómulos, el pelo rubio rojizo de punta aunque se lo moje cada mañana y unas gafas de pasta azul que se sube con el nudillo.
+Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Por cómo juego, me tocaba ir el último. Bruno es bajito y ancho, con pecas hasta en los pómulos, el pelo rubio rojizo de punta aunque se lo moje cada mañana y unas gafas de pasta azul que se sube con el nudillo. Es diabético desde los siete años. Lleva en la parte de atrás del brazo un sensor de glucosa, un disco blanco del tamaño de una moneda de dos euros que le manda el número al móvil, y el móvil le pita cuando le baja. En el bolsillo izquierdo lleva siempre una cajita de pastillas de glucosa y un zumo pequeño, como otros llevan una medalla.
 
-«Tú tranqui, Edu», me susurró mientras se colocaba el inhalador en el bolsillo izquierdo, como hacía siempre, como otros llevan una medalla. «Te quedas atrás, haces como que corres y ya está».
+«Tú tranqui, Edu», me susurró después de echarle un vistazo al número, como hacía siempre antes de correr. «Te quedas atrás, haces como que corres y ya está».
 
 Esa era mi táctica desde tercero de primaria. Quedarme atrás, hacer como que corría y jugar con las matrículas.
 
@@ -76,7 +76,7 @@ Y pensé, con una calma rarísima: *Me va a dar en la nariz. Y si me da en la na
 
 Di un paso a la izquierda.
 
-Fue el paso más fácil de mi vida. Quizá porque no tuve que apresurarme: tuve todo el tiempo que quise para decidir dónde poner el pie, cómo girar el hombro, cuánto separar la cabeza. El balón pasó junto a mi oreja, tan cerca que noté su aire frío. Se llevó un mechón de pelo. No le di importancia.
+Fue el paso más fácil de mi vida. Quizá porque no tuve que apresurarme: tuve todo el tiempo que quise para decidir dónde poner el pie, cómo girar el hombro, cuánto separar la cabeza. El balón pasó junto a mi oreja, tan cerca que noté su aire frío. Me levantó el flequillo. No le di importancia.
 
 Entonces miré alrededor.
 
@@ -144,11 +144,11 @@ Me miró. Vi que dudaba, y que le dolía dudar. «Vale», dijo al final. «Esta 
 
 No me gustó cómo dijo «pienso».
 
-No contesté. Tenía la boca seca. Y en el bolsillo del pantalón, donde Bruno lleva el inhalador y yo llevaba algo mucho más viejo, notaba una vibración muy leve, un cosquilleo contra la pierna.
+No contesté. Tenía la boca seca. Y en el bolsillo del pantalón, donde Bruno lleva la cajita de glucosa y yo llevaba algo mucho más viejo, notaba una vibración muy leve, un cosquilleo contra la pierna.
 
 Saqué el reloj de mi abuelo.
 
-Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes, como Bruno su inhalador. Lo había abierto una sola vez, aquella noche, y no había vuelto a levantar la tapa. No hacía falta: estaba parado, y yo lo sabía.
+Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes, como Bruno su zumo pequeño. Lo había abierto una sola vez, aquella noche, y no había vuelto a levantar la tapa. No hacía falta: estaba parado, y yo lo sabía.
 
 Lo abrí.
 
@@ -372,7 +372,7 @@ Allí estaba el director, que parecía un globo con corbata. Estaban dos técnic
 
 «Hola a todos. Me llamo Elena Ibarra», dijo. «Soy psicóloga y vengo a quedarme unas semanas con vosotros. Lo que hago no da miedo: charlamos, jugamos, os escucho. Eso es todo».
 
-Mientras hablaba, los dos técnicos del polo azul recorrieron las filas repartiendo pulseras negras, finas como una goma de pelo, con una pantalla del tamaño de una uña. «Pulso», decían. «Para que veáis cómo estáis. Se sincroniza con la aplicación Bienestar+ y ya está». En dos minutos el salón de actos era una competición. Dani se puso tres y gritó que tenía ciento cuarenta, que era una máquina. Bruno ya estaba intentando abrir la suya con la uña, con la lengua fuera, para ver qué llevaba dentro.
+Mientras hablaba, los dos técnicos del polo azul recorrieron las filas repartiendo pulseras negras, finas como una goma de pelo, con una pantalla del tamaño de una uña. «Pulso», decían. «Para que veáis cómo estáis. Se sincroniza con la aplicación Bienestar+ y ya está». En dos minutos el salón de actos era una competición. Dani se puso tres y gritó que tenía ciento cuarenta, que era una máquina. Bruno ya estaba intentando abrir la suya con la uña, con la lengua fuera, para ver qué llevaba dentro. «A mí me mide un bicho desde los siete años», me dijo, tocándose el sensor por encima de la manga. «La pulsera es aficionada».
 
 Yo me abroché la mía mientras contaba las sillas de la fila, sin darme cuenta, como siempre. La pantalla marcó 78. Después 0. Después una palabra que no entendí: SIN SEÑAL.
 
@@ -384,7 +384,7 @@ Recorrió la sala con los ojos mientras hablaba. Pasó por los de primero, los d
 
 Y se detuvo en mí.
 
-Fue una mirada de las que se quedan un segundo de más, justo un segundo, y que dicen que alguien acaba de encontrar lo que buscaba.
+Fue una mirada de las que se quedan un segundo de más, justo un segundo, y que dicen que alguien acaba de encontrar algo que no esperaba.
 
 Sonrió con la boca cerrada.
 

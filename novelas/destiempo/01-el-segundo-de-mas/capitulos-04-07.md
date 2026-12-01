@@ -506,7 +506,7 @@ El vídeo duraba seis segundos y tenía once mil cuatrocientas vistas. A media m
 
 Me temblaban los dedos. Me los metí en los bolsillos y cerré la mano alrededor del reloj, frío, quieto.
 
-Bruno estaba en la puerta del instituto, apoyado en la pared, con ojeras de no haber dormido y el pelo de punta sin mojar, sin ni siquiera intentarlo. Llevaba el inhalador en la mano en vez de en el bolsillo izquierdo. Lo apretaba como una piedra.
+Bruno estaba en la puerta del instituto, apoyado en la pared, con ojeras de no haber dormido y el pelo de punta sin mojar, sin ni siquiera intentarlo. Llevaba la cajita de las pastillas de glucosa en la mano en vez de en el bolsillo izquierdo. La apretaba como una piedra.
 
 «Edu, déjame...».
 
@@ -518,7 +518,7 @@ Se subió las gafas con el nudillo. Le vi abrir la boca para decir lo que traía
 
 No supe qué contestar.
 
-«Estaba en mi cuarto», siguió, mirando el inhalador. «En el salón mis padres no se hablaban, que era lo de siempre, y yo tenía en el móvil un vídeo que sabía que se iba a ver. Te mandé el perdón antes de darle. Antes, ¿entiendes? Ya sabía que estaba mal y le di igual». Se le quebró la voz. «Porque por una vez alguien me iba a mirar a mí».
+«Estaba en mi cuarto», siguió, mirando la cajita. «En el salón mis padres no se hablaban, que era lo de siempre, y yo tenía en el móvil un vídeo que sabía que se iba a ver. Te mandé el perdón antes de darle. Antes, ¿entiendes? Ya sabía que estaba mal y le di igual». Se le quebró la voz. «Porque por una vez alguien me iba a mirar a mí».
 
 Quise gritarle. Noté la rabia subir desde el estómago, y supe que si abría la boca le iba a decir cosas que no se pueden recoger después. Pero vi sus ojos. Y en los ojos de Bruno, debajo del susto, había algo que reconocí enseguida, porque lo veo en el espejo todas las mañanas: una vergüenza enorme de querer que alguien te mire.
 
