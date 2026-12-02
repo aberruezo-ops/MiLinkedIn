@@ -1,6 +1,6 @@
 # Parrilla LinkedIn
 
-Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 1 dic 2026, 8:35. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
+Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 2 dic 2026, 8:30. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
 
 Cómo se llama cada pieza (regla del 15 nov 2026): tipo, un punto y el título tal como lo leerá la gente, por ejemplo «Artículo · La bola negra: quién decide quién cabe». La fecha va en su columna. Los códigos internos del cuaderno (AR3, B11, C4...) no se usan en esta página; la equivalencia está en la tabla de abajo.
 
@@ -8,11 +8,10 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es martes 1 dic. A las 8:30 sale el post de los pilotos que no escalan (programado en Publora, con vídeo y primer comentario con la fuente). El post del jueves 3 dic te lo presento mañana a las 8:47. Esta semana no hay artículo; el siguiente es el lunes 7 dic. El B21 del jueves 26 salió (confirmado en LinkedIn).
+Hoy es miércoles 2 dic. El post de los pilotos salió ayer a las 8:30 (publicado en Publora, con vídeo y primer comentario con la fuente). A las 8:47 te presento el del jueves 3 dic. Esta semana no hay artículo; el siguiente es el lunes 7 dic.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
-| Mar 1 dic | Post · Un piloto que sale bien no demuestra que el despliegue saldrá bien | Tecnología | programado | Sale hoy a las 8:30 con vídeo de 48 s y primer comentario con la fuente. Tú envías a mano el mensaje a tu red | [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-12-01-C16.md) · [Vídeo](https://media.publora.com/videos/1796074525672-anim-explica-C16.mp4) |
 | Jue 3 dic | Post · El ángulo áureo | El orden | idea | La rutina del miércoles 2 a las 8:47 te presenta el borrador | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Lun 7 dic | Artículo · El conocimiento que vive en los equipos | Conocimiento | por redactar | La rutina del jueves 3 dic lo redacta. Lo pegas tú a mano | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 8 dic | Post · Personas (por concretar) | Personas | idea | Por concretar el lunes 7 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
@@ -57,6 +56,7 @@ En el banco, sin fecha: B19 (volumen o conversión), B20 (el marco al que le fal
 | Lun 23 nov | Artículo · Diagnóstico antes que solución | [Artículo en LinkedIn](https://www.linkedin.com/pulse/diagn%C3%B3stico-antes-que-soluci%C3%B3n-la-puerta-por-pasa-berruezo-m%C3%A1rquez-qdige/) · [Texto del artículo](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/articulos/05-diagnostico-antes-que-solucion-para-pegar.md) · [Notas del borrador](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/articulos/05-diagnostico-antes-que-solucion.md) · [Post de presentación](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-11-23-AR5-post.md) · [Portada](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/imagenes/portada-articulo-05.png) · [Vídeo](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/imagenes/anim-articulo-05.mp4) |
 | Mar 24 nov | Post · Quién enseña lo que la tarea enseñaba | [En LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7530906818252836864) · [Texto del post](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-11-24-B24.md) · [Vídeo](https://media.publora.com/videos/1795506300223-anim-infografia-B24.mp4) |
 | Mié 25 nov | Post comunidad · El liderazgo empieza donde termina el ego | [En LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7531257886098980864) · [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-11-11-C11.md) · [Vídeo](https://media.publora.com/videos/1795506570030-anim-comunidad-C11b.mp4) |
+| Mar 1 dic | Post · Un piloto que sale bien no demuestra que el despliegue saldrá bien | [En LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533432233408385024) · [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-12-01-C16.md) · [Vídeo](https://media.publora.com/videos/1796074525672-anim-explica-C16.mp4) |
 
 Las métricas por pieza están en 12-metricas.md (las actualiza la rutina del jueves).
 
@@ -64,15 +64,15 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov y 9 nov, con s
 
 ## Cupo de Publora
 
-Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 8 dic.
+Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 9 dic.
 
-A 1 dic, Publora cuenta 1 post usado de 15 (el de hoy) y 1 programado de 3. Quedan 14. Previstos sin programar: el del jueves 3 dic. Faltan: 0. Comentarios de hoy: 2 de 5 publicados más el primer comentario del post de hoy.
+A 2 dic, Publora cuenta 1 post usado de 15 (el de ayer, publicado) y 0 programados de 3. Quedan 14. Previstos sin programar: el del jueves 3 dic. Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
-1. Hoy sale el post de los pilotos (programado a las 8:30). Envía a mano el mensaje a 10 o 15 contactos cuando salga (texto en posts/2026-12-01-C16.md)
+1. El post de los pilotos salió ayer a las 8:30. Si aún no lo has hecho, envía a mano el mensaje a 10 o 15 contactos (texto en posts/2026-12-01-C16.md)
 2. Comentario a Jaime Bárcenas: dio un error temporal y no se sabe si se publicó. Mira en su post si aparece el tuyo; si no, dime y lo reintento o lo pegas tú. Falta también la reacción APPRECIATION
-3. Post del jueves 3 dic (el orden): te lo presento mañana, miércoles, a las 8:47. Cupo de diciembre: 14 de 15 libres
+3. Post del jueves 3 dic (el orden): te lo presento hoy, miércoles, a las 8:47. Cupo de diciembre: 14 de 15 libres
 4. Estrategia de alcance (A24, 27 nov): desde el lunes 30 hay artículo quincenal (7 dic, 21 dic), dos posts a la semana (martes y jueves), sin miércoles de pregunta ni cierre de viernes. El 17 dic se evalúa. Nada que decidir salvo que quieras cambiar algo antes
 5. Comentarios en posts ajenos: del 19 al 24 nov se han publicado veintiuno con tus recomendaciones (el 24: Fairen, Zurek, Tayar y Moya). El de Jorge García lo publicaste tú a mano. Mira si responden y decide si contestas a mano
 6. Parrilla: confirma si ya se ven los enlaces de Material en la página tras la corrección del 19 nov. Si no, dime qué pestaña miras

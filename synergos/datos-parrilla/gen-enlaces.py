@@ -38,7 +38,7 @@ SYN = {
  '2026-11-24': [l('En LinkedIn', LI('urn:li:ugcPost:7530906818252836864')), l('Texto del post', G('posts/2026-11-24-B24.md')), l('Vídeo', PM('videos/1795506300223-anim-infografia-B24.mp4'))],
  '2026-11-25': [l('En LinkedIn', LI('urn:li:ugcPost:7531257886098980864')), l('Texto', G('posts/2026-11-11-C11.md')), l('Tarjeta', G('imagenes/tarjeta-comunidad-C11.png')), l('Vídeo', G('imagenes/anim-comunidad-C11b.mp4'))],
  '2026-11-26': [l('En LinkedIn', LI('urn:li:ugcPost:7531626481656205312')), l('Texto', G('posts/2026-11-26-B21.md')), l('Vídeo', G('imagenes/anim-infografia-B21.mp4'))],
- '2026-12-01': [l('Texto', G('posts/2026-12-01-C16.md')), l('Vídeo', PM('videos/1796074525672-anim-explica-C16.mp4'))],
+ '2026-12-01': [l('En LinkedIn', LI('urn:li:ugcPost:7533432233408385024')), l('Texto', G('posts/2026-12-01-C16.md')), l('Vídeo', PM('videos/1796074525672-anim-explica-C16.mp4'))],
  '2026-11-27': [l('Regla del cierre semanal', G('README.md')), l('Plantilla de vídeo', G('imagenes/anim-resumen-semana-V3.html'))],
 }
 PERFIL = {'p4': [l('Cabecera', G('imagenes/cabecera.png')), l('Avatar', G('imagenes/avatar.png'))]}

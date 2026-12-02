@@ -540,9 +540,13 @@
   "tipo": "Post",
   "pieza": "mar 1 dic · Post · Un piloto que sale bien no demuestra que el despliegue saldrá bien",
   "pilar": "Tecnología",
-  "estado": "programado",
-  "falta": "Sale hoy a las 8:30 con vídeo de 48 s y primer comentario con la fuente. Tú envías a mano el mensaje a tu red",
+  "estado": "publicado",
+  "falta": "",
   "enlaces": [
+   {
+    "t": "En LinkedIn",
+    "u": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533432233408385024"
+   },
    {
     "t": "Texto",
     "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-12-01-C16.md"
@@ -559,7 +563,7 @@
   "pieza": "jue 3 dic · Post · El ángulo áureo",
   "pilar": "El orden",
   "estado": "idea",
-  "falta": "La rutina del miércoles 2 a las 8:47 te presenta el borrador",
+  "falta": "Te presento el borrador hoy, miércoles 2, a las 8:47",
   "enlaces": [
    {
     "t": "Banco y calendario de posts",
