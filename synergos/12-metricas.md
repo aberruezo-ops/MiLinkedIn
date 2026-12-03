@@ -37,3 +37,12 @@ Medido el 16 nov 2026 con Apify (la medición del jueves 12 falló por autentica
 | 20 nov | V3 cierre de semana | comunidad | sin dato (sale el 20 nov a las 8:30) | sin dato | sin dato |
 
 Medido el 19 nov 2026 por la tarde con Apify. El único comentario que devuelve cada post es el primero de Alejandro con el enlace del artículo, que no cuenta. Reacciones de B23 y C4: salieron esa mañana y el B23 tenía horas. El actor de búsqueda devolvió además dos publicaciones de otros autores, que no son piezas propias y no se cuentan. Lectura: el B11 fue la pieza con más reacciones (tres), y ninguna de las cuatro tuvo comentarios de terceros, frente a uno en AR4 y tres la semana del AR2. No se puede concluir nada del formato ni del pilar con esas cifras; sí que esta semana no hubo conversación propia que recoger, y por eso el cierre V3 no resume comentarios ajenos (A17).
+
+## Semana del 30 nov al 4 dic 2026 (primera semana de A24, sin artículo)
+
+| Fecha | Pieza | Tipo | Reacciones | Comentarios de terceros | Compartidos | Mensajes a la red |
+|---|---|---|---|---|---|---|
+| 1 dic | C16 ¿cuántos pilotos has visto escalar? | opinión con pregunta fácil | 0 | 0 | 0 | sin dato (pendiente de confirmar con Alejandro) |
+| 3 dic | B10 ángulo áureo | opinión | no publicado (Alejandro decide no publicar esta semana) | - | - | - |
+
+Medido el 3 dic 2026 por la tarde con Apify, dos días después de salir. El único comentario es el primero de Alejandro con la fuente, que no cuenta. Lectura: una sola pieza esta semana y 0 reacciones y 0 comentarios de terceros, frente a la línea base de 0 a 3 reacciones por pieza. Con una pieza y dos días de vida no se puede concluir nada sobre el gancho de opinión ni sobre la pregunta fácil; el dato que falta es si se enviaron los mensajes a la red, porque sin ellos esta semana no prueba el punto 6 de A24. La evaluación completa es el 17 dic.
