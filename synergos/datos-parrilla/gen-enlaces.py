@@ -55,7 +55,8 @@ def cv_empleo(empresa):
 HESTIA = {
  'h1': [l('En LinkedIn', LI('urn:li:share:7521118645364744192')), l('Foto', PM('images/1793007342092-hestia-thalassa-salon-li-2026-10-1.jpg'))],
  'h2': [l('En LinkedIn', LI('urn:li:ugcPost:7522930580859187201')), l('Vídeo', PM('videos/1793394758998-elige-tu-hestia-li-2026-11-1.mp4'))],
- 'h3': [l('En LinkedIn', LI('urn:li:ugcPost:7525467226112638976')), l('Foto 1', PM('images/1793396706924-hestia-mar-salon-1-li-2026-11-2.jpg')), l('Foto 2', PM('images/1793396781912-hestia-mar-salon-2-li-2026-11-2.jpg')), l('Foto 3', PM('images/1793396784607-hestia-mar-salon-3-li-2026-11-2.jpg'))]}
+ 'h3': [l('En LinkedIn', LI('urn:li:ugcPost:7525467226112638976')), l('Foto 1', PM('images/1793396706924-hestia-mar-salon-1-li-2026-11-2.jpg')), l('Foto 2', PM('images/1793396781912-hestia-mar-salon-2-li-2026-11-2.jpg')), l('Foto 3', PM('images/1793396784607-hestia-mar-salon-3-li-2026-11-2.jpg'))],
+ 'h4': [l('En LinkedIn', LI('urn:li:share:7533976898469650433')), l('Foto', PM('images/1796240042806-li-2026-12-1.jpg'))]}
 def aplica(fich, fn):
     d = json.load(open(fich, encoding='utf-8'))
     for r in d: r['enlaces'] = fn(r)
