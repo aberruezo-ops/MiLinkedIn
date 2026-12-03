@@ -8,11 +8,11 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es jueves 3 dic. El post del ángulo áureo tiene borrador y vídeo de 39 s desde el 2 dic, pero sin tu aprobación no está programado, así que no sale a las 8:30. Esta semana no hay artículo; el siguiente es el lunes 7 dic, y la rutina de las 9:13 lo redacta hoy.
+Hoy es jueves 3 dic. Esta semana no publicas (decisión del 3 dic): el borrador del ángulo áureo y su vídeo quedan guardados. Esta semana no hay artículo; el siguiente es el lunes 7 dic.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
-| Jue 3 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | Borrador y vídeo de 39 s listos. Dime «aprobado» y lo programo; sin eso no sale | [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/posts/2026-12-03-B10.md) · [Vídeo](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/imagenes/anim-explica-B10.mp4) |
+| Jue 3 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | Esta semana no publicas. Borrador y vídeo guardados; propuesta: jueves 10 dic | [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/posts/2026-12-03-B10.md) · [Vídeo](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/imagenes/anim-explica-B10.mp4) |
 | Lun 7 dic | Artículo · El conocimiento que vive en los equipos | Conocimiento | por redactar | La rutina del jueves 3 dic lo redacta. Lo pegas tú a mano | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 8 dic | Post · Personas (por concretar) | Personas | idea | Por concretar el lunes 7 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Jue 10 dic | Post · El orden (por concretar) | El orden | idea | Por concretar el miércoles 9 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
@@ -66,13 +66,13 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov y 2 dic
 
 Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 10 dic.
 
-A 3 dic, Publora cuenta 2 posts usados de 15 (el de Synergós del 1 dic y el de Hestía del 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 10 dic. Previstos sin programar: el del jueves 3 dic. Faltan: 0.
+A 3 dic, Publora cuenta 2 posts usados de 15 (el de Synergós del 1 dic y el de Hestía del 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 10 dic. Previstos sin programar: ninguno esta semana (no publicas). Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
 1. El post de los pilotos salió ayer a las 8:30. Si aún no lo has hecho, envía a mano el mensaje a 10 o 15 contactos (texto en posts/2026-12-01-C16.md)
 2. Comentario a Jaime Bárcenas: dio un error temporal y no se sabe si se publicó. Mira en su post si aparece el tuyo; si no, dime y lo reintento o lo pegas tú. Falta también la reacción APPRECIATION
-3. Post de hoy, jueves 3 dic (ángulo áureo): borrador y vídeo listos desde el 2 dic, sin aprobar y sin programar. Dime «aprobado» y lo programo (hoy a las 8:30 si llegamos, o mañana). Cupo de diciembre: 13 de 15 libres
+3. Esta semana no publicas (3 dic). El borrador del ángulo áureo y su vídeo quedan guardados; propuesta: jueves 10 dic. Dime si lo mueves ahí o prefieres otro tema. Cupo de diciembre: 13 de 15 libres
 4. Estrategia de alcance (A24, 27 nov): desde el lunes 30 hay artículo quincenal (7 dic, 21 dic), dos posts a la semana (martes y jueves), sin miércoles de pregunta ni cierre de viernes. El 17 dic se evalúa. Nada que decidir salvo que quieras cambiar algo antes
 5. Comentarios en posts ajenos: del 19 al 24 nov se han publicado veintiuno con tus recomendaciones (el 24: Fairen, Zurek, Tayar y Moya). El de Jorge García lo publicaste tú a mano. Mira si responden y decide si contestas a mano
 6. Parrilla: confirma si ya se ven los enlaces de Material en la página tras la corrección del 19 nov. Si no, dime qué pestaña miras
