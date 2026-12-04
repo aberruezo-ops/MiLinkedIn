@@ -563,25 +563,37 @@
   "pieza": "jue 3 dic · Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo)",
   "pilar": "El orden",
   "estado": "por decidir",
-  "falta": "Esta semana no publicas: el borrador y el vídeo quedan guardados. Candidato a jueves 10 dic (el orden) si lo confirmas",
+  "falta": "Esta semana no publicas: el borrador y el vídeo quedan guardados. Propuesta: jueves 10 dic",
   "enlaces": [
    {
-    "t": "Banco y calendario de posts",
-    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md"
+    "t": "Texto",
+    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/posts/2026-12-03-B10.md"
+   },
+   {
+    "t": "Vídeo",
+    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/imagenes/anim-explica-B10.mp4"
    }
   ]
  },
  {
   "fecha": "2026-12-07",
   "tipo": "Artículo",
-  "pieza": "lun 7 dic · Artículo · El conocimiento que vive en los equipos",
+  "pieza": "lun 7 dic · Artículo · Lo que sabe un equipo no está en ninguna de las personas que lo forman",
   "pilar": "Conocimiento",
-  "estado": "por redactar",
-  "falta": "La rutina del jueves 3 dic lo redacta. Lo pegas tú a mano",
+  "estado": "por decidir",
+  "falta": "Redactado el 3 dic (1.044 palabras, con portada y vídeo). Léelo y dime si lo apruebas; lo pegas tú a mano el lunes",
   "enlaces": [
    {
-    "t": "Banco y calendario de posts",
-    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md"
+    "t": "Texto del artículo",
+    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/articulos/06-el-conocimiento-que-vive-en-los-equipos.md"
+   },
+   {
+    "t": "Portada",
+    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/imagenes/portada-articulo-06.png"
+   },
+   {
+    "t": "Vídeo",
+    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/imagenes/anim-articulo-06.mp4"
    }
   ]
  },
@@ -602,10 +614,10 @@
  {
   "fecha": "2026-12-10",
   "tipo": "Post",
-  "pieza": "jue 10 dic · Post · El orden (por concretar)",
+  "pieza": "jue 10 dic · Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo)",
   "pilar": "El orden",
-  "estado": "idea",
-  "falta": "Por concretar el miércoles 9. El ángulo áureo (borrador ya hecho) es el candidato",
+  "estado": "por decidir",
+  "falta": "Propuesta: pasar aquí el borrador ya hecho (texto y vídeo). Dime si lo apruebas",
   "enlaces": [
    {
     "t": "Banco y calendario de posts",

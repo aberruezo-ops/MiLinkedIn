@@ -1,6 +1,6 @@
 # Parrilla LinkedIn
 
-Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 3 dic 2026, 8:35. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
+Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 4 dic 2026, 9:30. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
 
 Cómo se llama cada pieza (regla del 15 nov 2026): tipo, un punto y el título tal como lo leerá la gente, por ejemplo «Artículo · La bola negra: quién decide quién cabe». La fecha va en su columna. Los códigos internos del cuaderno (AR3, B11, C4...) no se usan en esta página; la equivalencia está en la tabla de abajo.
 
@@ -8,14 +8,14 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es jueves 3 dic. Esta semana no publicas (decisión del 3 dic): el borrador del ángulo áureo y su vídeo quedan guardados. Esta semana no hay artículo; el siguiente es el lunes 7 dic.
+Hoy es viernes 4 dic. Esta semana no has publicado más que el post del martes 1 dic; el borrador del ángulo áureo y su vídeo siguen guardados. El artículo del lunes 7 dic ya está redactado y espera tu visto bueno.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
 | Jue 3 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | Esta semana no publicas. Borrador y vídeo guardados; propuesta: jueves 10 dic | [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/posts/2026-12-03-B10.md) · [Vídeo](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/imagenes/anim-explica-B10.mp4) |
-| Lun 7 dic | Artículo · El conocimiento que vive en los equipos | Conocimiento | por redactar | La rutina del jueves 3 dic lo redacta. Lo pegas tú a mano | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Lun 7 dic | Artículo · Lo que sabe un equipo no está en ninguna de las personas que lo forman | Conocimiento | por decidir | Redactado el 3 dic (1.044 palabras, con portada y vídeo). Léelo y dime si lo apruebas; lo pegas tú a mano el lunes | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 8 dic | Post · Personas (por concretar) | Personas | idea | Por concretar el lunes 7 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
-| Jue 10 dic | Post · El orden (por concretar) | El orden | idea | Por concretar el miércoles 9 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Jue 10 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | Propuesta: pasar aquí el borrador ya hecho. Dime si lo apruebas | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 15 dic | Post · Minas de carbón y pilotos de IA | Conocimiento | idea | Semana sin artículo | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Jue 17 dic | Post · El orden (por concretar) | El orden | idea | Ese día, a las 17:41, balance de tres semanas de la estrategia de alcance | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Lun 21 dic | Artículo · Lo que preguntasteis | Personas | idea | Por concretar con las preguntas reales de las semanas anteriores | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
@@ -64,9 +64,9 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov y 2 dic
 
 ## Cupo de Publora
 
-Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 10 dic.
+Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 11 dic.
 
-A 3 dic, Publora cuenta 2 posts usados de 15 (el de Synergós del 1 dic y el de Hestía del 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 10 dic. Previstos sin programar: ninguno esta semana (no publicas). Faltan: 0.
+A 4 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 11 dic. Previstos sin programar: 2 (martes 8 y jueves 10), a la espera de tu aprobación. Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
