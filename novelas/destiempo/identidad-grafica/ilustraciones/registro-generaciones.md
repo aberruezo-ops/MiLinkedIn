@@ -142,3 +142,5 @@ Aurelio deja el traje gris (pana verde, llave de compuerta, manos mojadas, huell
 | cabeceras/cap-28.png | 9bfab1a9-b217-4c21-bc6c-23ce77bbfb6d | Callejón: Tomás frente a Aurelio, los tres contando detrás del coche sin ruedas. Retoque de 25357780 (Nora con pelo liso). |
 
 20 créditos. Pendiente menor: en 20 y 26 la piel de Nora sale algo clara por la luz cálida.
+
+| caras/edu-retrato-v9-ceja.png | 7c92db16-48ee-4e71-983b-b0637b76aaaf | Retrato con la ceja derecha blanca en lugar del mechón, basado en el v8 (parecido suave). 2 créditos. |
