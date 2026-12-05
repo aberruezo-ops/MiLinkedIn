@@ -8,11 +8,10 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es viernes 4 dic. Esta semana no has publicado más que el post del martes 1 dic; el borrador del ángulo áureo y su vídeo siguen guardados. El artículo del lunes 7 dic ya está redactado y espera tu visto bueno.
+Hoy es sábado 5 dic. Esta semana no has publicado más que el post del martes 1 dic; el borrador del ángulo áureo y su vídeo siguen guardados. El artículo del lunes 7 dic ya está redactado y espera tu visto bueno.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
-| Jue 3 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | Esta semana no publicas. Borrador y vídeo guardados; propuesta: jueves 10 dic | [Texto](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/posts/2026-12-03-B10.md) · [Vídeo](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/festive-faraday-y2xcnp/synergos/imagenes/anim-explica-B10.mp4) |
 | Lun 7 dic | Artículo · Lo que sabe un equipo no está en ninguna de las personas que lo forman | Conocimiento | por decidir | Redactado el 3 dic (1.044 palabras, con portada y vídeo). Léelo y dime si lo apruebas; lo pegas tú a mano el lunes | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 8 dic | Post · Personas (por concretar) | Personas | idea | Por concretar el lunes 7 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Jue 10 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | Propuesta: pasar aquí el borrador ya hecho. Dime si lo apruebas | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
@@ -64,9 +63,9 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov y 2 dic
 
 ## Cupo de Publora
 
-Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 11 dic.
+Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 12 dic.
 
-A 4 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 11 dic. Previstos sin programar: 2 (martes 8 y jueves 10), a la espera de tu aprobación. Faltan: 0.
+A 5 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 12 dic. Previstos sin programar: 2 (martes 8 y jueves 10), a la espera de tu aprobación. Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
