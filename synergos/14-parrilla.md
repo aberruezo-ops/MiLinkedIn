@@ -8,7 +8,7 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es sábado 5 dic. Esta semana no has publicado más que el post del martes 1 dic; el borrador del ángulo áureo y su vídeo siguen guardados. El artículo del lunes 7 dic ya está redactado y espera tu visto bueno.
+Hoy es domingo 6 dic. Esta semana no has publicado más que el post del martes 1 dic; el borrador del ángulo áureo y su vídeo siguen guardados. El artículo del lunes 7 dic ya está redactado y espera tu visto bueno.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
@@ -63,9 +63,9 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov y 2 dic
 
 ## Cupo de Publora
 
-Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 12 dic.
+Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 13 dic.
 
-A 5 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 12 dic. Previstos sin programar: 2 (martes 8 y jueves 10), a la espera de tu aprobación. Faltan: 0.
+A 6 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 13 dic. Previstos sin programar: 2 (martes 8 y jueves 10), a la espera de tu aprobación. Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
