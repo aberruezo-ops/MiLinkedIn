@@ -8,16 +8,16 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es lunes 7 dic. Esta semana no has publicado más que el post del martes 1 dic; el borrador del ángulo áureo y su vídeo siguen guardados. El artículo del lunes 7 dic ya está redactado y espera tu visto bueno.
+Hoy es lunes 7 dic. Desde hoy tus posts y artículos están en pausa hasta enero. Siguen activos los comentarios en posts ajenos, las respuestas y este parte. Quedan guardados el artículo AR6, el post B25 y el B10, con sus vídeos.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
-| Lun 7 dic | Artículo · Lo que sabe un equipo no está en ninguna de las personas que lo forman | Conocimiento | por decidir | Redactado el 3 dic (1.044 palabras, con portada y vídeo). Léelo y dime si lo apruebas; lo pegas tú a mano el lunes | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
-| Mar 8 dic | Post · Personas (por concretar) | Personas | idea | Por concretar el lunes 7 | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
-| Jue 10 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | Propuesta: pasar aquí el borrador ya hecho. Dime si lo apruebas | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
-| Mar 15 dic | Post · Minas de carbón y pilotos de IA | Conocimiento | idea | Semana sin artículo | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
-| Jue 17 dic | Post · El orden (por concretar) | El orden | idea | Ese día, a las 17:41, balance de tres semanas de la estrategia de alcance | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
-| Lun 21 dic | Artículo · Lo que preguntasteis | Personas | idea | Por concretar con las preguntas reales de las semanas anteriores | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Lun 7 dic | Artículo · Lo que sabe un equipo no está en ninguna de las personas que lo forman | Conocimiento | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Mar 8 dic | Post · Pedir adopción de IA mientras se calcula la plantilla (B25) | Personas | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Jue 10 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Mar 15 dic | Post · Minas de carbón y pilotos de IA | Conocimiento | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Jue 17 dic | Post · El orden (por concretar) | El orden | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
+| Lun 21 dic | Artículo · Lo que preguntasteis | Personas | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 
 ## Semanas siguientes (vuelta 2, artículo quincenal)
 
