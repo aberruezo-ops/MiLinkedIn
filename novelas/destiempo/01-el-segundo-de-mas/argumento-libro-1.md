@@ -47,8 +47,8 @@ Este documento manda sobre resumen.md, esquema.md y las fichas de originalidad a
 13. **Después.** Tomás vive sin recordar. Los siete se reúnen en la relojería con el tiempo parado: es el último rato que el abuelo les guardó. En el banco del cerro, Nora confiesa que se acercó a Edu buscando a sus amigos. Bruno recupera la grabación de los doce minutos: Edu estuvo con su padre.
 14. **Gancho.** Sin Tomás, los siete empiezan a soltarse. Los geranios de Pilar se quedan blancos como la cal y el calero se posa en su tejado. A Pilar le quedan horas.
 
-## Pendiente de decidir
+## Decisiones de la segunda vuelta
 
-- Si el cuaderno de Raúl lleva dibujos de las criaturas (ayuda a presentarlas sin lección).
-- Qué hace exactamente la silla del sótano en la gran elección.
-- Si Pablo y Leyre, los amigos de Nora, se nombran ya en el libro I o se dejan para el II.
+- **El cuaderno de Raúl lleva dibujos** de los quizases, el calero y los légamos, con notas de naturalista. Así se presentan las criaturas sin lección.
+- **La silla del sótano.** Está debajo del trozo de campana de 1518, la campana de la gran elección. Quien se sienta, toca la campana y para el tiempo no ve el segundo siguiente: ve todas las versiones de Vera desde 1518, superpuestas. Si elige una, Vera queda fija en ella para siempre y todo lo demás se disuelve: la Vera del cerro, Marcos, su padre, y también los légamos, que es lo que quiere Aurelio. Lo que Aurelio calla es el precio: el apagón de quien elige es total. Se queda al otro lado para siempre, como el único que no fue. Ibarra no lo sabe. Edu lo descubre en el sótano cuando la campana, al vibrar, le enseña un segundo a su padre diciéndole que no abra, y Marcos, junto a la máquina, niega con la cabeza: «Corred».
+- **Pablo y Leyre,** los amigos de Nora, no se nombran en el libro I. Nora solo dice que vino buscando «a dos amigos». Se guardan para el II.
