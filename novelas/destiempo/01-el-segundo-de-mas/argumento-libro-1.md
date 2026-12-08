@@ -9,7 +9,7 @@ Este documento manda sobre resumen.md, esquema.md y las fichas de originalidad a
 - **Un solo precio: el apagón.** Cada vez que Edu elige, cae unos minutos al otro lado, entre los que no fueron, y al volver no recuerda nada. Los doce minutos del vaso de leche los pasó allí con su padre, y por eso existe la grabación del final. La ceja blanca es solo la marca que le queda. Fuera el código RM.
 - **Aurelio solo puede elegir sobre su propia vida.** Edu puede elegir sobre todo lo que le rodea. Por eso Aurelio le necesita.
 - **Fuera los del auricular.** Su papel de amenaza física lo hacen los légamos.
-- **La app de Bienestar+** es una herramienta humana de Ibarra. Solo detecta los segundos parados en el pueblo (la pulsera registra un hueco). No tiene voz ni mente, y el libro habla mucho menos de ella. Fuera el Partidor.
+- **Fuera la app de Bienestar+, las pulseras y el Partidor.** El calero hace de chivato: aparece donde Edu acaba de elegir, y así le encuentra Aurelio. Bruno descubre las versiones pasando fotograma a fotograma el vídeo del balón. Ibarra es la orientadora nueva, colocada por Aurelio, sin programa.
 - **Bestiario del libro I:** el calero, los quizases y los légamos. Los cuajados de la geoda y el galgo de la trece quedan para el II.
 - **Se mantienen:** Vera, el terremoto de 1518, la campanada trece, la geoda de Pulpí, el abuelo que olvida en lugar de morir, Bruno diabético y la ceja blanca.
 
@@ -32,9 +32,9 @@ Este documento manda sobre resumen.md, esquema.md y las fichas de originalidad a
 
 ## La cadena del libro I
 
-1. **El balón.** Edu usa el don por primera vez en Educación Física. La pulsera de la app registra el hueco.
+1. **El balón.** Edu usa el don por primera vez en Educación Física. Poco después, un pájaro blanco en la ventana del gimnasio.
 2. **El vaso de leche.** Esa noche le vuelve a pasar y pierde doce minutos. La silla de su padre aparece tibia. Desde la ventana de enfrente le mira Nora.
-3. **Ibarra le localiza** por los huecos de la pulsera y se lo cuenta a Aurelio.
+3. **El calero le delata.** Aurelio ve dónde se posa, e Ibarra, la orientadora nueva, se acerca a Edu.
 4. **Aurelio aparece en la relojería.** Tomás le conoce y le tiene miedo.
 5. **Edu empieza a ver.** Los quizases sobre la gente, Marcos en el charco de la fregona, los objetos mojados del levante. Prueba el don y aprende el precio. Le sale la ceja blanca. Se venga de Dani con las lentejas.
 6. **El cuaderno de su padre.** Está dentro del reloj del Sindicato de Riegos. Edu entiende qué es Vera y qué hizo Aurelio en 1518: eligió la versión del pueblo que se salvaba y dejó enterrada la otra, la Vera del cerro con su gente.
