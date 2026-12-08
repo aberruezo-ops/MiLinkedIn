@@ -8,11 +8,10 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es lunes 7 dic. Desde hoy tus posts y artículos están en pausa hasta enero. Siguen activos los comentarios en posts ajenos, las respuestas y este parte. Quedan guardados el artículo AR6, el post B25 y el B10, con sus vídeos.
+Hoy es martes 8 dic. Desde el 7 dic tus posts y artículos están en pausa hasta enero. Siguen activos los comentarios en posts ajenos, las respuestas y este parte. Quedan guardados el artículo AR6, el post B25 y el B10, con sus vídeos.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
-| Lun 7 dic | Artículo · Lo que sabe un equipo no está en ninguna de las personas que lo forman | Conocimiento | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 8 dic | Post · Pedir adopción de IA mientras se calcula la plantilla (B25) | Personas | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Jue 10 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 15 dic | Post · Minas de carbón y pilotos de IA | Conocimiento | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
@@ -63,9 +62,9 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov y 2 dic
 
 ## Cupo de Publora
 
-Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 14 dic.
+Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 15 dic.
 
-A 7 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 14 dic. Previstos sin programar: 2 (martes 8 y jueves 10), a la espera de tu aprobación. Faltan: 0.
+A 8 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 15 dic. Previstos sin programar: 0 (tus posts y artículos están en pausa hasta enero). Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
