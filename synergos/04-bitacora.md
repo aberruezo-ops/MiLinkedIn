@@ -310,3 +310,7 @@ Registro cronológico de cómo evoluciona la idea. Entradas breves: qué se disc
 - 7 dic 2026: Alejandro decide que sus posts y artículos propios esperan a enero. Pausadas las rutinas de redacción de posts (lunes y miércoles) y del artículo (jueves); siguen comentarios en posts ajenos, respuestas a comentarios, parte de la mañana y métricas. Parrilla y decisiones actualizadas (parrilla v24, decisiones v27). Quedan guardados AR6, B25 y B10 con sus vídeos. Pendiente en enero: fijar fechas y reanudar las rutinas.
 - 8 dic 2026 (00:05 UTC): publicada con Publora la respuesta anidada a Javier Martinez Aldanondo, pendiente por el límite diario. Queda la de Nacho Bellosta a las 00:08 UTC.
 - 8 dic 2026 (00:08 UTC): publicada con Publora la respuesta anidada a Nacho Bellosta. Con esto quedan publicadas las cuatro respuestas pedidas el 7 dic (Olave, Cabrera, Aldanondo, Bellosta).
+
+## 8 dic 2026, comentarios de las 7:50
+
+Rutina de comentarios: búsqueda de 24 h floja (poca tracción y mucho contenido promocional o latinoamericano); se completó con los referentes fijos y la búsqueda semanal. Alejandro dijo "publícalos tú": publicados por Publora los tres comentarios recomendados (variante a) con su reacción: Aldanondo (INTEREST), Antonio González Torres (APPRECIATION) y Hermelinda López (LIKE). Con las dos réplicas de las 00:05 y 00:08 UTC, el cupo de comentarios de hoy queda agotado (5 de 5). Consultó además una infografía de gobernanza de IA de una cuenta que vende certificaciones: se valoró que aporta poco y no se comentó.
