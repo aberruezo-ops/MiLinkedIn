@@ -1,0 +1,83 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1350px;background:#F4F6F6;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+</style></head><body>
+<canvas id="c" width="1080" height="1350"></canvas>
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const INK='#1F1D1A',GREEN='#2C6D3F',LIGHT='#8FC9A0',GREY='#C3CBCA',TERRA='#B5512A',ALB='#C89A2A',MUTED='#56606A',BG='#F4F6F6';
+const logo=new Image(); logo.src='logo-synergos.svg';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3), lerp=(a,b,t)=>a+(b-a)*t;
+const back=x=>{x=clamp(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+function mix(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));const A=p(a),B=p(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(',')+')'}
+let seed=11; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+function person(x,y,u,body,o={}){
+  const bob=o.bob||0,arms=o.arms||0,slump=o.slump||0,al=o.alpha==null?1:o.alpha,t=o.t||0,lw=Math.max(2,5.2*u);
+  ctx.save(); ctx.globalAlpha=al; ctx.translate(x,y-(bob?Math.abs(Math.sin(t*5+(o.ph||0)))*9*u*bob:0));
+  ctx.rotate(0.1*slump); ctx.lineCap='round'; ctx.lineJoin='round'; ctx.strokeStyle=body; ctx.fillStyle=body;
+  // piernas
+  ctx.lineWidth=lw; ctx.beginPath(); ctx.moveTo(-7*u,-30*u); ctx.lineTo(-9*u,0); ctx.moveTo(7*u,-30*u); ctx.lineTo(9*u,0); ctx.stroke();
+  // torso
+  ctx.beginPath(); ctx.moveTo(-12*u,-66*u); ctx.lineTo(12*u,-66*u); ctx.lineTo(10*u,-28*u); ctx.lineTo(-10*u,-28*u); ctx.closePath(); ctx.fill();
+  // brazos
+  const ay=lerp(-24*u,-96*u,arms), ax=lerp(18*u,26*u,arms); ctx.beginPath(); ctx.moveTo(-12*u,-62*u); ctx.lineTo(-ax,-62*u-(arms>0?0:0)+ (ay+62*u)); ctx.moveTo(12*u,-62*u); ctx.lineTo(ax,-62*u+(ay+62*u)); ctx.stroke();
+  // cabeza
+  ctx.fillStyle=INK; ctx.beginPath(); ctx.arc(0,-82*u+slump*7*u,13*u,0,7); ctx.fill();
+  if(o.smile&&u>0.8){ctx.strokeStyle=BG;ctx.lineWidth=2.4*u;ctx.beginPath();ctx.arc(0,-80*u,6*u,0.15*Math.PI,0.85*Math.PI);ctx.stroke()}
+  ctx.restore();
+}
+function txt(t,x,y,size,color,font,al=1,align='left',weight=''){ctx.globalAlpha=al;ctx.fillStyle=color;ctx.font=`${weight} ${size}px '${font}'`;ctx.textAlign=align;ctx.fillText(t,x,y);ctx.globalAlpha=1}
+function rr(x,y,w,h,r,fill,stroke,lw){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||2;ctx.stroke()}}
+function star(x,y,r,col,a,rot){ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.globalAlpha=a;ctx.fillStyle=col;ctx.beginPath();for(let k=0;k<8;k++){const rad=k%2?r*0.35:r;const ang=k*Math.PI/4;ctx.lineTo(rad*Math.cos(ang),rad*Math.sin(ang))}ctx.closePath();ctx.fill();ctx.restore()}
+let t=0;
+function header(kick,h1,h2,t0,t1,c2){const a=clamp(Math.min((t-t0)/0.45,(t1-t)/0.35)); if(a<=0)return; const dy=(1-ease((t-t0)/0.5))*16;
+  txt(kick.toUpperCase(),90,112+dy,26,GREEN,'DejaVu Sans',a); txt(h1,90,204+dy,66,INK,'DejaVu Serif',a); if(h2) txt(h2,90,284+dy,66,c2||GREEN,'DejaVu Serif',a)}
+
+const T1=2.6,T2=11.0,T3=21.0,T4=27.5; window.TOTAL=32.0; window.FPS=30;
+const SEM=[['Objeto A',-3,GREEN,'VERDE','a tiempo'],['Objeto B',12,ALB,'AMARILLO','1 a 21 días'],['Objeto C',34,'#922B21','ROJO','más de 21']];
+function dateCol(label,val,x,y,al){txt(label,x,y,28,MUTED,'DejaVu Sans',al);txt(val,x,y+54,50,INK,'DejaVu Serif',al)}
+function light(x,y,active,al){rr(x,y,120,330,30,'#2a2623');
+  [['#922B21',0],['#D68910',1],['#145A32',2]].forEach(([c,i])=>{const on=active===i;ctx.globalAlpha=al*(on?1:0.18);ctx.fillStyle=c;ctx.beginPath();ctx.arc(x+60,y+55+i*110,38,0,7);ctx.fill();ctx.globalAlpha=1})}
+function brand2(lt){const k=Math.min(1,lt/1.4),shown=Math.floor(700*(1-Math.pow(1-k,2)));
+  const GA=137.50776405*Math.PI/180,Nn_=700,cx=870,cy=1130,R=330,c=R/Math.sqrt(Nn_);
+  const col=n=>n<Nn_*0.62?mix(INK,GREEN,Math.min(1,n/Nn_*1.6)):mix(GREEN,'#7CC090',(n/Nn_-0.62)/0.38);
+  const a2=(180-137.5)*Math.PI/180,Nv=[-Math.sin(a2),-Math.cos(a2)],hh=R*0.64;
+  for(let n=1;n<=shown;n++){const r=c*Math.sqrt(n),th=n*GA,x=cx+r*Math.cos(th),y=cy+r*Math.sin(th);if(((x-cx)*Nv[0]+(y-cy)*Nv[1])>hh)continue;ctx.globalAlpha=0.9;ctx.fillStyle=col(n);ctx.beginPath();ctx.arc(x,y,c*(0.40+0.10*Math.sqrt(n/Nn_)),0,7);ctx.fill()}
+  ctx.globalAlpha=ease((lt-0.5)/0.6);const w=760,h=w*(logo.naturalHeight/logo.naturalWidth||0.25);ctx.drawImage(logo,160,425,w,h);
+  const e=ease((lt-1.0)/0.6);txt('Crecer a la vez.',540,705+(1-e)*14,46,GREEN,'DejaVu Serif',e,'center');ctx.globalAlpha=1}
+window.renderFrame=function(tt){t=tt;ctx.clearRect(0,0,1080,1350);ctx.fillStyle=BG;ctx.fillRect(0,0,1080,1350);
+  ctx.fillStyle=GREEN;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(320,0);ctx.arcTo(320,36,284,36,36);ctx.lineTo(0,36);ctx.fill();
+  if(t<T1){const a=ease(t/0.5)*clamp((T1-t)/0.3);
+    txt('Un semáforo',90,400,92,INK,'DejaVu Serif',a);txt('que no se discute.',90,508,92,GREEN,'DejaVu Serif',a);
+    txt('Una regla, tres colores.',90,650,46,MUTED,'DejaVu Sans',clamp((t-0.9)/0.4)*clamp((T1-t)/0.3));
+    light(480,780,-1,a);return}
+  if(t>=T4){brand2(t-T4);return}
+  if(t<T2){header('La regla','Dos fechas','y una resta.',T1,T2);
+    const lt=t-T1,a=ease((lt-0.8)/0.5);
+    rr(90,420,900,300,22,'#fff','#C9D0CF',3);
+    dateCol('Fin previsto de la entrega','12 mar',140,500,a);
+    const b=ease((lt-2.2)/0.5);dateCol('Límite de consumo','28 feb',580,500,b);
+    const c=ease((lt-4.4)/0.6);
+    if(c>0){txt('12 mar - 28 feb = 12 días',540,820,56,TERRA,'DejaVu Serif',c,'center');
+      txt('Lo que llega tarde para quien lo espera.',540,890,32,MUTED,'DejaVu Sans',c,'center')}
+    const d=ease((lt-6.2)/0.6);if(d>0){light(480,960,1,d);txt('Amarillo',540,1340,0.01,INK,'DejaVu Sans',0)}
+    return}
+  if(t<T3){header('Los tres colores','Sin opinión,','solo días.',T2,T3,TERRA);
+    const lt=t-T2;
+    SEM.forEach((s,i)=>{const e=ease((lt-0.8-i*2.2)/0.6);if(e<=0)return;const y=440+i*230;
+      ctx.globalAlpha=e;rr(90,y,900,190,22,'#fff',s[2],5);
+      ctx.globalAlpha=1;txt(s[0],130,y+66,40,INK,'DejaVu Serif',e);
+      txt((s[1]<=0?'':'+')+s[1]+' días',130,y+132,52,s[2],'DejaVu Serif',e);
+      ctx.globalAlpha=e;ctx.fillStyle=s[2];ctx.beginPath();ctx.arc(640,y+95,42,0,7);ctx.fill();ctx.globalAlpha=1;
+      txt(s[3],720,y+88,34,s[2],'DejaVu Sans',e,'left','bold');txt(s[4],720,y+134,26,MUTED,'DejaVu Sans',e)});
+    return}
+  header('Y sin fecha','Si falta el dato,','se dice.',T3,T4,TERRA);
+  const lt=t-T3,a=ease((lt-0.8)/0.6);
+  ctx.globalAlpha=a;rr(90,430,900,230,22,'#fff','#BDC3C7',5);ctx.globalAlpha=1;
+  txt('Objeto D',130,500,40,INK,'DejaVu Serif',a);txt('sin fecha prevista',130,570,46,'#5D6D7E','DejaVu Serif',a);
+  ctx.globalAlpha=a;ctx.fillStyle='#BDC3C7';ctx.beginPath();ctx.arc(840,545,46,0,7);ctx.fill();ctx.globalAlpha=1;
+  txt('SIN DATOS',540,780,60,'#5D6D7E','DejaVu Serif',ease((lt-2.0)/0.6),'center');
+  txt('Un hueco visible vale más',540,880,36,INK,'DejaVu Sans',ease((lt-3.6)/0.6),'center');
+  txt('que un verde inventado.',540,934,36,GREEN,'DejaVu Sans',ease((lt-4.2)/0.6),'center');
+};
+</script></body></html>
