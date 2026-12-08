@@ -661,6 +661,8 @@ El lunes mi madre me llevó al centro de salud. La médica, una mujer joven que 
 
 Hubo un silencio pequeño, de esos que solo se notan si eres hijo de alguien. La médica pidió una analítica por si acaso y dijo «crecimiento», «estrés», «a esta edad pasan cosas». Cuando le enseñé los pelos blancos de la ceja, se rio con cariño y me dijo que a ella le salió la primera cana a los catorce y que con doce años no se envejece. Mi madre no se rio. En el coche puso la radio. Sonaba Estopa, y ella, que canta Estopa a voces hasta en los semáforos, la apagó antes del estribillo.
 
+Nos paramos en el quiosco de la plaza a por el periódico, que mi madre solo compra cuando no quiere hablar. La señora del quiosco le dio el cambio y las monedas le bailaron en la palma antes de caer en la de mi madre. A la señora del quiosco le tiembla la mano los lunes. Solo los lunes. Los martes la tiene quieta como una cuchara. Llevo dos años fijándome y todavía no sé por qué. Ese día le dije «gracias» mirándola a la cara, y ella se me quedó mirando a mí, un poco sorprendida, como si se le hubiera olvidado que tenía cara.
+
 El martes por la tarde subió mi abuelo con un táper de caldo.
 
 Mi abuelo no entra nunca en casa. Vive en el piso de abajo, el que compartía con mi padre, y aunque sube cada mañana a ver a la señora Pilar, en nuestra puerta solo llama en Nochebuena y en mi cumpleaños. Cuando le vi en la puerta de mi cuarto, con el táper envuelto en un paño de cocina y las gafas de lupa colgando del cuello, supe que mi madre se lo había contado.
@@ -679,7 +681,7 @@ Me lo subió con mucho tiento, como se levanta la tapa de un reloj que no se con
 
 En cuanto cruzó el umbral, el reloj de mi mesilla se calló a media vuelta.
 
-Esa noche llegó la pregunta de Bienestar+.
+Esa noche abrí la libreta roja por las páginas del laboratorio.
 
 > Hola, Edu. ¿Has descansado mejor hoy? El sábado tu actividad nocturna fue inusual: estuviste despierto hasta las 3:12 y tu frecuencia cardíaca bajó a niveles poco habituales. Queremos asegurarnos de que estás bien.
 > ○ Estoy bien
@@ -690,13 +692,13 @@ Yo no le había contado a nadie a qué hora me había dormido. Ni lo sabía yo. 
 
 Nora me había escrito dos veces desde su cuadrado gris. *estás bien?* el lunes. *edu* el martes, solo eso, mi nombre en minúsculas. Las dos las dejé en visto. No sabía qué contarle sin contárselo todo.
 
-El miércoles volví al instituto con el gorro hasta las cejas. En un instituto nadie pregunta por un gorro. Bruno y yo seguíamos sin hablarnos: él se quedaba muy interesado en su taquilla cuando yo pasaba, y yo me interesaba muchísimo en mis zapatos. Al bajar de Inglés me crucé con Nora en el pasillo. Venía pegada a la pared, con los auriculares puestos, y pensé que pasaría de largo, que me lo merecía. Pero se paró delante de mí y se quitó un auricular. Me miró el gorro, luego la cara, luego otra vez el gorro.
+El miércoles volví al instituto con el gorro hasta las cejas. En un instituto nadie pregunta por un gorro. Bruno y yo seguíamos sin hablarnos: él se quedaba muy interesado en su taquilla cuando yo pasaba, y yo me interesaba muchísimo en mis zapatos. Al bajar de Inglés me crucé con Nora en el pasillo. Venía pegada a la pared, con los cascos puestos, y pensé que pasaría de largo, que me lo merecía. Pero se paró delante de mí y se bajó un casco de la oreja. Me miró el gorro, luego la cara, luego otra vez el gorro.
 
 «Te has hecho algo».
 
 «Estuve malo. Un virus».
 
-«Ya». Tenía los ojos un poco desenfocados. «Estás de otro color, Edu. Más gris. Como una foto que se ha quedado al sol». Bajó la voz. «¿Te lo has hecho tú? ¿Adrede?».
+«Ya». Se tocó los cascos. «Contigo se me calla todo, pero hoy no del todo. Detrás de ti hay un montón de ruidos nuevos, Edu. Como si se hubieran quedado llorando muchos críos en muchos cuartos». Bajó la voz. «¿Te lo has hecho tú? ¿Adrede?».
 
 «No». Me salió muy rápido, y era verdad. «Estaba midiendo. Quería saber cuánto cuesta. Se me fue de las manos».
 
@@ -714,7 +716,7 @@ Me ardían las orejas de rabia. Pero lo oí, y se me quedó dentro como un torni
 
 «Eso no es prometer».
 
-Pero ya sonaba el timbre. Se puso el auricular y se fue pasillo arriba esquivando mochilas, y yo me quedé con la sensación de que me había leído entero y no me iba a contar lo que había leído.
+Pero ya sonaba el timbre. Se subió el casco y se fue pasillo arriba esquivando mochilas, y yo me quedé con la sensación de que me había leído entero y no me iba a contar lo que había leído.
 
 En el recreo me fui al rincón de la escalera de atrás, junto a la puerta del gimnasio, para no tener que estar con nadie. Me quedé quieto con el bocadillo en la mano, mirando un charco que había dejado la fregona de la limpiadora, y una hormiga que cargaba una miga como una mudanza. El agua estaba tan quieta que en ella se veía la escalera entera, la barandilla verde, el trozo de cielo del ventanal.
 
@@ -764,25 +766,23 @@ Dani estaba de pie en el pasillo entre las mesas, con la bandeja en la mano, con
 
 Se rio media mesa. Se rio la de al lado. Alguien grabó. Hugo dio una palmada en la mesa de la risa. Mi padre no hablaba así. Mi padre tenía la voz grave y se reía tan alto que la gente se giraba en los bares, y Dani lo estaba borrando delante de todo el comedor con dos pasitos y una muñeca floja.
 
-Noté el calor subirme por el cuello. Y noté, debajo, la puerta.
+Noté el calor subirme por el cuello. Y noté, debajo, las capas.
 
-No estaba asustado. Esa es la parte que menos me gusta contar. Estaba tranquilo, más que en toda la semana. Cogí aire contando cuatro. Lo solté contando seis. El picaporte estaba ahí, tibio, a un palmo de la mano, y esta vez sabía exactamente cuánto quería abrir. Lo había abierto por un estuche, por una papelera y por un balón. Era la primera vez que lo abría contra alguien.
+No estaba asustado. Esa es la parte que menos me gusta contar. Estaba tranquilo, más que en toda la semana. Cogí aire contando cuatro. Lo solté contando seis. Las capas estaban ahí, finas, debajo del ruido del comedor, y esta vez sabía exactamente cuánto rato quería tenerlas abiertas. Había elegido por un estuche, por una papelera, por un balón y por un vaso de agua. Era la primera vez que elegía contra alguien.
 
 Tres. Ni uno más. Me había costado una noche en el suelo del baño aprender cuánto cuesta un tres.
 
-Giré.
+Tiré.
 
 El comedor se quedó parado, metido en un tarro de luz de ámbar viejo, tibia y quieta. El chorro de una jarra colgaba entre el pico y el vaso como un hilo de vidrio. Hugo, con la boca abierta en mitad de la carcajada. Dani, a mitad de pasito, con una pierna en el aire y la bandeja sujeta solo con tres dedos.
 
-Me levanté. Uno.
+Y encima de Dani, transparentes, las versiones. En una terminaba el pasito y la bandeja seguía en su mano, y él seguía con lo de Íñigo y el helado. En otra se le escurría la bandeja hacia delante y el plato se estrellaba contra el suelo, lejos de él. En la tercera, la más fina, la que casi no estaba, la bandeja daba media vuelta hacia su lado.
 
-Anduve hasta él. Dos.
+Uno. Me quedé mirándola.
 
-Le puse un dedo debajo del borde de la bandeja, en el lado de su pecho, y empujé hacia arriba. Muy poco. Lo justo para que el peso de las lentejas hiciera el resto en cuanto el mundo volviera. Volví a mi silla, me senté y cogí la cuchara.
+Dos. No me hacía falta tanto rato. Lo tuve por gusto, para verla bien.
 
-Tres.
-
-Clic.
+Tres. La elegí.
 
 El ruido volvió de golpe. La bandeja de Dani dio media vuelta en el aire, como una tortilla, y le cayó entera en el pecho: el plato de lentejas, el chorizo, el pan y el yogur de fresa, que reventó contra la camiseta del equipo. Dani se quedó con los brazos abiertos, chorreando caldo marrón hasta las zapatillas. Una lenteja se le había quedado pegada en la ceja.
 
@@ -790,11 +790,11 @@ Hubo un segundo de silencio del normal.
 
 Y entonces se rio todo el comedor.
 
-No una mesa. Todo. Hugo el primero, que era de los suyos. Lucía, doblada. Los de segundo, de pie en las sillas para ver mejor. Hasta una de las cocineras se tapó la boca con el trapo. Alguien gritó «¡el Roca se ha meado lentejas!», y ya no hubo manera de parar. Dani miraba a todas partes buscando a quién pegar, y no había nadie, porque yo estaba en la otra punta, en la mesa del fondo, comiéndome las lentejas con el gorro puesto. Era la primera vez en cuatro años que toda mi clase se reía a la vez y no era de mí.
+No una mesa. Todo. Hugo el primero, que era de los suyos. Lucía, doblada. Los de segundo, de pie en las sillas para ver mejor. Hasta una de las cocineras se tapó la boca con el trapo. Alguien gritó «¡el Roca se ha meado lentejas!», y ya no hubo manera de parar. Dani miraba a todas partes buscando a quién pegar, y no había nadie, porque yo estaba en la otra punta, en la mesa del fondo, comiéndome las lentejas con el gorro puesto. Era la primera vez en cuatro años que toda mi clase se reía junta y no era de mí.
 
 Bueno, toda no. En la mesa de los de Tecnología, Bruno no se reía. Tenía el tenedor en el aire y no miraba a Dani. Me miraba a mí. Bajé la vista a mi plato antes de que me pillara mirándole.
 
-Me gustó. Me gustó muchísimo. Me gustó la lenteja en la ceja y el yogur rosa y su cara buscando, y me gustó que, durante un rato, el pasillo largo fuera de otro.
+Me gustó. Me gustó muchísimo. Me gustó la lenteja en la ceja y el yogur rosa y su cara buscando, y me gustó que, durante un rato, el pasillo largo fuera de otro.\n\nEn la ventana del comedor, por fuera, pegado al cristal que había justo detrás de mi silla, había un pájaro blanco. A un metro. Masticaba de lado. No me giré a mirarlo. Lo vi en el reflejo de la jarra, y seguí comiendo.
 
 Terminé el plato. Dejé la bandeja en su sitio, salí andando y, en cuanto doblé la esquina, eché a correr hacia el baño de chicos. Me encerré en el último váter, eché el pestillo y me senté en el suelo con la espalda contra la puerta. Llegué justo.
 
@@ -828,7 +828,7 @@ Se me cerró la garganta. «Perdona. Lo del patio. Lo de la app de tres euros».
 
 «Sigo enfadado, ¿eh?». Se encogió de hombros. «Pero contigo. Llevo una semana y pico enfadado yo solo en mi cuarto y es un rollo. Enfadado contigo, por lo menos, tengo con quién hablar».
 
-Una sombra se nos puso delante. Nora, con los auriculares al cuello y la mochila colgando de un hombro.
+Una sombra se nos puso delante. Nora, con los cascos al cuello y la mochila colgando de un hombro.
 
 «Delante de todo el comedor», me dijo. «Te dije que delante de la gente no».
 
