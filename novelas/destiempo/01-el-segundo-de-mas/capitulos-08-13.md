@@ -497,11 +497,11 @@ Me dije que era cansancio. Me había levantado a las siete y me había reído m�
 
 El sábado por la noche, solo en mi habitación, con un cronómetro de móvil y una libreta de pastas rojas, me puse a averiguar cuánto cuesta lo que hacía. Se me ocurrió que nadie me había dicho que lo hiciera, y también que nadie me iba a decir que parase.
 
-Mi libreta se llamaba CUADERNO DE LABORATORIO (nº 1), con letras de rotulador, y en la primera página había escrito: *Hipótesis: la puerta se puede abrir sin miedo.* Debajo, con otra letra: *Preguntas: 1) ¿cuánto cuesta? 2) ¿se puede controlar? 3) ¿a quién más le pasa?*
+Por detrás de la libreta roja, a continuación de la tabla del pájaro, había empezado otra cosa. Se llamaba CUADERNO DE LABORATORIO (nº 1), con letras de rotulador, y en la primera página había escrito: *Hipótesis: se puede parar sin miedo.* Debajo, con otra letra: *Preguntas: 1) ¿cuánto cuesta? 2) ¿se puede controlar? 3) ¿a quién más le pasa?*
 
 La tercera, la que no tenía respuesta, era la que más me dolía. En todo el mundo, hasta donde yo sabía, no había una sola persona a la que le pasara lo mismo que a mí.
 
-Había una cuarta que no escribí, porque la llevaba encima desde el lunes por la noche. Si iba a buscar a mi padre, tenía que saber cuánto me costaba cada paso.
+Había una cuarta que no escribí. Si yo podía elegir el segundo siguiente, a lo mejor, aguantándolo mucho, se podía elegir otro. Uno de hace tres años. La escalera, la mañana, su mano en mi hombro, la frase. Una versión en la que me callaba, o en la que le dejaba darme el beso y ya está. Lo pensé una vez, entero, sentado en la cama, y me dio tanto miedo lo mucho que lo quería que cerré la libreta y me fui a lavar los dientes, aunque ya me los había lavado.
 
 Y lo había buscado. Toda la tarde.
 
@@ -521,9 +521,9 @@ Lo que de verdad merece la pena ver es lo que hace la gente.
 
 A la duodécima, todo el mundo se calla. Los de las terrazas dejan el vaso en la mesa. La pareja que discute en la esquina deja de discutir. El de los kebabs apaga la plancha. Los chavales de los patinetes paran con un pie en el suelo. Y se quedan así, quietos, mirando a ninguna parte, esperando la que sobra.
 
-Esa noche, mientras esperaba con todos, noté la puerta.
+Esa noche, mientras esperaba con todos, noté las capas.
 
-Sin miedo, sin nada. Como si la decimotercera campanada fuera una puerta que el pueblo entero abría una vez por semana sin saberlo, y yo fuera el único que se daba cuenta de que estaba abierta.
+Sin miedo, sin nada. La plaza entera tenía otra plaza encima, y otra, finas como papel cebolla, igual que en la calle Mayor con don Nicanor. Como si la decimotercera campanada fuera una costura que el pueblo entero abría una vez por semana sin saberlo, y yo fuera el único que se daba cuenta de que se veía el forro.
 
 ¡Dong!, sonó la trece, grave, muy larga, desde debajo de los pies.
 
@@ -535,19 +535,17 @@ Yo me quedé con la mano abierta y el corazón a mil. Esa noche, en la cama, esc
 
 Mi madre estaba de guardia. Mi abuelo, abajo, con la radio puesta. En el patio de luces, la señora Pilar regaba sus geranios, que florecían a la luz de la farola con ese rosa fosforito que tienen solo por la noche. Cerré la ventana.
 
-Me senté en el suelo, con la espalda contra la cama y el reloj de bolsillo sobre las rodillas. Respiré como me había enseñado la doctora Ibarra: cuatro dentro, seis fuera. Al tercer aire, entre un latido y otro, noté el picaporte. Redondo, como el de la puerta de la tienda, y sin nadie al otro lado.
+Me senté en el suelo, con la espalda contra la cama y el reloj de bolsillo sobre las rodillas. El método era sencillo, porque los buenos experimentos son sencillos. Una moneda de un euro, lanzada al aire. Parar justo cuando estuviera arriba. Aguantar parado un número exacto de segundos, contados en voz alta. Elegir. Apuntar.
 
-Giré.
+Respiré como me había enseñado la doctora Ibarra: cuatro dentro, seis fuera. Al tercer aire lancé la moneda, y entre un latido y otro noté las capas, y tiré de ellas hacia mí.
 
-El ruido se fue, el aire se hizo espeso, el latido me llenó los oídos. Pero esta vez era distinto, porque no había miedo, ni un susto antes, ni nadie mirando. Era un silencio limpio, como entrar en una habitación recién barrida. Miré el cronómetro del móvil: los números cambiaban despacísimo. Vi la décima de segundo estirarse como un chicle. Me levanté sin esfuerzo, anduve hasta la ventana, volví. Conté en voz alta, y mi voz salió lenta, grave, como la de un disco puesto a una velocidad equivocada:
+El ruido se fue, el aire se hizo espeso, el latido me llenó los oídos. Pero esta vez era distinto, porque no había miedo, ni un susto antes, ni nadie mirando. Era un silencio limpio, como entrar en una habitación recién barrida. La moneda estaba colgada a la altura de mis ojos, y debajo, transparentes, caían las otras: una de cara, una de cruz, una que rodaba debajo de la cama. Miré el cronómetro del móvil: los números cambiaban despacísimo. Vi la décima de segundo estirarse como un chicle. Conté en voz alta, y mi voz salió lenta, grave, como la de un disco puesto a una velocidad equivocada:
 
 «Un...».
 
-Y cerré la puerta.
+Y elegí la cruz.
 
-Clic.
-
-El ruido volvió. Me quedé de pie con el móvil en la mano. Había pasado un segundo.
+El ruido volvió. La moneda cayó en la alfombra, de cruz. Había pasado un segundo.
 
 Miré la pantalla. Eran las 23:40. Anoté en la libreta: *Prueba 1. 1 segundo. Hora de salida: 23:40.* Esperé. No pasó nada. Estaba contento. Casi me reí.
 
@@ -561,7 +559,7 @@ Debería haberlo dejado ahí. Lo sé. Ahora lo sé. Pero tenía doce años y una
 
 *Prueba 2. Dos segundos.*
 
-Esperé las 23:50. Giré. Conté: «Un... dos...». Cerré. Apagón.
+Esperé las 23:50. Moneda. Paré. Conté: «Un... dos...». Cara. Apagón.
 
 Volví en mí con los dientes apretados y el suelo en la cara. Miré el móvil: 23:54. Cuatro minutos.
 
@@ -571,6 +569,8 @@ Me quedé mirando los números. 1, 2. 1, 4.
 
 *Dos al cuadrado*, pensé.
 
+Y sin querer, porque la cabeza se me va sola a las cuentas, hice la otra. Si para volver a la escalera hiciera falta aguantar parado un segundo por cada segundo que había pasado desde aquella mañana, eso eran tres años. Tres años son noventa y cuatro millones seiscientos ocho mil segundos, sin contar bisiestos. Al cuadrado sale un número de dieciséis cifras. En minutos de apagón, unos diecisiete mil millones de años. El universo tiene trece mil ochocientos millones. Me reí solo, en el suelo, una risa fea. Después pensé que nadie había dicho que hubiera que hacerlo así. A lo mejor había atajos. No lo apunté.
+
 Tuve una idea muy clara y muy mala: podía comprobar la hipótesis. Si salía 3 segundos, serían 9 minutos. Si salían 6...
 
 *No hagas eso*, dijo una voz en mi cabeza, que se parecía bastante a la de mi abuelo.
@@ -579,7 +579,7 @@ Pero la libreta estaba abierta, la hipótesis necesitaba datos, y a mí me pica 
 
 *Prueba 3. Tres segundos. 00:05.*
 
-Giré. Esta vez, dentro del silencio, me fijé en las cosas. En lo que hace el mundo cuando yo me salgo de él. El polvo de la lámpara se había quedado colgado en el aire, cada mota en su sitio, como estrellas en un planetario. La cortina estaba a medio ondear, con una curva que no se deshacía. En el patio, el chorro de la regadera de la señora Pilar era un hilo de cristal tieso entre el pico y los geranios.
+Moneda. Paré. Esta vez, dentro del silencio, me fijé en las cosas. En lo que hace el mundo cuando yo me salgo de él. El polvo de la lámpara se había quedado colgado en el aire, cada mota en su sitio, como estrellas en un planetario. La cortina estaba a medio ondear, con una curva que no se deshacía. En el patio, el chorro de la regadera de la señora Pilar era un hilo de cristal tieso entre el pico y los geranios.
 
 Y en el cristal de la ventana, que de noche hace de espejo, me vi a mí, sentado en el suelo con el móvil.
 
@@ -591,9 +591,11 @@ Me giré.
 
 La habitación estaba vacía. Mi cama, mi silla, mi mochila tirada.
 
-«Uno... dos... tres...», conté, con la voz de disco lento, mirando el sitio vacío donde no había nadie. Y cerré la puerta.
+«Uno... dos... tres...», conté, con la voz de disco lento, mirando el sitio vacío donde no había nadie. Y elegí, sin mirar cuál.
 
 Apagón. Desperté a las 00:14. Nueve minutos, justo. Me pitaban los oídos con un pitido agudo, de tele vieja, y tenía las yemas de los diez dedos arrugadas hasta la segunda falange, y me temblaban las piernas. En el cristal de la ventana solo estaba yo, blanco como la pared. Me dije que había sido el reflejo de la puerta del armario. Me lo dije varias veces. La puerta del armario estaba cerrada.
+
+Por fuera de la ventana, en el alféizar, a un palmo del cristal, había un pájaro blanco. Grande, de cal, con las escamas agrietadas. No tenía ojos, y me miraba igual. Masticaba de lado, tranquilo, algo que yo no veía. Me quedé quieto hasta que se fue, y no se fue. Bajé la persiana.
 
 *Prueba 4. Cuatro segundos. 00:20.* Apagón. A las 00:36. Dieciséis minutos. Vomité en la papelera. Cuando me lavé la cara, en el espejo empañado había dos letras marcadas con un dedo: *NO*. Las borré con la manga. Me dije que las habría escrito yo, sin darme cuenta.
 
@@ -603,7 +605,7 @@ Lo que quiero decir es que una persona normal habría parado. Mi problema es que
 
 No recuerdo la 5.
 
-No recuerdo la 6. Lo sé porque la libreta, cuando la encontré al día siguiente, tenía una línea escrita con una letra que parecía de otra persona: *Prueba 6. Seis segundos. 36 minutos.* Y, debajo, con un temblor enorme: *NO MÁS.*
+No recuerdo la 6. Lo sé porque la libreta, cuando la encontré al día siguiente, tenía una línea escrita con una letra que parecía de otra persona, pequeña y recta, con un seis como de máquina de escribir: *Prueba 6. Seis segundos. 36 minutos.* Y, debajo, con un temblor enorme: *NO MÁS.*
 
 Lo siguiente que recuerdo es una luz muy blanca y un olor a jabón de hospital.
 

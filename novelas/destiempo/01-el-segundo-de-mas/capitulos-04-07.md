@@ -112,7 +112,7 @@ Detrás de mí oí caer algo pequeño encima del banco. La pinza de punta fina. 
 
 «Pasaba por la calle», le dijo el hombre a mi abuelo, con la misma voz de dar las buenas tardes, «y he visto que tenías visita en el toldo. Hacía mucho que no se posaba uno en tu casa, Tomás. Desde el setenta y uno, ¿no?».
 
-Mi abuelo no contestó. Se había levantado del taburete, y eso a él le cuesta, y se había puesto entre el hombre y yo sin que pareciera que se ponía, solo dando un paso para dejar la lupa en el mostrador. Le vi la mano apoyada en el cristal. Le temblaba. Era la mano que mueve tornillos que yo no vería ni con gafas de bucear, y le temblaba como a la señora del quiosco los lunes.
+Mi abuelo no contestó. Se había levantado del taburete, y eso a él le cuesta, y se había puesto entre el hombre y yo sin que pareciera que se ponía, solo dando un paso para dejar la lupa en el mostrador. Le vi la mano apoyada en el cristal. Le temblaba. Era la mano que mueve tornillos invisibles, y le temblaba como a la señora del quiosco los lunes.
 
 «Venía a que me miraran un reloj», siguió el hombre. Se llevó la mano a la llave y la acarició con el pulgar, sin ninguna prisa. Sonrió. «Qué despiste. No tengo».
 
@@ -538,7 +538,7 @@ Apagué el móvil. Lo metí en el cajón, debajo de los calcetines desparejados,
 
 Dormí fatal.
 
-Por la mañana pasé por el quiosco de la plaza a por un chicle de fresa, que es lo que compro los lunes para tener algo en la boca en Matemáticas. La señora Encarna me dio el cambio, y la mano le temblaba al dejarme las monedas en la palma, como todos los lunes. Los martes ya no le tiembla. Nunca he sabido qué le pasa los domingos, y nunca se lo he preguntado, pero los lunes cuento las monedas delante de ella una a una, para que vea que están bien y no tenga que volver a contarlas. Ese lunes me sonrió igual que siempre. No había visto ningún vídeo. Fue la última persona del día que me miró sin haberlo visto.
+Por la mañana pasé por el quiosco de la plaza a por un chicle de fresa, que es lo que compro los lunes para tener algo en la boca en Matemáticas. Lo pagué justo, como siempre, para que Remedios no tuviera que contar el cambio con la mano temblando. Nunca he sabido qué le pasa los domingos, y nunca se lo he preguntado. Ese lunes me sonrió igual que siempre. No había visto ningún vídeo. Fue la última persona del día que me miró sin haberlo visto.
 
 El lunes a las ocho y cuarto, el instituto entero había visto cómo me teletransportaba.
 
@@ -606,7 +606,7 @@ Entonces volví a verlas. Al principio una, en el pelo de Lucía. Luego otra en 
 
 Alrededor de Bruno había más que alrededor de nadie. Le tapaban media frente.
 
-Bruno, que tenía un canal con cuarenta y tres suscriptores, que lo graba todo a sesenta fotogramas por segundo desde que a los siete años se desmayó en clase y nadie se dio cuenta hasta que estaba en el suelo, que me había dicho hacía tres minutos lo que me había dicho, me miró un segundo.
+Bruno, que tenía un canal con cuarenta y tres suscriptores, que me había dicho hacía tres minutos lo que me había dicho, me miró un segundo.
 
 Después sonrió. Le salió una sonrisa enorme, de payaso al que le han dicho que sonría.
 
