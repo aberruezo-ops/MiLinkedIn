@@ -1,12 +1,22 @@
 ### 4. Doscientos relojes y el señor de la llave
 
-La relojería de mi abuelo no tiene cartel. Tiene una persiana verde con una mancha de óxido en forma de Sudamérica y una puerta de cristal donde, con letras doradas medio comidas, pone MORAL E HIJO. El hijo hace tres años que no pasa por allí. Mi abuelo no ha cambiado el cristal. Es la única relojería que queda en la comarca: le traen relojes de Antas, de Turre, de Los Gallardos, y una vez al año baja un señor de Bédar con un despertador que no tiene arreglo, solo para que mi abuelo le diga que no tiene arreglo.
+La relojería de mi abuelo no tiene cartel. Tiene un toldo de lona verde, desteñido por el sol, una persiana del mismo verde con una mancha de óxido en forma de Sudamérica y una puerta de cristal donde, con letras doradas medio comidas, pone MORAL E HIJO. El hijo hace tres años que no pasa por allí. Mi abuelo no ha cambiado el cristal. Es la única relojería que queda en la comarca: le traen relojes de Antas, de Turre, de Los Gallardos, y una vez al año baja un señor de Bédar con un despertador que no tiene arreglo, solo para que mi abuelo le diga que no tiene arreglo.
 
-Entré con mi llave a las cinco menos diez del viernes. Venía de la asamblea con la voz de la doctora Ibarra todavía metida en la cabeza. El jueves había pasado por delante sin entrar. El viernes necesitaba un sitio donde todo hiciera tic y nada hiciera preguntas.
+Llegué a las cinco menos diez del viernes. Venía del salón de actos con la voz de la doctora Ibarra todavía metida en la cabeza, diciendo mi nombre. El jueves había pasado por delante sin entrar. El viernes necesitaba un sitio donde todo hiciera tic y nada hiciera preguntas.
+
+Antes de sacar la llave vi que el toldo estaba torcido. El lado de la izquierda colgaba dos dedos más bajo que el de la derecha, y eso no lo había visto nunca, porque mi abuelo lo tensa cada primavera con una manivela y una paciencia que no gasta en nada más. Levanté la cabeza.
+
+Había un pájaro encima.
+
+Era grande, más que una gaviota, más que las garzas que bajan a la rambla en invierno, y estaba quieto en el borde de la lona con las patas hundidas en ella. Era blanco, pero sin el brillo de las palomas ni de las gaviotas. Tenía el blanco de las fachadas de Vera en agosto, el de la cal recién dada, ese que no brilla y te hace daño en los ojos de todas formas. Las plumas del cuello las tenía agrietadas, como pintura seca, y cada vez que movía la cabeza se le soltaba un polvillo que caía en la acera y se quedaba allí, en una mancha redonda. Me miró con un ojo que no era de ningún color.
+
+Lo que me dio fue la sensación de cuando subes un escalón que no está.
+
+Entré rápido y me quedé un momento con la espalda contra el cristal, oyendo la campanilla terminar de sonar encima de mi cabeza.
 
 Doscientos y pico relojes. Péndulos, cucos, despertadores de latón, relojes de pared con flores pintadas en la esfera, y el viejo reloj del Sindicato de Riegos, grande, con una compuerta pintada en la esfera, que le habían traído para arreglar y que ya no se llevó nadie. Cada uno marcaba su hora y hacía tic a su aire, y todo junto sonaba como un campo de grillos de metal. Era lo único del día que no me daba miedo.
 
-En el dintel de la puerta interior estaba Segundero, la paloma gris de la pata torcida. La trajo el levante una mañana de hace unos años, empapada, con una anilla de un club colombófilo de Garrucha, y se quedó en la tienda. Mi abuelo llamó al club y nadie la reclamó. Dice que no es suya. Le deja migas de todas formas, y ella le roba tornillos y se posa en el dintel cada tarde a la misma hora, por costumbre.
+En el dintel de la puerta interior estaba Segundero, la paloma gris de la pata torcida. La trajo el levante una mañana de hace unos años, empapada, con una anilla de un club colombófilo de Garrucha, y se quedó en la tienda. Mi abuelo llamó al club y nadie la reclamó. Dice que no es suya. Yo le dejo migas en la repisa del escaparate, de la magdalena del recreo que guardo envuelta en una servilleta, y ella me roba tornillos a cambio y se posa en el dintel cada tarde a la misma hora, por costumbre. Esa tarde dejé las migas y no bajó a por ellas. Tenía el plumaje ahuecado, el doble de gorda que de costumbre, y no le quitaba ojo al cristal.
 
 «Hoy llegas pronto», dijo mi abuelo desde el fondo.
 
@@ -14,7 +24,7 @@ En el dintel de la puerta interior estaba Segundero, la paloma gris de la pata t
 
 «Eso he dicho».
 
-Estaba en el banco de trabajo, de espaldas, con la rebeca gris de siempre aunque en la calle hiciera veinticinco grados. Tiene setenta y cuatro años, la espalda curvada de pasarse la vida inclinado y unas manos grandes que mueven tornillos que yo no vería ni con gafas de bucear. Es calvo por arriba, con el pelo blanco de los lados peinado hacia atrás con agua, y tiene un bigote blanco recortado que se le mueve cuando piensa. Las gafas de lupa le colgaban del cuello de una cadenita. Al acercarme olí lo que huele siempre: aceite de relojes y jabón Lagarto.
+Estaba en el banco de trabajo, de espaldas, con la rebeca gris de siempre aunque en la calle hiciera veinticinco grados. Tiene setenta y seis años, la espalda curvada de pasarse la vida inclinado y unas manos grandes que mueven tornillos que yo no vería ni con gafas de bucear. Es calvo por arriba, con el pelo blanco de los lados peinado hacia atrás con agua, y tiene un bigote blanco recortado que se le mueve cuando piensa. Las gafas de lupa le colgaban del cuello de una cadenita. Al acercarme olí lo que huele siempre: aceite de relojes y jabón Lagarto.
 
 Se giró para toser. Una tos seca y corta, contra la manga.
 
@@ -96,27 +106,43 @@ El hombre que entró no era de por aquí. En Vera eso se nota antes de que nadie
 
 «Buenas tardes». Tenía la voz suave, de las que no necesitan subir. Me miró a mí primero y me tendió la mano. A mí no me da la mano nadie. «Tú debes de ser Eduardo. Encantado».
 
-Tenía la mano fría y húmeda, como recién sacada del agua. Olía a légamo, a musgo de acequia.
+Tenía la mano fría y húmeda, como recién sacada del agua. Olía a légamo, a musgo de acequia. En las punteras de los zapatos mojados traía pegado un polvillo blanco, el de la acera de fuera.
 
-«Venía a que me miraran un reloj», le dijo a mi abuelo. Se llevó la mano a la llave y la acarició con el pulgar, sin ninguna prisa. Sonrió. «Qué despiste. No tengo».
+Detrás de mí oí caer algo pequeño encima del banco. La pinza de punta fina. A mi abuelo no se le cae nunca nada.
 
-Mi abuelo se había puesto blanco de rabia aguantada.
+«Pasaba por la calle», le dijo el hombre a mi abuelo, con la misma voz de dar las buenas tardes, «y he visto que tenías visita en el toldo. Hacía mucho que no se posaba uno en tu casa, Tomás. Desde el setenta y uno, ¿no?».
 
-«Lo suyo aquí no se arregla, Aurelio».
+Mi abuelo no contestó. Se había levantado del taburete, y eso a él le cuesta, y se había puesto entre el hombre y yo sin que pareciera que se ponía, solo dando un paso para dejar la lupa en el mostrador. Le vi la mano apoyada en el cristal. Le temblaba. Era la mano que mueve tornillos que yo no vería ni con gafas de bucear, y le temblaba como a la señora del quiosco los lunes.
 
-«Nunca se sabe, Tomás». El hombre recorrió las paredes con la vista, los doscientos y pico relojes, cada uno a su hora. «Tienes la tienda preciosa. Igual que siempre».
+«Venía a que me miraran un reloj», siguió el hombre. Se llevó la mano a la llave y la acarició con el pulgar, sin ninguna prisa. Sonrió. «Qué despiste. No tengo».
 
-Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza y se fue. En las baldosas quedaron sus huellas mojadas, que tardaron mucho en secarse. Segundero no le siguió con la cabeza. Se le había ahuecado todo el plumaje.
+«Lo suyo aquí no se arregla, Aurelio». Mi abuelo lo dijo bajo, y la voz no le salió entera.
 
-Por el cristal le vi subirse a un coche verde oscuro, limpio de concesionario. Le saqué la matrícula sin querer, como a todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro. JTV: *Jamás Tuvo Verano*. Desde ese día, en mi cabeza, fue el señor de la llave.
+«Nunca se sabe, Tomás». El hombre recorrió las paredes con la vista, los doscientos y pico relojes, cada uno a su hora. «Tienes la tienda preciosa. Igual que siempre. Te veo bien. Mejor que a otros».
+
+Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza y se fue. En las baldosas quedaron sus huellas mojadas, que tardaron mucho en secarse. Las conté sin querer: nueve, de la puerta al mostrador y del mostrador a la puerta, y las de vuelta pisaban exactas las de ida, sin un milímetro de diferencia, como si no hubiera dado ni un paso que no tuviera pensado de antes.
+
+Por el cristal le vi pararse debajo del toldo y levantar la cara. Fuera ya no había ningún pájaro. La lona estaba otra vez recta, y en la acera solo quedaba la mancha de polvo blanco, con la huella de un zapato en medio.
+
+Se subió a un coche verde oscuro, limpio de concesionario. Le saqué la matrícula sin querer, como a todos los coches. 1518 JTV. Uno más cinco más uno más ocho, quince: no es múltiplo de cuatro ni de nada que me guste. JTV: *Jamás Tuvo Valor*. Me reí solo, por la nariz, sin hacer ruido. Desde ese día, en mi cabeza, fue el señor de la llave.
+
+Cuando me giré, mi abuelo seguía de pie con la mano en el cristal del mostrador. Se le había ido el color hasta del bigote.
 
 «¿Quién era?».
 
-«Un cliente». Mi abuelo cogió por fin una pinza. «De los que no pagan».
+«Un cliente». Tardó en sentarse. Tardó en encontrar la pinza, que estaba delante de él. «De los que no pagan».
+
+«¿Y qué pasó en el setenta y uno?».
+
+«Que me casé», dijo. «Dame la de punta curva».
+
+Mi abuelo se casó en el setenta. Está en la foto de la trastienda, con la fecha escrita detrás. Le di la pinza y no le dije nada, porque era la primera vez en mi vida que le pillaba una mentira, y no sabía qué se hace con eso.
+
+Antes de seguir, se levantó otra vez, fue hasta la puerta y echó la llave. A las cinco y diez de la tarde. Luego volvió al banco y estuvo un rato sin trabajar, mirando la calle por el cristal, con la respiración haciéndole aquel ruido de fuelle viejo.
 
 Me quedé a ayudarle, que es lo que hacemos juntos desde que mi padre se fue. Él arregla relojes que nadie le ha pedido y yo le paso las pinzas: la de punta fina, la de punta curva, la que lleva cinta aislante en el mango desde que se le rompió en 1987. No hablamos de mi padre.
 
-Tenía una pregunta que llevaba tres años sin hacer, sobre lo que le dije a mi padre aquella mañana en el desayuno. Me subió hasta los dientes y se quedó allí. En vez de eso dije otra cosa.
+Tenía una pregunta que llevaba tres años sin hacer, sobre lo que le dije a mi padre aquella mañana en la escalera, si él lo sabía, si mi padre se lo había contado al bajar. Me subió hasta los dientes y se quedó allí. En vez de eso dije otra cosa.
 
 «Abuelo, siempre llego tarde a todo. A las cosas que importan. No llego bien a nada».
 
@@ -200,7 +226,7 @@ Ella se dio cuenta antes que yo. Se le quedó la boca un poco abierta.
 
 «¿Qué psicóloga?», pregunté.
 
-Yo no le había dicho nada. Ni de la asamblea, ni de la doctora Ibarra, ni de las pulseras. La asamblea había sido esa misma tarde, mientras ella dormía.
+Yo no le había dicho nada. Ni de la orientadora nueva, ni del salón de actos, ni de que aquella mujer sabía mi nombre antes de que nadie se lo diera. Había sido esa misma tarde, mientras ella dormía.
 
 «Una que viene por ahí. Lo han dicho en el hospital». Se levantó, rebuscó en la bolsa y sacó un pantalón del uniforme con la cremallera reventada. «Anda, bájate a la mercería de Rosa antes de que cierre y tráeme una como esta. Dile que es para mí, que ya sabe».
 
@@ -256,25 +282,35 @@ La torre de la iglesia. Un chicle pegado al suelo. El cordón desatado de Dani. 
 
 Y el aire volvió a ser aire. El zumbido se fue. Dani seguía hablando a su velocidad normal.
 
-Pero en ese rato de calma, justo detrás del miedo, noté otra cosa. Noté el picaporte. No sé explicarlo mejor: una puerta tibia a un palmo de mi mano, con un picaporte redondo, y la certeza de que si lo giraba el mundo se pararía.
+Pero en ese rato de calma, justo detrás del miedo, noté otra cosa. A Dani le temblaba el borde. No sé explicarlo mejor: el contorno de su hombro, el de la oreja, el de la mano que me tenía puesta encima, se le habían desdoblado medio centímetro, igual que en el gimnasio se había desdoblado el balón. Un Dani, y pegado a él, otro Dani transparente que no acababa de decidir dónde ponerse. Sabía lo que venía detrás. Si me dejaba, el mundo se iba a parar y me iba a enseñar todos los Danis del segundo siguiente, uno encima de otro, para que yo escogiera.
 
-No lo giré.
+Conté otra vez. La torre, el chicle, el cordón. El borde se le juntó y Dani volvió a ser uno.
 
 «...¿me estás escuchando?».
 
 Le vibró el móvil. En la pantalla ponía PAPÁ. A Dani se le endureció la mandíbula y se quedó mirando el suelo.
 
-Contestó sin apartarse. Se oía la voz del otro lado, alta, de alguien acostumbrado a gritar desde una grada: que el entrenamiento se había adelantado, que qué hacía todavía en la plaza, que si se creía que él estaba para perder el tiempo con un vago.
+Y entonces les vi.
+
+Primero pensé que eran motas de polvo con el sol de la tarde. Luego vi que se movían por su cuenta. Eran polillas, o algo con forma de polilla, del tamaño de una uña, tan transparentes que solo se les notaba el borde, como a una bolsa de plástico en el agua. Le daban vueltas a Dani alrededor de la cabeza. Tres. Cinco. Cada vez que el móvil vibraba salía otra de ninguna parte, de su mismo pelo. Una se me paró en el puño de la sudadera, y la miré de cerca, conteniendo el aire, y tenía dos cabezas. Una miraba hacia un lado y la otra hacia el contrario, y las alas no se ponían de acuerdo.
+
+Dani no las veía. Dani miraba la pantalla, que seguía vibrando, con el pulgar encima del botón verde y sin pulsarlo.
+
+Contestó por fin, sin apartarse. Se oía la voz del otro lado, alta, de alguien acostumbrado a gritar desde una grada: que el entrenamiento se había adelantado, que qué hacía todavía en la plaza, que si se creía que él estaba para perder el tiempo con un vago.
 
 «Sí, papá. Que sí. Perdón».
 
-Colgó. Me miró y supo que lo había oído todo.
+Colgó. Me miró y supo que lo había oído todo. Las polillas le daban vueltas cada vez más deprisa, una nube pálida alrededor de la cara, y él abrió la boca para decirme algo, no sé si una amenaza o otra cosa.
 
-«Tengo que irme».
+«Tengo que irme», dijo.
+
+En cuanto lo dijo, se deshicieron todas en el aire, sin echar a volar, como el vaho de un cristal cuando le pasas la mano. La del puño de mi sudadera también. No me dejó nada en la tela.
 
 Se fue casi corriendo, con la bolsa golpeándole las piernas. Comprendí con muchísima rabia que acababa de sentir lástima por el chico que me había tirado un balón a la cara.
 
-*Se puede*, pensé. *La puerta se puede dejar cerrada.*
+Me miré el puño un buen rato. Después me froté los ojos con los nudillos, por si era el sol.
+
+*Se puede*, pensé. *Se puede contar y que no pase.*
 
 ---
 
@@ -292,7 +328,11 @@ Lo hice con ella. Desde mi cocina, con el tenedor en la otra mano, respiré tres
 
 Después asintió, como un médico que da el visto bueno, y volvió a su libreta.
 
-Cuando bajé la vista para cerrar la ventana, había un hombre parado en la acera de enfrente, con un auricular blanco en la oreja y la cabeza ladeada a la derecha. Miraba nuestro portal. La puerta, no las ventanas. Cuando volví a mirar, ya no estaba.
+Antes de acostarme fui al salón a bajar la persiana de la calle. En la acera de enfrente, debajo de la farola, había aparcado un coche verde oscuro, limpio de concesionario. Uno más cinco más uno más ocho, quince. Tenía el motor apagado y no había nadie dentro.
+
+Desde el coche hasta nuestro portal, cruzando la calle, había una fila de pisadas mojadas que brillaban con la luz de la farola. Llegaban hasta el escalón del portal y allí se quedaban. No había ninguna de vuelta.
+
+Bajé la persiana del todo. Al rato la subí un palmo para mirar. El coche ya no estaba, y las pisadas tampoco, y en Vera no llovía desde septiembre.
 
 ---
 
@@ -364,9 +404,13 @@ Me soltó la cara. Una gaviota se posó en la baranda, nos miró y se fue. Y ent
 
 Ella esperó.
 
-«Aquel día. Por la mañana, en el desayuno. Papá me dijo de venir aquí el sábado, los dos, a Garrucha. Y le dije que no. Le dije que siempre que veníamos nos miraba todo el mundo». Me miré el azúcar de los dedos. «Me dijo vale, otro día. Y por la tarde, en la escalera, me dijo que no le buscara».
+«Aquel día. Por la mañana, cuando bajábamos para ir al cole». Me miré el azúcar de los dedos. Lo había ensayado tantas veces por dentro que me salió con la voz de otro. «En la escalera, antes de llegar al portal, papá se agachó para darme un beso. Como siempre. Y yo me aparté y le dije: “No me des besos en la calle. Ojalá fueras como los padres de los demás”».
 
-Ya estaba. Tres años, y cabía en cuatro frases.
+Mi madre no se movió.
+
+«Se quedó quieto en el escalón», seguí. «Con la cara todavía agachada, a la altura de la mía. Me dijo “vale, campeón” y bajó delante de mí. No me esperó en el portal. Siempre me esperaba en el portal. Y por la tarde, en el rellano, me pidió que no le buscara».
+
+Ya estaba. Tres años, y cabía en dos frases. Quince palabras. Las tengo contadas desde la primera noche, cuando todavía creía que iba a volver para cenar y estaba pensando cómo pedirle perdón. Quince palabras, y ninguna era mentira, y eso era lo peor: que el día que las dije las pensaba.
 
 «Y piensas que se fue por eso», dijo mi madre.
 
@@ -374,11 +418,15 @@ No contesté.
 
 Tardó tanto en contestar, sin decirme que era una tontería, que me dio miedo haberla roto.
 
-«Esa mañana me llamó», dijo por fin. «Yo entraba de guardia. Me dijo: el niño no quiere ir a Garrucha. Y me dijo que tenías razón, que te lo estaban haciendo pasar fatal y que la culpa era de los que miraban, no tuya». Se apartó de la cara el pelo que se le había soltado. «Estaba enfadado, Edu. Pero no contigo. Yo le conozco la voz de enfadarse contigo y no era esa».
+«Esa mañana me llamó», dijo por fin. «Yo entraba de guardia. Me llamó nada más dejarte en la puerta del cole». Se apartó de la cara el pelo que se le había soltado. «Me lo contó tal cual. Me dijo: el niño no quiere que le dé besos en la calle. Y se rio un poco, Edu, esa risa suya de cuando algo le dolía y no quería que yo lo notara. Y luego me dijo que tenías razón. Que te lo estaban haciendo pasar fatal y que la culpa era de los que miraban, no tuya. Que a partir de ahora los besos te los daría en casa, que en casa no mira nadie».
 
-«¿Y lo de la escalera?».
+Me tapé la cara con las manos. Olían a churro.
 
-«Eso no lo sé». Le temblaba la barbilla. «No sé por qué te dijo eso, y no te voy a decir que lo sé. Pero lo de Garrucha no fue. Eso sí lo sé, porque me lo contó él».
+«Estaba triste», dijo. «No te voy a decir que no. Pero no estaba enfadado contigo. Yo le conozco la voz de enfadarse contigo, y no era esa. Era la voz de cuando planeaba algo. Estaba planeando cómo darte los besos sin que te vieran».
+
+«¿Y lo del rellano?».
+
+«Eso no lo sé». Le temblaba la barbilla. «No sé por qué te dijo eso, y no te voy a decir que lo sé. Pero lo de los besos no fue. Eso sí lo sé, porque me lo contó él».
 
 Me eché a llorar. Delante del quiosco de helados, con doce años, con la boca llena de azúcar. Ella no dijo nada más. Me apretó contra su hombro, que olía a hospital y a churros, y esperó a que se me pasara.
 
@@ -408,9 +456,9 @@ Y vi la ola.
 
 Venía de lado, más grande que las otras, verde por dentro y blanca por arriba. Iba a romper exactamente donde yo estaba, y yo estaba en una piedra mojada con una gorra en la mano y la espalda contra el mar.
 
-Noté la puerta. La tenía a mano.
+El ruido del mar se puso grave, como un disco que se arrastra. La ola empezó a tener bordes. Encima de ella había otra, transparente, un palmo más a la izquierda, y otra más baja que rompía antes de llegar, y otra que me pasaba por encima. Igual que el balón. Igual que el borde de Dani en la plaza. Las vi abrirse en abanico, cada una con su espuma, y supe que tenía que escoger una y que no sabía cómo se escoge.
 
-No me dio tiempo a abrirla.
+No me dio tiempo.
 
 Algo me agarró del brazo. Un tirón seco, tan fuerte que me hizo daño en el hombro, y de pronto ya no estaba en la piedra plana. Estaba arriba, en el camino de cemento, de rodillas, empapado de espuma hasta la cintura, con la gorra en la mano y el corazón reventándome las costillas. Abajo, la ola rompió contra la piedra donde yo había estado con un ruido de cañonazo.
 
@@ -448,7 +496,7 @@ En el coche de vuelta no puso Estopa. Puso la calefacción, que en Vera no se po
 
 Supe que no me iba a contar lo de la psicóloga. Ni ese día ni esa semana. Y que no era porque no me quisiera.
 
-Yo tampoco le conté lo de Iván. Ni lo de la puerta.
+Yo tampoco le conté lo de Iván. Ni lo de las olas que había visto encima de la ola.
 
 Volvimos a casa los dos con un secreto más y dos kilos de gambas que acabaron en la basura.
 
@@ -484,11 +532,13 @@ Le contesté *de qué*. Dos rayitas grises. No se pusieron azules.
 
 A las once y media de la noche, el móvil se me volvió loco.
 
-Primero una notificación. Luego diez. Luego el móvil vibrando sin parar encima de la mesilla, arrastrándose solo hacia el borde. Solicitudes de cuentas que no conocía. Mensajes de números sin nombre. *eres tú el del vídeo??* *cómo lo haces tío* *pásame la app*. Un audio de alguien que solo se reía. Una cuenta sin foto que me escribió cuatro veces seguidas, a la misma hora exacta, la misma frase: *¿dónde es esto?*
+Primero una notificación. Luego diez. Luego el móvil vibrando sin parar encima de la mesilla, arrastrándose solo hacia el borde. Solicitudes de cuentas que no conocía. Mensajes de números sin nombre. *eres tú el del vídeo??* *cómo lo haces tío* *pásame el truco*. Un audio de alguien que solo se reía. Una cuenta sin foto que me escribió cuatro veces seguidas, a la misma hora exacta, la misma frase: *¿dónde es esto?*
 
-Apagué el móvil. Lo metí en el cajón, debajo de los calcetines desparejados, al lado del globo azul. Me tapé hasta la cabeza. Debajo de la sábana, el Pulso de mi muñeca brillaba con su lucecita verde, latiendo a mi ritmo, y no se apagaba aunque le diera al botón.
+Apagué el móvil. Lo metí en el cajón, debajo de los calcetines desparejados, al lado del globo azul. Me tapé hasta la cabeza. Debajo de la sábana seguía oyéndolo vibrar, aunque estaba apagado. Sé que no puede ser. Lo oía igual, un abejorro encerrado contra la madera.
 
 Dormí fatal.
+
+Por la mañana pasé por el quiosco de la plaza a por un chicle de fresa, que es lo que compro los lunes para tener algo en la boca en Matemáticas. La señora Encarna me dio el cambio, y la mano le temblaba al dejarme las monedas en la palma, como todos los lunes. Los martes ya no le tiembla. Nunca he sabido qué le pasa los domingos, y nunca se lo he preguntado, pero los lunes cuento las monedas delante de ella una a una, para que vea que están bien y no tenga que volver a contarlas. Ese lunes me sonrió igual que siempre. No había visto ningún vídeo. Fue la última persona del día que me miró sin haberlo visto.
 
 El lunes a las ocho y cuarto, el instituto entero había visto cómo me teletransportaba.
 
@@ -496,7 +546,7 @@ Se notaba antes de cruzar la puerta. Había grupos de chicos agachados sobre un 
 
 El vídeo duraba seis segundos y tenía once mil cuatrocientas vistas. A media mañana tenía ochenta mil. Alguien le había puesto música épica por encima. Alguien lo había puesto a cámara lenta con un zoom a mi cara y un círculo rojo. Un streamer de Madrid lo había enseñado en un directo de madrugada y había dicho «esto es fake cien por cien, pero me encanta».
 
-*Chico se teletransporta en clase de EF #glitch #real #nofake.* Mi espalda ocupaba media pantalla. Dani, con el balón. Un fotograma después yo estaba tres metros más allá, y entre los dos, un mosaico de cuadraditos. Debajo, los comentarios, que me enseñó una chica sin que se lo pidiera, con una sonrisa cruel de las que no saben que lo son:
+*Chico se teletransporta en clase de EF #glitch #real #nofake.* Mi espalda ocupaba media pantalla. Dani, con el balón. Un fotograma después yo ya no estaba donde estaba, y entre los dos, un mosaico de cuadraditos. Debajo, los comentarios, que me enseñó una chica sin que se lo pidiera, con una sonrisa cruel de las que no saben que lo son:
 
 *es CGI jajaja*
 *eso es un fallo de compresión, no flipéis*
@@ -552,23 +602,21 @@ Alguien se rio.
 
 «¿Es verdad?», le preguntó alguien a Bruno.
 
-Bruno, que tenía un canal con cuarenta y tres suscriptores, que grababa cosas raras para que alguien le mirara, que me había dicho hacía tres minutos lo que me había dicho, me miró un segundo.
+Entonces volví a verlas. Al principio una, en el pelo de Lucía. Luego otra en el hombro de Sergio, y tres alrededor de la cabeza de Dani, y más, saliendo de la nada entre las caras, del tamaño de una uña, transparentes, con sus dos cabezas mirando cada una a un lado. Las polillas de la plaza. Eran veinte chicos sin saber qué creerse, y encima de ellos había una nube pálida que zumbaba muy bajito, tan bajito que no sé si lo oía o lo notaba en los dientes. Nadie levantó la vista. Nadie se espantó ninguna de la cara.
+
+Alrededor de Bruno había más que alrededor de nadie. Le tapaban media frente.
+
+Bruno, que tenía un canal con cuarenta y tres suscriptores, que lo graba todo a sesenta fotogramas por segundo desde que a los siete años se desmayó en clase y nadie se dio cuenta hasta que estaba en el suelo, que me había dicho hacía tres minutos lo que me había dicho, me miró un segundo.
 
 Después sonrió. Le salió una sonrisa enorme, de payaso al que le han dicho que sonría.
 
 «Sí», dijo. «Un montaje. ¿A que quedó de locos?».
 
-Todos se rieron. Dani soltó un «¡qué crack!» con admiración. Alguien le dio a Bruno una palmada en la espalda.
+Las polillas se deshicieron. Las suyas primero, todas a la vez, como el vaho de un cristal. Luego las de los demás, de una en una, a medida que cada uno decidía que eso era lo que había pasado. La de Lucía fue la última. Se le quedó un momento en el flequillo, con las dos cabezas tirando cada una para un lado, y se borró cuando Lucía se encogió de hombros.
 
-Y en ese mismo momento vibraron los Pulsos.
+Todos se rieron. Dani soltó un «¡qué crack!» con admiración. Alguien le dio a Bruno una palmada en la espalda. El grupo se deshizo, decepcionado y contento, y cada uno se fue por su lado guardándose el móvil.
 
-Veinte muñecas. Un zumbido corto, sincronizado. Veinte cabezas bajando a mirar la pantallita. Pude leer la de Lucía, que tenía delante:
-
-*¿Necesitas un respiro? Hoy es un buen día para dejar el móvil un rato.*
-
-Nadie lo comentó. Nadie dijo «qué raro, nos ha llegado a todos». El grupo se deshizo, decepcionado y contento a la vez, y cada uno se fue por su lado guardándose el móvil, como si de verdad hubieran decidido solos dejarlo un rato.
-
-Miré mi Pulso. No me había llegado nada. La pantalla decía, solo, SIN SEÑAL.
+Ninguna había venido a por mí. Me miré los brazos, la sudadera, por si acaso. Nada. Yo ya había decidido antes de abrir la boca.
 
 Me quedé allí con mi mentira y con las manos heladas. Bruno había empezado aquello, y lo sabíamos los dos. Pero el que acababa de dejar que todo el instituto creyera que era un fraude, y que lo creyera a su costa, era yo. Y él me lo había permitido. Había sonreído y me lo había permitido. Eso me dolió más que el vídeo.
 
@@ -596,43 +644,61 @@ Con el pulgar iba pasando las notificaciones de su canal sin abrirlas. Tenía no
 
 Nos quedamos callados. Entre los dos había un palmo de cemento, y por primera vez desde los cuatro años no sabía cómo cruzarlo.
 
-«Tengo que enseñarte una cosa», dijo de pronto, y esa vez me miró. «Antes de borrarlo del todo. Por si acaso».
+«Lo voy a borrar», dijo de pronto, y esa vez me miró. «El original también. El largo, el de antes de recortarlo».
 
-Abrió el vídeo original, el largo, el de antes de recortarlo, y lo pasó fotograma a fotograma. Yo ya sabía lo que iba a ver: mi espalda, el balón, el borrón. Pero Bruno no lo paró en el borrón. Lo paró un poco más allá, en un fotograma suelto.
+«Vale».
 
-«Mira al fondo», dijo. «En la puerta».
+«Sesenta fotogramas por segundo, Edu. Seis segundos. Trescientos sesenta fotogramas, y no he sido capaz de mirarlos uno a uno». Se apretó la cajita de la glucosa contra la rodilla. «Iba a hacerlo anoche, antes de subirlo. Lo puse en pausa en el primero y me dio miedo. No sé de qué. De que salga algo que no quiero ver».
 
-Al fondo del gimnasio estaba la puerta doble de los vestuarios, y delante, en el suelo, el charco que deja siempre la fregona del conserje. El hueco de la puerta estaba vacío. Pero en el charco, reflejado, apoyado en el marco con las manos en los bolsillos de una sudadera gris, había un chico.
+«¿Como qué?».
 
-Tendría unos dieciséis años. Muy alto y muy delgado, con los hombros caídos y el pelo castaño claro, largo, recogido detrás de las orejas. Estaba muy pálido, como alguien que lleva mucho sin salir al sol. Con todo el lío del balón, de Dani y de Bruno, él me miraba a mí.
+«No sé. Por eso no lo miro». Se guardó el móvil en el bolsillo. «Lo dejo en una carpeta y me olvido».
 
-«Pasa el siguiente», pedí.
-
-Bruno pasó el siguiente. En el charco solo estaba el marco.
-
-«Y el anterior».
-
-El marco, solo.
-
-«Sale en un único fotograma», dijo Bruno. «Justo en el trozo que se rompe, y solo en el agua. En la puerta no hay nadie, ni antes ni después». Tragó saliva. «Yo no lo vi. Tú no lo viste. Salcedo no lo vio, y he preguntado a nueve personas que estaban en el gimnasio. Nadie se acuerda de nadie. Una chica de segundo me ha dicho que me estoy inventando a una persona».
-
-«¿Quién es?».
-
-«No lo sé». Me miró con los ojos enormes detrás de las gafas. «Pero llevo toda la noche mirándolo y no hay manera de dejar de verlo. Es como si hubiera estado ahí desde siempre y no lo hubiera visto nadie».
-
-Volví a mirar la pantalla. El chico del charco, con las manos en los bolsillos y el gesto quieto.
-
-Y lo que me heló, más que verlo en el agua sin estar en la puerta, fue su cara. Me miraba con los ojos muy abiertos. Con alivio.
+No le dije que no lo borrara. Tampoco que lo borrara. Me levanté para irme y él no se levantó.
 
 ---
 
-Esa noche no encendí el móvil. Me senté en la cama a oscuras, con el Pulso latiendo verde en la muñeca, y me puse a hacer cuentas para ver si me dormía.
+Me había dejado la sudadera del uniforme en el gimnasio, en el banco de las espalderas, y tuve que volver a por ella cuando ya no quedaba nadie.
 
-Un vídeo con ochenta mil visitas. Un amigo desde los cuatro años al que había dejado por mentiroso delante de veinte personas, y que había sonreído para que me saliera bien. Y un chico en un charco, mirándome, al que no recordaba nadie aunque había estado allí todo el rato.
+En el pasillo de los vestuarios estaba Fermín, el conserje, pasando la fregona. Fermín es bajito, con bigote gris y una bata azul que le queda grande de hombros, y hace cuarenta años que limpia este instituto sin que nadie le haya preguntado nunca cómo se llama. Yo lo sé porque lo pone en la etiqueta de su taquilla. Sé también que cumple años el 3 de marzo, porque el año pasado, ese día, le vi en el cuarto de las escobas comiéndose un bollo de la panadería con una vela pequeña clavada encima, él solo, y apagarla de un soplo antes de que se le derritiera la cera en el chocolate. Este año pienso dejarle algo en la taquilla. Todavía no sé qué.
 
-Eso era lo que no me dejaba tumbarme. Nadie se acordaba de él porque nadie había mirado. Con mi padre había pasado lo mismo. El pueblo dijo que se había ido con otro, lo dijo en una frase y dejó de mirar. Mi madre dejó de preguntar. Mi abuelo decía «cuando sea el momento». Y yo llevaba tres años sumando matrículas para no acordarme de la escalera.
+«Hasta mañana, Fermín».
 
-Lo de Garrucha me lo había quitado mi madre de encima el sábado, en el malecón, con azúcar en los dedos. La cabeza se lo había creído. El estómago no. El estómago seguía en aquel desayuno, con la boca llena de galletas, diciéndole a mi padre que no.
+Levantó la cabeza, sorprendido de que alguien le hubiera dicho el nombre. Luego sonrió con medio bigote.
+
+«Cuidado, chiquillo, que resbala».
+
+Delante de la puerta doble del gimnasio había dejado el charco de siempre, el que deja la fregona cuando la escurre mal, un charco ancho y quieto que reflejaba el marco de la puerta y el tubo fluorescente del techo. Lo rodeé por el borde para no pisarlo.
+
+En el charco había un chico.
+
+Estaba apoyado en el marco de la puerta, con las manos en los bolsillos de una sudadera gris. En el marco de verdad, el de encima del charco, no había nadie. Solo estaba en el agua.
+
+Tendría unos dieciséis años. Muy alto y muy delgado, con los hombros caídos y el pelo castaño claro, largo, recogido detrás de las orejas. Estaba muy pálido, como alguien que lleva mucho sin salir al sol. Llevaba en la muñeca un reloj de plástico azul, de los de niño, que no le pegaba nada.
+
+Me miraba a mí.
+
+No me moví. No sé cuánto rato. El agua no tenía ni una arruga, y en ella estaba el chico con su sudadera, y detrás de mí, en el pasillo, la fregona de Fermín hacía su ruido de ir y venir.
+
+«Fermín», dije sin girarme. «¿Hay alguien en la puerta del gimnasio?».
+
+Fermín se asomó apoyado en el palo.
+
+«Ahí no hay nadie, hijo. Ya se han ido todos».
+
+Cuando volví a mirar el charco, solo estaba el marco.
+
+Y lo que me heló, más que verlo en el agua sin estar en la puerta, fue la cara que tenía justo antes de irse. Me miraba con los ojos muy abiertos. Con alivio.
+
+---
+
+Esa noche no encendí el móvil. Me senté en la cama a oscuras, con el reloj de mi abuelo en la mano, y me puse a hacer cuentas para ver si me dormía.
+
+Un vídeo con ochenta mil visitas. Un amigo desde los cuatro años al que había dejado por mentiroso delante de veinte personas, y que había sonreído para que me saliera bien. Y un chico en un charco, mirándome, que no estaba en la puerta y al que no veía nadie más, aunque se notaba que llevaba mucho tiempo allí.
+
+Eso era lo que no me dejaba tumbarme. Nadie le veía porque nadie miraba. Fermín llevaba cuarenta años fregando ese pasillo y nadie le veía a él tampoco. Con mi padre había pasado lo mismo. El pueblo dijo que se había ido con otro, lo dijo en una frase y dejó de mirar. Mi madre dejó de preguntar. Mi abuelo decía «cuando sea el momento». Y yo llevaba tres años sumando matrículas para no acordarme de la escalera.
+
+Lo de los besos me lo había quitado mi madre de encima el sábado, en el malecón, con azúcar en los dedos. La cabeza se lo había creído. El estómago no. El estómago seguía en aquel escalón, apartando la cara, con las quince palabras ya fuera y sin manera de volver a meterlas.
 
 Y por la tarde, en el rellano, mi padre me había pedido que no le buscara. Tres años obedeciendo la última cosa que me pidió, por si obedecer era una manera de quererle. A lo mejor no lo era. A lo mejor era la manera más cómoda de no hacer nada.
 
@@ -669,18 +735,39 @@ El reloj no hizo tic. Era un reloj, y no tenía por qué hacerlo. Pero me metí 
 
 ---
 
-**BIENESTAR+ · Notificación**
-**Lunes, 23:02**
+**NOTA MANUSCRITA**
+*(Media cuartilla de libreta, doblada en cuatro. Letra pequeña e inclinada, de bolígrafo verde. Una mancha redonda de zumo de mandarina en la esquina. Sin sobre.)*
 
-> Hola, Edu. Hoy tu pulsera no ha podido leerte durante 4 minutos y 12 segundos.
-> Puede pasar si te mueves mucho. ¿Es tu caso?
-> ○ Sí, he hecho ejercicio
-> ○ No, me he asustado
-> ○ Prefiero hablar con alguien
->
-> *La doctora Ibarra te espera mañana a las 10:00 en su despacho. No hace falta traer nada.*
->
-> *Recuerda: tu cita de bienestar es el 25 de noviembre, a las 16:17. Faltan 36 días. No hace falta que hagas nada.*
+A.:
+
+Jueves. Lo he visto a las 12:41, sobre el tejado del gimnasio del instituto. Grande. Blanco. Se quedó en el canalón hasta las 12:53 y luego se fue hacia el cerro, volando bajo.
+
+A esa hora en el gimnasio estaba 1.º B con Salcedo. He mirado la lista. Hay un Moral. Eduardo. Es el nieto del relojero, como usted dijo.
+
+Mañana me presento en el salón de actos. El martes lo cito a las diez.
+
+Es un crío. Se muerde las uñas hasta la carne y se sienta en la última fila con la espalda contra la pared. Le pido que tenga eso en cuenta.
+
+Usted me dijo que cuando apareciera el pájaro me contaría algo más de M. Ya ha aparecido.
+
+E.
+
+*(Debajo, con otra tinta, más apretado, tachado con una sola raya que deja leerlo:)* ~~No sé si voy a poder hacer esto.~~
+
+---
+
+**RECORTE DE PRENSA**
+*(Página de un periódico comarcal, amarillenta, recortada con tijeras. Sección «Memoria del Levante». Pegada con celo por las cuatro esquinas a una cartulina. En el reverso, a lápiz: «noviembre 2018».)*
+
+**QUINIENTOS AÑOS DE LA NOCHE EN QUE VERA BAJÓ DEL CERRO**
+
+La madrugada del 9 de noviembre de 1518, un terremoto derribó la villa de Vera, que entonces se alzaba en lo alto del cerro del Espíritu Santo, con su iglesia fortaleza, su alcazaba y sus casas apretadas contra la muralla. Las crónicas hablan de más de ciento cincuenta muertos y de una villa reducida a escombros en pocos segundos. Los supervivientes bajaron al llano, y allí, por orden de la Corona, se levantó la Vera que conocemos hoy.
+
+De la villa del cerro apenas quedan restos a la vista. Algunos vecinos de más edad conservan, sin embargo, historias que no aparecen en los documentos. La más repetida habla de la campana. Según la tradición, aquella noche alguien empezó a tocar a rebato desde la torre para despertar al pueblo, y el toque se cortó a la mitad, cuando la torre se vino abajo. «Mi abuela decía que la campana dio doce y que la trece no llegó a darla nunca», cuenta una vecina centenaria que prefiere no dar su nombre. «Y que algunas noches de levante todavía se oye intentarlo».
+
+En el archivo del Sindicato de Riegos se conserva una relación de los vecinos que se dieron por muertos aquel invierno. En ella figura el partidor de aguas de la villa y, al margen, una anotación de otra mano sobre su hijo: *«que tenía la llave de las compuertas y no se halló entre las piedras»*.
+
+*(Al margen del recorte, a lápiz, con letra de ingeniero, en mayúsculas pequeñas y muy rectas:)* NO SE HALLÓ ≠ MURIÓ.
 
 ---
 
@@ -690,6 +777,7 @@ El reloj no hizo tic. Era un reloj, y no tenía por qué hacerlo. Pero me metí 
 Colores de esta semana.
 
 **Edu:** naranja con borde azul. Miedo y algo debajo. Algo que no sabe que tiene.
+Cuando me siento detrás de él, se calla. TODO. Primera vez desde los diez. *(Esto no lo entiendo. Apuntarlo igual.)*
 **Bruno:** gris plata con estática. Se ríe para no oír. Mucho ruido por dentro.
 **Dani:** rojo parduzco con un agujero en el medio. Dolor de verdad.
 **Señora Prieto:** amarillo cansado, bueno.
