@@ -558,20 +558,6 @@
   ]
  },
  {
-  "fecha": "2026-12-08",
-  "tipo": "Post",
-  "pieza": "mar 8 dic · Post · Pedir adopción de IA mientras se calcula la plantilla (B25)",
-  "pilar": "Personas",
-  "estado": "por decidir",
-  "falta": "En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces. Borrador B25 y vídeo guardados para retomar",
-  "enlaces": [
-   {
-    "t": "Banco y calendario de posts",
-    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md"
-   }
-  ]
- },
- {
   "fecha": "2026-12-10",
   "tipo": "Post",
   "pieza": "jue 10 dic · Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo)",
