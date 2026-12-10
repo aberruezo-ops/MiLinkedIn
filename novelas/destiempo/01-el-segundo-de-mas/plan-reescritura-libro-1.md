@@ -77,3 +77,6 @@ Leyenda: **Se queda** (sin cambios de fondo), **Retoque** (cambios puntuales), *
 Entre 700.000 y 900.000 tokens con 4 agentes en paralelo, cada uno con una ficha común y su bloque, y una revisión de conjunto al final. La parte cara son el 9, el 21 y del 26 al 30.
 
 **Opción ligera:** hacerlo en dos tandas. Primero los capítulos 1 a 13, que fijan la regla, y una lectura del editor. Después del 14 al 30. Cuesta algo más en total, pero permite corregir el rumbo antes de lo caro.
+
+
+**Aviso:** este plan se hizo para la versión 1 (elegir versiones). Hay que rehacerlo con la versión 2 del argumento antes de seguir reescribiendo.

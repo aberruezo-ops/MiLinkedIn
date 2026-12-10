@@ -182,3 +182,8 @@ Sus padres están separados y casi no se hablan. Bruno hace de puente, y es muy 
 - **Tomás y Aurelio** tienen el mismo don y lo usaron al revés: uno para dar y otro para no morir.
 - **Ibarra y Marta** son dos madres que firmaron algo por amor y callaron por miedo.
 - **Raúl y Edu** se dijeron cosas una mañana en una escalera. La grabación de los doce minutos es la conversación que les faltaba.
+
+
+---
+
+**Aviso (versión 2 del argumento, diciembre de 2026):** estas fichas se escribieron para la regla de elegir versiones, que se ha abandonado. Manda argumento-libro-1.md. Cambios principales: Edu empieza a descubrir que le gustan los chicos (Iván) y tiene pánico a que se note, y eso da sentido nuevo a la frase de la escalera. Aurelio es la fachada más antigua, sin espalda. El otro lado es un desierto detenido. Fuera los légamos y la elección de versiones.
