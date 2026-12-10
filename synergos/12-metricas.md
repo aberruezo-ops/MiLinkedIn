@@ -46,3 +46,7 @@ Medido el 19 nov 2026 por la tarde con Apify. El único comentario que devuelve 
 | 3 dic | B10 ángulo áureo | opinión | no publicado (Alejandro decide no publicar esta semana) | - | - | - |
 
 Medido el 3 dic 2026 por la tarde con Apify, dos días después de salir. El único comentario es el primero de Alejandro con la fuente, que no cuenta. Lectura: una sola pieza esta semana y 0 reacciones y 0 comentarios de terceros, frente a la línea base de 0 a 3 reacciones por pieza. Con una pieza y dos días de vida no se puede concluir nada sobre el gancho de opinión ni sobre la pregunta fácil; el dato que falta es si se enviaron los mensajes a la red, porque sin ellos esta semana no prueba el punto 6 de A24. La evaluación completa es el 17 dic.
+
+## Semana del 7 al 11 dic 2026 (sin piezas propias)
+
+No hay filas: Alejandro decidió el 7 dic que sus posts y artículos esperan a enero, y la búsqueda de Apify de esta semana no devuelve ningún post suyo posterior al 1 dic. No hay nada que medir frente a la línea base, y no se puede concluir nada sobre A24 con una semana sin piezas ni con una sola pieza anterior (C16, 0 reacciones y 0 comentarios de terceros a los dos días). La evaluación del 17 dic queda sin base hasta que haya piezas.
