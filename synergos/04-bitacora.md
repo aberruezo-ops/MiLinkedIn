@@ -326,3 +326,9 @@ Rutina de comentarios: búsqueda de 24 h floja (poca tracción y mucho contenido
 - 10 dic 2026 (rutina de métricas del jueves): sin piezas propias esta semana (pausa hasta enero), así que no hay cifras que medir; añadida la sección en 12-metricas.md. La evaluación de A24 del 17 dic no tiene base.
 - 11 dic 2026 (parte de la mañana, viernes): Publora sin cambios (2 usados de 15, 0 programados de 3, horizonte hasta el 18 dic). Quitada de la parrilla la fila del 10 dic (B10, en pausa hasta enero); parrilla v28 subida a la página, asset antiguo borrado. Indra: 3 publicaciones en 24 h (ASD Conference de defensa, vídeo de una persona del área de Defensa, ampliación en Sevilla y Andalucía); Minsait ninguna. Comentarios 7:50 presentados: Tayar, Arturo García Cavanillas y Cristina Cabal Galindo; ninguno confirmado.
 - 11 dic 2026 (rutina de comentarios de las 7:50): Alejandro dice "tus recomendaciones". Publicados por Publora los tres comentarios (variante a) con su reacción: Ricardo Tayar (APPRECIATION), Arturo García Cavanillas (INTEREST) y Cristina Cabal Galindo (LIKE). Dos reacciones esperaron un minuto por el límite de ritmo. Cupo de hoy: comentarios 3 de 5, reacciones 3 de 5.
+
+## 11 dic 2026 (tarde): Hestía, dos posts programados
+- Hestía Mar (postGroupId 6b1c6954ab1b217206c1dbd7): lunes 14 dic, 8:00 Madrid. Foto de dormitorio de la web con banda "Libre en Navidad".
+- Hestía Thalassa (postGroupId 6b1c6954f542194dfabf6e8d): jueves 17 dic, 8:00 Madrid. Mismo formato.
+- Página Hestía (linkedin-68272475), enlace https://hestiayourhome.com en el texto. Cupo Publora: 2 usados de 15, 2 programados de 3.
+- Pendiente: reflejar los dos posts en datos-parrilla/hestia.json y en la página de datos.
