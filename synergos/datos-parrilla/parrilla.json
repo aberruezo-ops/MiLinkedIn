@@ -558,20 +558,6 @@
   ]
  },
  {
-  "fecha": "2026-12-10",
-  "tipo": "Post",
-  "pieza": "jue 10 dic · Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo)",
-  "pilar": "El orden",
-  "estado": "por decidir",
-  "falta": "En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces. Texto y vídeo guardados",
-  "enlaces": [
-   {
-    "t": "Banco y calendario de posts",
-    "u": "https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md"
-   }
-  ]
- },
- {
   "fecha": "2026-12-15",
   "tipo": "Post",
   "pieza": "mar 15 dic · Post · Minas de carbón y pilotos de IA",

@@ -1,6 +1,6 @@
 # Parrilla LinkedIn
 
-Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 10 dic 2026, 8:30. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
+Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 11 dic 2026, 8:30. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
 
 Cómo se llama cada pieza (regla del 15 nov 2026): tipo, un punto y el título tal como lo leerá la gente, por ejemplo «Artículo · La bola negra: quién decide quién cabe». La fecha va en su columna. Los códigos internos del cuaderno (AR3, B11, C4...) no se usan en esta página; la equivalencia está en la tabla de abajo.
 
@@ -8,11 +8,10 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es jueves 10 dic. Desde el 7 dic tus posts y artículos están en pausa hasta enero. Siguen activos los comentarios en posts ajenos, las respuestas y este parte. Quedan guardados el artículo AR6, el post B25 y el B10, con sus vídeos.
+Hoy es viernes 11 dic. Desde el 7 dic tus posts y artículos están en pausa hasta enero. Siguen activos los comentarios en posts ajenos, las respuestas y este parte. Quedan guardados el artículo AR6, el post B25 y el B10, con sus vídeos.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
-| Jue 10 dic | Post · Antes de añadir algo nuevo, mira dónde hace sombra (el ángulo áureo) | El orden | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Mar 15 dic | Post · Minas de carbón y pilotos de IA | Conocimiento | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Jue 17 dic | Post · El orden (por concretar) | El orden | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
 | Lun 21 dic | Artículo · Lo que preguntasteis | Personas | por decidir | En pausa hasta enero (decisión del 7 dic): ni posts ni artículos propios hasta entonces | [Banco y calendario de posts](https://github.com/aberruezo-ops/MiLinkedIn/blob/claude/linkedin-skills-guide-o8dp6v/synergos/03-backlog-posts.md) |
@@ -61,9 +60,9 @@ Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov y 2 dic
 
 ## Cupo de Publora
 
-Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 17 dic.
+Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 18 dic.
 
-A 10 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 17 dic. Previstos sin programar: 0 (tus posts y artículos están en pausa hasta enero). Faltan: 0.
+A 11 dic, Publora cuenta 2 posts usados de 15 (Synergós 1 dic y Hestía 2 dic) y 0 programados de 3. Quedan 13. Horizonte de programación: hasta el 18 dic. Previstos sin programar: 0 (tus posts y artículos están en pausa hasta enero). Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
