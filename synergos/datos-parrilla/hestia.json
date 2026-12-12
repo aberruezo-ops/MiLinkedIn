@@ -77,10 +77,40 @@
  },
  {
   "id": "h5",
+  "fecha": "2026-12-11",
+  "pieza": "Hestía Mar está libre en Navidad",
+  "estado": "publicado",
+  "falta": "",
+  "enlaces": [
+   {
+    "t": "En LinkedIn",
+    "u": "https://www.linkedin.com/feed/update/urn:li:share:7537270243270832128"
+   },
+   {
+    "t": "Foto",
+    "u": "https://media.publora.com/images/1797024087307-mar-navidad.jpg"
+   }
+  ]
+ },
+ {
+  "id": "h6",
+  "fecha": "2026-12-17",
+  "pieza": "Hestía Thalassa está libre en Navidad",
+  "estado": "programado",
+  "falta": "Sale solo el jueves 17 dic a las 8:00 (Madrid)",
+  "enlaces": [
+   {
+    "t": "Foto",
+    "u": "https://media.publora.com/images/1797024095559-thalassa-navidad.jpg"
+   }
+  ]
+ },
+ {
+  "id": "h7",
   "fecha": "",
   "pieza": "Siguiente publicación de Hestía",
   "estado": "por decidir",
-  "falta": "No hay nada programado. Decidir ritmo y temas; cada post gasta cupo de Publora, el mismo que Synergós",
+  "falta": "Decidir ritmo y temas; cada post gasta cupo de Publora, el mismo que Synergós",
   "enlaces": []
  }
 ]

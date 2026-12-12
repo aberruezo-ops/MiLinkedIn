@@ -332,3 +332,6 @@ Rutina de comentarios: búsqueda de 24 h floja (poca tracción y mucho contenido
 - Hestía Thalassa (postGroupId 6b1c6954f542194dfabf6e8d): jueves 17 dic, 8:00 Madrid. Mismo formato.
 - Página Hestía (linkedin-68272475), enlace https://hestiayourhome.com en el texto. Cupo Publora: 2 usados de 15, 2 programados de 3.
 - Pendiente: reflejar los dos posts en datos-parrilla/hestia.json y en la página de datos.
+
+## 12 dic 2026: parte de la mañana
+- Sábado: sin comprobación de Indra y Minsait (solo de lunes a viernes). Parrilla al día: Hestía Mar publicado el 11 dic, Thalassa programado el 17 dic a las 8:00. Cupo Publora: 4 de 15 (incluye Thalassa), 1 programado de 3, 11 restantes, horizonte hasta el 19 dic.
