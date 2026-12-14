@@ -335,3 +335,8 @@ Rutina de comentarios: búsqueda de 24 h floja (poca tracción y mucho contenido
 
 ## 12 dic 2026: parte de la mañana
 - Sábado: sin comprobación de Indra y Minsait (solo de lunes a viernes). Parrilla al día: Hestía Mar publicado el 11 dic, Thalassa programado el 17 dic a las 8:00. Cupo Publora: 4 de 15 (incluye Thalassa), 1 programado de 3, 11 restantes, horizonte hasta el 19 dic.
+
+## 14 dic 2026: parte de la mañana
+- Publora sin cambios: Thalassa sigue programado para el 17 dic a las 8:00; cupo 4 de 15, 1 programado de 3, horizonte hasta el 21 dic.
+- Indra y Minsait: 0 posts en 24 h (fin de semana); en la semana 7 (Indra 5, Minsait 2), ninguno encaja con Synergós (A10).
+- Comentarios de las 7:50: propuestos Braulio Campos, Amanda Palazón Barber y José Carlos García Sarduy; a la espera de que Alejandro los publique o los apruebe.
