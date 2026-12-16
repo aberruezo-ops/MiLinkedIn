@@ -345,3 +345,8 @@ Rutina de comentarios: búsqueda de 24 h floja (poca tracción y mucho contenido
 - Publora sin cambios: Thalassa sigue programado para el 17 dic a las 8:00; cupo 4 de 15 más 3 comentarios y 3 reacciones de ayer, horizonte hasta el 22 dic.
 - Indra: 1 post en 24 h (vídeo de talento en Air Traffic), no encaja con Synergós (A10). Minsait: ninguno.
 - Comentarios de las 7:50: propuestos Alberto Company, Ignacio Fernández Reyes y Enrique de la Rica; a la espera de Alejandro.
+
+## 16 dic 2026: parte de la mañana
+- Publora sin cambios: Thalassa sigue programado para el 17 dic a las 8:00; cupo 4 de 15, 1 programado de 3, horizonte hasta el 23 dic.
+- Indra: 1 post en 24 h (primera edición de sus premios de gestión de proyectos, Forward 2030); Minsait: ninguno. A10: no se comenta.
+- Comentarios de las 7:50: propuestos Miguel Valdivieso, Javier Martinez Aldanondo y Nancy Mejia; a la espera de Alejandro.
