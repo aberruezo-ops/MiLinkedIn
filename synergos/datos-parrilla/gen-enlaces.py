@@ -60,7 +60,7 @@ HESTIA = {
  'h3': [l('En LinkedIn', LI('urn:li:ugcPost:7525467226112638976')), l('Foto 1', PM('images/1793396706924-hestia-mar-salon-1-li-2026-11-2.jpg')), l('Foto 2', PM('images/1793396781912-hestia-mar-salon-2-li-2026-11-2.jpg')), l('Foto 3', PM('images/1793396784607-hestia-mar-salon-3-li-2026-11-2.jpg'))],
  'h4': [l('En LinkedIn', LI('urn:li:share:7533976898469650433')), l('Foto', PM('images/1796240042806-li-2026-12-1.jpg'))],
  'h5': [l('En LinkedIn', LI('urn:li:share:7537270243270832128')), l('Foto', PM('images/1797024087307-mar-navidad.jpg'))],
- 'h6': [l('Foto', PM('images/1797024095559-thalassa-navidad.jpg'))]}
+ 'h6': [l('En LinkedIn', LI('urn:li:share:7539222956309123072')), l('Foto', PM('images/1797024095559-thalassa-navidad.jpg'))]}
 def aplica(fich, fn):
     d = json.load(open(fich, encoding='utf-8'))
     for r in d: r['enlaces'] = fn(r)

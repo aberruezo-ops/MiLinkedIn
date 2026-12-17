@@ -96,9 +96,13 @@
   "id": "h6",
   "fecha": "2026-12-17",
   "pieza": "Hestía Thalassa está libre en Navidad",
-  "estado": "programado",
-  "falta": "Sale solo el jueves 17 dic a las 8:00 (Madrid)",
+  "estado": "publicado",
+  "falta": "",
   "enlaces": [
+   {
+    "t": "En LinkedIn",
+    "u": "https://www.linkedin.com/feed/update/urn:li:share:7539222956309123072"
+   },
    {
     "t": "Foto",
     "u": "https://media.publora.com/images/1797024095559-thalassa-navidad.jpg"

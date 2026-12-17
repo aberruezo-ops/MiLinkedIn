@@ -350,3 +350,7 @@ Rutina de comentarios: búsqueda de 24 h floja (poca tracción y mucho contenido
 - Publora sin cambios: Thalassa sigue programado para el 17 dic a las 8:00; cupo 4 de 15, 1 programado de 3, horizonte hasta el 23 dic.
 - Indra: 1 post en 24 h (primera edición de sus premios de gestión de proyectos, Forward 2030); Minsait: ninguno. A10: no se comenta.
 - Comentarios de las 7:50: propuestos Miguel Valdivieso, Javier Martinez Aldanondo y Nancy Mejia; a la espera de Alejandro.
+
+## 17 dic 2026
+
+Parte de la mañana. Hestía Thalassa salió a las 8:00 (Madrid) como estaba programado (urn:li:share:7539222956309123072). Cupo de Publora: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 24 dic. Indra y Minsait en las últimas 24 horas: solo Minsait con un post (Alliance Day Indra Group e Ingram Micro Chile sobre cloud con Azure), sin encaje con Synergós y regla A10. Comentarios de las 7:50: propuestos Álvaro Moya, Jorge Hernández Valero y José Antonio Diaz Infante; sin confirmar, nada registrado. Los de ayer (Miguel Valdivieso, Javier Martinez Aldanondo, Nancy Mejia) quedaron sin publicar.
