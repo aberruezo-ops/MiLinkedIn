@@ -57,3 +57,5 @@ No hay filas: sigue la pausa de posts y artículos hasta enero, y la búsqueda d
 
 Balance de las tres semanas de A24 (30 nov, 7 y 14 dic). Salió una sola pieza, C16 el 1 dic, con 0 reacciones y 0 comentarios de terceros medidos a los dos días, frente a la línea base de 0 a 3 reacciones por pieza. Con una pieza no se puede concluir nada sobre el gancho de opinión, la pregunta fácil ni los mensajes a la red, que además nunca se confirmaron. Lo que sí se puede decir es que la parte de comentarios en posts ajenos ha funcionado con regularidad (nueve comentarios publicados del 14 al 17 dic), pero sin medida de qué visibilidad ha dado.
 Propuesta, para que decidas: se queda la línea de comentarios en posts ajenos; se quita la evaluación de A24 sobre posts propios hasta que haya al menos tres piezas; se prueba en enero volver con dos posts por semana y medir cada uno a los dos días, anotando si hubo mensajes a la red.
+
+Decisión de Alejandro (17 dic 2026): aprobada la propuesta anterior tal cual.

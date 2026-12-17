@@ -358,3 +358,5 @@ Parte de la mañana. Hestía Thalassa salió a las 8:00 (Madrid) como estaba pro
 17 dic, 10:20. Publicados por Publora, a su orden ("Sí"), los tres comentarios de las 7:50 (variante a) con sus reacciones. Dos comentarios dieron error 400 con el id de actividad de la URL (Moya y Diaz Infante) y salieron al reintentar con el id ugcPost que devuelve Apify en engagement.id; el de Hernández Valero salió a la primera. Cupo del día en Publora: 5 de 5 comentarios (dos intentos fallidos cuentan) y 3 de 5 reacciones.
 
 17 dic, tarde. Rutina de métricas: sin piezas propias esta semana; añadida la sección en 12-metricas.md con el balance de A24 (una sola pieza, nada concluyente) y una propuesta pendiente de que Alejandro decida.
+
+17 dic, noche. Alejandro aprueba la propuesta del balance de A24: se queda la línea de comentarios en posts ajenos; se quita la evaluación de A24 sobre posts propios hasta que haya al menos tres piezas; en enero se prueba con dos posts por semana, midiendo cada uno a los dos días y anotando si hubo mensajes a la red.
