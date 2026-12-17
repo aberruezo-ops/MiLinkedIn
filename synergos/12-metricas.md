@@ -50,3 +50,10 @@ Medido el 3 dic 2026 por la tarde con Apify, dos días después de salir. El ún
 ## Semana del 7 al 11 dic 2026 (sin piezas propias)
 
 No hay filas: Alejandro decidió el 7 dic que sus posts y artículos esperan a enero, y la búsqueda de Apify de esta semana no devuelve ningún post suyo posterior al 1 dic. No hay nada que medir frente a la línea base, y no se puede concluir nada sobre A24 con una semana sin piezas ni con una sola pieza anterior (C16, 0 reacciones y 0 comentarios de terceros a los dos días). La evaluación del 17 dic queda sin base hasta que haya piezas.
+
+## Semana del 14 al 18 dic 2026 (sin piezas propias) y balance de A24
+
+No hay filas: sigue la pausa de posts y artículos hasta enero, y la búsqueda de Apify del 17 dic (a las 9:15 y de nuevo por la tarde) no devuelve ningún post de Alejandro posterior al 1 dic en su perfil. El único post de la página de Hestía (Mar, 11 dic) no es una pieza de Synergós y no entra en esta medida. Reacciones, comentarios y compartidos: sin dato.
+
+Balance de las tres semanas de A24 (30 nov, 7 y 14 dic). Salió una sola pieza, C16 el 1 dic, con 0 reacciones y 0 comentarios de terceros medidos a los dos días, frente a la línea base de 0 a 3 reacciones por pieza. Con una pieza no se puede concluir nada sobre el gancho de opinión, la pregunta fácil ni los mensajes a la red, que además nunca se confirmaron. Lo que sí se puede decir es que la parte de comentarios en posts ajenos ha funcionado con regularidad (nueve comentarios publicados del 14 al 17 dic), pero sin medida de qué visibilidad ha dado.
+Propuesta, para que decidas: se queda la línea de comentarios en posts ajenos; se quita la evaluación de A24 sobre posts propios hasta que haya al menos tres piezas; se prueba en enero volver con dos posts por semana y medir cada uno a los dos días, anotando si hubo mensajes a la red.
