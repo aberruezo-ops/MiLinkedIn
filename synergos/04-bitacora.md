@@ -354,3 +354,5 @@ Rutina de comentarios: búsqueda de 24 h floja (poca tracción y mucho contenido
 ## 17 dic 2026
 
 Parte de la mañana. Hestía Thalassa salió a las 8:00 (Madrid) como estaba programado (urn:li:share:7539222956309123072). Cupo de Publora: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 24 dic. Indra y Minsait en las últimas 24 horas: solo Minsait con un post (Alliance Day Indra Group e Ingram Micro Chile sobre cloud con Azure), sin encaje con Synergós y regla A10. Comentarios de las 7:50: propuestos Álvaro Moya, Jorge Hernández Valero y José Antonio Diaz Infante; sin confirmar, nada registrado. Los de ayer (Miguel Valdivieso, Javier Martinez Aldanondo, Nancy Mejia) quedaron sin publicar.
+
+17 dic, 10:20. Publicados por Publora, a su orden ("Sí"), los tres comentarios de las 7:50 (variante a) con sus reacciones. Dos comentarios dieron error 400 con el id de actividad de la URL (Moya y Diaz Infante) y salieron al reintentar con el id ugcPost que devuelve Apify en engagement.id; el de Hernández Valero salió a la primera. Cupo del día en Publora: 5 de 5 comentarios (dos intentos fallidos cuentan) y 3 de 5 reacciones.
