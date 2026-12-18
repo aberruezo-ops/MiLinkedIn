@@ -636,7 +636,7 @@ No le dije que no lo borrara. Tampoco que lo borrara. Me levanté para irme y é
 
 Me había dejado la sudadera del uniforme en el gimnasio, en el banco de las espalderas, y tuve que volver a por ella cuando ya no quedaba nadie.
 
-En el pasillo de los vestuarios estaba Fermín, el conserje, pasando la fregona. Fermín es bajito, con bigote gris y una bata azul que le queda grande de hombros, y hace cuarenta años que limpia este instituto sin que nadie le haya preguntado nunca cómo se llama. Yo lo sé porque lo pone en la etiqueta de su taquilla. Sé también que cumple años el 3 de marzo, porque el año pasado, ese día, le vi en el cuarto de las escobas comiéndose un bollo de la panadería con una vela pequeña clavada encima, él solo, y apagarla de un soplo antes de que se le derritiera la cera en el chocolate. Este año pienso dejarle algo en la taquilla. Todavía no sé qué.
+En el pasillo de los vestuarios estaba Fermín, el conserje, pasando la fregona. Fermín es bajito, con bigote gris y una bata azul que le queda grande de hombros, y hace cuarenta años que limpia este instituto sin que nadie le haya preguntado nunca cómo se llama. Yo lo sé porque lo pone en la etiqueta de su taquilla. Este año, que cumple el 3 de marzo, pienso dejarle algo en la taquilla. Todavía no sé qué.
 
 «Hasta mañana, Fermín».
 
