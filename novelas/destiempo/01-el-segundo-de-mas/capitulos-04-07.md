@@ -104,13 +104,13 @@ Sonó otra vez la campanilla.
 
 El hombre que entró no era de por aquí. En Vera eso se nota antes de que nadie abra la boca. Parecía de cincuenta y pocos, alto y muy recto, con el pelo blanco y espeso peinado hacia atrás. Llevaba una chaqueta de pana oscura, de un verde de agua de balsa, de las que ya no se ven, y una camisa blanca abotonada hasta el cuello, sin corbata. Al cuello, por fuera de la camisa, le colgaba una llave de hierro grande y antigua, de las que abren las compuertas de las acequias. En Vera no llovía desde septiembre y él traía los zapatos mojados.
 
-«Buenas tardes». Tenía la voz suave, de las que no necesitan subir. Me miró a mí primero y me tendió la mano. A mí no me da la mano nadie. «Tú debes de ser Eduardo. Encantado».
+«Buenas tardes». Tenía la voz suave y no necesitaba subirla. Me miró a mí primero y me tendió la mano. A mí no me da la mano nadie. «Tú debes de ser Eduardo. Encantado».
 
 Tenía la mano fría y húmeda, como recién sacada del agua. Olía a musgo de acequia. En las punteras de los zapatos mojados traía pegado un polvillo blanco, el de la acera de fuera.
 
 «Pasaba por la calle», le dijo el hombre a mi abuelo, con la misma voz de dar las buenas tardes, «y he visto que tenías visita en el toldo. Hacía mucho que no se posaba uno en tu casa, Tomás. Desde el setenta y uno, ¿no?».
 
-Mi abuelo no contestó. Se había levantado del taburete, y eso a él le cuesta, y se había puesto entre el hombre y yo sin que pareciera que se ponía, solo dando un paso para dejar la lupa en el mostrador. Le vi la mano apoyada en el cristal. Le temblaba. Era la mano que mueve tornillos invisibles, y le temblaba como a la señora del quiosco los lunes.
+Mi abuelo no contestó. Se había levantado del taburete, y eso a él le cuesta, y se había puesto entre el hombre y yo sin que pareciera que se ponía, solo dando un paso para dejar la lupa en el mostrador. Le vi la mano apoyada en el cristal. Era la mano que mueve tornillos invisibles, y le temblaba.
 
 «Venía a que me miraran un reloj», siguió el hombre. Se llevó la mano a la llave y la acarició con el pulgar. Sonrió. «Qué despiste. No tengo».
 
@@ -118,7 +118,7 @@ Mi abuelo no contestó. Se había levantado del taburete, y eso a él le cuesta,
 
 «Nunca se sabe, Tomás». El hombre recorrió las paredes con la vista, girando solo la cabeza y sin mover los pies, los doscientos y pico relojes, cada uno a su hora. «Tienes la tienda preciosa. Igual que siempre. Te veo bien. Mejor que a otros».
 
-Después me miró otra vez. Un segundo. Uno de más. Hizo una inclinación pequeña con la cabeza y salió andando hacia atrás, de cara a nosotros, abriendo la puerta con la espalda. En las baldosas quedaron sus huellas mojadas, que tardaron mucho en secarse. Las conté sin querer: nueve, de la puerta al mostrador y del mostrador a la puerta, y las de vuelta pisaban exactas las de ida, sin un milímetro de diferencia, con las punteras todavía mirando hacia dentro.
+Después me miró otra vez y tardó en apartar los ojos. Hizo una inclinación pequeña con la cabeza y salió andando hacia atrás, de cara a nosotros, abriendo la puerta con la espalda. En las baldosas quedaron sus huellas mojadas, que tardaron mucho en secarse. Las conté sin querer: nueve, de la puerta al mostrador y del mostrador a la puerta, y las de vuelta pisaban exactas las de ida, sin un milímetro de diferencia, con las punteras todavía mirando hacia dentro.
 
 Por el cristal le vi pararse debajo del toldo, todavía de cara a la tienda, y levantar la vista. Fuera ya no había ningún pájaro. La lona estaba otra vez recta, y en la acera solo quedaba la mancha de polvo blanco, con la huella de un zapato en medio.
 
@@ -146,9 +146,9 @@ Tenía una pregunta que llevaba tres años sin hacer, sobre lo que le dije a mi 
 
 Puso el tornillo en su sitio, sopló y me contestó:
 
-«Las cosas que llegan a destiempo no llegan mal, Edu. Llegan cuando les toca».
+«Pues sal cinco minutos antes, que para eso tienes un reloj».
 
-No la entendí. Me la repetí por dentro dos veces, por si acaso.
+Me reí por la nariz, porque era mejor que contestar.
 
 Me devolvió el reloj. El bolsillo me pesó más que antes.
 
@@ -236,7 +236,7 @@ Dani Roca estaba en un banco de la plaza, con la bolsa de fútbol a los pies, mi
 
 «Moral. Ven».
 
-Dani no pega. Se acerca demasiado, que es peor, y te habla con una sonrisa que no sabe lo que hace.
+Se acercó demasiado y me habló con una sonrisa.
 
 «Enséñame el truco».
 
@@ -250,7 +250,7 @@ Dani no pega. Se acerca demasiado, que es peor, y te habla con una sonrisa que n
 
 Y entonces lo noté.
 
-El aire empezaba a espesarse. Me subió desde el estómago el frío de siempre, y el zumbido de piscina en los oídos. La voz de Dani se volvía más grave y más lenta, una grabación que se arrastra.
+El aire empezaba a espesarse. Me subió desde el estómago el frío de siempre, y el zumbido de piscina en los oídos. La voz de Dani se volvía más grave y más lenta.
 
 *Ahora no. Aquí no.*
 
@@ -296,7 +296,7 @@ Cuando volví, mi madre ya se había ido al turno. Había dejado la cena en el m
 
 Me quedé un rato en el pasillo, mirando el cuenco de las llaves y contando las veces que mi madre me había mentido en la vida. Eran muy pocas. Por eso supe que la de la psicóloga era una.
 
-Cené solo, mirando el patio de luces. Arriba, la señora Pilar regaba sus geranios. En la ventana de enfrente, tres pisos más arriba, había luz. Es el bloque de atrás, el que comparte patio con el nuestro y tiene el portal en la otra calle. Nora estaba sentada en el alféizar, con las piernas recogidas y la libreta en las rodillas.
+Cené solo, mirando el patio de luces. Arriba, la señora Pilar regaba sus geranios. En la ventana de enfrente, tres pisos más arriba, había luz. Es el bloque de atrás, el que comparte patio con el nuestro y tiene el portal en la otra calle. Nora estaba sentada en el alféizar, con unos cascos grandes puestos, las piernas recogidas y la libreta en las rodillas.
 
 Levantó la vista. Me vio.
 
@@ -506,7 +506,7 @@ Apagué el móvil. Lo metí en el cajón, debajo de los calcetines desparejados,
 
 Dormí fatal.
 
-Por la mañana pasé por el quiosco de la plaza a por un chicle de fresa, que es lo que compro los lunes para tener algo en la boca en Matemáticas. Lo pagué justo, como siempre, para que Remedios no tuviera que contar el cambio con la mano temblando. Nunca he sabido qué le pasa los lunes, y nunca se lo he preguntado. Ese lunes me sonrió igual que siempre. No había visto ningún vídeo. Fue la última persona del día que me miró sin haberlo visto.
+Por la mañana pasé por el quiosco de la plaza a por un chicle de fresa, que es lo que compro los lunes para tener algo en la boca en Matemáticas. Conté mal las monedas, yo, que no cuento mal nunca, y le puse en la mano ochenta céntimos por un chicle de cincuenta. Remedios las recontó con el dedo, una a una, con la mano temblando, y me devolvió las que sobraban sin decir nada. Me sonrió igual que siempre. No había visto ningún vídeo. Fue la última persona del día que me miró sin haberlo visto.
 
 El lunes a las ocho y cuarto, el instituto entero había visto cómo me teletransportaba.
 
@@ -588,8 +588,7 @@ Todos se rieron. Dani soltó un «¡qué crack!» con admiración. Alguien le di
 
 Hubo dos risas.
 
-Fue como si me hubieran abierto la sudadera delante de todos. El zumbido de piscina me llegó a los oídos y el aire empezó a espesarse otra vez, y yo no quería, porque si el patio se paraba yo iba a quedarme allí de pie, el único con las manos sueltas, mirando a veinte chicos congelados. Conté cinco cosas. La mancha de la pared. Las zapatillas de Lucía. Un cordón. Pegué los brazos al cuerpo, bajé los hombros y miré al suelo para ocupar menos sitio, como si mi manera de estar de pie dijera algo que yo no sabía que decía. Me acordé de la mano de Iván en mi brazo. Me subió el calor a las orejas, y pensé que eso también se vería desde fuera.
-
+Fue como si me hubieran abierto la sudadera delante de todos. Me subió el frío desde el estómago, y yo no quería, porque si el patio se paraba iba a quedarme allí de pie, el único con las manos sueltas, mirando a veinte chicos congelados. Conté cinco cosas. La mancha de la pared. Las zapatillas de Lucía. Un cordón. Pegué los brazos al cuerpo, bajé los hombros y miré al suelo para ocupar menos sitio, como si mi manera de estar de pie dijera algo que yo no sabía que decía.
 Raro. Como su padre. Dos palabras, y yo repasando cómo estaba parado.
 
 Ninguna polilla había venido a por mí. Me miré los brazos, la sudadera, por si acaso. Nada. Yo ya había decidido antes de abrir la boca.
@@ -636,7 +635,7 @@ No le dije que no lo borrara. Tampoco que lo borrara. Me levanté para irme y é
 
 Me había dejado la sudadera del uniforme en el gimnasio, en el banco de las espalderas, y tuve que volver a por ella cuando ya no quedaba nadie.
 
-En el pasillo de los vestuarios estaba Fermín, el conserje, pasando la fregona. Fermín es bajito, con bigote gris y una bata azul que le queda grande de hombros, y hace cuarenta años que limpia este instituto sin que nadie le haya preguntado nunca cómo se llama. Yo lo sé porque lo pone en la etiqueta de su taquilla. Este año, que cumple el 3 de marzo, pienso dejarle algo en la taquilla. Todavía no sé qué.
+En el pasillo de los vestuarios estaba Fermín, el conserje, pasando la fregona. Fermín es bajito, con bigote gris y una bata azul que le queda grande de hombros, y hace cuarenta años que limpia este instituto.
 
 «Hasta mañana, Fermín».
 
@@ -684,7 +683,7 @@ No había nadie para oírlo. Lo dije igual, en voz alta y bajito, para que fuera
 
 «Voy a encontrar a mi padre».
 
-El reloj no hizo tic. Era un reloj, y no tenía por qué hacerlo. Pero me metí en la cama con los pies helados y la sensación de que alguien, en algún sitio, se acababa de enterar.
+El reloj no hizo tic. Me metí en la cama con los pies helados y la sensación de que alguien, en algún sitio, se acababa de enterar.
 
 ---
 
@@ -754,7 +753,11 @@ Viento de esta semana.
 
 Con los cascos puestos, un soplo lejano. Sin ellos, ráfagas. Seco, con polvo. Suena a sitio sin árboles. En Vera es más fuerte que en Zaragoza, sobre todo hacia el cerro y en el pasillo de los vestuarios.
 
-**Edu:** cuando me siento detrás de él, se calla. TODO. Primera vez desde los diez. *(Esto no lo entiendo. Apuntarlo igual.)*
+Sueño: tres horas y veinte, en dos trozos, con los cascos puestos. Van dos años sin una noche entera.
+
+Ibarra es quien llama al pájaro. Seguro. El jueves llega el pájaro y el viernes llega ella.
+
+**Edu:** cuando me siento detrás de él, se calla. TODO. Primera vez desde los diez. *(Esto no lo entiendo. Apuntarlo igual.)* No me ha pedido que lo apague. Ni ha preguntado. Mañana, otra vez detrás.
 
 Subrayado dos veces:
 

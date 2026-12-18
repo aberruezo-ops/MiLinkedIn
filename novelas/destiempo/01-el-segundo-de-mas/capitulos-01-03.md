@@ -15,19 +15,19 @@ Fue un martes de octubre, a las 4:17 de la tarde. Yo tenía nueve años, un para
 
 Y durante un momento el mundo se quedó quieto.
 
-Lo cuento como lo vi. Mi padre seguía de rodillas, mirándome, con el pelo goteando en el escalón, y una gota se había quedado colgada en el aire entre su flequillo y el suelo. La pared del rellano se puso fina, igual que un cristal sucio, y detrás no estaba el piso de la señora Pilar. Había tierra roja, hasta donde llegaba la vista, y un sol enorme que no se movía. Parpadeé y volvió a ser pared.
+Lo cuento como lo vi. Mi padre seguía de rodillas, mirándome, con el pelo goteando en el escalón, y una gota se había quedado colgada en el aire entre su flequillo y el suelo. La pared del rellano se puso fina, igual que un cristal sucio, y detrás no estaba el piso de la señora Pilar. Había tierra roja, hasta donde llegaba la vista, y un sol enorme que no se movía. Parpadeé y volvió a ser pared. Lo tomé por un mareo. No se lo conté a nadie, y a los pocos días ya lo daba por soñado.
 
-Me dijo una cosa, con la voz rota, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
+Mi padre me dijo una cosa, con la voz rota, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
 
 Abrí los ojos en el setenta y uno.
 
-El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. Ya no se oían sus pasos. No había olor a chaqueta mojada. Solo se oía, muy lejos, un golpe de metal enorme, como de una campana a kilómetros de allí, y después el silencio de un edificio donde nadie respira.
+El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. Ya no se oían sus pasos. No había olor a chaqueta mojada. Solo se oía, muy lejos, un golpe de metal enorme, como de una campana a kilómetros de allí.
 
 Bajé a buscarlo. Fui contando los escalones sin querer, que es lo que hago cuando algo no me cabe en la cabeza. En el último tramo salieron trece.
 
 Hace tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
 
-Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Solo que no se paró del todo: yo seguía dentro, podía moverme, y por detrás de la pared del gimnasio asomaba otra vez la tierra roja.
+Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Esta vez podía moverme, y por detrás de la pared del gimnasio asomaba otra vez la tierra roja. Entonces no se me ocurrió pensar en la escalera.
 
 Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo se fía de que son los que son. Yo ya no.
 
@@ -42,29 +42,29 @@ Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo 
 
 En Educación Física hay dos clases de personas: las que quieren que las elijan y las que rezan para que no las elijan. Yo era de una tercera clase, la de los que quieren que se los trague el suelo.
 
-Aquel jueves de octubre jugábamos a balón prisionero, que es un deporte inventado por alguien que odiaba a los niños. Lo digo con conocimiento de causa. Las reglas son sencillas: dos equipos, un balón que dicen que es de espuma pero que tiene la dureza de una piedra con ambiciones, y la obligación de darle al contrario en cualquier parte del cuerpo. La cabeza no vale. En teoría.
+Aquel jueves de octubre jugábamos a balón prisionero, que es un deporte inventado por alguien que odiaba a los niños. Las reglas son sencillas: dos equipos, un balón que dicen que es de espuma pero que tiene la dureza de una piedra con ambiciones, y la obligación de darle al contrario en cualquier parte del cuerpo. La cabeza no vale. En teoría.
 
-Antes de que llegara el profesor, el gimnasio era otro sitio. Lucía y dos de su grupo se habían puesto en la esquina de las colchonetas a grabarse un baile para subirlo, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos una y otra vez hasta que salía perfecto o hasta que una se reía y había que empezar. Los de fútbol se pasaban un balón con el empeine, sin dejarlo caer, contando en voz alta para que se oyera bien quién llegaba a cien. En el altavoz de alguien sonaba un reguetón que había sido el éxito del verano y que en octubre ya nadie soportaba y todos cantaban.
+Antes de que llegara el profesor, Lucía y dos de su grupo grababan un baile en la esquina de las colchonetas, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos hasta que salía perfecto o hasta que una se reía. Los de fútbol se pasaban un balón con el empeine, contando en voz alta. En el altavoz de alguien sonaba un reguetón que en octubre ya nadie soportaba y todos cantaban.
 
-Y en el grupo de clase, que vibraba en treinta bolsillos, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Dieciocho votos. Yo no había votado. Lo había visto, que es peor. La tutora ya había pedido dos veces por el grupo que lo dejaran. Lo dejaron, y abrieron otro grupo sin ella.
+Y en el grupo de clase, que vibraba en treinta bolsillos, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Cuatro nombres. El mío iba ganando, con dieciocho votos. Yo no había votado. Lo había visto, que es peor.
 
-Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Por cómo juego, me tocaba ir el último. Bruno es bajito y ancho, con pecas hasta en los pómulos, el pelo rubio rojizo de punta aunque se lo moje cada mañana y unas gafas de pasta azul que se sube con el nudillo. Es diabético desde los siete años. Lleva en la parte de atrás del brazo un sensor de glucosa, un disco blanco del tamaño de una moneda de dos euros que le manda el número al móvil, y el móvil le pita cuando le baja. En el bolsillo izquierdo lleva siempre una cajita de pastillas de glucosa y un zumo pequeño, como otros llevan una medalla.
+Bruno me eligió el quinto porque era mi mejor amigo y le daba vergüenza dejarme para el final. Bruno es bajito y ancho, con pecas hasta en los pómulos, el pelo rubio rojizo de punta aunque se lo moje cada mañana y unas gafas de pasta azul que se sube con el nudillo. Es diabético desde los siete años. Lleva en la parte de atrás del brazo un sensor de glucosa, un disco blanco del tamaño de una moneda de dos euros que le manda el número al móvil, y en el bolsillo izquierdo una cajita de pastillas de glucosa y un zumo pequeño, como otros llevan una medalla.
 
 «Tú tranqui, Edu», me susurró después de echarle un vistazo al número, como hacía siempre antes de correr. «Te quedas atrás, haces como que corres y ya está».
 
 Esa era mi táctica desde tercero de primaria. Quedarme atrás, hacer como que corría y jugar con las matrículas.
 
-Lo explico, porque si no parece una locura, y lo es, pero es mi locura. Las matrículas de los coches en España tienen cuatro números y tres letras, y las letras nunca son vocales. Cada mañana, de camino al instituto, me guardo cinco en la cabeza. Luego, cuando me pongo nervioso, saco una. Primero sumo los cuatro números: si sale múltiplo de cuatro, el día puede salir bien. Después le doy la vuelta al número y lo sumo con el de antes, y repito hasta que me sale un capicúa. Casi siempre sale en uno o dos pasos, y cuando tarda me pongo peor. Y a las tres letras les invento lo que significan, siglas de mentira.
+Lo explico, porque si no parece una locura, y lo es, pero es mi locura. Las matrículas tienen cuatro números y tres letras, y las letras nunca son vocales. Cada mañana, de camino al instituto, me guardo cinco en la cabeza y, cuando me pongo nervioso, saco una. Sumo los cuatro números: si sale múltiplo de cuatro, el día puede salir bien. Luego le doy la vuelta al número y lo sumo con el de antes, y repito hasta que sale un capicúa. Y a las tres letras les invento lo que significan, siglas de mentira.
 
-Aquel jueves llevaba en la cabeza la del coche de Fermín, el conserje: 2316 DNR. Dos más tres más uno más seis, doce: múltiplo de cuatro. Dos mil trescientos dieciséis más seis mil ciento treinta y dos, ocho mil cuatrocientos cuarenta y ocho: capicúa a la primera. DNR: *Dani No Respira*. Era una buena matrícula. Me tranquilizaba como a mi abuelo le tranquiliza limpiar un reloj, y por motivos parecidos: si hay números, nada puede salir demasiado mal.
+Aquel jueves llevaba la del coche de Fermín, el conserje: 2316 DNR. Dos más tres más uno más seis, doce: múltiplo de cuatro. Dos mil trescientos dieciséis más seis mil ciento treinta y dos, ocho mil cuatrocientos cuarenta y ocho: capicúa a la primera. DNR: *Dani No Respira*. Era una buena matrícula. Me tranquilizaba como a mi abuelo le tranquiliza limpiar un reloj: si hay números, nada puede salir demasiado mal.
 
-Fermín cumple años el 3 de marzo. Lo sé porque el año pasado, ese día, a la salida, le vi por el cristal de la panadería de la plaza comprándose un bollo de crema y pidiendo una vela, una sola. Se la encendieron en el mostrador y la sopló él, con la gorra puesta, y luego se comió el bollo de pie, en tres bocados. Nadie del instituto sabe que cumple años. En mi libreta roja, en la página de marzo, pone *Fermín, 3*, y debajo un bollo dibujado.
+Fermín cumple años el 3 de marzo. Lo sé porque el año pasado, ese día, le vi por el cristal de la panadería de la plaza comprándose un bollo de crema y pidiendo una vela, una sola. La sopló él, con la gorra puesta, y se comió el bollo de pie, en tres bocados. Nadie del instituto sabe que cumple años. En mi libreta roja, en la página de marzo, pone *Fermín, 3*, y debajo un bollo dibujado.
 
-Solo hay una matrícula que no quiero encontrarme nunca. Cualquiera que lleve un 417. Cuando veo una, cruzo la calle.
+Solo hay una matrícula que no quiero encontrarme nunca: cualquiera que lleve un 417. Cuando veo una, cruzo la calle.
 
-Lo de quedarme atrás no empezó en el instituto. Empezó en tercero de primaria, un domingo, cuando Dani Roca y otros dos me vieron en el paseo marítimo de Garrucha con mi padre. Mi padre iba de la mano de Íñigo. Yo iba delante, en patinete, contando los balaustres blancos del malecón, y ni me enteré de que nos habían visto. Me enteré el lunes. Me lo llevan recordando desde entonces: cuatro años, un colegio, un instituto y un mote que no pienso escribir aquí. Cuando mi padre desapareció le añadieron la pregunta. «Oye, Moral, ¿y tu padre con quién se fue?». Siempre cuando hay gente.
+Lo de quedarme atrás empezó en tercero de primaria, un domingo, cuando Dani Roca y otros dos me vieron en el paseo marítimo de Garrucha con mi padre. Mi padre iba de la mano de Íñigo. Yo iba delante, en patinete, contando los balaustres del malecón, y ni me enteré. Me enteré el lunes. Me lo llevan recordando desde entonces, con un mote que no pienso escribir aquí, y cuando mi padre desapareció le añadieron la pregunta. «Oye, Moral, ¿y tu padre con quién se fue?». Siempre cuando hay gente.
 
-En mi casa aquello nunca fue un problema. Era lo mejor que teníamos, y ya lo contaré. Pero el pasillo de un instituto no es mi casa, y allí aprendí pronto la única defensa que conozco: hacerme pequeño y sumar matrículas.
+En mi casa aquello nunca fue un problema. Era lo mejor que teníamos, y ya lo contaré. Pero el pasillo de un instituto no es mi casa, y allí aprendí la única defensa que conozco: hacerme pequeño y sumar matrículas.
 
 El profesor Salcedo sopló el silbato. Dani Roca, del otro equipo, cogió el balón.
 
@@ -110,7 +110,7 @@ Después, lo contrario del silencio: todos hablando al mismo tiempo.
 
 «¡Se ha movido raro, en plan vídeo con lag!».
 
-Yo seguía de pie, pero ya no donde había estado. Había tres metros de suelo entre mi sitio de antes y el de ahora, y para los demás yo no los había cruzado. Eso se me da bien, medir a ojo: tres metros y veinte centímetros, lo que mide un coche pequeño de parachoques a parachoques. Tenía las manos en los bolsillos y no recordaba haberlas metido. Las saqué. Las yemas de los dedos se me habían arrugado, como al salir de la piscina. Del segundo quieto me acordaba entero, pero no de cómo se había acabado, y me faltaba un trozo pequeño de tarde. Un hueco del tamaño de un estornudo. Era la primera vez en mi vida que perdía algo y no sabía contarlo.
+Yo seguía de pie, pero ya no donde había estado. Había tres metros de suelo entre mi sitio de antes y el de ahora, y para los demás yo no los había cruzado. Eso se me da bien, medir a ojo: tres metros y veinte centímetros, lo que mide un coche pequeño de parachoques a parachoques. Tenía las manos en los bolsillos y no recordaba haberlas metido. Las saqué. Las yemas de los dedos se me habían arrugado, como al salir de la piscina. Del segundo quieto me acordaba entero, pero no de cómo se había acabado, y me faltaba un trozo pequeño de tarde. Un hueco del tamaño de un estornudo.
 
 Miré a los ventanales.
 
@@ -160,7 +160,7 @@ Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que
 
 Lo abrí.
 
-La aguja pequeña seguía en las cuatro. La grande seguía en el tres.
+La aguja pequeña seguía en las cuatro. La grande seguía dos rayitas más allá del tres.
 
 Pero la fina, la del segundero, esa que llevaba tres años clavada en el mismo sitio como una mosca pegada al cristal, se estaba moviendo.
 
@@ -226,13 +226,11 @@ Me fui a la cocina a beber algo, derrotado, y me serví un vaso de leche. Era un
 
 Di un respingo. El vaso se me resbaló de los dedos.
 
-Y volvió.
+El ruido se fue. La luz del fluorescente se quedó fija y amarilla. Noté aquel latido enorme y lento, y vi el vaso quieto a media altura entre mi mano y el suelo, ladeado, con la leche formando una media luna blanca que asomaba por el borde. Podía contar las gotas. Eran once.
 
-El ruido se fue. El aire se espesó. La luz del fluorescente se volvió ámbar. Noté aquel latido enorme y lento, y vi el vaso quieto a media altura entre mi mano y el suelo, ladeado, con la leche formando una media luna blanca que asomaba por el borde. Podía contar las gotas. Eran once.
+Y la pared de la cocina se estaba poniendo fina. Los azulejos, el calendario del banco, la nevera: todo se volvía como un espejo empañado, y a través asomaba la tierra roja con su sol quieto, ya más cerca que en el gimnasio. Se le veía hasta el polvo. Olía a piedra caliente.
 
-Y la pared de la cocina se estaba poniendo fina. Los azulejos, el calendario del banco, la nevera: todo se volvía como un cristal de ducha empañado, y a través asomaba la tierra roja con su sol quieto, ya más cerca que en el gimnasio. Se le veía hasta el polvo. Olía a piedra caliente.
-
-Esta vez no me lo pensé. Empujé el aire espeso, metí la mano por debajo y cogí el vaso por el fondo, derecho. Las once gotas que ya se habían salido no pude recogerlas. Se quedaron colgadas, brillando, y en cuanto el tiempo siguiera iban a caer al suelo.
+Esta vez no me lo pensé. Empujé el aire, metí la mano por debajo y cogí el vaso por el fondo, derecho. Las once gotas que ya se habían salido no pude recogerlas. Se quedaron colgadas, brillando, y en cuanto el tiempo siguiera iban a caer al suelo.
 
 Clic.
 
@@ -284,7 +282,7 @@ Estaba en la antena del bloque, la grande, la que se torció con el levante del 
 
 Era el mismo de la ventana del gimnasio. No sé cómo lo sabía. Lo sabía igual que se sabe la letra de tu madre.
 
-Tres pisos más arriba, en la ventana de enfrente, la luz volvía a estar encendida. La chica de los auriculares estaba otra vez en el alféizar, con una sudadera puesta por encima de la camiseta. Esta vez miraba la antena.
+Tres pisos más arriba, en la ventana de enfrente, la luz volvía a estar encendida. La chica de los auriculares estaba otra vez en el alféizar, con una sudadera puesta por encima de la camiseta y cara de no haberse acostado. Esta vez miraba la antena.
 
 Cuando el pájaro se fue, no lo vi irse. Estaba y luego no estaba. En el hierro de la antena quedó una mancha blanca, como cuando alguien se apoya en una pared recién encalada.
 
@@ -356,13 +354,13 @@ Parecía en serio.
 
 «¿Y a ti eso te pasa mucho?», pregunté.
 
-«Siempre». Se encogió de hombros. «Si alguna vez quieres hablar de algo raro, yo no me río. Y si te vuelve a pasar, lo que sea, dímelo a mí. Me hace falta saberlo».
+«Siempre». Se encogió de hombros. «Llevo dos años sin dormir una noche entera. Duermo con los cascos puestos, a trozos. Si alguna vez quieres hablar de algo raro, yo no me río. Y si te vuelve a pasar, lo que sea, dímelo a mí. Pero no me digas que lo apague, ¿vale? Eso lo dicen todos».
 
-«¿A ti por qué?».
+«¿Y por qué te hace falta saberlo?».
 
 Miró a otro lado y se tocó la cicatriz de la barbilla con el pulgar.
 
-«Porque sí».
+«Porque ese viento sopla más fuerte cuando pasan cosas como la tuya. Y llevo mucho tiempo queriendo saber de dónde viene».
 
 «¿De dónde vienes?».
 
@@ -378,15 +376,15 @@ Sonó la sirena del fin del recreo. Los chicos corrían hacia las puertas. A lo 
 
 «¿La conoces?».
 
-«No. Pero esta mañana estaba en el aparcamiento, antes de que abrieran. Sola, con un jersey verde, mirando el tejado del gimnasio». Hizo una pausa. «Un buen rato. Como si esperara a alguien que tuviera que bajar de ahí».
+«No. Pero esta mañana estaba en el aparcamiento, antes de que abrieran. Sola, con un jersey verde, mirando el tejado del gimnasio. Un buen rato». Bajó aún más la voz. «Es ella quien llama al pájaro. Seguro».
 
 Pensé en el alféizar. En el polvillo blanco del cristal. No dije nada.
 
-«No le cuentes lo del salto», dijo Nora. «Lo demás, cuéntaselo, si quieres. A mí hablar me sirvió».
+«No le cuentes lo del salto», dijo Nora. «Lo demás, cuéntaselo, si quieres».
 
 «¿Por qué lo del salto?».
 
-«Esta mañana, al pasar a su lado en el aparcamiento, el viento subió». Se colocó los auriculares. «No me fío».
+«Esta mañana, al pasar a su lado en el aparcamiento, el viento subió». Se colocó los auriculares. «Yo me fío del viento».
 
 Se fue sin esperar respuesta, con la cabeza gacha. Pensé que era muy rara, y que me había caído bien.
 
@@ -434,7 +432,7 @@ Recorrió la sala con los ojos mientras hablaba. Pasó por los de primero, los d
 
 Y se detuvo en mí.
 
-Fue una mirada de las que se quedan un segundo de más, justo un segundo, y que dicen que alguien acaba de encontrar algo que llevaba tiempo buscando. Después miró, muy rápido, hacia la ventana alta del salón de actos, la que da al tejado del gimnasio. Allí no había nada. Volvió a mirarme a mí.
+Se quedó mirándome un segundo, con cara de haber encontrado algo que llevaba tiempo buscando. Después miró, muy rápido, hacia la ventana alta del salón de actos, la que da al tejado del gimnasio. Allí no había nada. Volvió a mirarme a mí.
 
 Sonrió con la boca cerrada. El anillo dio una vuelta entera.
 
@@ -450,5 +448,5 @@ Y aquella mujer, que había llegado al instituto esa mañana y se había pasado 
 
 Detrás de mí, muy baja, tan baja que casi no la oí, Nora susurró:
 
-«¿Ves? Es esa».
+«¿Ves? Es ella».
 

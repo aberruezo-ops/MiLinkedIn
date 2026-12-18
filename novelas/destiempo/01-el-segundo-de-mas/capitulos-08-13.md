@@ -219,21 +219,9 @@ Mi abuelo cerró los ojos. Cuando los abrió, era otra vez mi abuelo de siempre,
 
 ---
 
-Esa noche, en la cama, saqué la libreta roja, la de las capicúas y los récords, y la abrí por el final, donde no se ve nada si alguien la hojea. Hice tres columnas. *Qué pasó. Dónde estaba yo. Dónde estaba el pájaro.*
+Esa noche, en la cama, saqué la libreta roja, la de las capicúas y los récords, y la abrí por el final, donde no se ve nada si alguien la hojea. Hice una tabla de tres columnas: *Qué pasó. Dónde estaba yo. Dónde estaba el pájaro.* El balón, el vaso de leche, el toldo de la tienda, don Nicanor. Las distancias no eran capicúas ni múltiplos de nada. Lo único que se repetía era el orden: yo paraba el mundo, y después aparecía el pájaro, y miraba el sitio exacto donde yo había estado.
 
-*El balón. Centro de la pista. Alféizar alto del gimnasio.* Lo vi al levantarme del suelo y pensé que era una paloma con el sol detrás.
-
-*El vaso de leche. Cocina. Antena del bloque de enfrente, al amanecer.* Pensé que era una gaviota. Las gaviotas no son así.
-
-*El toldo de la tienda. El viernes. Encima de mí, mirándome.* Ahí dudé, porque ese día yo no había parado nada. Pero la cocina del vaso está tres pisos encima de la tienda, en línea recta. A lo mejor buscaba la casa. Lo apunté con una interrogación.
-
-*Don Nicanor. Farola, a ocho metros.*
-
-Las distancias no se parecían a nada. No bajaban ni subían, no eran capicúas ni múltiplos de nada. Lo único que se repetía era el orden: yo paraba el mundo, y después aparecía el pájaro, y miraba el sitio exacto donde yo había estado.
-
-Debajo escribí: *Viene a donde lo hago.*
-
-Y después, más pequeño, porque me daba vergüenza escribirlo aunque fuera en la última página de mi libreta: *Deja cal. Con agua, quema.*
+Debajo escribí: *Viene a donde lo hago.* Y más pequeño, porque me daba vergüenza aunque fuera en la última página: *Deja cal. Con agua, quema.*
 
 Apagué la luz. Tardé mucho en dormirme, y cuando me dormí soñé con una pared encalada que respiraba.
 
@@ -285,7 +273,7 @@ Me senté. Se quedó mirando el mar un rato largo. Le costaba empezar. A mí tam
 
 «Vale».
 
-Se lo conté. El balón, el aire espeso, el pájaro con su tabla. El vaso de leche. Los doce minutos que no recordaba. Don Nicanor y su pelo blanco, la moto, cómo le sujeté en el tiempo parado, los nueve minutos en el bordillo. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la pena, o lo de «tienes que ir a un médico». No le conté lo de la tierra roja detrás de las paredes. Eso me lo quedé.
+Se lo conté. El balón, el mundo parado, el pájaro con su tabla. El vaso de leche. Los doce minutos que no recordaba. Don Nicanor y su pelo blanco, la moto, cómo le sujeté en el tiempo parado, los nueve minutos en el bordillo. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la pena, o lo de «tienes que ir a un médico». No le conté lo de la tierra roja detrás de las paredes. Eso me lo quedé.
 
 Nora escuchó con los ojos cerrados. Cuando terminé, abrió uno.
 
@@ -297,7 +285,7 @@ No hubo más preguntas, y se me aflojaron los hombros sin que me diera cuenta.
 
 «Ratos. Me quedo en blanco. Doce minutos la primera noche. El martes, nueve».
 
-«Todo cuesta algo». Y luego, sin cambiar de tono: «¿Tu padre bajó alguna vez a la geoda de Pulpí?».
+«Todo cuesta algo. A mí, dormir. Llevo dos años sin una noche entera. Duermo con los cascos puestos, a trozos». Y luego, sin cambiar de tono: «¿Tu padre bajó alguna vez a la geoda de Pulpí?».
 
 «¿A la qué?».
 
@@ -311,13 +299,11 @@ Nora no se movió, pero algo cambió en ella, como cuando en una foto alguien ha
 
 *IBARRA ¿desde cuándo?*
 
-«Leen informes, Edu», dijo, cerrándola. «Tu madre habrá rellenado algo. No es tan raro».
+«Ibarra es quien llama al pájaro», dijo, cerrándola. «Llegó en septiembre y en octubre, el pájaro. Está clarísimo».
 
-«Has dicho "no es tan raro". No has dicho "no es raro"».
+«El primero vino con el balón, antes de que ella me hablara».
 
-Se me quedó mirando. Me pareció que me veía de verdad.
-
-«Eres más listo de lo que parece. Y eso es un problema». Desenroscó el termo. «¿Quieres? Lo hace mi tía. Lleva canela y algo que no me quiere decir. Mi tía es un poco psicópata con las especias».
+«Pues ya te miraba». Lo dijo sin pestañear, y con esa seguridad no hay manera de discutir. Desenroscó el termo. «¿Quieres? Lo hace mi tía. Lleva canela y algo que no me quiere decir. Mi tía es un poco psicópata con las especias».
 
 Me hizo reír sin querer, y lo dejé estar.
 
@@ -377,7 +363,7 @@ A Nora se le fue pasando. Se sentó recta, se bajó los cascos al cuello, se fro
 
 «¿El qué?».
 
-«Que contigo se me calle todo». Me miró de lado. «Nadie me había hecho eso nunca».
+«Que contigo se me calle todo». Me miró de lado. «Y no me has pedido que lo apague. Todos me piden que lo apague».
 
 Me ardían las orejas. Serví chocolate en la tapa del termo, espeso y casi demasiado dulce, y se lo di. Bebió con las dos manos. Abajo se iban encendiendo las farolas de la carretera de Garrucha, en fila, como alguien que sube una cremallera.
 
@@ -389,9 +375,9 @@ Nora se rio por la nariz, una risa corta que le salió sin permiso.
 
 «¿Cómo sabes tú eso?».
 
-«No lo sé. A veces me pasa. No me hagas caso».
+«No sé cómo. Me lo trae el viento, y yo no lo pido».
 
-Pero le hice caso, y la vela se vino conmigo todo el camino de bajada.
+La vela se vino conmigo todo el camino de bajada.
 
 ---
 
@@ -405,7 +391,7 @@ Subí a casa. Mi madre se había ido a la guardia y me había dejado una tortill
 
 El viernes, en Matemáticas, la profesora dejó caer en su mesa un atlas que alguien se había olvidado, y sonó como un disparo.
 
-Di un bote en la silla. El ruido se fue y el aire se puso espeso y ámbar, de botella al sol. Detrás de mí, el estuche de Nora resbalaba del pupitre con la cremallera abierta, y los rotuladores se salían en abanico, doce colores colgados en el aire como un cohete de feria que no llega a explotar.
+Di un bote en la silla. El ruido se fue y la clase se quedó quieta, con una luz de botella al sol. Detrás de mí, el estuche de Nora resbalaba del pupitre con la cremallera abierta, y los rotuladores se salían en abanico, doce colores colgados en el aire como un cohete de feria que no llega a explotar.
 
 Me levanté. Nadie más se movía. Cogí los rotuladores uno a uno, los metí en el estuche, cerré la cremallera y lo dejé en la esquina del pupitre de Nora, con el borde paralelo al de la mesa, y volví a mi silla.
 
@@ -425,7 +411,7 @@ Alguien aplaudió. La profesora dijo «Eduardo, haz el favor», pero se le escap
 
 Por la ventana, en el alféizar de fuera, había un pájaro blanco. A cuatro metros. Tenía la cabeza vuelta hacia mi pupitre. Cuando volví a mirar, solo quedaba una mancha de polvo de cal.
 
-Aguanté hasta que sonó el timbre. Me encerré en el último váter del baño de chicos, eché el pestillo y me senté en el suelo con la espalda contra la puerta. Llegué justo. Cuando me desperté, con un pitido en los oídos y las yemas de los dedos arrugadas, habían pasado cinco minutos.
+Aguanté hasta que sonó el timbre. Me encerré en el último váter del baño de chicos, eché el pestillo y me senté en el suelo con la espalda contra la puerta. Llegué justo. Cuando me desperté, con un pitido en los oídos y las yemas de los dedos arrugadas, habían pasado cuatro minutos.
 
 Nora me esperaba en la puerta del baño, y me llevó a la valla de los chicles. Yo no podía dejar de sonreír.
 
@@ -451,7 +437,7 @@ Yo también esperé. Sin miedo, sin nada. Y la plaza se me puso fina, como el es
 
 Y la plaza siguió. Los vasos, la discusión, la plancha del kebab chisporroteando. Nadie comentó nada. Una señora le dijo a otra «hija, qué frío ha hecho hoy», que en Vera es una frase que se dice a dieciocho grados, y ya.
 
-Todos menos una. En el escalón del mercado, que a esas horas tiene la reja echada, había una chica sentada, de catorce años o así, con una trenza castaña tan larga que le llegaba a la cintura y una libreta apretada contra el pecho. Cuando la plaza echó a andar otra vez, ella siguió quieta, mirando la torre, como si para ella la campanada no hubiera terminado. Después abrió la libreta y escribió algo. No la había visto nunca. Cuando volví a mirar, el escalón estaba vacío.
+Todos menos una. En el escalón del mercado había una chica de catorce años o así, con una trenza castaña hasta la cintura y una libreta contra el pecho. Cuando la plaza echó a andar, ella siguió quieta, mirando la torre. No la había visto nunca. Cuando volví a mirar, el escalón estaba vacío.
 
 ---
 
@@ -467,7 +453,7 @@ El método era sencillo, porque los buenos experimentos son sencillos. Una moned
 
 Me senté en el suelo, con la espalda contra la cama y el reloj de bolsillo sobre las rodillas. Respiré como me había enseñado la doctora Ibarra, cuatro dentro, seis fuera, hasta que el pulso me bajó. Después, a propósito, pensé en el balón viniéndome a la cara. El corazón dio su golpe. Lancé la moneda.
 
-El ruido se fue, el aire se hizo espeso, el latido me llenó los oídos. Pero esta vez no había susto ni nadie mirando. Era un silencio limpio, como entrar en una habitación recién barrida. La moneda estaba colgada a la altura de mis ojos. En el cronómetro, los números casi no cambiaban. Conté en voz alta, y mi voz salió lenta, grave, como la de un disco puesto a una velocidad equivocada:
+El ruido se fue, el latido me llenó los oídos. Pero esta vez no había susto ni nadie mirando. Era un silencio limpio, como entrar en una habitación recién barrida. La moneda estaba colgada a la altura de mis ojos. En el cronómetro, los números casi no cambiaban. Conté en voz alta, y mi voz salió lenta, grave, como la de un disco puesto a una velocidad equivocada:
 
 «Un...».
 
@@ -493,7 +479,7 @@ Volví en mí con los dientes apretados y el suelo en la cara. Miré el móvil: 
 
 Escribí con una mano temblorosa: *Prueba 2: 2 segundos, 4 minutos.* El despertador, el que se había parado, marcaba ahora las 4:18. Estaba seguro de que no lo había tocado.
 
-Me quedé mirando los números. 1, 2. 1, 4. Y la calle Mayor: tres segundos contados, nueve minutos en el bordillo.
+Me quedé mirando los números. 1, 2. 1, 4. Y la calle Mayor: tres segundos contados, nueve minutos en el bordillo. Y el vaso de leche: doce minutos, que son tres segundos y medio al cuadrado, doce con veinticinco.
 
 *Dos al cuadrado*, pensé. *Tres al cuadrado.*
 
@@ -527,7 +513,7 @@ Por fuera de la ventana, en el alféizar, a un palmo del cristal, había un páj
 
 *Prueba 4. Cuatro segundos. 00:20.*
 
-Esta vez la pared no se puso de cristal. Desapareció. Me quedé sentado en el suelo de mi cuarto, y delante de mí, donde estaba la cama, empezaba el desierto: tierra roja, lomas peladas, ramblas secas como cicatrices, y muy lejos, pequeñas y blancas, unas casas sin humo. Notaba el calor en la cara. No había ningún ruido, ni de coches ni de nevera ni de nadie. Tampoco había nadie que me mirara. Ni Dani, ni el grupo de clase, ni una señora que dijera «su padre» y bajara la voz.
+Esta vez la pared desapareció. Me quedé sentado en el suelo de mi cuarto, y delante de mí, donde estaba la cama, empezaba el desierto: tierra roja, lomas peladas, ramblas secas como cicatrices, y muy lejos, pequeñas y blancas, unas casas sin humo. Notaba el calor en la cara. No había ningún ruido, ni de coches ni de nevera ni de nadie. Tampoco había nadie que me mirara. Ni Dani, ni el grupo de clase, ni una señora que dijera «su padre» y bajara la voz.
 
 Pensé: *aquí podría quedarme.*
 
@@ -597,7 +583,7 @@ El lunes mi madre me llevó al centro de salud. La médica, una mujer joven que 
 
 Hubo un silencio pequeño. La médica pidió una analítica por si acaso y dijo «crecimiento», «estrés», «a esta edad pasan cosas». Cuando le enseñé los pelos blancos de la ceja, se rio con cariño y me dijo que a ella le salió la primera cana a los catorce y que con doce años no se envejece. Mi madre no se rio. En el coche puso la radio. Sonaba Estopa, y ella, que canta Estopa a voces hasta en los semáforos, la apagó antes del estribillo.
 
-Nos paramos en el quiosco de la plaza a por el periódico, que mi madre solo compra cuando no quiere hablar. Remedios, la del quiosco, le dio el cambio y las monedas le bailaron en la palma antes de caer en la de mi madre. A Remedios le tiemblan las manos los lunes. Solo los lunes. Los martes la tiene quieta como una cuchara. Llevo dos años fijándome y todavía no sé por qué. Ese día le dije «gracias» mirándola a la cara, y Remedios se me quedó mirando a mí, un poco sorprendida, como si se le hubiera olvidado que tenía cara.
+Nos paramos en el quiosco de la plaza a por el periódico, que mi madre solo compra cuando no quiere hablar. Me dio las monedas para que pagara yo. Las conté mal, dos veces, con los dedos que no me obedecían, y Remedios, la del quiosco, que los lunes tiene las manos temblonas, me las recogió del mostrador, las recontó ella una a una y me las devolvió a la palma sin decir nada. Le dije «gracias» mirándola a la cara, y se me quedó mirando un poco sorprendida, como si se le hubiera olvidado que tenía cara.
 
 El martes por la tarde subió mi abuelo con un táper de caldo.
 
@@ -623,31 +609,27 @@ Miré mucho rato la última línea, la del *NO MÁS*. Yo los seises los hago con
 
 Nora me había escrito dos veces desde su cuadrado gris. *estás bien?* el lunes. *edu* el martes, solo eso, mi nombre en minúsculas. Las dos las dejé en visto. No sabía qué contarle sin contárselo todo.
 
-El miércoles volví al instituto con el gorro hasta las cejas. En un instituto nadie pregunta por un gorro. Bruno y yo seguíamos sin hablarnos: él se quedaba muy interesado en su taquilla cuando yo pasaba, y yo me interesaba muchísimo en mis zapatos. Al bajar de Inglés me crucé con Nora en el pasillo. Venía pegada a la pared, con los cascos puestos, y pensé que pasaría de largo, que me lo merecía. Pero se paró delante de mí y se bajó un casco de la oreja. Me miró el gorro, luego la cara, luego otra vez el gorro.
+El miércoles volví al instituto con el gorro hasta las cejas. En un instituto nadie pregunta por un gorro. Bruno y yo seguíamos sin hablarnos: él se quedaba muy interesado en su taquilla cuando yo pasaba, y yo me interesaba muchísimo en mis zapatos. Al bajar de Inglés me crucé con Nora en el pasillo. Venía pegada a la pared, con los cascos puestos y unas ojeras de color ciruela, y pensé que pasaría de largo, que me lo merecía. Pero se paró delante de mí y se bajó un casco de la oreja. Me miró el gorro, luego la cara, luego otra vez el gorro.
 
 «Te has hecho algo».
 
 «Estuve malo. Un virus».
 
-«Ya». Se tocó los cascos. «Contigo se me calla todo, pero hoy no del todo. Hoy el viento llega hasta aquí, flojito». Bajó la voz. «¿Te lo has hecho tú? ¿Adrede?».
+«Ya». Bajó la voz. «Hoy el viento llega hasta aquí, flojito. ¿Te lo has hecho tú? ¿Adrede?».
 
 «No». Me salió muy rápido, y era verdad. «Estaba midiendo. Quería saber cuánto cuesta. Se me fue de las manos».
 
-Alargó la mano hacia mi gorro y se arrepintió.
+«No lo vuelvas a hacer». No estaba enfadada. «Prométemelo».
 
-«No lo vuelvas a hacer», dijo. No estaba enfadada. Lo dijo como alguien que ya ha visto lo que pasa después. «Prométemelo».
+«Es mío. Lo hago yo y lo apunto yo».
 
-«¿Y tú qué sabes?». Me salió más duro de lo que quería. «Es mío. Lo hago yo y lo apunto yo».
-
-«Exacto. Lo apuntas tú». Me aguantó la mirada sin subir la voz. «Prométemelo, Edu».
-
-Me ardían las orejas de rabia. Pero lo oí, y se me quedó dentro como un tornillo suelto.
+«Exacto. Lo apuntas tú». Me ardían las orejas de rabia, pero lo oí, y se me quedó dentro como un tornillo suelto.
 
 «Vale».
 
 «Eso no es prometer».
 
-Pero ya sonaba el timbre. Se subió el casco y se fue pasillo arriba esquivando mochilas, y yo me quedé con la sensación de que me había leído entero y no me iba a contar lo que había leído.
+Ya sonaba el timbre. Se subió el casco y se fue pasillo arriba esquivando mochilas, y yo me quedé con la sensación de que me había leído entero y no me iba a contar lo que había leído.
 
 En el recreo me fui al rincón de la escalera de atrás, junto a la puerta del gimnasio, para no tener que estar con nadie. Me quedé quieto con el bocadillo en la mano, mirando un charco que había dejado la fregona de la limpiadora, y una hormiga que cargaba una miga como una mudanza. El agua estaba tan quieta que en ella se veía la escalera entera, la barandilla verde, el trozo de cielo del ventanal.
 
@@ -659,7 +641,7 @@ Levanté la cabeza para verlo de verdad. El escalón estaba vacío.
 
 Volví a mirar el charco. Y allí estaba otra vez, con el mismo gesto tranquilo, como si solo pudiera estar del otro lado del agua.
 
-La hormiga se había parado en el borde con su miga a cuestas. Una mosca, a un palmo de mi bocadillo, estaba quieta en el aire con las alas abiertas, como clavada en un corcho. El ruido del patio seguía, los gritos, el balón contra la valla. Era solo aquel rincón: alrededor de aquel escalón el tiempo parecía más espeso.
+La hormiga se había parado en el borde con su miga a cuestas. Una mosca, a un palmo de mi bocadillo, estaba quieta en el aire con las alas abiertas, como clavada en un corcho. El ruido del patio seguía, los gritos, el balón contra la valla. Era solo aquel rincón: alrededor de aquel escalón el tiempo parecía más pesado.
 
 En el agua, el chico giró la cabeza, muy lento, y me miró. Tenía cara de alguien que lleva años esperando en una parada y por fin ve llegar el autobús.
 
@@ -681,7 +663,7 @@ Se quedó un paso más allá, con el móvil todavía en la oreja, sin oír ya lo
 
 «Marcos».
 
-Después se dio la vuelta y se fue, rápido, con una mano en la boca.
+Después se dio la vuelta y se fue, rápido, con la carpeta apretada contra el pecho.
 
 En el escalón, junto al charco, alguien había dejado un papel doblado en cuatro.
 
@@ -693,19 +675,19 @@ Al día siguiente era jueves. Los jueves hay lentejas, y el comedor huele a lent
 
 Dani estaba de pie en el pasillo entre las mesas, con la bandeja en la mano, contando algo a los de su equipo en voz bien alta para que llegara a todas partes.
 
-«... y el Moral padre, en el paseo de Garrucha, de la manita con el otro». Dejó la muñeca floja, la movió como un pañuelo y puso una voz aflautada. «Ay, Íñigo, ¿me compras un helado?». Dio dos pasitos sacando el culo. «¿Me compras un helado, cariño?».
+«... y el Moral padre, en el paseo de Garrucha, de la manita con el otro». Dejó la muñeca floja un segundo, para que se viera.
 
-Se rio media mesa. Se rio la de al lado. Alguien grabó. Hugo dio una palmada en la mesa de la risa. Mi padre no hablaba así. Mi padre tenía la voz grave y se reía tan alto que la gente se giraba en los bares, y Dani lo estaba borrando delante de todo el comedor con dos pasitos y una muñeca floja.
+Se rio media mesa. Alguien grabó. Hugo dio una palmada en la mesa de la risa. Mi padre tenía la voz grave y se reía tan alto que la gente se giraba en los bares, y Dani lo estaba borrando delante de todo el comedor con una muñeca floja.
 
 Noté el calor subirme por el cuello. Media mesa me miró un segundo, esperando a ver qué cara ponía el hijo, y yo puse ninguna. Miré mi plato. Eso se me da bien.
 
-Lo siguiente no fue por miedo. Cogí aire contando cuatro, lo solté contando seis y pensé en el atlas, y el corazón me hizo caso. No estaba asustado. Esa es la parte que menos me gusta contar. Estaba tranquilo, más que en toda la semana, y sabía exactamente cuánto rato quería. Había parado por un estuche, por una bola de papel, por un balón y por un viejo en la calle. Era la primera vez que paraba contra alguien.
+Lo siguiente no fue por miedo. Cogí aire contando cuatro, lo solté contando seis y pensé en el atlas, y el corazón me hizo caso. Esa es la parte que menos me gusta contar: estaba tranquilo, más que en toda la semana, y sabía exactamente cuánto rato quería. Había parado por un estuche, por una bola de papel, por un balón y por un viejo en la calle. Era la primera vez que paraba contra alguien.
 
 Tres segundos. Ni uno más. Me había costado una noche en el suelo del baño aprender cuánto cuesta un tres.
 
 Tiré.
 
-El comedor se quedó parado, metido en un tarro de luz de ámbar viejo, tibia y quieta. El chorro de una jarra colgaba entre el pico y el vaso como un hilo de vidrio. Hugo, con la boca abierta en mitad de la carcajada. Dani, a mitad de pasito, con una pierna en el aire y la bandeja sujeta solo con tres dedos.
+El comedor se quedó parado, metido en un tarro de luz vieja, tibia y quieta. El chorro de una jarra colgaba entre el pico y el vaso como un hilo de vidrio. Hugo, con la boca abierta en mitad de la carcajada. Dani, con una pierna en el aire y la bandeja sujeta solo con tres dedos.
 
 Me levanté. Uno. Crucé el pasillo entre las mesas sin rozar a nadie, y cada paso dentro de aquel tarro sonaba a sirope. Dos. Llegué a Dani por el lado de la bandeja, la agarré por el borde de abajo, donde no tenía los dedos, y la empujé hacia arriba y hacia él con todas mis fuerzas, hasta que se inclinó contra su pecho y las lentejas empezaron a salirse del plato, quietas en el aire. Tres. Volví corriendo a mi silla, más deprisa de lo que corro nunca, me senté y cogí la cuchara.
 
@@ -715,13 +697,13 @@ Hubo un segundo de silencio del normal.
 
 Y entonces se rio todo el comedor, no una mesa sola. Hugo el primero, que era de los suyos. Lucía, doblada. Los de segundo, de pie en las sillas para ver mejor. Hasta una de las cocineras se tapó la boca con el trapo. Alguien gritó «¡el Roca se ha meado lentejas!», y ya no hubo manera de parar. Dani miraba a todas partes buscando a quién pegar, y no había nadie, porque yo estaba en la otra punta, en la mesa del fondo, comiéndome las lentejas con el gorro puesto. Era la primera vez en cuatro años que toda mi clase se reía junta y no era de mí.
 
-Bueno, toda no. En la mesa de los de Tecnología, Bruno no se reía. Tenía el tenedor en el aire y no miraba a Dani. Me miraba a mí. Bajé la vista a mi plato antes de que me pillara mirándole.
+Bueno, toda no. En la mesa de los de Tecnología, Bruno no se reía: tenía el tenedor en el aire y me miraba a mí. Bajé la vista a mi plato antes de que me pillara mirándole.
 
 Me gustó. Me gustó muchísimo. Me gustó la lenteja en la ceja y el yogur rosa y su cara buscando, y me gustó que, durante un rato, el pasillo largo fuera de otro.
 
 En la ventana del comedor, por fuera, pegado al cristal que había justo detrás de mi silla, había un pájaro blanco. A un metro. No me giré a mirarlo. Lo vi en el reflejo de la jarra, y seguí comiendo.
 
-Terminé el plato. Dejé la bandeja en su sitio, salí andando y, en cuanto doblé la esquina, eché a correr hacia el baño de chicos. Me encerré en el último váter, eché el pestillo y me senté en el suelo con la espalda contra la puerta. Llegué justo.
+Terminé el plato. Dejé la bandeja en su sitio y, al salir, vi a Dani un segundo, solo junto a la puerta, con la camiseta hecha un mapa de lentejas y yogur. Miraba el móvil. Lo desbloqueaba, esperaba, lo bloqueaba otra vez. Era una llamada que no llegaba. No supe si alegrarme, y no tuve tiempo de averiguarlo. Salí andando y, en cuanto doblé la esquina, eché a correr hacia el baño de chicos. Me encerré en el último váter, eché el pestillo y me senté en el suelo con la espalda contra la puerta. Llegué justo.
 
 Nueve minutos. Me desperté con un pitido en los oídos y las yemas de los dedos arrugadas, blancas, de viejo. Había perdido el principio de Ciencias. La profesora ni levantó la vista cuando entré. Todos miraban el móvil por debajo de la mesa, donde el vídeo de Dani ya tenía un montaje con música de circo.
 
@@ -755,11 +737,11 @@ Se me cerró la garganta. «Perdona. Lo del patio. Lo del montaje».
 
 Una sombra se nos puso delante. Nora, con los cascos al cuello y la mochila colgando de un hombro.
 
-«Delante de todo el comedor», me dijo. «Te dije que delante de la gente no».
+«Delante de todo el comedor», me dijo.
 
-«Y yo te dije vale».
+«Te dije vale».
 
-«Y yo te dije que eso no era prometer. Mira tú». Se sentó al otro lado sin pedir permiso. Bruno la miró de arriba abajo.
+«Y yo te dije que eso no era prometer». Se sentó al otro lado sin pedir permiso. Bruno la miró de arriba abajo.
 
 «¿Tú también lo sabes? ¿Lo que sea?».
 
@@ -775,7 +757,7 @@ Antes de llegar a la plaza, Bruno ya había hecho un grupo de tres y le había p
 
 Esa noche, en la cama, me reí solo dos veces, con la cara en la almohada.
 
-Después me acordé de Dani cuando buscaba a quién pegar. Tenía en la cara algo que no era rabia, y no quise saber qué. Me di la vuelta. Me di otra. Pasada la medianoche seguía con los ojos abiertos, mirando el techo, y lo de la tarde ya no me hacía ninguna gracia.
+Después me acordé de la pantalla de Dani, apagada otra vez. Me di la vuelta. Me di otra. Pasada la medianoche seguía con los ojos abiertos, mirando el techo, y lo de la tarde ya no me hacía ninguna gracia.
 
 ---
 
@@ -831,7 +813,7 @@ En la siguiente, el pájaro.
 
 Lo reconocí antes de leer nada. Las plumas como escamas de pared, las grietas, la cabeza vuelta hacia un lado. Mi padre lo había dibujado posado en una farola, y la farola tenía al lado una regla dibujada, para que se viera el tamaño. Encima, en mayúsculas: *EL CALERO*. Y una frase subrayada: *Viene a donde alguien para el tiempo.*
 
-Me quedé sin aire en el pecho, de pie en la silla. Yo había tardado una semana y una tabla de cuatro filas en escribir *viene a donde lo hago*. Mi padre lo había escrito tres años antes, con mejor letra.
+Me quedé sin aire en el pecho, de pie en la silla. Yo había tardado una semana y una tabla en escribir *viene a donde lo hago*. Mi padre lo había escrito tres años antes, con mejor letra.
 
 La siguiente página la pasé deprisa y la tuve que volver a buscar. Un chico dibujado de frente, de cuerpo entero, con mucho cuidado, con su sombra a los pies. Al lado, el mismo chico visto desde atrás, y era solo el contorno, vacío, como el molde de un chico. *FACHADAS*, ponía. Y debajo, solo: *Mirar siempre por detrás.*
 
@@ -849,7 +831,7 @@ Y debajo, con otra tinta, dos líneas sueltas:
 
 *A. nunca se da la vuelta.*
 
-Se me puso la piel de gallina hasta en las orejas. El señor de la llave. El de los zapatos mojados sin llover, en esta misma tienda, a cinco metros de donde yo estaba subido. *Lo suyo aquí no se arregla, Aurelio.* Ahora que lo pensaba, le vi irse de la tienda de lado, mirándonos hasta el último paso. Nunca le vi la espalda.
+Se me puso la piel de gallina hasta en las orejas. El señor de la llave. El de los zapatos mojados sin llover, en esta misma tienda, a cinco metros de donde yo estaba subido. *Lo suyo aquí no se arregla, Aurelio.* Ahora que lo pensaba, le vi irse de la tienda de lado, mirándonos hasta el último paso. Nunca le vi la espalda. Su coche era 1518 JTV, y yo había sumado la matrícula sin fijarme en que era el año de la torre.
 
 Y entonces crujió la escalera.
 
@@ -911,19 +893,13 @@ Al día siguiente, en la escalera, le dije las quince palabras. Ya están contad
 
 Durante tres años he pensado que lo de la mañana y lo de la tarde iban juntos. Que si en la escalera le hubiera dejado darme el beso, no me habría pedido que no le buscara.
 
-Lo que no he contado es lo de la calle.
+Lo que no he contado es lo de la escalera.
 
-Abrí los ojos antes de acabar y bajé los tres pisos gritando «¡papá!», con el paraguas verde en la mano. En la pared del portal había un reloj de los vecinos, de plástico, con pilas. Marcaba las 4:17. Y se había parado.
+Abrí los ojos antes de acabar. Mi padre ya no estaba en el rellano, y la pared de al lado, la de la mancha de humedad con forma de pez, se puso fina como papel de fumar. Detrás había tierra roja, una rambla sin agua y un sol quieto. Duró lo que un parpadeo largo. Después era pared, con su pez.
 
-La puerta del portal estaba abierta de par en par. Y fuera, la lluvia no caía.
+Bajé los tres pisos gritando «¡papá!», con el paraguas verde en la mano. En la pared del portal había un reloj de los vecinos, de plástico, con pilas. Marcaba las 4:17. Y se había parado. La puerta estaba abierta de par en par, y fuera llovía como llovía desde por la mañana, con una vecina corriendo con una bolsa en la cabeza y un perro sacudiéndose.
 
-Estaba quieta. Cada gota en su sitio, colgada en el aire, miles y miles, de la acera hasta los tejados, como una cortina de cuentas. La calle tenía una luz rara, fría y verdosa, como de resina, que no venía de ningún sitio. Una vecina que venía corriendo con una bolsa en la cabeza se había quedado a mitad de zancada, con un pie en el aire. Un perro sacudiéndose, con el agua saliéndole del lomo en abanico, parado.
-
-Saqué la mano. Una gota se me quedó en la punta del dedo, fría, redonda, sin romperse. Entre dos gotas, al fondo de la calle, creí ver una raya de tierra roja. Parpadeé y era la acera.
-
-Y entonces el mundo soltó el aire. La lluvia cayó entera, con un ruido enorme. La vecina terminó su zancada. El perro se sacudió.
-
-Me pasé tres años diciéndome que aquello lo había soñado, tan convencido que ni con el balón me acordé de la lluvia, que un niño de nueve años asustado ve cosas. Hasta aquel otoño. Hasta el balón.
+Lo tomé por un mareo, y a los pocos días ya lo daba por soñado. No se lo conté a nadie. Tres años después me paró el mundo un balón, y ni se me ocurrió juntarlo con aquello.
 
 Mi madre llegó una hora más tarde, empapada y blanca. Me abrazó tan fuerte que me hizo daño. No me preguntó nada. Dijo que papá había tenido que irse. Que no sabía cuándo volvía. Que no era culpa mía.
 
@@ -936,6 +912,8 @@ Yo sabía que era mentira por una razón muy sencilla. A los quince días, Íñi
 ---
 
 No volví a dormir esa noche. Leí el cuaderno entero sin entender casi nada y sin poder dejarlo. Las ecuaciones no las entendía. La letra sí. Busqué los seises. Eran todos rectos y estrechos, sin barriga. No quise pensar en eso, y lo pensé toda la noche. Los márgenes estaban llenos de cosas que no eran de ingeniero: *comprar leche*, *Edu, zapatillas del 34*, *llamar a M., que hoy está de noche*, *Í. dice que soy un pesado (tiene razón)*. Mi padre estaba ahí, entre las fórmulas, haciendo la lista de la compra mientras intentaba entender el tiempo. En una página, con rotulador rojo: *«El segundo no se pide. Se presta. Hay que saber a quién».* Había una lista de nombres con fechas, y uno era *Marcos I.*, de hacía cuatro años.
+
+Hacia las cinco, con la ceja ardiéndome, me vino entera la escalera de los nueve años: la pared fina, la tierra roja. Llevaba tres años sin acordarme.
 
 A las seis y media empezó a clarear. La estatua del Sagrado Corazón se recortaba negra contra un cielo color melocotón, y abajo los primeros coches iban hacia la autovía con los faros encendidos.
 
@@ -1037,7 +1015,7 @@ El reloj de la cocina hizo tic. Y tic. Y tic.
 ### Documentos
 
 **CUADERNO DE R. M. · Página 31**
-*(lápiz y bolígrafo negro. Media página de dibujo: una polilla vista desde arriba, del tamaño de la mano abierta, con las alas casi sin trazo, solo el borde, y dos cabezas que miran cada una hacia un lado. Al lado, una regla dibujada con los milímetros. Abajo, la misma polilla más pequeña, veinte o treinta veces, en nube, alrededor de una cabeza de hombre sin cara.)*
+*(lápiz y bolígrafo negro. Junto a la polilla, una regla con los milímetros. Abajo, la misma polilla veinte o treinta veces, en nube, alrededor de una cabeza de hombre sin cara.)*
 
 **QUIZASES.** Nombre mío, provisional. Pilar dice que de moza los llamaban «dudas», pero eso no es un nombre, es un estado de ánimo.
 
@@ -1052,15 +1030,15 @@ Récord: 61 alrededor de una sola persona. Íñigo, en la puerta de casa de su m
 ---
 
 **CUADERNO DE R. M. · Página 38**
-*(dibujo a página entera, muy trabajado: un pájaro grande posado en una farola, con una regla vertical a su lado que marca 70 cm. Las plumas están dibujadas una a una como escamas de pared, con grietas finas. El ojo, un círculo sin rellenar.)*
+*(lápiz. Solo cifras al margen del dibujo: 70, 6, 1979.)*
 
-**EL CALERO.** Este nombre no es mío. Es de T., que se lo dijo sin querer a Pilar en 1979 y Pilar me lo ha dicho a mí, también sin querer, con dos anises.
+**EL CALERO.** El nombre no es mío. Es de T., que se lo dijo sin querer a Pilar en 1979 y Pilar me lo ha dicho a mí, también sin querer, con dos anises.
 
 Alto: unos 70 cm posado. Peso: desconocido, no he conseguido que se pose en la báscula (tampoco lo he intentado en serio). Es de cal viva. Lo he comprobado: el polvo que deja, con agua, hierve, echa humo y quema. Me he hecho una ampolla en el índice izquierdo. Medida: 6 mm. Récord personal de estupidez.
 
-Viene a donde alguien ha parado el tiempo. Nunca antes. Llega después, mira el sitio donde estaba la persona y se va. Vigila el paso entre los dos lados, y a quien lo usa mucho le deja su marca: una raya blanca, de cal, en la cola de la ceja derecha. A mí me salió la primera semana. Í. cree que es una cana. Le dejo creerlo.
+Marca que deja: una raya blanca, de cal, en la cola de la ceja derecha. A mí me salió la primera semana. Í. cree que es una cana. Le dejo creerlo.
 
-Hipótesis que no me gusta: cuanto más para alguien, más grande se hace el pájaro y más cerca se posa.
+Hipótesis que no me gusta: cuanto más tiempo para alguien, más grande se hace el pájaro y más cerca se posa.
 
 Hipótesis que me gusta todavía menos: hay alguien que sabe leerlo. Que mira dónde se posa, como se mira el humo para saber dónde hay fuego.
 
@@ -1069,13 +1047,11 @@ Hipótesis que me gusta todavía menos: hay alguien que sabe leerlo. Que mira d�
 ---
 
 **CUADERNO DE R. M. · Página 44**
-*(dibujo a lápiz, muy cuidado: una calle de casas encaladas vista desde el lado, y se ve que son solo la pared de delante, sostenidas por puntales de madera. Delante de una de ellas, un chico de pie, dibujado igual, de frente. Una flecha rodea al chico y señala por detrás: un hueco con la forma de un chico, y dentro, solo rayas de lápiz muy juntas, como madera seca.)*
+*(lápiz. Una calle de casas encaladas vista desde el lado: solo la pared de delante, sostenida por puntales de madera.)*
 
 **FACHADAS.** Del otro lado, esto: tierra roja, ramblas, lomas peladas, un sol que no se mueve. Como Tabernas, pero sin cámaras. Yo lo llamo el Destiempo. No me gusta el nombre, pero no se me ocurre otro. Hay pueblos enteros de decorado, casas con la cara y sin nada detrás.
 
 Y hay gente igual. Casi siempre chavales. Se escondieron tanto, y durante tanto tiempo, que al otro lado solo les queda lo que enseñaban: la frente. Por delante son como cualquiera: andan, hablan, sonríen. Por detrás no hay nada. Madera seca, polvo, el aire de allí. No saben que están huecas.
-
-Cómo se las reconoce desde aquí: nunca se dan la vuelta. Salen de los sitios de lado, o andando hacia atrás, y no se sientan con la espalda al descubierto. Cualquiera diría que es timidez.
 
 No sé cuántas hay. No sé si se vuelve de ahí.
 
