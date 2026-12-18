@@ -360,3 +360,7 @@ Parte de la mañana. Hestía Thalassa salió a las 8:00 (Madrid) como estaba pro
 17 dic, tarde. Rutina de métricas: sin piezas propias esta semana; añadida la sección en 12-metricas.md con el balance de A24 (una sola pieza, nada concluyente) y una propuesta pendiente de que Alejandro decida.
 
 17 dic, noche. Alejandro aprueba la propuesta del balance de A24: se queda la línea de comentarios en posts ajenos; se quita la evaluación de A24 sobre posts propios hasta que haya al menos tres piezas; en enero se prueba con dos posts por semana, midiendo cada uno a los dos días y anotando si hubo mensajes a la red.
+
+## 18 dic 2026
+
+Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 25 dic. Nada sale hoy. Indra y Minsait en 24 horas: ambas comunican la venta de Minsait Business Consulting a Waterland Private Equity (Forward2030), Minsait publica además una newsletter sobre IA en redes de operadoras, Indra un acto con estudiantes en TU Delft y Indra Air Traffic un contrato de torre digital en Singapur. Ninguna encaja con Synergós y rige A10. Comentarios de las 7:50: propuestos José Daniel Ramos García, Oscar P. y Carlos Blanca, a la espera de decisión.
