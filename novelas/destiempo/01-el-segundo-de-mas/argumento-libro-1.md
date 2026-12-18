@@ -65,3 +65,14 @@ En el Destiempo, Edu llega a una Vera de fachada que es la suya, de ahora. Es la
 - **Iván en el libro I:** solo la sensación y el miedo. Nada más. Crece en el II.
 - **Edu solo se lo cuenta a Nora,** al final, en el banco del cerro, a cambio de la confesión de ella.
 - **El sentido nuevo de la frase de la escalera se revela en la grabación final.** Edu le pregunta a su padre por qué no se enfadó aquella mañana, y él le contesta: «Porque yo también tuve miedo a los doce».
+
+## Segunda ronda de originalidad (diciembre de 2026, esta sección manda)
+
+Decidido por el autor para alejar el libro de *Momo*, *In Time* y *Stranger Things*:
+
+- **El desierto asoma cuando Edu se va del presente.** El disparador no es solo el miedo: es mirar hacia atrás con nostalgia (su padre, la escalera, la colonia) o hacia delante con ansiedad (que le descubran, lo que vendrá). También el miedo. En ese momento el mundo se queda quieto.
+- **Se ve por las sombras, no por las paredes.** Las sombras dejan de obedecer al sol de Vera y apuntan a otro sol, rojo. Debajo de cada sombra asoma tierra roja, como un agujero. Para cruzar (más adelante) Edu pisa su propia sombra. Fuera: paredes que se vuelven cristal o transparentes.
+- **Contar cierra la puerta.** Contar, respirar y mirar cinco cosas (el ejercicio de Ibarra) devuelven a Edu al presente y el desierto se retira. Es lo que hace que «Contad» salve a los chicos en el clímax. El libro no presenta la ansiedad como un poder ni como algo que se cura con un truco: solo muestra que ayuda.
+- **Aurelio no proyecta sombra,** ni las fachadas. Pista para Edu desde el cap. 4, sin explicar. Se suma a que Aurelio nunca se da la vuelta.
+- **Tomás no presta años: mira.** Cada mañana, al pasar por la puerta de sus siete, los mira de verdad, y eso los mantiene enteros. A quien nadie mira se le va el dentro y se queda plano, como una fachada. No hay tiempo regalado ni años que se pierdan. Don Nicanor, al que Tomás miraba desde hacía años y un día no pudo, se queda plano a las 17:22 (no envejece). Al darlo todo en el callejón, Tomás da su mirada y pierde la memoria. Fuera «prestar», «alargar», «regalar años» y cualquier idea de tiempo transferido.
+- **El apagón, la ceja de cal, el calero, los quizases y las fachadas se mantienen.**
