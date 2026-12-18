@@ -60,8 +60,8 @@ En el Destiempo, Edu llega a una Vera de fachada que es la suya, de ahora. Es la
 12. **Después.** Los siete en la relojería. Nora en el cerro. El dictáfono de Raúl con los doce minutos.
 13. **Gancho.** Los geranios de Pilar se quedan blancos como la cal, el calero se posa en su tejado y a Pilar le quedan horas.
 
-## Pendiente de decidir por el autor
+## Decisiones del autor
 
-- Hasta dónde llega lo de Iván en el libro I. Propuesta: solo la sensación y el miedo, sin nada más. En el II puede crecer.
-- Si Edu se lo cuenta a alguien en el libro I. Propuesta: solo a Nora, al final, en el banco del cerro, como intercambio de secretos con la confesión de ella.
-- Si la frase de la escalera se revela entera en su sentido nuevo en el libro I. Propuesta: sí, en la grabación del final. Edu le pregunta a su padre por qué no se enfadó, y su padre le dice «porque yo también tuve miedo a los doce».
+- **Iván en el libro I:** solo la sensación y el miedo. Nada más. Crece en el II.
+- **Edu solo se lo cuenta a Nora,** al final, en el banco del cerro, a cambio de la confesión de ella.
+- **El sentido nuevo de la frase de la escalera se revela en la grabación final.** Edu le pregunta a su padre por qué no se enfadó aquella mañana, y él le contesta: «Porque yo también tuve miedo a los doce».
