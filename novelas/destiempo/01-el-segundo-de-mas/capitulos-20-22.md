@@ -2,115 +2,105 @@
 
 El martes, en la parada del autobús de la plaza, había un repartidor con un chaleco naranja mirándome.
 
-No hacía como que no me miraba, que es lo que hace la gente normal. Me miraba. Con la cabeza un poco ladeada hacia la derecha, hacia un auricular blanco, pequeño, que llevaba en esa oreja. En Vera nadie espera sin mirar el móvil, y él no lo miraba. Cuando llegó el autobús no se subió. Se quedó en la marquesina y se fue andando en cuanto doblé la esquina, con aire de fin de turno.
+Me miraba de frente y sin disimular, con los brazos caídos y sin móvil. En Vera nadie espera sin mirar el móvil. Cuando llegó el autobús no se subió. Esperó a que yo me sentara y echó a andar hacia atrás por la acera, paso a paso, sin quitarme la vista, hasta que la esquina se lo tragó.
 
-Esa misma tarde, en la puerta del instituto, era una señora con un carrito de la compra. La misma cabeza ladeada. El mismo auricular blanco. El miércoles, en el banco de enfrente de la relojería, un chaval con el uniforme de la hamburguesería de la rotonda, que se pasó la tarde sentado sin comerse nada.
+Esa tarde, en la puerta del instituto, una señora con un carrito de la compra y los mismos brazos caídos. El miércoles, en el banco de enfrente de la relojería, un chaval con el uniforme de la hamburguesería de la rotonda, que se pasó la tarde sin comerse nada. Los dos se fueron mirándome hasta la esquina.
 
-Cada día alguien distinto. Cada día la misma postura.
+Cada día alguien distinto. Y a ninguno le vi nunca la espalda.
 
-«Me está siguiendo gente», le escribí a Nora. «Gente normal. Pero rara».
+«Me sigue gente», le escribí a Nora. «Gente normal. Pero rara».
 
-*ya*, contestó. *desde hace semanas. pero ahora ni disimulan. son los del auricular. no vayas solo a ningún sitio*
+*ya. desde hace semanas. ahora ni disimulan*
 
-*tú cómo lo sabes*
+*te has fijado en que no se dan la vuelta nunca?*
 
-*porque mientras te miran no sienten nada. alguien les va diciendo qué hacer, dónde mirar, cuándo andar. y luego se llenan otra vez y se van a su casa sin acordarse de nada*
+Me había fijado. No lo había querido sumar.
 
-Yo ya tenía un nombre para ese alguien, leído en un membrete con una compuerta de acequia: el Partidor. La aplicación que nos contaba los pasos tenía también una voz para dictarle gestos a un repartidor.
+*cuando se acercan el viento se me pone a mil. y ellos no suenan, es como si no hubiera nadie dentro. no vayas solo a ningún sitio*
 
-El jueves quedamos los tres después de clase. Bruno había pedido «un sitio con wifi que no sea de nadie», así que fuimos a la biblioteca municipal. Desde las lentejas íbamos juntos a casi todas partes, y desde la noche de las croquetas Bruno ya no era un técnico sin manual. Bruno hablaba por los dos. Nora lo miraba como se mira un petardo.
-
-«Necesito el cuaderno de tu padre», dijo Bruno. «El de verdad, no fotos. Hay páginas con hexadecimal».
-
-«Está en casa».
-
-«Pues vamos».
-
-«No», dijo Nora.
-
-Tenía una mano en el auricular izquierdo y miraba la cristalera. Fuera, en la acera de enfrente, un señor con mono de trabajo y el repartidor del chaleco naranja leían el mismo cartel de la farmacia. Los dos con la cabeza ladeada hacia la derecha. Los dos a la vez.
-
-«Vale. Qué mal rollo», dijo Bruno, tragando. «Esos no son padres recogiendo a nadie».
+El jueves quedamos los tres a la salida. En la verja había dos, uno a cada lado, con los brazos caídos. Bruno los miró y se subió las gafas con el nudillo.
 
 «Por la puerta de atrás», dije. «Sale a la calle del mercado. De ahí a la parada hay cuatro minutos, y el de Garrucha pasa a y media».
 
 «¿Y qué hacemos en Garrucha?».
 
-«No estar aquí».
+«Estar donde haya gente. En la lonja a esa hora hay cuarenta hombres mirando cajas». Era lo que habría hecho yo: no ir nunca a un sitio donde todo el mundo mira.
 
-Garrucha está a diez kilómetros, tiene puerto y los jueves por la tarde tiene gente.
+Salimos por atrás, entre cajas de fruta, y corrimos hasta la marquesina. El autobús llegó con sus cinco minutos de retraso reglamentarios. Nos fuimos al fondo. Conté los asientos hasta la puerta de delante. Cuarenta y cuatro.
 
-Salimos por atrás, entre cajas de fruta. Corrimos hasta la marquesina. El autobús llegó con sus cinco minutos de retraso reglamentarios y subimos los últimos, detrás de una señora con un carrito. Nos fuimos al fondo. Conté los asientos hasta la puerta de delante. Cuarenta y cuatro.
+En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, con una trenza castaña tan larga que se le enroscaba en el regazo. Escribía en una libreta sin levantar la vista, deprisa, como si fuera a olvidar algo. Me sonaba del mercado. No dijo nada en todo el viaje.
 
-En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, de catorce o quince, con una trenza castaña tan larga que se le enroscaba en el regazo. Tenía una libreta apoyada en la rodilla y escribía sin levantar la vista, deprisa, a punto de olvidar algo. Me sonaba. La había visto en el mercado de Vera, un viernes, con la misma libreta apretada contra el pecho. No nos miró. No dijo nada en todo el viaje.
+«Arranca», murmuraba Bruno. «Arranca, arranca».
 
-«Arranca», murmuraba Bruno. «Arranca, arranca, arranca».
+Tenía el móvil en la mano, grabando la puerta sin darse cuenta. Nora le puso un dedo encima de la pantalla y se la bajó. Bruno se miró la mano.
 
-Tenía el móvil en la mano, grabando la puerta sin darse cuenta. Nora le puso un dedo encima de la pantalla y la bajó sin decir nada. Bruno se miró la mano y guardó el móvil con cara de que le hubieran pillado robando.
-
-«Perdón», dijo. «Es que si no lo grabo no me creo que esté pasando».
+«Perdón. Es que si no lo grabo no me creo que esté pasando».
 
 El conductor cerró las puertas. Las volvió a abrir.
 
-Subieron sin correr. Eso era lo peor: no corrían. Uno era alto, con un mono de invernadero manchado de tierra. El otro era el repartidor del chaleco naranja. Pagaron con monedas justas, sin buscarlas, como si alguien les hubiera dicho cuánto costaba el billete. El del mono se quedó de pie junto al conductor. El del chaleco se sentó tres filas por delante de nosotros, de lado, y no nos miró. Los dos llevaban el auricular blanco.
+Subieron cuatro sin correr, y eso era lo peor. El repartidor del chaleco. La señora del carrito. El chaval de la hamburguesería, con la visera torcida. Un hombre alto con un mono de invernadero manchado de tierra. Pagaron justo, sin buscar las monedas. Ninguno se sentó. Se quedaron de pie en el pasillo, agarrados a las barras, mirando hacia el fondo. Hacia nosotros.
 
-«Nora», susurré.
+El autobús salió del pueblo. En la rotonda de Vera Playa el autobús giró a la derecha y los cuatro giraron a la izquierda, sobre los talones, sin soltar las barras y sin apartar la cara. Seguían mirándonos.
 
-«Nada», dijo ella, con la cara blanca. «No oigo nada. Están vacíos».
+«Solo miran», dijo Nora, con las dos manos en los cascos. «No hacen nada».
 
-El autobús salió del pueblo. A los dos lados de la carretera, un mar de plástico blanco de invernaderos, brillando tanto que hacía daño.
+A la altura de las primeras casas de Garrucha echaron a andar hacia nosotros, de uno en uno, sin mirar dónde pisaban.
 
-Vera Playa. No bajamos. A la altura de las primeras casas de Garrucha, el del chaleco se levantó, vino por el pasillo agarrándose a las barras y se quedó a tres metros. Me miró a mí, no a los tres. Y sonrió con muchísima educación, como un camarero que viene a decirte que la cocina ya ha cerrado.
+El chaval llegó el primero. Se paró delante de mi asiento. Tendría cuatro o cinco años más que yo, un grano en la barbilla y olor a freidora.
 
-«Eduardo», dijo. Tenía la voz suave. «No pasa nada. Solo queremos que vengas a hablar con una persona. Tus amigos pueden irse a casa».
+«Tú también te sientas al fondo», dijo. Tenía una voz agradable, de dependiente. «Yo me sentaba al fondo. Con el tiempo aprendes a que no te vean. Se nota cuando alguien es de los nuestros».
 
-«No tengo que hablar con nadie».
+Oí a Bruno tragar.
 
-«La doctora ha sido muy paciente contigo. Hay quien opina que demasiado». Dio un paso. «No lo hagas difícil. Por tu madre».
+«Hay un sitio donde nadie te mira. Ven. No hace falta que hables».
 
-Lo dijo así, *por tu madre*, en el mismo tono con que se dice «por favor».
+No contesté. Le estaba mirando la visera y pensando, sin querer, en otras cosas: en la grada del campo, en la palabra del padre de Dani, en una mano mojada que me agarraba el brazo para sacarme del agua. En qué pasaría si lo notara todo el mundo. Si alguien lo dijera en voz alta, en un autobús. En el martes veinticinco. En la escalera de casa, y mi padre agachándose en el rellano.
 
-El autobús frenaba. La parada del puerto. Por el parabrisas vi el paseo, las palmeras, la baranda blanca del malecón. El del mono esperaba ya junto a la puerta de delante, para bajar el primero y cortarnos.
+El autobús seguía ahí, con su motor y sus barras, y yo ya no estaba. Las sombras de los respaldos, de las barras y de mis rodillas se habían ido hacia el otro lado del pasillo, a apuntar a un sol que no estaba en ninguna ventanilla, y olía a polvo caliente.
 
-Bruno respiraba muy deprisa, por la boca. Nora me agarró la manga.
+El autobús frenaba. La parada del puerto. Por el parabrisas vi el paseo, las palmeras, la baranda blanca del malecón. El hombre del mono esperaba ya junto a las puertas, para bajar el primero y cortarnos.
 
-«Edu, no», dijo. «Sé lo que estás pensando. No».
+Bruno respiraba por la boca. Nora me agarró la manga.
+
+«Edu, no», dijo. «Sé lo que estás pensando».
 
 «¿Tienes otra idea?».
 
-No la tenía. Lo vi.
-
-Las puertas se abrieron.
+No la tenía. Las puertas se abrieron.
 
 Les cogí la mano a los dos. Nunca había probado a llevar a nadie. Solo pensé que, si la puerta era mía, a lo mejor podía sujetarla para que pasaran.
 
 Giré.
 
-El silencio cayó sobre el autobús como una manta. El pitido de las puertas se quedó estirado en una sola nota grave. El del chaleco tenía un pie en el aire.
+El silencio cayó sobre el autobús como una manta. El motor se quedó estirado en una sola nota grave. El chaval tenía la boca abierta a media palabra.
 
 Y Bruno y Nora también estaban quietos.
 
-No había funcionado. Tenía en cada mano una mano tibia y parada. Estaba solo, otra vez, con dos estatuas que pesaban cincuenta kilos cada una.
+No había funcionado. Tenía en cada mano una mano tibia y parada, y estaba solo, otra vez, con dos estatuas de cincuenta kilos.
+
+Miré el suelo del pasillo. Las sombras de las barras, de los asientos, de Bruno y de Nora apuntaban todas hacia el mismo lado, largas y rojizas. Debajo de los cuatro que seguían de pie no había ninguna.
 
 *Un segundo.*
 
-Hice lo único que se me ocurrió. Solté a Bruno, lo cogí por debajo de los brazos y lo saqué a rastras por la puerta de atrás. Pesaba como un armario.
+Solté a Bruno, lo cogí por debajo de los brazos y lo saqué a rastras por la puerta de atrás. Pesaba como un armario.
 
 *Dos. Tres.*
 
-Volví a por Nora. La arrastré de los codos. Sus zapatillas iban dibujando dos rayas en el suelo del autobús. Al pasar por el fondo vi que la chica de la trenza tenía el boli levantado sobre la libreta, quieta como todos.
+Volví a por Nora. Para llegar hasta ella había que pasar junto al chaval, que ocupaba el pasillo con su gorra y su grano. Lo rodeé por el hueco de las barras. Y me paré.
+
+Delante, un chico con visera. Detrás, nada. Se le veía el pasillo a través, entre dos puntales de madera sin lijar clavados en el suelo del autobús, y por el hueco salía un aire seco que olía a polvo y a tablas al sol.
 
 *Cuatro.*
 
-El del mono estaba ya en la acera, de perfil, con la mano yendo hacia mí. Pasé por detrás de él tirando de Nora. Lo vi de cerca. Tenía tierra debajo de las uñas, una alianza en el dedo y una foto de dos niñas pequeñas asomando del bolsillo del pecho. Era un padre que trabajaba en un invernadero, y alguien le estaba hablando al oído. Eso me asustó más que si hubiera sido un monstruo.
+Cogí a Nora de los codos y tiré. Sus zapatillas dibujaban dos rayas en el suelo. Al pasar por el fondo vi que la chica de la trenza tenía el boli levantado sobre la libreta, quieta como todos, con su sombra tumbada hacia el otro sol igual que la mía. Junto a la puerta de atrás estaba el hombre del mono. Llevaba una alianza, y del bolsillo del pecho le asomaba la foto de dos niñas pequeñas. Por delante era un padre. Ya sabía lo que había por detrás y no quise comprobarlo.
 
 *Cinco. Seis.*
 
-Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera. El del chaleco seguía dentro, con su pie en el aire. Lo dejé donde estaba.
+Los dejé a los dos detrás de un quiosco de helados cerrado, sentados contra la chapa, uno encima del otro, de cualquier manera.
 
 *Siete.* Le junté a Bruno la mano con la de Nora y les cerré los dedos, una mano dentro de la otra, para que al volver lo primero que notaran fuera al otro. Doble nudo.
 
-Me senté en el suelo con mis amigos. Ya me zumbaban los oídos. Hice la cuenta sin querer. La hago siempre.
+Me senté en el suelo con mis amigos. Ya me zumbaban los oídos. Hice la cuenta sin querer, como siempre.
 
 Cuarenta y nueve minutos.
 
@@ -120,7 +110,7 @@ Cerré.
 
 Clic.
 
-El ruido entró como un camión. Oí el pitido, las puertas, un grito, el autobús que arrancaba con el del chaleco dentro. Oí a Bruno decir «¿qué?, ¿qué?, ¿cómo...?» y a Nora decir mi nombre.
+El ruido entró como un camión: el motor, las puertas, un frenazo, Bruno diciendo «¿qué?, ¿qué?, ¿cómo...?» y Nora diciendo mi nombre.
 
 Y después no oí nada más, porque el suelo del paseo se abrió.
 
@@ -130,23 +120,13 @@ Esto es lo que no le he contado a nadie hasta ahora.
 
 Las otras veces era un corte: estoy, no estoy, estoy. Esta vez, entre el no estoy y el estoy, hubo una rendija.
 
-Estaba de pie en el paseo de Garrucha.
+Estaba de pie en el paseo de Garrucha. Era el mismo y no lo era. La luz era roja y espesa, y el aire quemaba al respirar. No había ruido ni viento ni mar: donde tenía que estar el agua había una rambla de tierra seca hasta el horizonte. Las palmeras no daban sombra. Las casas del paseo tenían cara y nada más, sujetas por detrás con puntales. El reloj de la lonja marcaba las 4:17.
 
-Era el mismo y no lo era. La luz era fría y verdosa, espesa, resina echada por encima del pueblo. No había ruido, ni siquiera el viento en las palmeras. El aire estaba quieto, de habitación que lleva mucho tiempo cerrada.
-
-El mar estaba parado.
-
-Las olas se habían quedado a medio hacer, duras y brillantes. Contra el espigón había una rompiendo, con la espuma colgada en el aire en mil gotas quietas. Un barco de pesca entraba en el puerto y no entraba, con la estela dibujada detrás y dos gaviotas clavadas encima, las alas abiertas. En las terrazas había gente. Un hombre con el vaso a un dedo de la boca. Una niña con un helado. Bruno, un momento antes, estaba quieto pero se le notaba vivo, con el color en la cara. Estos estaban quietos como los muebles de una casa donde ya no vive nadie.
-
-El reloj de la lonja marcaba las 4:17.
-
-Miré el reloj de bolsillo, que tenía en la mano sin saber cuándo lo había sacado. Las agujas, que aquel otoño andaban y se paraban cuando les daba la gana, estaban clavadas en la misma hora.
-
-Y al final del espigón, lejos, junto al faro, había alguien de pie.
+Y al final del espigón, junto al faro, que ya no daba a ningún mar, había alguien de pie.
 
 Alguien que se movía.
 
-No le vi la cara. Estaba a contraluz, con algo blanco puesto, una bata o un abrigo claro. Levantó un brazo. No me saludaba. Era la mano abierta, la palma hacia mí, el gesto de un guardia que para el tráfico.
+No le vi la cara. Estaba a contraluz, con algo blanco puesto, una bata o un abrigo claro. Levantó un brazo, con la mano abierta y la palma hacia mí, el gesto de un guardia que para el tráfico.
 
 *Aquí no. Vuelve.*
 
@@ -166,25 +146,23 @@ Olía a pescado y a gasoil. Tenía la cabeza sobre algo blando, que resultó ser
 
 «Te faltan tres». Le temblaba la barbilla. «No vuelvas a hacerme esto nunca».
 
-Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de cera, y le temblaban. Nora había tirado de mí, me contó Bruno después, ella sola, mientras él vigilaba. El cuarto se lo había abierto un chaval de la lonja, rapado, con la medalla de la Virgen por fuera de la camiseta, el mismo de las rocas. No les preguntó nada. Me miró a mí, tirado en el suelo, y dijo «acho, cómo ha bajado hoy, como la marea de septiembre. Ya subirá», con la misma cara con que mi abuelo dice que va a llover. Luego señaló la puerta, dijo «ahí no entra ni mi padre», y se fue a seguir descargando cajas. Nora atrancó la puerta con dos cajas de pescado. Los del auricular habían vuelto al puerto a los diez minutos, con un tercero, un pescador con botas de agua, y habían pasado dos veces por delante.
+Me tenía la cara entre las manos, y las manos estaban heladas, blancas como de cera, y le temblaban. Había tirado de mí ella sola, me contó Bruno después, hasta la lonja.
 
-«Y no han entrado», dijo Bruno, que estaba sentado en un cubo dado la vuelta, pálido como una pared. «Porque ella ha hecho una cosa».
+La puerta se abrió sin llamar. Era un chaval rapado, con la medalla de la Virgen por fuera de la camiseta, el mismo de las rocas. Me miró a mí, tirado en el suelo, y dijo «acho, cómo ha bajado hoy, como la marea de septiembre. Ya subirá», con la misma cara con que mi abuelo dice que va a llover. Luego dijo «ahí no entra ni mi padre» y se fue a seguir descargando cajas. Me tiré de la manga hasta taparme media cara. No sabía de qué me escondía, y me escondí igual.
 
-«No he hecho nada», dijo Nora.
+«Han venido los cuatro», dijo Bruno, sentado en un cubo, pálido como una pared. «Se han quedado delante de la puerta, de cara, con cuarenta tíos descargando cajas al lado. Al rato se han ido hacia atrás, Edu. Todo el paseo hacia atrás, como una peli al revés». Tragó. «Y yo, por mi parte, un segundo estaba en el autobús y al siguiente en un quiosco de helados, cogido de la mano de Nora, que sudaba. Y pensaba que era mía».
 
-«Ha hecho una cosa. No sé cuál. Se ha puesto así, con los ojos cerrados, y los dos tíos se han parado delante de la puerta y uno le ha dicho al otro "aquí no hay nadie, vámonos", y lo ha dicho como triste, con pena de repente».
+«Era mía», dijo Nora.
 
-«Bruno, cállate».
+«Ya lo sé ahora».
 
-«¡Que me calle! ¡Mi amigo me teletransporta a un quiosco de helados y tú hipnotizas a un señor desde un cuarto de redes, y que me calle!».
-
-Nora no contestó. Me estaba mirando. Tenía las pestañas mojadas.
+Se miraron un momento y miraron cada uno a otro lado.
 
 «He visto una cosa», dije.
 
-«Luego», dijo, y me puso los dedos en la boca. «Luego me lo cuentas. Ahora respira».
+«Luego», dijo Nora, y me puso los dedos en la boca. «Luego me lo cuentas. Ahora respira».
 
-Respiré. El gorro se había caído, y Bruno lo sostenía entre las manos y no me miraba a los ojos: me miraba un poco más arriba.
+Respiré. El gorro se me había caído, y Bruno lo sostenía entre las manos y no me miraba a los ojos: me miraba un poco más arriba.
 
 «¿Qué?».
 
@@ -198,101 +176,73 @@ Los pelos blancos de la ceja derecha se habían comido toda la cola, un tercio d
 
 ---
 
-### 21. RM-0001
+### 21. Sesenta fotogramas
 
 Volví a subir al tercero sin ascensor de la calle del Mar. En la nevera había pósits nuevos encima de los de la otra vez, con las mismas dos letras. *Bruno, cena tú solo, que llego tarde. M.* *Yo también. P.* Bruno los miró al pasar y no dijo nada, y yo tampoco.
 
-Su habitación es exactamente lo que uno espera, hasta que abre el armario. Fuera: un aro de luz para el canal, una silla de gamer que le queda grande, un póster de Ibai y otro de Rosalía que él jura que es de su hermana. Bruno no tiene hermana. Dentro: un portátil viejo lleno de pegatinas, un router que no era el de su casa y un cartel escrito a mano que decía NO TOCAR, MAMÁ, ES PARA CLASE.
+Su habitación es lo que uno espera, hasta que abre el armario. Fuera: un aro de luz para el canal, una silla de gamer que le queda grande y un póster de Rosalía que él jura que es de su hermana. Bruno no tiene hermana. Dentro: un portátil viejo lleno de pegatinas y un cartel escrito a mano que decía NO TOCAR, MAMÁ, ES PARA CLASE.
 
 «No es para clase», aclaró.
 
 «Ya».
 
-Era sábado. Yo llevaba dos días con un dolor de cabeza que no se iba y un trozo de ceja blanco que ya no cabía debajo de ninguna mentira. A mi madre le había dicho que era un tinte que se iba con el agua, una apuesta con Bruno. Había dicho «ya hablaremos» y se había ido al turno con la mandíbula apretada.
+Era sábado. Yo llevaba dos días con dolor de cabeza y un trozo de ceja blanco que ya no cabía debajo de ninguna mentira. A mi madre le había dicho que era un tinte que se iba con el agua, una apuesta con Bruno. Había dicho «ya hablaremos» y se había ido al turno con la mandíbula apretada.
 
-Llamaron a la puerta del cuarto. Bruno cerró el armario con el cuerpo, en un movimiento tan rápido que pensé que el que tenía el don era él.
+Llamaron a la puerta del cuarto. Bruno cerró el armario con el cuerpo, tan rápido que pensé que el que tenía el don era él. Era su madre, con una bandeja: dos vasos de leche con cacao y galletas de la caja azul, como si tuviéramos seis años.
 
-Era su madre. Con una bandeja. Dos vasos de leche con cacao y un plato de galletas de las de la caja azul, como si tuviéramos seis años.
+«Para que merendéis». Se le quedaron los ojos en mi ceja un buen rato. «Edu, hijo. ¿Y esa ceja?».
 
-«Para que merendéis», dijo. Se le quedaron los ojos en mi ceja un buen rato. «Edu, hijo. ¿Y esa ceja?».
+«Es tinte», dijo Bruno, antes de que yo abriera la boca. «Lo llevan todos en los vídeos».
 
-«Es tinte», dijo Bruno, antes de que yo abriera la boca. «Lo lleva todo el mundo en los vídeos. Hasta los futbolistas».
-
-Su madre me miró a mí. Luego a Bruno. Luego otra vez a la ceja.
-
-«Pues a ti ni se te ocurra», le dijo a Bruno. Y luego, a mí, más suave: «A ti te queda bien. Pareces mayor. Como un abuelito interesante».
+«Pues a ti ni se te ocurra». Y a mí, más suave: «A ti te queda bien. Pareces mayor. Un abuelito interesante».
 
 Se fue.
 
-«"Un abuelito interesante"», dijo Bruno. «Te lo voy a poner en una camiseta. Y a mi madre le he dicho que veníamos a hacer un trabajo. Ha colado». Se sentó en el suelo con el portátil en las piernas. «A ver, te lo explico para tontos».
+«"Un abuelito interesante"», dijo Bruno. «Te lo pongo en una camiseta». Se sentó en el suelo con el portátil en las piernas. Le pitó el sensor del brazo. Miró el móvil, se bebió el zumo de la mochila sin apartar los ojos de la pantalla y siguió. Encima del aro de luz había pegado un papel con lo que yo le había contado: *Martes 25. Las cuatro y diecisiete.* Y debajo, con su letra apretada: *¿Qué pasa a esa hora?*
 
-«Gracias».
+«Llevo tres noches con el vídeo del balón», dijo. «El bueno, el de sesenta fotogramas. El que dijiste que era un montaje». Me miró un segundo. «Perdona, ya sé que no lo era».
 
-«De nada. Tu pulsera le cuenta a un servidor todo lo que te pasa. Yo escucho lo que le cuenta. Lo tuyo y, desde anoche, lo de todo el instituto».
+«Perdonado».
 
-«¡Bruno!».
+«Sesenta por segundo. Un segundo son sesenta cuadros, y me los he visto todos, uno detrás de otro, con la flecha del teclado. Mira».
 
-«Solo miré. No toqué nada». Giró la pantalla. «Mira».
+Giró la pantalla. Allí estaba yo en el patio, con el balón a un palmo de la cara y la boca abierta. Bruno fue pasando los cuadros. Cuadro. Cuadro. Cuadro. El balón avanzaba un dedo cada vez.
 
-Mi nombre no salía entero. Salía un turno, igual que en un libro de tandas de riego, *TANDA 0412 · MORAL VALDÉS, E.*, y debajo una lista con todas las veces que había abierto. El balón. El estuche. Las seis del sábado de la libreta roja. Cada una con lo que abrí y lo que me costó.
+«Treinta y uno», dijo, y paró.
 
-«Es tu libreta roja», dijo Bruno, «pero escrita por ellos. Con decimales».
+Al principio no vi nada raro. Luego vi las sombras.
 
-Yo me había quedado en una fila. Jueves, 14:12. Tres segundos. Nueve minutos. A las dos y doce de los jueves estamos en el comedor, y ese jueves había lentejas. Ahí estaba mi risa, apuntada, y al lado un código que no era el mío: RM-0001. Alguien había pagado para que veinte chavales se rieran de un niño manchado de yogur. Me entraron ganas de vomitar el zumo.
+En el patio del instituto, a las once de la mañana, las sombras son cortas y se tumban hacia la izquierda. En ese cuadro se tumbaban todas hacia la derecha, largas, de tarde. La de la canasta. La del poste. La mía. Y en lo alto, pegado al borde, había un sol pequeño y rojo, del tamaño de un botón, que no estaba en ningún otro cuadro.
 
-«Todas las filas llevan el mismo», dijo Bruno. «Tú eres la tanda 0412, el que se desmaya. El RM no sé quién es».
+«El sol no puede estar en dos sitios», dijo Bruno. «O miente la sombra o miente el sol. Y dura dieciséis milésimas de segundo. Es lo único de todo el vídeo que no tendría que estar». «Y mira al fondo».
 
-R. M. Lo aparté de la cabeza igual que aparto una matrícula que suma lo que no quiero que sume.
+Donde tenía que estar la esquina del gimnasio no había esquina. Había una loma pelada. Y delante de la loma, de pie, un chaval flaco con sudadera, tan de perfil que si hubiera girado un poco más no habría estado. Se le veía el borde de una nariz y un puño apretado dentro de la manga, y en la muñeca, una cosa azul y pequeña.
 
-La del vaso de leche decía un minuto. Fueron doce.
+«No sale en ningún otro cuadro», dijo Bruno. «Lo he mirado en la lista de clase y en las orlas de otros años. Cada vez que lo miro lo veo más flaco».
 
-En la última fila no había cobro. Había una fecha: *CITA · 25/11 · 16:17.* Faltaban diez días.
+«Es Marcos».
 
-«¿Qué cita?», dije.
+«¿Qué Marcos?».
 
-Bruno se encogió de hombros. «No pone qué. Pone la hora. Como las esquelas».
+«Uno que sale en los charcos, cuando nadie mira». Me tragué algo. «Me dijo "mírame"».
 
-Saqué el cuaderno de mi padre de la mochila y busqué la página del rotulador rojo. *«El segundo no se pide. Se presta. Hay que saber a quién».* Debajo, con su letra de máquina de escribir:
+Bruno no volvió a preguntar, que es una de las cosas por las que es mi amigo. Dejó el cuadro puesto, y los dos nos quedamos mirando al chico de perfil, con la luz de un sol que no existía dándole por un lado.
 
-*El que abre solo paga el apagón. El segundo sale siempre de otra persona. Si nadie presta, alguien tiene que dar la cara.*
+«Ayer vi lo que hay detrás de uno de ellos», dije. «Del chaval del autobús».
 
-Dos páginas más allá había un plano de las acequias viejas de Vera, con flechas, horas y una compuerta dibujada en el margen, la misma del logotipo del contrato de mi madre, una de esas planchas de hierro que se suben y se bajan para dejar pasar el agua a un bancal o a otro. *Tandas de agua: veintiún días. Cada bancal tiene su turno y su hora, y el que no riega a su hora pierde el agua hasta la tanda siguiente. El agua no es de nadie, se reparte. Manda el que tiene la llave de la compuerta.* Y debajo, en rojo, rodeado tres veces:
+«¿Y qué hay?».
 
-*¿Y si alguien lleva así la cuenta de otra cosa?*
+«Nada. Madera. Puntales. Se le veía el pasillo a través».
 
-En la misma página, en una esquina, con la letra más apretada: *Todo reloj paga. Cuanto más exacto, más paga.* Y debajo, subrayada dos veces: *Sin reloj, el mundo está quieto.* Pensé en una llave de hierro colgada de un cuello, acariciada con el pulgar, y no dije nada.
+Bruno se subió las gafas con el nudillo. «Como los decorados de Tabernas. Fuimos en cuarto con el cole. Si te asomas por el lado, es todo palos».
 
-«Es el fiado», dijo Bruno. «En la tienda de mi abuela, en Cuevas. Te llevabas el pan, ella lo apuntaba en una libreta, y tú salías con tu barra pensando que era gratis. Alguien lo pagaba a final de mes».
+«Mi padre los dibujó. Casas con una pared nada más».
 
-Bruno no me miró. No volvió a preguntar, que es una de las cosas por las que es mi amigo. Cerré el cuaderno y me senté encima de las manos para que no se notara que temblaban.
-
-«Hay otra cosa», dijo después de un rato. «El mensaje de las 23:14 sale veinte segundos antes de que te suban las pulsaciones. Primero el mensaje. Luego los nervios». Tragó saliva. «Edu, el que te pone nervioso es él».
-
-«¿Y para qué quiere asustarme antes de medirme?».
-
-Bruno no lo sabía. Yo volví a abrir el cuaderno por la página de las acequias. *Manda el que tiene la llave de la compuerta.* Para que el agua baje, primero hay que hacerla caer. Medirme le daba igual. Lo que quería era que, del susto, se me cayera algo, y que abajo hubiera alguien con la compuerta abierta para recogerlo.
-
-Entonces se encendió mi móvil. Estaba en el suelo, entre los dos, conectado a la wifi del armario.
-
-No sonó la campanita de spa. Solo la pantalla, en blanco, con el logo de Bienestar+ arriba, pequeño. Sin caritas. Sin «Hola, Edu».
-
-Tres palabras en el centro.
-
-*Sabemos que lo sabes.*
-
-En el portátil de Bruno, las líneas de datos empezaron a correr hacia arriba muy deprisa, solas. Él soltó un taco, arrancó el cable del router de un tirón y cerró la tapa con las dos manos, apretando, por si se escapaba algo.
-
-La pantalla de mi móvil siguió encendida un rato largo. Luego, debajo de las tres palabras, apareció otra línea, más pequeña, con su puntito de escribiendo y todo.
-
-*Saluda a Bruno.*
+«Pues el del autobús es un decorado con gorra». Intentó reírse y le salió corta. Miró la pantalla. «Mientras yo grababa, tú mirabas el balón y yo miraba el balón. Y la cámara estaba mirando todo lo demás».
 
 ---
 
-### 22. La noche del Salar
-
-Llegué a casa a las nueve de la noche con el móvil apagado, metido en una bolsa de patatas vacía que Bruno había forrado con papel de aluminio.
-
-Mi madre estaba en la cocina. No tenía turno. Tenía a Estopa bajito en el móvil, que es lo que pone desde que yo nací cuando necesita valor. Había hecho la tortilla de cuando quiere hablar, y había puesto una servilleta doblada en triángulo, de cuando yo era pequeño.
+Llegué a casa a las nueve. Mi madre estaba en la cocina. No tenía turno. Tenía a Estopa bajito en el móvil, que es lo que pone desde que yo nací cuando necesita valor. Había hecho la tortilla de cuando quiere hablar y había puesto dos servilletas dobladas en triángulo, de cuando yo era pequeño.
 
 «Siéntate, anda. Que llevamos días cruzándonos por el pasillo como dos inquilinos».
 
@@ -300,9 +250,9 @@ Me senté. No me quité el gorro. Ella no me lo pidió.
 
 Comimos un rato en silencio. La tortilla estaba buena. Eso lo hacía todo más difícil.
 
-«Mamá. El papel que firmaste. El del Partidor. ¿Qué te dan por él?».
+«Mamá. El papel que firmaste. ¿Qué te dan por él?».
 
-No dejó caer el tenedor ni nada de eso. Mi madre lleva catorce años en Urgencias: no se le caen las cosas. Lo dejó en el plato con mucho cuidado, alineado con el cuchillo.
+No dejó caer el tenedor ni nada de eso. Mi madre lleva catorce años en Urgencias, y a ella no se le caen las cosas. Lo dejó en el plato con mucho cuidado, alineado con el cuchillo.
 
 «¿De dónde has sacado eso?».
 
@@ -310,37 +260,37 @@ No dejó caer el tenedor ni nada de eso. Mi madre lleva catorce años en Urgenci
 
 Se levantó. Fue al fregadero, abrió el grifo, lo cerró. Se quedó de espaldas, con las manos en el borde.
 
-En mi casa se podía hablar de todo: de que papá quería a un hombre, de por qué la abuela Julia murió joven, del dinero que no llegaba. Yo presumía de esa mesa por dentro, cuando en otras casas veía a la gente callarse.
+En mi casa se podía hablar de todo: de que papá quería a un hombre, de por qué la abuela Julia murió joven, del dinero que no llegaba. Por eso me dolió tanto verla de espaldas, buscando cómo no decirme algo.
 
-Por eso me dolió tanto ver a mi madre de espaldas, buscando cómo no decirme algo.
-
-«El día diez de cada mes», dijo, sin volverse, «me entra un dinero en la cuenta. Cuatrocientos euros. Desde hace tres años. El concepto pone "Ayuda familiar, programa P."». Se rio un poco, sin aire. «Ayuda familiar».
+«El día diez de cada mes», dijo, sin volverse, «me entra un dinero en la cuenta. Cuatrocientos euros. Desde hace tres años. El concepto pone "ayuda familiar" y nada más. Una vez busqué quién lo manda y no existe». Se rio un poco, sin aire. «Ayuda familiar».
 
 «¿Y lo coges?».
 
-Se volvió. Tenía la cara que pone cuando le toca dar una mala noticia en la sala de espera: serena por fuera.
+Se volvió. Tenía la cara que pone cuando le toca dar una mala noticia en la sala de espera, serena por fuera.
 
-«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, pero me lo había pedido él la noche antes. Me dijo que era un estudio, que nos ayudaría con la hipoteca, que era por ti. Y la señora de las gafas me dijo lo otro, lo de que iban a cuidarlo mejor. Me quedé con lo que me convenía creer». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y yo vi que tenía miedo, Edu. Le temblaba el boli. Sabía que no era solo un estudio. Y elegí no preguntar, porque si preguntaba me lo iba a contar».
+«El papel lo firmé cuatro días antes de lo de tu padre. Me lo trajo una señora al hospital, con una carpeta azul. Me dijo que a tu padre lo iban a cuidar. Me quedé con lo que me convenía creer». Se pasó la mano por el pelo y se le cayó el lápiz que lo sujetaba. No lo recogió. «Y él ya tenía miedo, Edu. Llevaba semanas. Sabía que pasaba algo, y yo elegí no preguntar, porque si preguntaba me lo iba a contar».
 
-No dije nada. Ella siguió, ya sin frenar.
+Yo pensaba en un señor de pelo blanco sentado en un taburete de cliente. *Firma muy bonito.*
 
 «Aquella tarde me llamó. A las cuatro y diez. Yo estaba con un paciente y no lo cogí. Me dejó un mensaje de voz». Tragó. «Esa noche, con la Guardia Civil en el salón, lo borré. Sin oírlo. Me daba tanto miedo lo que dijera que lo borré».
 
+Las cuatro y diez. Siete minutos antes.
+
 «¿Lo borraste?».
 
-«Lo borré. Y luego vino el dinero. La primera vez fui al banco a devolverlo y no había a quién. La segunda lo dejé ahí. La tercera se rompió la caldera. Estaba sola, con un sueldo, un niño de nueve años y un suegro que no quería ir al médico. Me dije que era por ti». Bajó la voz. «Y me prohibí pensar por qué una gente así le paga todos los meses a la mujer de un hombre que ha desaparecido».
+«Lo borré. Y luego vino el dinero. La primera vez fui al banco a devolverlo y no había a quién. La segunda lo dejé ahí. La tercera se rompió la caldera. Me dije que era por ti». Bajó la voz. «Y me prohibí pensar por qué una gente así le paga todos los meses a la mujer de un hombre que ha desaparecido».
 
 «Sí lo sabes».
 
 «No, hijo...».
 
-«Sí lo sabes. Te pagan para que yo esté aquí, quieto, en el mismo piso, yendo al mismo instituto, con la aplicación puesta, hasta que me pase lo que me tenía que pasar». Me había levantado sin darme cuenta. «Salgo en un libro, mamá. En el despacho de esa mujer. Una línea con mi nombre y, al lado, una fecha escrita a mano, de cuatro días antes de lo de papá. La semana que firmaste tú. Y tú llevas tres años cobrando el alquiler».
+«Sí lo sabes. Te pagan para que yo esté aquí, quieto, en el mismo piso, yendo al mismo instituto, hasta que me pase lo que me tenía que pasar». Me había levantado sin darme cuenta. «Salgo en la libreta de la doctora, mamá. Mi nombre, y al lado sitios y horas, como si fuera un pájaro al que siguen. Y tú llevas tres años cobrando el alquiler».
 
 Me di cuenta a mitad de frase de que era lo más cruel que había dicho nunca. Y la terminé.
 
-Mi madre no lloró. Habría sido mejor.
+Mi madre no lloró, y habría sido mejor.
 
-«Puede que sí», dijo. «Puede que eso es lo que he hecho».
+«Puede que sí», dijo. «Puede que eso sea lo que he hecho».
 
 Me quité el gorro y lo dejé encima de la mesa, al lado de la tortilla. El trozo blanco de la ceja cogió la luz del fluorescente.
 
@@ -354,33 +304,35 @@ En la calle soplaba levante, con esa humedad que huele a mar aunque el mar esté
 
 ---
 
+### 22. La noche del Salar
+
 No tenía adónde ir. Eso se piensa poco cuando uno da un portazo.
 
-Subí al cerro. Al banco del mirador. Y allí estaba Nora, a las diez de la noche, sentada en el respaldo con la capucha puesta. Me había oído venir desde su casa, seguro.
+Subí al cerro, al banco del mirador. Y allí estaba Nora, a las diez de la noche, sentada en el respaldo con la capucha puesta. Me había oído venir desde su casa, seguro.
 
 «Estás fatal», dijo.
 
 «Mi madre cobra por mí».
 
-Se lo conté de pie, andando de un lado a otro. Ella escuchaba con los ojos cerrados. Cuando llegué a lo del alquiler hizo una mueca pequeña.
+Se lo conté de pie, andando de un lado a otro. Cuando llegué a lo del alquiler hizo una mueca pequeña.
 
 «Eso no se lo tenías que haber dicho».
 
 «¿Qué dices?».
 
-«Tu madre está muerta de miedo y de culpa. Lleva así tres años. Se le nota desde la calle, Edu. Y tú has ido y has encendido una cerilla».
+«Tu madre está muerta de miedo y de culpa. Lleva así tres años. Y tú has ido y has encendido una cerilla».
 
 «¿Y tú qué sabes de mi madre?».
 
 «Sé lo que...».
 
-«¡No, no sabes! ¡Te lo imaginas todo!». Me había salido a gritos. Un señor que paseaba un perro cambió de acera. «Nada te sorprende, nunca. Abro un libro con mi nombre dentro y tú pones cara de haberlo leído ya».
+«¡No, no sabes! ¡Te lo imaginas todo!». Me había salido a gritos. Un señor que paseaba un perro cambió de acera. «Nada te sorprende, nunca. Abro una libreta con mi nombre dentro y tú pones cara de haberla leído ya».
 
 Nora se había quedado muy quieta.
 
-«¿Quién eres?», dije. «En serio. Llegas nueva en octubre, la misma semana que la doctora. Te sientas en la ventana de enfrente la noche que me pasa lo del vaso. Sabes quiénes son los del auricular antes que yo. ¿Quién te ha puesto aquí?».
+«¿Quién eres?», dije. «En serio. Llegas nueva en octubre, la misma semana que la doctora. Te sientas en la ventana de enfrente la noche que me pasa lo del vaso. Oyes las cosas antes de que pasen. ¿Quién te ha puesto aquí?».
 
-Me acordé de la línea que me había tapado con la mano en el despacho, en aquel libro donde el pueblo entero salía apuntado como un huerto. Me dio tanto asco pensarlo que lo dije:
+Me acordé de la línea que me tapó con la mano en el despacho de la doctora. Me dio tanto asco pensarlo que lo dije:
 
 «¿Tú eres la que me vigila de cerca?».
 
@@ -392,7 +344,7 @@ Le cambió la cara. Fue como ver romperse algo detrás de un cristal, sin ruido.
 
 Abrió la boca. La vi querer. La vi con toda la frase ahí, lista, y vi cómo miraba mi ceja blanca, y las luces del pueblo, y otra vez a mí, y cómo algo más viejo y más asustado que ella le ganaba.
 
-«No puedo», dijo. «Edu, hay gente a la que le he contado cosas y luego...». Se tapó las orejas con las manos, por encima de los auriculares. «Todavía no. Por favor».
+«No puedo», dijo. «Edu, a la gente a la que se lo he contado luego ya no...». Se tapó las orejas con las manos, por encima de los cascos. «Todavía no. Por favor».
 
 «Pues muy bien».
 
@@ -402,49 +354,61 @@ Me di la vuelta.
 
 «A donde no se imagine nadie».
 
-Bajé por el otro lado del cerro, crucé la autovía por el puente y anduve hacia el mar entre invernaderos que de noche zumban como neveras. Miré atrás una vez, desde lejos, y Nora seguía en el banco, pequeña, doblada, con las manos en las orejas.
+Bajé por el otro lado del cerro y anduve hacia el mar entre invernaderos que de noche zumban como neveras. Miré atrás una vez, y Nora seguía en el banco, pequeña, doblada, con las manos en las orejas.
 
-En una noche me había quedado sin madre, sin abuelo, sin Nora, sin teléfono y sin casa. A Bruno lo tenía, pero lo había puesto en peligro.
+Tardé casi dos horas en llegar al Salar de los Canos. Es una laguna salada detrás de la playa, donde de noche no va nadie, con una orilla de costra blanca que cruje como pisar galletas y una pasarela de madera hasta una caseta para mirar pájaros. Me senté al final, con la espalda en la barandilla. El móvil lo había apagado después de la octava llamada de mi madre. También eso era mío.
 
-Tardé casi dos horas en llegar al Salar de los Canos. Es una laguna salada detrás de la playa de Vera, donde de noche no va nadie, con una orilla de costra blanca que cruje como pisar galletas y una pasarela de madera hasta una caseta para mirar pájaros. Me senté al final, con la espalda en la barandilla. Saqué el reloj de bolsillo. Andaba, tan tranquilo.
+Hacia las dos vi unas luces en la carretera de la playa, lentas, azules. Un coche de la Guardia Civil, con un foco que barría los matorrales del arcén.
 
-Noté la puerta, muy cerca. Pensé en mi padre al otro lado, levantando la mano. Y luego pensé en mi madre en la cocina, con el teléfono en la mano y sin saber dónde estaba yo.
+Me buscaban a mí. Lo entendí con el estómago antes que con la cabeza. Mi madre, que hacía tres años había tenido a la Guardia Civil en el salón por otro que salió por el portal y no volvió, había tenido que decir otra vez mi nombre, mi edad, cómo iba vestido. Me la imaginé deletreando *Moral* con la voz entera, como en Urgencias, y sentándose luego en el suelo de la cocina.
 
-No giré.
+Me levanté. El coche ya doblaba hacia Garrucha. Me volví a sentar. Me dije que en cuanto amaneciera.
 
-Me frenó una frase escrita al final de una libreta roja, con una letra temblorosa.
+Conté tablones, luces de barcos y estrellas, por ese orden. Llegué a mil cuatrocientos doce.
 
-*NO MÁS.*
+Después dejé de contar y empecé a acordarme. Del sofá, con la cabeza en sus piernas, y del clic del cronómetro. De mi padre cantando *Hijo de la luna* por un lado y de mi madre por otro. Y de ahí, sin cambiar de postura, a mañana: la cara de mi madre en la cocina, las taquillas, el martes veinticinco con sus cuatro y diecisiete. Iba de un sitio a otro como una pelota de frontón y por el camino se me salió el Salar de debajo.
 
-Me abracé las rodillas y me puse a contar tablones de la pasarela, luces de barcos y estrellas, por ese orden.
+Me di cuenta de que ya no estaba al ver las sombras.
 
-Hacia las dos vi unas luces en la carretera de la playa. Avanzaban mucho más lentas que un coche normal, y giraban. Azules. Un coche de la Guardia Civil, con un foco que barría los matorrales del arcén.
+La luna daba para poca cosa, pero daba para la mía, larga sobre los tablones. De pronto la de la barandilla, la de la caseta y la mía se fueron hacia el mismo lado, hacia un sol que no estaba en el cielo, y debajo de cada una la costra de sal se abrió y asomó tierra roja, como si el suelo tuviera agujeros con nuestra forma. La laguna se quedó lisa como un cristal, sin una estrella dentro. No se movía nada. Olía a piedra caliente.
 
-Me buscaban a mí.
+*Aquí no. Vuelve*, había dicho el de la bata en el espigón, con la palma hacia mí. *NO MÁS*, había escrito mi padre al final de una libreta. Tenía las dos cosas en la cabeza, bien puestas. Y tenía mi sombra delante, estirada sobre los tablones con su agujero rojo debajo, y la puerta tan cerca que ni hacía falta girar.
 
-Lo entendí con el estómago antes que con la cabeza. Mi madre había llamado. Mi madre, que hacía tres años había tenido a la Guardia Civil en el salón por otro que salió por el portal y no volvió, había cogido el teléfono esa noche y había tenido que decir otra vez mi nombre, mi edad, cómo iba vestido. Me la imaginé deletreando *Moral* con la voz entera, como en Urgencias, y luego sentándose en el suelo de la cocina.
+Quería un sitio donde nadie me mirase. Solo unas horas. Un sitio donde mi madre no tuviera que deletrear nada.
 
-Me levanté, con las piernas tiesas de frío. El coche ya doblaba hacia Garrucha. Me volví a sentar. Me dije que en cuanto amaneciera. Que en cuanto pudiera andar.
+Me levanté. Mi sombra me llegaba hasta la caseta. La pisé con las dos zapatillas, justo donde tenía el pecho.
 
-Llegué a mil cuatrocientos doce antes de quedarme dormido.
+No hubo suelo. Caí un palmo, como se cae de un escalón que no esperabas, y me quedé de pie.
 
-Me desperté una vez, de madrugada, con frío. Me había despertado un ruido.
+El aire me dio en la cara como el de un horno al abrirlo. Olía a polvo, a piedra y a tomillo seco. Bajo las zapatillas, tierra roja, dura, agrietada. No había laguna ni pasarela: una rambla seca, con las orillas cortadas a cuchillo, que subía hacia unas lomas peladas, y encima un sol rojo, pequeño y bajo, clavado en su sitio. El reloj de bolsillo se había parado. No había viento ni un grillo. Mi sombra era la única que había.
 
-Un tablón de la pasarela crujió, allá donde empieza, junto a la orilla. Luego otro, más cerca. Luego otro. Despacio, con el ritmo de alguien que pesa lo que pesa un hombre.
+Anduve, porque se podía. Mis piernas parecían conocer el camino.
 
-Me incorporé. La pasarela estaba vacía. La luna daba en la costra de sal, a los dos lados, y no había nadie: ni una sombra, ni una huella. Y los tablones seguían crujiendo, uno detrás de otro, hacia mí.
+En el fondo de la rambla blanqueaba una línea de casas. Reconocí el reloj rojo de la farmacia antes que la torre, y la torre antes que el Sagrado Corazón, en lo alto del cerro. Era Vera. La de ahora.
 
-No pude moverme. Me tenía pegado al suelo el miedo de siempre. El Pulso ni siquiera vibró. Marcaba SIN SEÑAL.
+Las casas estaban en pie, encaladas, con sus balcones y sus persianas. Por el lateral de la primera vi lo que ya sospechaba: puntales de madera sosteniendo la pared, como en el dibujo de mi padre, y detrás nada, polvo y tierra roja hasta las lomas. Solo tenían cara. Los cristales de las ventanas no eran cristales. Cuando me acercaba, se les encendía una luz, y dentro había lo que hay en Vera cuando yo no estoy.
 
-Los crujidos se pararon a un metro. Olía a colonia de bote grande.
+La tienda del abuelo tenía el rótulo y las cortinas echadas. En el escaparate, los relojes. En el dintel, Segundero, con la pata torcida, y no estaba ahuecada: estaba lisa y flaca, mirando la repisa donde no había ni una miga. Hacía mucho que no había. Ya ni la miraba esperando nada.
 
-Y alguien, muy bajito, contó: «Uno. Dos. Tres».
+La panadería de la plaza tenía un almanaque pegado al cristal, abierto en marzo, y el día 3 sin una marca. En la vitrina, bollos de crema en fila, todos con la misma cara y ninguno con vela. Delante, de pie en la acera, estaba Fermín, con la gorra y la bata azul que le queda grande de hombros y una moneda en la palma de la mano. Miraba el escaparate. No entraba. Nadie sabía que era su día, y a él se le había olvidado. Le dije «Fermín» y no se volvió. Lo rodeé, y de lado era fino como una puerta.
 
-Cerré los ojos. Cuando los abrí, ya no se oía nada.
+En la calle del Mar había luz en el tercero sin ascensor. Bruno cenaba solo en la cocina, con una tortilla de la nevera y el móvil apoyado en el vaso, grabándole. Le hablaba a la cámara, bajito, y se reía de sus propios chistes con la boca llena, para que alguien, algún día, viera que se había reído. En la silla de enfrente tenía puesta la mochila, para que no se viera tan vacía. Con la otra mano, sin mirar, se subió las gafas con el nudillo. Toqué el cristal. Quemaba. Dije «Bruno» y no se giró.
 
-El levante había parado. El salar estaba liso como un espejo, con todas las estrellas dentro, y no se oía nada. Miré el reloj de bolsillo, que tenía en la mano. Marcaba esa hora, la del reloj del abuelo, la de siempre. Pero andaba.
+No sé cuánto tardé en llegar a mi calle. Allí no hay horas.
 
-A mi lado, en la madera, a un palmo de mi zapatilla, había algo que antes no estaba.
+En el tercero estaba encendida la luz de mi cocina. Me costó mirar. Primero vi el mantel, el de cuadros azules, el de los domingos. Dos platos. Dos vasos. Dos servilletas dobladas en triángulo, una enfrente de otra. En su sitio, mi madre, con el pelo sujeto con un lápiz, la tortilla sin cortar y el teléfono boca arriba sobre el mantel, con la pantalla encendida y mi foto del carné. Cogía el tenedor, miraba el plato de enfrente y lo volvía a dejar alineado con el cuchillo. Una vez movió los labios. No sé qué dijo. A lo mejor mi nombre. A lo mejor «come».
+
+Puse la frente en el cristal. Quemaba tanto que dolía, y no la quité.
+
+Empecé a contar, porque es lo que hago. *Cinco cosas que veo*: el plato de mi madre, el mío, las dos servilletas, el teléfono con mi cara. *Cuatro que toco*: el cristal, el marco, el reloj de mi abuelo en el bolsillo, mi propia manga. *Tres que oigo*: nada, nada, y mi respiración. *Dos que huelo*: cal y polvo. *Una que saboreo*.
+
+Era sal, y no era del desierto.
+
+Un pájaro blanco se posó en el tejado de enfrente sin hacer ruido, y la ceja me ardió.
+
+Cuando abrí los ojos tenía la mejilla contra la madera. Olía a tablas mojadas. El Salar estaba liso como un espejo, con todas las estrellas dentro, y el levante, que había soplado toda la noche, se había parado. Tenía el reloj de bolsillo en la mano. Andaba.
+
+A un palmo de mi zapatilla había algo que antes no estaba.
 
 Un cronómetro. Plateado, redondo, con una correa de cordón negro y el botón de arriba gastado de tanto apretarlo. Lo conocí antes de cogerlo, como se conoce una voz por teléfono. Era el de mi padre. El de medir cuánto tarda una gota de miel en caer. El de los récords de la nevera.
 
@@ -454,12 +418,38 @@ En la pantallita, parada, había una cifra.
 
 *8:43.*
 
-Ocho minutos y cuarenta y tres segundos.
+Ocho minutos y cuarenta y tres segundos. Lo reconoció mi cuerpo antes que yo: lo que tardé en quedarme dormido con la cabeza en sus piernas la noche antes de la lluvia. El último récord. El que él no llegó a apuntar en la hoja de la nevera.
 
-No tuve que pensarlo. Mi cuerpo lo reconoció antes que yo. Lo que tardé en quedarme dormido con la cabeza en sus piernas la noche antes de la lluvia. El último récord. El que él no llegó a apuntar en la hoja de la nevera, porque al día siguiente ya no estaba.
+Alguien lo había medido. Alguien había guardado ese número tres años, y el levante, que no trae las cosas sino que las devuelve, me lo había dejado al lado mientras estaba fuera.
 
-Alguien lo había medido. Alguien había guardado ese número tres años. Y el levante, que no trae las cosas sino que las devuelve, me lo había dejado al lado mientras dormía, en el sitio más solo del mundo.
+Me lo apreté contra el pecho, por dentro de la sudadera, al lado del reloj de mi abuelo. Los dos fríos. Los dos haciendo, cada uno a su manera, tic. Pensé que mi madre también tenía un número que nadie le había dejado apuntar, un mensaje de las cuatro y diez que no se atrevió a oír.
 
-Me lo apreté contra el pecho, por dentro de la sudadera, al lado del reloj de mi abuelo. Los dos fríos. Los dos haciendo, cada uno a su manera, tic.
+Un tablón crujió donde empieza la pasarela. Luego otro. Luego otro. Alguien que pesaba lo que pesa un hombre y que, entre tablón y tablón, silbaba al respirar como un fuelle.
 
-Pensé en mi madre sentada en el suelo de la cocina. Pensé que ella también tenía un número que nadie le había dejado apuntar: un mensaje de las cuatro y diez que no se atrevió a oír. Y me volví a dormir.
+Reconocí el silbido antes que la colonia, y la colonia antes que la rebeca gris.
+
+«Aquí estás», dijo mi abuelo.
+
+Traía una manta de la tienda en el brazo y la respiración de haber recorrido media provincia. Me la puso por los hombros. Se agachó, con un crujido de rodillas, y me miró.
+
+Me miró a mí, de arriba abajo, un rato largo, igual que mira por la lupa un reloj que le traen para arreglar, a ver qué le falta.
+
+«Tu madre ha llamado a la Guardia Civil, a Íñigo y a mí», dijo. «Yo he tardado en saber dónde mirar».
+
+Le enseñé el cronómetro. «Lo ha dejado el levante».
+
+«Es de Raúl».
+
+«Sí».
+
+Se quedó con la mano a medio camino, sin tocarlo. «Eso hace el levante. Devuelve».
+
+«Abuelo. Quiero ir a casa».
+
+«Vamos».
+
+«Mi madre ha puesto la mesa», dije. «Para dos».
+
+No me preguntó cómo lo sabía. Me ayudó a levantarme. Tenía la mano fría y seca, y no se la solté en todo el camino.
+
+Hasta la orilla había cuarenta y siete tablones. Los contamos los dos, en voz alta.

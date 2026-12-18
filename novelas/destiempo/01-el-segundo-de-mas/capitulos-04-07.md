@@ -246,7 +246,7 @@ Se acercó demasiado y me habló con una sonrisa.
 
 «Que no te voy a hacer nada, Edu. Es que me flipó».
 
-Y entonces lo noté.
+Lo noté.
 
 El aire empezaba a espesarse. Me subió desde el estómago el frío de siempre, y el zumbido de piscina en los oídos. La voz de Dani se volvía más grave y más lenta.
 
@@ -258,15 +258,15 @@ La torre de la iglesia. Un chicle pegado al suelo. El cordón desatado de Dani. 
 
 Y el aire volvió a ser aire. El zumbido se fue. Dani seguía hablando a su velocidad normal.
 
-Pero en ese rato de calma, justo detrás del miedo, noté otra cosa. La sombra de la farola, que a esa hora caía hacia la farmacia, se había girado hacia el otro lado, hacia un sol que no estaba en el cielo. Debajo de ella, en vez de losas, asomaba un rojo de tierra, como si la sombra fuera un agujero en la plaza. Igual que en el gimnasio. Sabía lo que venía. Si me dejaba, el mundo se iba a parar y todas las sombras se iban a abrir.
+Pero en ese rato de calma, justo detrás del miedo, noté otra cosa: un sabor a tierra seca en la lengua. Sabía lo que venía. Si me dejaba, el mundo se iba a parar.
 
-Conté otra vez. La torre, el chicle, el cordón. La sombra de la farola volvió a caer hacia la farmacia, sobre las losas, y Dani volvió a hablar a su velocidad.
+Conté otra vez. La torre, el chicle, el cordón. El sabor se fue, y Dani volvió a hablar a su velocidad.
 
 «...¿me estás escuchando?».
 
 Le vibró el móvil. En la pantalla ponía PAPÁ. A Dani se le endureció la mandíbula y se quedó mirando el suelo.
 
-Y entonces les vi.
+Y las vi.
 
 Primero pensé que eran motas de polvo con el sol de la tarde. Luego vi que se movían por su cuenta. Eran polillas, o algo con forma de polilla, del tamaño de una uña, tan transparentes que solo se les notaba el borde, como a una bolsa de plástico en el agua. Le daban vueltas a Dani alrededor de la cabeza. Tres. Cinco. Cada vez que el móvil vibraba salía otra de ninguna parte, de su mismo pelo. Una se me paró en el puño de la sudadera, y la miré de cerca, conteniendo el aire, y tenía dos cabezas. Una miraba hacia un lado y la otra hacia el contrario, y las alas no se ponían de acuerdo.
 
@@ -340,7 +340,7 @@ Fue ahí donde se me cerró la garganta.
 
 No me había dado cuenta hasta que me senté. Era el mismo sitio. Los mismos balaustres gordos, pintados de blanco, con la pintura saltada. Ese tramo exacto, entre la farola grande y el quiosco de helados. Yo tenía ocho años, iba en patinete contándolos, y detrás venían mi padre e Íñigo de la mano. En el banco de la papelera verde estaban sentados Dani y sus primos, comiendo pipas.
 
-Me fui. Otra vez delante en el patinete, contando, y ellos detrás, de la mano. Cuando bajé la vista, las sombras de los balaustres ya no caían hacia el mar sino hacia un sol rojo y bajo, y entre una y otra el cemento era tierra. No me asusté. Estaba a gusto allí, y eso era lo raro.
+Me fui. Otra vez delante en el patinete, contando, y ellos detrás, de la mano. Cuando bajé la vista, las sombras de los balaustres caían hacia un sol rojo y bajo, y entre una y otra el cemento era tierra. No me asusté. Estaba a gusto allí, y eso era lo raro.
 
 Conté los balaustres sin querer. Ciento cuarenta y dos hasta la farola. Seguían siendo ciento cuarenta y dos, y las sombras estaban otra vez echadas hacia el mar.
 
@@ -376,7 +376,7 @@ Me miró sin decir nada. Vi cómo se peleaba por dentro la enfermera que sabe lo
 
 «Vale».
 
-Me soltó la cara. Una gaviota se posó en la baranda, nos miró y se fue. Y entonces, como ya tenía la boca abierta, me salió lo otro.
+Me soltó la cara. Una gaviota se posó en la baranda, nos miró y se fue. Y como ya tenía la boca abierta, me salió lo otro.
 
 «Hay una cosa más».
 
@@ -436,13 +436,13 @@ Venía de lado, más grande que las otras, verde por dentro y blanca por arriba.
 
 El ruido del mar se puso grave, como una grabación que se arrastra, y la ola se quedó en el aire con la cresta torcida y la espuma colgando. El mundo se había parado. Otras veces eso me servía: era mi segundo para moverme. Ahora no. Las piernas no me contestaron, como en la escalera. Me quedé de pie con la gorra en la mano y la boca abierta, helado de verdad.
 
-Las sombras de las rocas, que caían hacia el espigón, se giraron hacia un sol rojo y bajo. La de la ola me cubría hasta los pies y era un hueco: por el fondo se veía una tierra cuarteada, una rambla seca y un sol clavado que no se movía. La de la gorra, en mi mano, tenía debajo un círculo de tierra roja. Se veía mucho más que en el gimnasio. Allí no había olas ni gente. Nadie mirando.
+Bajo la ola colgada el aire se había secado, áspero como papel, y me tiraba de la piel de la cara. Era un sitio sin olas ni gente. Nadie mirando.
 
 Algo me agarró del brazo. Un tirón seco, tan fuerte que me hizo daño en el hombro, y de pronto ya no estaba en la piedra plana. Estaba arriba, en el camino de cemento, de rodillas, empapado de espuma hasta la cintura, con la gorra en la mano y el corazón reventándome las costillas. Abajo, la ola rompió contra la piedra donde yo había estado con un ruido de cañonazo.
 
 Delante de mí había un chaval.
 
-Trece o catorce años. Rapado al cero, moreno de sol, con una cazadora roja de las de trabajo y botas de goma blancas, de las de la lonja. Tenía los brazos llenos de arañazos finos, como de redes, y una cadena de plata al cuello con una medalla de la Virgen del Carmen que se le había salido por fuera. Respiraba tranquilo. Todavía me tenía agarrado el brazo.
+Trece o catorce años. Rapado al cero, moreno de sol, con una cazadora roja de las de trabajo y botas de goma blancas, de las de la lonja. Tenía los brazos llenos de arañazos de redes y una medalla de la Virgen del Carmen colgando por fuera de la camiseta. Todavía me tenía agarrado el brazo.
 
 Me di cuenta yo antes que él. Tenía la mano ancha y caliente, de cuerda y de sal, y me la notaba a través de la sudadera mojada como si no hubiera tela. Él tardó dos segundos en soltarme. Yo conté los dos.
 
@@ -454,9 +454,9 @@ Se me puso la cara caliente por algo que no era la ola, parecido al miedo pero t
 
 Miró el mar con los ojos entornados, igual que miraría el cielo antes de salir a faenar.
 
-«Hoy el tiempo está raro», dijo. «Ha bajado en un momento, como la marea en una vaciante, y luego ha vuelto a subir. ¿No lo has notado? Con levante pasa mucho. Mi padre dice que se nota en los oídos».
+«Hoy el tiempo está raro», dijo. «Ha bajado en un momento, como la marea en una vaciante, y luego ha vuelto a subir. ¿No lo has notado? Con levante pasa mucho. Mi padre, que es pescador en la lonja, dice que se nota en los oídos».
 
-Lo dijo con la misma naturalidad con que habría dicho que venía mala mar. Y ya se iba, andando normal hacia la lonja, metiéndose la medalla por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él contestó «¡Voy!» de espaldas.
+Lo dijo con la misma naturalidad con que habría dicho que venía mala mar. Y ya se iba, andando normal hacia la lonja, besándose la medalla antes de metérsela por dentro de la camiseta. Alguien desde la puerta de atrás gritó «¡Iván, las cajas!», y él contestó «¡Voy!» de espaldas. En verano echaba una mano en el muelle, supe después, y en octubre los sábados.
 
 Me quedé mirando el agua. No supe qué había querido decir con lo del tiempo, y no me atreví a ir detrás a preguntárselo.
 
@@ -570,7 +570,7 @@ Alguien se rio.
 
 «¿Es verdad?», le preguntó alguien a Bruno.
 
-Entonces volví a verlas. Al principio una, en el pelo de Lucía. Luego otra en el hombro de Sergio, y tres alrededor de la cabeza de Dani, y más, saliendo de la nada entre las caras, del tamaño de una uña, transparentes, con sus dos cabezas mirando cada una a un lado. Las polillas de la plaza. Eran veinte chicos sin saber qué creerse, y encima de ellos había una nube pálida que zumbaba muy bajito, tan bajito que no sé si lo oía o lo notaba en los dientes. Nadie levantó la vista. Nadie se espantó ninguna de la cara.
+Volví a verlas. Al principio una, en el pelo de Lucía. Luego otra en el hombro de Sergio, y tres alrededor de la cabeza de Dani, y más, saliendo de la nada entre las caras, del tamaño de una uña, transparentes, con sus dos cabezas mirando cada una a un lado. Las polillas de la plaza. Eran veinte chicos sin saber qué creerse, y encima de ellos había una nube pálida que zumbaba muy bajito, tan bajito que no sé si lo oía o lo notaba en los dientes. Nadie levantó la vista. Nadie se espantó ninguna de la cara.
 
 Alrededor de Bruno había más que alrededor de nadie. Le tapaban media frente.
 

@@ -15,11 +15,11 @@ Fue un martes de octubre, a las 4:17 de la tarde. Yo tenía nueve años, un para
 
 Y durante un momento el mundo se quedó quieto.
 
-Lo cuento como lo vi. Mi padre seguía de rodillas, mirándome, con el pelo goteando en el escalón, y una gota se había quedado colgada en el aire entre su flequillo y el suelo. Las sombras del rellano se habían girado todas hacia otro sol, uno rojo y bajo que no estaba en el tragaluz, y debajo de la sombra de la barandilla asomaba tierra roja, como si la sombra fuera un agujero en el suelo. Por el agujero se veía una rambla seca y un sol enorme que no se movía. Parpadeé y las sombras volvieron a su sitio. Lo tomé por un mareo. No se lo conté a nadie, y a los pocos días ya lo daba por soñado.
+Lo cuento como lo vi. Mi padre seguía de rodillas, mirándome, con el pelo goteando en el escalón, y una gota se había quedado colgada en el aire entre su flequillo y el suelo. La luz del tragaluz se había vuelto de otro color, más roja y más baja que ninguna que yo conociera. Parpadeé y volvió a ser la de siempre. Lo tomé por un mareo. No se lo conté a nadie, y a los pocos días ya lo daba por soñado.
 
 Mi padre me dijo una cosa, con la voz rota, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
 
-Abrí los ojos en el setenta y uno.
+Llegué a cien y abrí los ojos.
 
 El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. Ya no se oían sus pasos. No había olor a chaqueta mojada. Solo se oía, muy lejos, un golpe de metal enorme, como de una campana a kilómetros de allí.
 
@@ -27,7 +27,7 @@ Bajé a buscarlo. Fui contando los escalones sin querer, que es lo que hago cuan
 
 Hace tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
 
-Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Esta vez podía moverme, y las sombras del gimnasio apuntaban a otro sol, con la tierra roja asomando debajo. Entonces no se me ocurrió pensar en la escalera.
+Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Esta vez podía moverme, y notaba en la nuca un calor seco que no era del gimnasio. Entonces no se me ocurrió pensar en la escalera.
 
 Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo se fía de que son los que son. Yo ya no.
 
@@ -88,13 +88,13 @@ Dani tenía la boca abierta en medio de una palabra que no llegó a decir, y del
 
 Por los ventanales altos se veía el patio, y el patio también estaba parado. Un profesor con el vaso de café ya en los labios. Una bandada de palomas encima de la canasta, cada una clavada en su aleteo.
 
-Entonces miré el suelo, y las sombras ya no eran las de Vera. Todas habían girado hacia el mismo lado, largas y torcidas, hacia un sol rojo y bajo que no estaba en ningún ventanal. Debajo de la sombra del balón asomaba tierra roja, cuarteada, como si la sombra fuera un agujero redondo en el suelo. La de la espaldera era un hueco largo con una rambla seca al fondo, y la de la canasta, sobre la pared, una ventana abierta a unos cerros pelados y a un sol enorme clavado en el mismo sitio, sin una nube. Subía calor por los agujeros. Lo noté en las piernas. Conozco ese paisaje de las excursiones a Tabernas, de los decorados del Oeste. Pero era Tabernas sin cámaras ni carteles ni nadie, y sin ningún ruido.
+Miré el suelo, y las sombras ya no eran las de Vera. Todas habían girado hacia el mismo lado, largas y torcidas, hacia un sol rojo y bajo que no estaba en ningún ventanal. Debajo de la sombra del balón asomaba tierra roja, cuarteada, como si la sombra fuera un agujero redondo en el suelo. La de la espaldera era un hueco largo con una rambla seca al fondo, y la de la canasta, sobre la pared, una ventana abierta a unos cerros pelados y a un sol enorme clavado en el mismo sitio, sin una nube. Subía calor por los agujeros. Lo noté en las piernas. Conozco ese paisaje de las excursiones a Tabernas, de los decorados del Oeste. Pero era Tabernas sin cámaras ni carteles ni nadie, y sin ningún ruido.
 
 Pensé, con una calma rarísima: *Si me da en la nariz sangraré y todos me mirarán.*
 
 Di un paso a la izquierda. Luego otro, empujando el aire como se empuja una cortina mojada. Fueron tres, o cuatro, no los conté, que en mí ya es raro. Me quedé de pie junto a las espalderas, con el balón a medio metro de donde había estado mi cara, y al volverme vi mi sitio vacío.
 
-Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solo. Y tuve miedo de verdad. Del balón ya no: de ser el único que se enteraba.
+Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solo. Y tuve miedo de verdad. El balón ya me daba igual. Me asustaba ser el único que se enteraba.
 
 Algo hizo clic.
 
@@ -228,7 +228,7 @@ Di un respingo. El vaso se me resbaló de los dedos.
 
 El ruido se fue. La luz del fluorescente se quedó fija y amarilla. Noté aquel latido enorme y lento, y vi el vaso quieto a media altura entre mi mano y el suelo, ladeado, con la leche formando una media luna blanca que asomaba por el borde. Podía contar las gotas. Eran once.
 
-Y las sombras de la cocina se habían ido. La del vaso, la de la nevera abierta, la mía: apuntaban hacia el fregadero, a un sol rojo y bajo que no estaba en el fluorescente. La del vaso era un agujero del tamaño de un plato con tierra roja al fondo, y la de la nevera, sobre los azulejos, un hueco con su rambla seca y su sol quieto, más cerca que en el gimnasio. Se le veía hasta el polvo. Subía olor a piedra caliente.
+Y la cocina olía a piedra caliente, un olor que no tenía nada que hacer allí.
 
 Esta vez no me lo pensé. Empujé el aire, metí la mano por debajo y cogí el vaso por el fondo, derecho. Las once gotas que ya se habían salido no pude recogerlas. Se quedaron colgadas, brillando, y en cuanto el tiempo siguiera iban a caer al suelo.
 
@@ -238,7 +238,7 @@ Las sombras en su sitio. Ruido. Aire. Mi corazón recuperando su ritmo, un cabal
 
 Tenía el vaso en la mano, derecho, con la leche casi entera. En la baldosa había once gotas. Las conté. Respiré hondo, sonriendo como un idiota, y pensé: *Lo he hecho. Lo sé hacer.*
 
-Entonces miré el reloj del microondas.
+Miré el reloj del microondas.
 
 Cuando me serví la leche eran las 23:14. Lo recordaba, porque me había fijado en que parecía una hora de película de miedo. Ahora eran las 23:26.
 
@@ -246,7 +246,7 @@ Doce minutos.
 
 Doce minutos en los que yo no había estado en ninguna parte. Lo de la mañana había sido un estornudo. Esto era un agujero.
 
-Y entonces me fijé en la silla.
+Me fijé en la silla.
 
 En mi cocina hay cuatro sillas. Una es la mía, otra la de mi madre, otra es donde se deja la ropa para planchar. La cuarta no la usa nadie. Está siempre metida debajo de la mesa, pegada, con el respaldo contra el tablero, desde hace casi tres años. Era la de mi padre cuando subía a cenar.
 
@@ -254,7 +254,7 @@ Estaba separada de la mesa. Medio metro. Girada un poco hacia la mía, en postur
 
 Yo no la había tocado.
 
-Me acerqué. Puse la mano en el asiento. Estaba tibio. No caliente: tibio, como queda una silla un rato después de que alguien se levante. Y en la cocina, por encima del olor a nevera y a leche, había otro olor. Muy flojo. Una colonia barata, de bote grande, de las que se compran en el súper. Una colonia que yo no olía desde hacía casi tres años y que reconocí antes de saber que la estaba reconociendo, porque se me cerró la garganta sin permiso.
+Me acerqué. Puse la mano en el asiento. Estaba tibio, como queda una silla un rato después de que alguien se levante. Y en la cocina, por encima del olor a nevera y a leche, había otro olor. Muy flojo. Una colonia barata, de bote grande, de las que se compran en el súper. Una colonia que yo no olía desde hacía casi tres años y que reconocí antes de saber que la estaba reconociendo, porque se me cerró la garganta sin permiso.
 
 Con el olor me vino la escalera de aquel martes por la mañana, mi padre agachándose para darme un beso antes de salir a la calle, y lo que le dije apartando la cara. Eso no se lo he contado a nadie. Tampoco me lo he perdonado.
 
@@ -264,9 +264,9 @@ Empujé la silla hasta dejarla pegada a la mesa, con el respaldo contra el table
 
 Cerré la nevera. El vaso seguía intacto.
 
-Y entonces, con el rabillo del ojo, vi algo que no era mío.
+Con el rabillo del ojo vi algo que no era mío.
 
-En el otro lado del patio, tres pisos más arriba, en una ventana que hasta esa semana había estado a oscuras, había luz. Una chica de mi edad, o un poco mayor, con el pelo negro y largo, una camiseta enorme y unos auriculares grandes colgados al cuello, estaba apoyada en el alféizar. Me miraba.
+En el otro lado del patio, tres pisos más arriba, en una ventana que hasta esa semana había estado a oscuras, había luz. Una chica de mi edad, o un poco mayor, con el pelo negro y largo, una camiseta enorme y unos cascos grandes colgados al cuello, estaba apoyada en el alféizar. Me miraba.
 
 Me miraba a mí, de frente y sin disimular. Llevaba un rato mirando. A lo mejor, doce minutos.
 
@@ -286,7 +286,7 @@ Estaba en la antena del bloque, la grande, la que se torció con el levante del 
 
 Era el mismo de la ventana del gimnasio. No sé cómo lo sabía. Lo sabía igual que se sabe la letra de tu madre.
 
-Tres pisos más arriba, en la ventana de enfrente, la luz volvía a estar encendida. La chica de los auriculares estaba otra vez en el alféizar, con una sudadera puesta por encima de la camiseta y cara de no haberse acostado. Esta vez miraba la antena.
+Tres pisos más arriba, en la ventana de enfrente, la luz volvía a estar encendida. La chica de los cascos estaba otra vez en el alféizar, con una sudadera puesta por encima de la camiseta y cara de no haberse acostado. Esta vez miraba la antena.
 
 Cuando el pájaro se fue, no lo vi irse. Estaba y luego no estaba. En el hierro de la antena quedó una mancha blanca, como cuando alguien se apoya en una pared recién encalada.
 
@@ -316,7 +316,7 @@ Nora cruzó la clase por el pasillo de en medio. De cerca era más alta que yo, 
 
 Se sentó justo detrás de mí.
 
-No lo hizo adrede, me dije. Era el único sitio libre. Los auriculares estaban desconectados: lo vi cuando se inclinó para dejar la mochila. El cable colgaba suelto. No sonaba nada. Los llevaba como un casco de moto con la visera bajada.
+No lo hizo adrede, me dije. Era el único sitio libre. Los cascos estaban desconectados: lo vi cuando se inclinó para dejar la mochila. El cable colgaba suelto. No sonaba nada. Los llevaba como un casco de moto con la visera bajada.
 
 «Tío, ¿has visto eso?», me susurró Bruno desde el pupitre de al lado. «La nueva tiene aura de espía. Seguro que es hija de un agente del CNI».
 
@@ -332,7 +332,7 @@ Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta,
 
 Estaba demasiado ocupado en no existir para asustarme.
 
-Nora estaba a un metro. Se había quitado los auriculares y los llevaba en la mano, y sin ellos parecía más pequeña y más cansada, con una arruga entre las cejas de persona mayor. Cerró los ojos un momento y se le soltaron los hombros.
+Nora estaba a un metro. Se había quitado los cascos y los llevaba en la mano, y sin ellos parecía más pequeña y más cansada, con una arruga entre las cejas de persona mayor. Cerró los ojos un momento y se le soltaron los hombros.
 
 «Qué silencio hay aquí», dijo.
 
@@ -348,7 +348,7 @@ Abrió los ojos.
 
 No supe qué decir. Era la frase más rara y más amable que me habían dicho en mucho tiempo.
 
-«¿Y esos auriculares?», pregunté por decir algo. «No suena nada».
+«¿Y esos cascos?», pregunté por decir algo. «No suena nada».
 
 Los miró.
 
@@ -388,7 +388,7 @@ Pensé en el alféizar. En el polvillo blanco del cristal. No dije nada.
 
 «¿Por qué lo del salto?».
 
-«Esta mañana, al pasar a su lado en el aparcamiento, el viento subió». Se colocó los auriculares. «Yo me fío del viento».
+«Esta mañana, al pasar a su lado en el aparcamiento, el viento subió». Se colocó los cascos. «Yo me fío del viento».
 
 Se fue sin esperar respuesta, con la cabeza gacha. Pensé que era muy rara, y que me había caído bien.
 
@@ -408,8 +408,6 @@ Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al 
 
 Se rio. Yo también, un poco. No nos habíamos reído desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. Bruno y yo siempre hemos funcionado así: nos ponemos de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
 
-No duró mucho. Pero eso es del lunes.
-
 La presentación fue en el salón de actos, a última hora, un cuarto con olor a polvo y sillas de plástico que se pegaban a los muslos. Nos juntaron a primero y a segundo, doscientos y pico, y el director lo llamó asamblea para que sonara importante.
 
 Allí estaba el director, que parecía un globo con corbata. Y en el centro, de pie junto al micrófono, una mujer menuda, con el pelo rizado y oscuro lleno de mechas grises, un jersey verde y unas gafas pequeñas subidas encima de los rizos. En la mesa, a su lado, no había ordenador ni carpetas. Había una bolsa de papel con mandarinas.
@@ -424,7 +422,7 @@ Algunos se rieron. Ella cogió una mandarina de la bolsa y empezó a pelarla mie
 
 Doscientos chavales buscándose el pulso en un salón de actos es un ruido muy raro. Bruno ni se lo buscó. «A mí me mide un bicho desde los siete años», me dijo, tocándose el sensor por encima de la manga. «Yo no cuento. Yo leo».
 
-Yo conté, pero a mitad de cuenta me fui: ya estaba en el pasillo del lunes, con el montaje en treinta bolsillos y alguien preguntándome por mi padre, y se me hizo un nudo. Las sombras de las sillas de plástico se estiraron hacia un sol rojo que no entraba por la ventana alta, y debajo de la de Dani asomó tierra roja. Nadie miró. Volví a la cuenta, que iba por el once, y las sombras se encogieron bajo las patas. Diecinueve en quince segundos. Por cuatro, setenta y seis, que son los años que tarda en volver el cometa Halley. Me pareció un buen número para estar asustado.
+Yo conté, pero a mitad de cuenta me fui: ya estaba en el pasillo del lunes, con el montaje en treinta bolsillos y alguien preguntándome por mi padre, y se me hizo un nudo. El murmullo de la sala se fue apagando hasta no quedar nada. Nadie miró. Volví a la cuenta, que iba por el once, y el ruido regresó. Diecinueve en quince segundos. Por cuatro, setenta y seis, que son los años que tarda en volver el cometa Halley. Me pareció un buen número para estar asustado.
 
 Detrás de mí, Nora no se buscó el pulso. Tenía las manos encima de las rodillas, con las diez uñas quietas, y los cascos puestos.
 
