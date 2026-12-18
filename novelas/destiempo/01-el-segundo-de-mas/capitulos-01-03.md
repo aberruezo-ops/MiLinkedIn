@@ -13,9 +13,9 @@ Una vez salieron trece.
 
 Fue un martes de octubre, a las 4:17 de la tarde. Yo tenía nueve años, un paraguas verde que no era mío y la mano de mi padre, que contaba bajito, uno, dos, tres, mientras yo lo copiaba. Por la mañana, en esa misma escalera, yo le había dicho otra cosa que todavía no sé escribir. Por la tarde parecía que se le había olvidado. Se paró en un rellano. Se arrodilló.
 
-Y durante un momento hubo dos.
+Y durante un momento el mundo se quedó quieto.
 
-Lo cuento como lo vi. Uno estaba de rodillas, mirándome, con el pelo goteando en el escalón. El otro estaba encima del primero, transparente, igual que una foto movida, y ya se había levantado y se daba la vuelta hacia una escalera que no era la nuestra. Parpadeé y volvió a ser uno.
+Lo cuento como lo vi. Mi padre seguía de rodillas, mirándome, con el pelo goteando en el escalón, y una gota se había quedado colgada en el aire entre su flequillo y el suelo. La pared del rellano se puso fina, igual que un cristal sucio, y detrás no estaba el piso de la señora Pilar. Había tierra roja, hasta donde llegaba la vista, y un sol enorme que no se movía. Parpadeé y volvió a ser pared.
 
 Me dijo una cosa, con la voz rota, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
 
@@ -27,7 +27,7 @@ Bajé a buscarlo. Fui contando los escalones sin querer, que es lo que hago cuan
 
 Hace tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
 
-Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Solo que no se paró del todo: yo seguía dentro, y delante de mí había tres balones. Tuve que quedarme con uno. Los otros dos no se fueron a ninguna parte. Eso tardé mucho en saberlo.
+Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Solo que no se paró del todo: yo seguía dentro, podía moverme, y por detrás de la pared del gimnasio asomaba otra vez la tierra roja.
 
 Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo se fía de que son los que son. Yo ya no.
 
@@ -44,7 +44,7 @@ En Educación Física hay dos clases de personas: las que quieren que las elijan
 
 Aquel jueves de octubre jugábamos a balón prisionero, que es un deporte inventado por alguien que odiaba a los niños. Lo digo con conocimiento de causa. Las reglas son sencillas: dos equipos, un balón que dicen que es de espuma pero que tiene la dureza de una piedra con ambiciones, y la obligación de darle al contrario en cualquier parte del cuerpo. La cabeza no vale. En teoría.
 
-Antes de que llegara el profesor, el gimnasio era otro sitio. Lucía y dos de su grupo se habían puesto en la esquina de las colchonetas a grabarse un baile para subirlo, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos una y otra vez hasta que salía perfecto o hasta que una se reía y había que empezar. Sergio, sentado en el banco, dibujaba zapatillas en el margen de una libreta. Los de fútbol se pasaban un balón con el empeine, sin dejarlo caer, contando en voz alta para que se oyera bien quién llegaba a cien. En el altavoz de alguien sonaba un reguetón que había sido el éxito del verano y que en octubre ya nadie soportaba y todos cantaban.
+Antes de que llegara el profesor, el gimnasio era otro sitio. Lucía y dos de su grupo se habían puesto en la esquina de las colchonetas a grabarse un baile para subirlo, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos una y otra vez hasta que salía perfecto o hasta que una se reía y había que empezar. Los de fútbol se pasaban un balón con el empeine, sin dejarlo caer, contando en voz alta para que se oyera bien quién llegaba a cien. En el altavoz de alguien sonaba un reguetón que había sido el éxito del verano y que en octubre ya nadie soportaba y todos cantaban.
 
 Y en el grupo de clase, que vibraba en treinta bolsillos, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Las opciones eran cuatro nombres. El mío iba ganando. Dieciocho votos. Yo no había votado. Lo había visto, que es peor. La tutora ya había pedido dos veces por el grupo que lo dejaran. Lo dejaron, y abrieron otro grupo sin ella.
 
@@ -80,7 +80,7 @@ El balón venía hacia mi cara, y a medio metro se quedó quieto.
 
 Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Las motas de polvo del gimnasio estaban clavadas en un rayo de sol que se había vuelto ámbar, caliente como el cristal de una botella que lleva toda la tarde en la playa.
 
-Quise apartarme y el cuerpo no me hizo caso. Lo único que me obedecía eran los ojos.
+Quise apartarme y el cuerpo me hizo caso solo a medias, como si me moviera dentro de una piscina de jarabe. Los ojos sí iban a su ritmo.
 
 Así que miré.
 
@@ -88,27 +88,17 @@ Dani tenía la boca abierta en medio de una palabra que no llegó a decir, y del
 
 Por los ventanales altos se veía el patio, y el patio también estaba parado. Una bolsa de plástico inflada por el levante. Un profesor con el vaso de café ya en los labios. Una bandada de palomas encima de la canasta, cada una clavada en su aleteo, como esos móviles que se cuelgan encima de las cunas.
 
-Entonces volví a mirar el balón y vi que no era uno.
-
-Eran tres.
-
-Estaban uno encima de otro, transparentes, igual que tres fotos de la misma cosa puestas contra la ventana. Ninguno era más de verdad que los otros dos. Y cada uno traía su segundo pegado detrás, entero, como se ve un recuerdo.
-
-En el primero, el balón me daba en la nariz. Vi a un yo de cristal con la cabeza echada hacia atrás, la mano en la cara, una raya roja saliéndole entre los dedos, y treinta cabezas girándose para mirarle.
-
-En el segundo me rozaba la oreja y se iba contra las espalderas. Ese yo se quedaba encogido en su sitio, con los ojos cerrados, y Dani se partía de risa.
-
-En el tercero pasaba de largo y se estrellaba en la pared del fondo. Y en ese yo no estaba donde estaba. Estaba tres metros a la izquierda, de pie, con las manos en los bolsillos, igual que si llevara allí toda la clase.
+Entonces miré más allá de los ventanales, y la pared del gimnasio se estaba poniendo fina. Primero los ladrillos, después la pintura, hasta que el muro quedó como el cristal de una ducha. Detrás no estaban el campo de fútbol ni los invernaderos. Había tierra roja, cuarteada, con ramblas secas como cicatrices y unos cerros pelados al fondo, y encima un sol enorme clavado en el mismo sitio, sin una nube. Hacía calor allí. Lo noté en la cara, a veinte metros y con la pared por medio. Conozco ese paisaje de las excursiones a Tabernas, de los decorados del Oeste. Pero era Tabernas sin cámaras ni carteles ni nadie, y sin ningún ruido.
 
 Pensé, con una calma rarísima: *Si me da en la nariz sangraré y todos me mirarán.*
 
-No sé explicar cómo se elige. Lo más parecido es cuando te enseñan una foto de grupo y buscas tu cara: hay treinta, y de pronto una es la tuya y las demás se apagan un poco. Miré el tercer balón. Lo miré hasta que fue el mío.
+Di un paso a la izquierda. Luego otro, empujando el aire como se empuja una cortina mojada. Fueron tres, o cuatro, no los conté, que en mí ya es raro. Me quedé de pie junto a las espalderas, con el balón a medio metro de donde había estado mi cara, y al volverme vi mi sitio vacío.
 
 Fue entonces cuando oí mi propio corazón. *Pum.* Un latido enorme, solo. Y tuve miedo de verdad. Del balón ya no: de ser el único que se enteraba.
 
 Algo hizo clic.
 
-No sé decirlo mejor. Un freno que se suelta. El ruido volvió con un estallido que me atravesó los oídos, y el balón dio contra la pared del fondo con un «PAM» seco que rebotó por todo el gimnasio.
+Un freno que se suelta. El ruido volvió con un estallido que me atravesó los oídos, y el balón dio contra la pared del fondo con un «PAM» seco que rebotó por todo el gimnasio.
 
 Silencio.
 
@@ -120,11 +110,11 @@ Después, lo contrario del silencio: todos hablando al mismo tiempo.
 
 «¡Se ha movido raro, en plan vídeo con lag!».
 
-Yo seguía de pie. Pero ya no estaba donde había estado. Había tres metros de suelo entre el sitio donde me había quedado y el sitio donde estaba ahora, y yo no los había cruzado. Eso se me da bien, medir a ojo: tres metros y veinte centímetros, lo que mide un coche pequeño de parachoques a parachoques. Tenía las manos en los bolsillos. Las saqué. Las yemas de los dedos se me habían arrugado, como al salir de la piscina, y no me acordaba de nada entre el clic y el «PAM». Fue un hueco pequeño. Un hueco del tamaño de un estornudo. Pero era la primera vez en mi vida que perdía un trozo de algo y no sabía contarlo.
+Yo seguía de pie, pero ya no donde había estado. Había tres metros de suelo entre mi sitio de antes y el de ahora, y para los demás yo no los había cruzado. Eso se me da bien, medir a ojo: tres metros y veinte centímetros, lo que mide un coche pequeño de parachoques a parachoques. Tenía las manos en los bolsillos y no recordaba haberlas metido. Las saqué. Las yemas de los dedos se me habían arrugado, como al salir de la piscina. Del segundo quieto me acordaba entero, pero no de cómo se había acabado, y me faltaba un trozo pequeño de tarde. Un hueco del tamaño de un estornudo. Era la primera vez en mi vida que perdía algo y no sabía contarlo.
 
 Miré a los ventanales.
 
-En el alféizar de fuera, donde un segundo antes no había nada, había un pájaro. Era más grande que una gaviota y más blanco que ninguna, de un blanco que no parecía de plumas: el de las fachadas de Vera en junio, cuando las acaban de encalar y hace daño mirarlas. Tenía la cabeza girada hacia el sitio donde yo había estado antes del clic, tres metros más a la derecha. Miraba el suelo vacío con mucha atención, igual que mira una gaviota el agua antes de tirarse.
+En el alféizar de fuera, donde un segundo antes no había nada, había un pájaro. Era más grande que una gaviota y más blanco que ninguna, de un blanco que no parecía de plumas: el de las fachadas de Vera en junio, cuando las acaban de encalar y hace daño mirarlas. Tenía la cabeza girada hacia el sitio donde yo había estado antes, tres metros más a la derecha. Miraba el suelo vacío con mucha atención, igual que mira una gaviota el agua antes de tirarse.
 
 Parpadeé y ya no estaba. En el cristal quedaba un polvillo blanco, como de tiza.
 
@@ -150,7 +140,7 @@ En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo 
 
 Sacó el móvil a escondidas, porque en el instituto no se puede, y me puso la pantalla delante de la cara. Bruno tiene un canal de vídeos que se llama *Bruno Glitch*. Tiene cuarenta y tres suscriptores y la mitad son primos suyos. Pero el canal es lo de menos. Bruno lo graba todo, a sesenta fotogramas por segundo, desde que a los siete años tuvo una bajada en clase de Lengua y se desmayó entre dos mesas, y nadie se dio cuenta hasta que la profesora tropezó con su mochila. Esa mañana había dejado el móvil en la espaldera, grabando la clase entera, como siempre.
 
-En la pantalla me vi a mí, quieto, con el balón a medio metro de la cara. Un fotograma después estaba tres metros más allá. Entre los dos, la imagen se deshacía en cuadraditos y el mundo era un mosaico. En el mosaico había algo más claro, una mancha redonda, o dos, o tres, que no se sabía lo que era. Bruno lo paró ahí y lo amplió con dos dedos, y la mancha se convirtió en más cuadraditos.
+En la pantalla me vi a mí, quieto, con el balón a medio metro de la cara. Un fotograma después estaba tres metros más allá. Entre los dos, la imagen se deshacía en cuadraditos y el mundo era un mosaico. En el mosaico había una mancha de otro color, junto a la pared, que no se sabía lo que era. Bruno lo paró ahí y lo amplió con dos dedos, y la mancha se convirtió en más cuadraditos.
 
 «No lo subas», dije.
 
@@ -240,17 +230,15 @@ Y volvió.
 
 El ruido se fue. El aire se espesó. La luz del fluorescente se volvió ámbar. Noté aquel latido enorme y lento, y vi el vaso quieto a media altura entre mi mano y el suelo, ladeado, con la leche formando una media luna blanca que asomaba por el borde. Podía contar las gotas. Eran once.
 
-Y debajo, transparentes, había tres vasos más.
+Y la pared de la cocina se estaba poniendo fina. Los azulejos, el calendario del banco, la nevera: todo se volvía como un cristal de ducha empañado, y a través asomaba la tierra roja con su sol quieto, ya más cerca que en el gimnasio. Se le veía hasta el polvo. Olía a piedra caliente.
 
-Uno estaba ya en el suelo, hecho una estrella de cristal, con la leche abierta en un charco que llegaba hasta la pata de la mesa. Uno rebotaba en la baldosa, entero, porque los duralex a veces cumplen lo que prometen, y lo salpicaba todo. Y uno estaba en mi mano. Derecho, sin una gota fuera, como si no se me hubiera caído nunca.
-
-Esta vez no me lo pensé. Miré el de mi mano hasta que fue el de verdad.
+Esta vez no me lo pensé. Empujé el aire espeso, metí la mano por debajo y cogí el vaso por el fondo, derecho. Las once gotas que ya se habían salido no pude recogerlas. Se quedaron colgadas, brillando, y en cuanto el tiempo siguiera iban a caer al suelo.
 
 Clic.
 
 Ruido. Aire. Mi corazón recuperando su ritmo, un caballo que arranca.
 
-Tenía el vaso en la mano, derecho, con la leche en su sitio. La baldosa estaba seca. Respiré hondo, sonriendo como un idiota, y pensé: *Lo he hecho. Lo sé hacer.*
+Tenía el vaso en la mano, derecho, con la leche casi entera. En la baldosa había once gotas. Las conté. Respiré hondo, sonriendo como un idiota, y pensé: *Lo he hecho. Lo sé hacer.*
 
 Entonces miré el reloj del microondas.
 
@@ -316,7 +304,7 @@ De camino al instituto paré en el quiosco de la plaza a por un chicle de fresa.
 
 Se rio, y por encima del chicle me dio un caramelo de menta que no le había pedido.
 
-En la puerta del instituto, el grupo de clase ya echaba humo. Bruno no había subido el vídeo, eso lo comprobé lo primero, en su canal y en todas partes. Pero no hacía falta vídeo. Alguien había hecho un montaje con una foto mía de la orla de primaria, recortada, con unas líneas de velocidad detrás, y debajo había escrito *el moral cuando suena el timbre*. Tenía veintitrés reacciones. Dani había puesto la de llorar de risa. Bruno, ninguna. No sé si eso era bueno o malo.
+En la puerta del instituto, el grupo de clase ya echaba humo. Bruno no había subido el vídeo, eso lo comprobé lo primero, en su canal y en todas partes. Pero no hacía falta vídeo. Alguien había hecho un montaje con una foto mía de la orla de primaria, recortada, con unas líneas de velocidad detrás, y debajo había escrito *el moral cuando suena el timbre*. Tenía veintitrés reacciones. Dani había puesto la de llorar de risa. Bruno, ninguna.
 
 La chica de la ventana se llamaba Nora Ibáñez y apareció en clase esa misma mañana, a las nueve y cuarto, con aire de llevar años llegando tarde a todas partes.
 
@@ -336,7 +324,7 @@ No lo hizo adrede, me dije. Era el único sitio libre. Los auriculares estaban d
 
 No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido. Era la cara que pone mi madre cuando le duele la cabeza y no hay pastillas en casa.
 
-Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta, todo el rato, muy fino. Una vez me giré con la excusa de pasar unas fotocopias y la pillé dibujando círculos de colores, uno al lado de otro, con nombres debajo. Tapó la página con el brazo, sin disimular nada, y me miró como diciendo: tú también tienes cosas que tapar. En el recreo intenté perderme entre los de primero, que son muchos y no te miran, y me fui al fondo de la pista, junto a la valla, donde nadie va porque está llena de chicles pegados. Estaba contando las rejillas cuando una sombra se puso a mi lado.
+Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta, todo el rato, muy fino. Una vez me giré con la excusa de pasar unas fotocopias y la pillé dibujando rayitas onduladas de un lado a otro de la página, como el mapa del viento en la tele cuando sopla el levante. Tapó la página con el brazo, sin disimular nada, y me miró como diciendo: tú también tienes cosas que tapar. En el recreo intenté perderme entre los de primero, que son muchos y no te miran, y me fui al fondo de la pista, junto a la valla, donde nadie va porque está llena de chicles pegados. Estaba contando las rejillas cuando una sombra se puso a mi lado.
 
 «No te asustes», dijo una voz. «A mí me pasa cuando alguien se me acerca por la espalda. Perdona».
 
@@ -356,19 +344,19 @@ Abrió los ojos.
 
 «Claro». No lo dijo con retintín, pero se le bajaron un poco los hombros: había venido a por otra respuesta y no la había encontrado. «Me he mudado cuatro veces en tres años. He aprendido a mirar quién se queda solo en los recreos. Casi siempre es el que más ve».
 
-No supe qué decir. Era la frase más amable y más rara que me habían dicho en mucho tiempo.
+No supe qué decir. Era la frase más rara y más amable que me habían dicho en mucho tiempo.
 
 «¿Y esos auriculares?», pregunté por decir algo. «No suena nada».
 
-Los miró. Sonrió muy poco, sin alegría.
+Los miró.
 
-«Me bajan el volumen del resto», dijo. «¿Tú no tienes días en que todo suena demasiado?».
+«Son para que suene menos», dijo. «Oigo un viento. Siempre, hasta dentro de casa, como el levante cuando se cuela por una rendija. Los cascos lo bajan». Me miró de lado. «Contigo cerca se calla».
 
-Tardé un segundo en entender que no hablaba de ruido.
+Parecía en serio.
 
-«Algunos», admití.
+«¿Y a ti eso te pasa mucho?», pregunté.
 
-«Pues eso». Se encogió de hombros. «Si alguna vez quieres hablar de algo raro, yo no me río. Y si te vuelve a pasar, lo que sea, dímelo a mí. Me hace falta saberlo».
+«Siempre». Se encogió de hombros. «Si alguna vez quieres hablar de algo raro, yo no me río. Y si te vuelve a pasar, lo que sea, dímelo a mí. Me hace falta saberlo».
 
 «¿A ti por qué?».
 
@@ -398,7 +386,7 @@ Pensé en el alféizar. En el polvillo blanco del cristal. No dije nada.
 
 «¿Por qué lo del salto?».
 
-«No lo sé explicar». Se colocó los auriculares. «Ya te lo he dicho: a veces me suena todo demasiado».
+«Esta mañana, al pasar a su lado en el aparcamiento, el viento subió». Se colocó los auriculares. «No me fío».
 
 Se fue sin esperar respuesta, con la cabeza gacha. Pensé que era muy rara, y que me había caído bien.
 
@@ -436,7 +424,7 @@ Doscientos chavales buscándose el pulso en un salón de actos es un ruido muy r
 
 Yo conté. Diecinueve en quince segundos. Por cuatro, setenta y seis, que son los años que tarda en volver el cometa Halley. Me pareció un buen número para estar asustado.
 
-Detrás de mí, Nora no se buscó el pulso. Tenía las manos encima de las rodillas, con los diez colores quietos, y los cascos puestos.
+Detrás de mí, Nora no se buscó el pulso. Tenía las manos encima de las rodillas, con las diez uñas quietas, y los cascos puestos.
 
 La doctora Ibarra tenía una voz buena. Esa fue mi primera impresión, y por eso me asusté. Era una de esas voces que parecen un sillón calentito: te dan ganas de sentarte y contarle toda tu vida.
 
