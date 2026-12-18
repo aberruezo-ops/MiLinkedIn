@@ -33,9 +33,15 @@ Me pareció una frase ensayada en el coche, varias veces, para ver cómo sonaba.
 
 «Llámame igual».
 
-La tienda de mi abuelo está en los bajos de nuestro bloque, así que es lo primero que veo cada mañana al salir del portal. Ese martes la persiana estaba a medio subir y dentro había una bombilla encendida y una espalda encorvada sobre el mostrador. No me paré. Oí la tos desde la esquina.
+La tienda de mi abuelo está en los bajos de nuestro bloque, así que es lo primero que veo cada mañana al salir del portal. Ese martes la persiana estaba a medio subir y dentro había una bombilla encendida y una espalda encorvada sobre el mostrador. No me paré. Oí la tos desde la esquina. Ese martes se le estaba haciendo tarde para salir de ronda.
 
-En la farola habían pegado una esquela nueva, la de un señor de la calle Mayor al que yo solo conocía de verlo sentado en la puerta del bar. En Vera las muertes se pegan en las farolas y en la puerta de la iglesia, en un papel blanco con borde negro, y la gente se para a leerlas como se mira el cielo antes de salir. Yo las leía siempre por la hora. Todas dicen a qué hora se murió cada uno, y a mí siempre me ha parecido rarísimo que alguien apunte eso, como en un horario de trenes.
+El domingo anterior sí lo había seguido. De mi abuelo sabía que salía a las nueve y volvía a las once, y a mí un hueco así me pica. Fui por la otra acera, mirando escaparates, y conté siete puertas.
+
+Pilar, en el piso de arriba, que ya tenía la puerta abierta. Don Nicanor, en el estanco, que le enseñó el periódico y dijo «Mira cómo ha quedado el Almería». Rosa, la de la mercería, que le cogió la rebeca por el codo, la miró a contraluz y dijo «El jueves la tienes». Don Ernesto, en el banco de la plaza, con la radio pegada a la oreja, que no levantó la vista y aun así dijo «Buenos días, Tomás». Fermín, en la cancela del instituto, vacío en domingo, con sus diecisiete llaves. Remedios, en el quiosco, que no dijo nada y le dio un caramelo de menta. Y al final, sentada en el escalón del mercado, una chica de trenza castaña a la que llamó Lía.
+
+En ninguna entró. Se paraba delante, los miraba a la cara, dos o tres frases, y seguía. Cuarenta minutos. No sé por qué lo apunté en la libreta esa noche, ni por qué lo volví a contar el lunes.
+
+En la farola habían pegado una esquela nueva, la de un señor de la calle Mayor al que yo solo conocía de verlo sentado en la puerta del bar. En Vera las muertes se pegan en las farolas y en la puerta de la iglesia, en un papel blanco con borde negro, y la gente se para a leerlas como se mira el cielo antes de salir. Yo las leía siempre por la hora. Todas dicen a qué hora se murió cada uno, y a mí siempre me ha parecido rarísimo que alguien apunte eso.
 
 Debajo de esa había otra, más nueva, pegada con cinta de embalar. No llevaba cruz ni borde negro. Decía: *NICANOR GIL, 79. Hoy, 17:22.* Nada más. Eso sí que no lo había visto nunca: las esquelas dicen a qué hora se murió alguien, no a qué hora va a pasar algo.
 
@@ -47,13 +53,13 @@ Dani me alcanzó en el pasillo de primero, al lado de las taquillas, con dos de 
 
 No contesté. Saqué una matrícula de la cabeza, la del coche de la directora, 0408 HJT. Cero más cuatro más cero más ocho, doce: múltiplo de cuatro. Cuatrocientos ocho más ochocientos cuatro, mil doscientos doce. Más dos mil ciento veintiuno, tres mil trescientos treinta y tres: capicúa. HJT: *Hoy Jueves Tranquilo*. Era martes. Daba igual.
 
-«Que es broma, tío, no te rayes». Me pasó un brazo por los hombros, pesado como un saco de cemento. «Con un padre así, yo también iría, literal. ¿Te va a preguntar si te gustan los tíos? Porque eso se hereda, ¿eh? Lo dice mi padre».
+«Que es broma, tío, no te rayes». Me pasó un brazo por los hombros. «Con un padre así, yo también iría, literal. ¿Te va a preguntar si te gustan los tíos? Porque eso se hereda, ¿eh? Lo dice mi padre».
 
 Los otros dos se rieron. Me ardió la cara. Miré al suelo, como si el suelo pudiera taparme. Me quité su brazo de encima y seguí andando. Detrás oí la palabra de siempre, la que no pienso escribir, una risa y una puerta. A la hora de comer ya no se acordaría nadie. A mí se me iba a quedar hasta la noche.
 
 El despacho de la doctora Ibarra no tenía ningún reloj.
 
-Lo noté al segundo, porque yo miro dónde está la hora como otros miran dónde está la salida. Había un sofá de pana verde, una planta enorme con hojas como orejas, un cuenco de mandarinas y estanterías con libros de lomo gastado. En la pared del fondo, un clavo vacío, y debajo un cuadrado más claro, que es lo que queda donde hubo algo mucho tiempo.
+Lo noté al segundo, porque yo miro dónde está la hora como otros miran dónde está la salida. Había un sofá de pana verde, una planta enorme con hojas como orejas, un cuenco de mandarinas y estanterías con libros de lomo gastado. En la pared del fondo, un clavo vacío, y debajo un cuadrado más claro, de los que deja un cuadro.
 
 «Los relojes me ponen nerviosa», dijo ella, siguiendo mi mirada. «Prefiero que cada uno decida cuánto rato necesita. Siéntate donde quieras».
 
@@ -117,7 +123,7 @@ Me acompañó hasta la puerta. Con la mano en el pomo, sin darle importancia, di
 
 Se rio. «Todavía no la he hecho». Y con una voz que no cambió ni una nota: «¿Sigues contando los segundos en voz baja cuando te asustas? Tu padre lo hacía. Raúl contaba segundos».
 
-Se me paró el pulso. En el bolsillo, contra mi muslo, el reloj de mi abuelo dio un tic. Uno solo, seco, como una gota que cae en un cubo.
+Se me paró el pulso. En el bolsillo, contra mi muslo, el reloj de mi abuelo dio un tic. Uno solo, seco.
 
 La doctora Ibarra miró mi bolsillo antes que mi cara. El bulto del reloj, el sitio exacto. Lo había oído. Después me miró a mí y me puso una mano en el hombro, ligera, de despedida.
 
@@ -141,7 +147,7 @@ Saqué el reloj de bolsillo, que desde lo del balón andaba cuando le daba la ga
 
 Cuando la aguja marcó las 17:22, don Nicanor dejó de reírse a mitad de frase.
 
-Siguió sentado, pero la cara se le apagó con la risa a medias, igual que una tele a la que le quitan la imagen. Se le quedaron los ojos de dibujo, de los que se pintan con un solo trazo, sin brillo. Las manos le cayeron abiertas sobre las rodillas y el periódico resbaló al suelo. Se quedó inclinado, como si nada lo sostuviera por dentro. Parecía una foto de él mismo pegada a la silla.
+Siguió sentado, pero la cara se le apagó con la risa a medias, igual que una tele a la que le quitan la imagen. Se le quedaron los ojos de dibujo, de los que se pintan con un solo trazo, sin brillo. Las manos le cayeron abiertas sobre las rodillas y el periódico resbaló al suelo. Se quedó inclinado, sin nada que lo sostuviera por dentro.
 
 El vecino dijo «¿Nicanor?», y después lo dijo más alto.
 
@@ -149,11 +155,11 @@ Don Nicanor se fue hacia delante. La silla de enea levantó las patas de atrás 
 
 Me asusté tanto que no me dio tiempo a asustarme.
 
-El ruido se fue. El aire se puso espeso, de miel fría, y la calle se quedó quieta: la moto con el humo colgado del tubo de escape, el periódico abierto en el aire como una gaviota de papel, el vecino con la mano a medio camino. Y yo dentro, entero, con el corazón dando un golpe cada mil años.
+El ruido se fue. Sentí el peso del aire en los hombros, y la calle se quedó quieta: la moto con el humo colgado del tubo de escape, el periódico abierto en el aire como una gaviota de papel, el vecino con la mano a medio camino. Y yo dentro, entero, con el corazón dando un golpe cada mil años.
 
-Crucé corriendo. En el tiempo parado se corre como en el agua, con el aire empujándote el pecho. Don Nicanor estaba a mitad de caída, inclinado hacia el asfalto, con los ojos fijos en nada. Le agarré por debajo de los brazos. Pesaba como un saco mojado y no se movía, así que lo único posible era sujetarlo para que no siguiera cayendo cuando todo volviera. Tiré hacia atrás, hacia la pierna del vecino, y lo fui dejando sentado en el suelo con la espalda apoyada en ella.
+Crucé corriendo. En el tiempo parado se corre como en el agua, con el aire empujándote el pecho. Don Nicanor estaba a mitad de caída, inclinado hacia el asfalto, con los ojos fijos en nada. Le agarré por debajo de los brazos. Pesaba y no se movía, así que lo único posible era sujetarlo para que no siguiera cayendo cuando todo volviera. Tiré hacia atrás, hacia la pierna del vecino, y lo fui dejando sentado en el suelo con la espalda apoyada en ella.
 
-De pronto me llegó a la cara un calor seco, de horno abierto, que no salía de ningún sitio de la calle Mayor.
+De pronto sentí en la nuca un calor seco, de horno abierto, que no salía de ningún sitio de la calle Mayor.
 
 Me temblaban los brazos. Conté sin querer, uno, dos, tres, y al tres el calor se apagó, y noté que algo se soltaba dentro de mí, como un freno, y que ya no podía seguir ahí.
 
@@ -165,7 +171,7 @@ Don Nicanor estaba en el suelo, medio sentado, con la espalda contra la pierna d
 
 Y arrodillado delante de don Nicanor, con la rebeca gris y las gafas de lupa colgando del cuello, estaba mi abuelo.
 
-No le había visto llegar. Hace una ronda por media Vera que nadie le ha pedido, se para en tres o cuatro puertas, dice algo y sigue. Yo creía que era por hablar con alguien. Le había cogido a don Nicanor la cara con las dos manos y le hablaba muy cerca, en voz baja.
+No le había visto llegar. Hace una ronda de siete puertas que nadie le ha pedido, siempre en el mismo orden, y ese día la tos se la había comido. Yo creía que era por hablar con alguien. Le había cogido a don Nicanor la cara con las dos manos y le hablaba muy cerca, en voz baja.
 
 «Perdóname, Nicanor. Hoy no he pasado».
 
@@ -177,7 +183,7 @@ Me giré.
 
 En la farola, la de la esquela, a ocho metros de mí, había un pájaro.
 
-Era grande, más que una gaviota, más que cualquier pájaro que yo hubiera visto en Vera fuera de los flamencos del Salar. Era blanco de pared recién encalada. Las plumas parecían escamas de cal, y algunas tenían grietas finas, como un plato. Tenía unos ojos que no eran de ningún color y la cabeza vuelta hacia la acera de enfrente, hacia el escaparate de la farmacia, donde yo había estado un momento antes.
+Era grande, más que una gaviota, más que cualquier pájaro que yo hubiera visto en Vera fuera de los flamencos del Salar. Era blanco de pared recién encalada. Las plumas parecían escamas de cal, y algunas tenían grietas finas. Tenía unos ojos que no eran de ningún color y la cabeza vuelta hacia la acera de enfrente, hacia el escaparate de la farmacia, donde yo había estado un momento antes.
 
 Era el del toldo de la tienda. El mismo. Y entendí lo que llevaba días sin querer entender: no era la primera vez que aparecía justo después.
 
@@ -273,7 +279,7 @@ Me senté. Se quedó mirando el mar un rato largo. Le costaba empezar. A mí tam
 
 «Vale».
 
-Se lo conté. El balón, el mundo parado, el pájaro con su tabla. El vaso de leche. Los doce minutos que no recordaba. Don Nicanor y su cara apagada, la moto, cómo le sujeté en el tiempo parado, los nueve minutos en el bordillo. Me temblaba la voz, me mordía las uñas y esperaba la risa, o la pena, o lo de «tienes que ir a un médico». No le conté lo de la tierra roja debajo de las sombras. Eso me lo quedé.
+Se lo conté. El balón, el mundo parado, el pájaro con su tabla. El vaso de leche. Los doce minutos que no recordaba. Don Nicanor y su cara apagada, la moto, cómo le sujeté en el tiempo parado, los nueve minutos en el bordillo. Me mordía las uñas y esperaba la risa, o la pena, o lo de «tienes que ir a un médico». No le conté lo de la tierra roja debajo de las sombras. Eso me lo quedé.
 
 Nora escuchó con los ojos cerrados. Cuando terminé, abrió uno.
 
@@ -293,9 +299,9 @@ No hubo más preguntas, y se me aflojaron los hombros sin que me diera cuenta.
 
 Nadie pregunta eso por preguntar. Pero yo tenía algo más urgente.
 
-«El martes la orientadora me dijo el nombre de mi padre. En el instituto nadie dice cómo se llama, en la ficha pone "padre: ausente". Y ella me dijo "Raúl". Y que contaba segundos, que es una cosa que hacía conmigo cuando yo era pequeño».
+«El martes la orientadora me dijo el nombre de mi padre. En el instituto nadie dice cómo se llama, en la ficha pone "padre: ausente". Y ella me dijo "Raúl". Y que contaba segundos, algo que hacía conmigo cuando yo era pequeño».
 
-Nora no se movió, pero algo cambió en ella, como cuando en una foto alguien ha pestañeado justo en el disparo. Abrió la libreta y escribió algo rápido, con el lápiz muy apretado. Lo leí del revés, que es de las pocas cosas que se me dan bien. Una palabra y una interrogación, subrayadas dos veces.
+Nora no se movió, pero algo cambió en ella, como cuando en una foto alguien ha pestañeado justo en el disparo. Abrió la libreta y escribió algo rápido, con el lápiz muy apretado. Lo leí del revés, una de las pocas cosas que se me dan bien. Una palabra y una interrogación, subrayadas dos veces.
 
 *IBARRA ¿desde cuándo?*
 
@@ -365,7 +371,7 @@ A Nora se le fue pasando. Se sentó recta, se bajó los cascos al cuello, se fro
 
 «Que contigo se me calle todo». Me miró de lado. «Y no me has pedido que lo apague. Todos me piden que lo apague».
 
-Me ardían las orejas. Serví chocolate en la tapa del termo, espeso y casi demasiado dulce, y se lo di. Bebió con las dos manos. Abajo se iban encendiendo las farolas de la carretera de Garrucha, en fila, como alguien que sube una cremallera.
+Me ardían las orejas. Serví chocolate en la tapa del termo, espeso y casi demasiado dulce, y se lo di. Bebió con las dos manos. Abajo se iban encendiendo las farolas de la carretera de Garrucha, en fila.
 
 «Pues a mí contigo me pasa al revés. Hablo», le dije, y me puse rojo hasta el cuello.
 
@@ -391,17 +397,17 @@ Subí a casa. Mi madre se había ido a la guardia y me había dejado una tortill
 
 El viernes, en Matemáticas, la profesora dejó caer en su mesa un atlas que alguien se había olvidado, y sonó como un disparo.
 
-Di un bote en la silla. El ruido se fue y la clase se quedó quieta, con una luz de botella al sol. Detrás de mí, el estuche de Nora resbalaba del pupitre con la cremallera abierta, y los rotuladores se salían en abanico, doce colores colgados en el aire como un cohete de feria que no llega a explotar.
+Di un bote en la silla. El ruido se fue y la clase se quedó quieta, con una luz de botella al sol. Detrás de mí, el estuche de Nora resbalaba del pupitre con la cremallera abierta, y los rotuladores se salían en abanico, doce colores colgados en el aire.
 
 Me levanté. Nadie más se movía. Cogí los rotuladores uno a uno, los metí en el estuche, cerré la cremallera y lo dejé en la esquina del pupitre de Nora, y volví a mi silla.
 
-Fue al volver cuando lo vi con el rabillo del ojo, como se ve un cartel desde el coche. Olía a piedra caliente, como en un muro de agosto, y la sombra del globo terráqueo, en la pared de al lado de la pizarra, ya no caía hacia la ventana. Cuando giré la cabeza, volvía a ser la sombra de un globo.
+Fue al volver cuando lo vi con el rabillo del ojo. Olía a piedra caliente, como en un muro de agosto, y la sombra del globo terráqueo, en la pared de al lado de la pizarra, ya no caía hacia la ventana. Cuando giré la cabeza, volvía a ser la sombra de un globo.
 
 El ruido volvió. Nora tenía la mano estirada hacia donde se le caía el estuche, y el estuche estaba en su mesa, cerrado, derecho. Lo miró. Luego me miró a mí. Me dolían las mejillas de aguantarme la risa.
 
 El susto se fue, pero me quedó el corazón a mil, y descubrí una cosa: si pensaba otra vez en el disparo del atlas, el corazón me hacía caso. Hugo tiró una bola de papel a la papelera desde la segunda fila y falló por un metro. Yo arrugué un problema que no me salía, lo lancé desde la última fila, sin mirar, y a mitad de camino pensé en el atlas.
 
-El aire se espesó. La bola quedó colgada sobre las cabezas. Fui hasta ella entre pupitres, la cogí con dos dedos, la dejé caer en la papelera y volví a sentarme. Conté dos segundos, más o menos, y noté el momento exacto en que dejaba de poder aguantarlo.
+Se me enfriaron las manos. La bola quedó colgada sobre las cabezas. Fui hasta ella entre pupitres, la cogí con dos dedos, la dejé caer en la papelera y volví a sentarme. Conté dos segundos, más o menos, y noté el momento exacto en que dejaba de poder aguantarlo.
 
 La bola estaba dentro, sin haber rozado el borde.
 
@@ -437,7 +443,7 @@ Yo también esperé. Sin miedo, con la cabeza en el balcón de mi padre, en las 
 
 Y la plaza siguió. Los vasos, la discusión, la plancha del kebab chisporroteando. Nadie comentó nada. Una señora le dijo a otra «hija, qué frío ha hecho hoy», que en Vera es una frase que se dice a dieciocho grados, y ya.
 
-Todos menos una. En el escalón del mercado había una chica de catorce años o así, con una trenza castaña hasta la cintura y una libreta contra el pecho. Cuando la plaza echó a andar, ella siguió quieta, mirando la torre. No la había visto nunca. Cuando volví a mirar, el escalón estaba vacío.
+Todos menos una. En el escalón del mercado había una chica de catorce años o así, con una trenza castaña hasta la cintura y una libreta contra el pecho. Era Lía, la del domingo de la ronda. Cuando la plaza echó a andar, ella siguió quieta, mirando la torre. Cuando volví a mirar, el escalón estaba vacío.
 
 ---
 
@@ -453,13 +459,13 @@ El método era sencillo, porque los buenos experimentos son sencillos. Una moned
 
 Me senté en el suelo, con la espalda contra la cama y el reloj de bolsillo sobre las rodillas. Respiré como me había enseñado la doctora Ibarra, cuatro dentro, seis fuera, hasta que el pulso me bajó. Después pensé a propósito en el balón viniéndome a la cara, y el corazón dio su golpe. Lancé la moneda.
 
-Las dos primeras pruebas fueron casi un juego. Un silencio limpio, como entrar en una habitación recién barrida, la moneda colgada a la altura de mis ojos y mi voz saliendo lenta y grave, de disco a la velocidad equivocada: «Un...». Solté. Después, un minuto exacto de apagón con la mejilla contra la baldosa, un zumbido en los oídos y las yemas de los dedos arrugadas, blancas, de pasar una hora en la bañera. De viejo. Con dos segundos, cuatro minutos. El despertador de la mesilla se había parado, y a la segunda marcaba las 4:18 sin que yo lo hubiera tocado. Lo apunté todo con una mano temblorosa: *1 segundo, 1 minuto. 2 segundos, 4 minutos.*
+Las dos primeras pruebas fueron casi un juego. Un silencio limpio, la moneda colgada a la altura de mis ojos y mi voz saliendo lenta y grave, de disco a la velocidad equivocada: «Un...». Solté. Después, un minuto exacto de apagón con la mejilla contra la baldosa, un pitido en los oídos y las yemas de los dedos arrugadas, blancas. De viejo. Con dos segundos, cuatro minutos. El despertador de la mesilla se había parado, y a la segunda marcaba las 4:18 sin que yo lo hubiera tocado. Lo apunté todo con una mano temblorosa: *1 segundo, 1 minuto. 2 segundos, 4 minutos.*
 
 Me quedé mirando los números. 1, 2. 1, 4. Y la calle Mayor: tres segundos contados, nueve minutos en el bordillo. Y el vaso de leche: doce minutos, que son tres segundos y medio al cuadrado, doce con veinticinco.
 
 *Dos al cuadrado*, pensé. *Tres al cuadrado.*
 
-Debería haberlo dejado ahí. Pero tenía doce años y una libreta, y los científicos de doce años piensan que dos datos son mejor que uno.
+Debería haberlo dejado ahí. Pero tenía doce años y una libreta, y dos datos me parecían mejor que uno.
 
 Tuve una idea muy clara y muy mala: podía comprobarlo. Si salía 3 segundos, serían 9 minutos. Si salían 6...
 
@@ -483,15 +489,15 @@ Me giré.
 
 La habitación estaba vacía. Mi cama, mi silla, mi mochila tirada.
 
-«Uno... dos... tres...», conté, con la voz de disco lento, mirando el sitio vacío donde no había nadie. El calor fue bajando mientras contaba. Y solté.
+«Uno... dos... tres...», conté, con la voz de disco lento, mirando el sitio vacío donde no había nadie. La baldosa fue enfriándose mientras contaba. Y solté.
 
-Apagón. Desperté a las 00:14. Nueve minutos, justo. Me pitaban los oídos con un pitido agudo, de tele vieja, y tenía las yemas de los diez dedos arrugadas hasta la segunda falange, y me temblaban las piernas. En el cristal de la ventana solo estaba yo, blanco como la pared. Me dije que había sido el reflejo de la puerta del armario. Me lo dije varias veces. La puerta del armario estaba cerrada.
+Apagón. Desperté a las 00:14. Nueve minutos, justo. Me pitaban los oídos con un pitido agudo, de tele vieja, y tenía las yemas de los diez dedos arrugadas hasta la segunda falange, y me temblaban las piernas. En el cristal de la ventana solo estaba yo, sin color. Me dije que había sido el reflejo de la puerta del armario. Me lo dije varias veces. La puerta del armario estaba cerrada.
 
 Por fuera de la ventana, en el alféizar, a un palmo del cristal, había un pájaro blanco. Grande, de cal, con las plumas agrietadas. Me miraba con aquel ojo de ningún color. Me quedé quieto hasta que se fue, y no se fue. Bajé la persiana.
 
 *Prueba 4. Cuatro segundos. 00:20.*
 
-Esta vez la sombra de la cama se abrió entera. Me quedé sentado en el suelo de mi cuarto, y donde estaba la cama empezaba el desierto: tierra roja, lomas peladas, ramblas secas como cicatrices, y muy lejos, pequeñas y blancas, unas casas sin humo. Notaba el calor en la cara. No había ningún ruido, ni de coches ni de nevera ni de nadie. Tampoco había nadie que me mirara. Ni Dani, ni el grupo de clase, ni una señora que dijera «su padre» y bajara la voz.
+Esta vez la sombra de la cama se abrió entera. Me quedé sentado en el suelo de mi cuarto, y donde estaba la cama empezaba el desierto: tierra roja, lomas peladas, ramblas secas, y muy lejos, pequeñas y blancas, unas casas sin humo. La piel de la cara me tiraba. No había ningún ruido, ni de coches ni de nevera ni de nadie. Tampoco había nadie que me mirara. Ni Dani, ni el grupo de clase, ni una señora que dijera «su padre» y bajara la voz.
 
 Pensé: *aquí podría quedarme.*
 
@@ -539,7 +545,7 @@ Se le quedó la mano en el aire.
 
 «Mamá».
 
-«Nada, cariño. Es... estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, y sin mirarme, que es como dice ella las mentiras. «Duerme. Mañana no vas al instituto. Voy a pedir una cita con el médico».
+«Nada, cariño. Es... estrés. Estás pasando mucho estrés». Lo dijo muy deprisa, demasiado deprisa, y sin mirarme, que así dice ella las mentiras. «Duerme. Mañana no vas al instituto. Voy a pedir una cita con el médico».
 
 Me llevó a la cama. Me tapó. Salió dejando la puerta entreabierta, y oí cómo cerraba el pestillo del baño y abría el grifo para que yo no oyera que lloraba.
 
@@ -583,7 +589,7 @@ En cuanto cruzó el umbral, el reloj de mi mesilla se calló a media vuelta.
 
 Esa noche abrí la libreta roja por las páginas del laboratorio.
 
-Miré mucho rato la última línea, la del *NO MÁS*. Yo los seises los hago con barriga, redondos, como una pera. Aquel seis no tenía barriga. Era recto y estrecho, de máquina de escribir. Lo tapé con el dedo y lo destapé varias veces, como si así fuera a cambiar. Después cerré la libreta y la metí debajo del colchón, que es donde se meten las cosas que no se quieren pensar.
+Miré mucho rato la última línea, la del *NO MÁS*. Yo los seises los hago con barriga, redondos, como una pera. Aquel seis no tenía barriga. Era recto y estrecho, de máquina de escribir. Lo tapé con el dedo y lo destapé varias veces, como si así fuera a cambiar. Después cerré la libreta y la metí debajo del colchón.
 
 Nora me había escrito dos veces desde su cuadrado gris. *estás bien?* el lunes. *edu* el martes, solo eso, mi nombre en minúsculas. Las dos las dejé en visto. No sabía qué contarle sin contárselo todo.
 
@@ -601,7 +607,7 @@ El miércoles volví al instituto con el gorro hasta las cejas. En un instituto 
 
 «Es mío. Lo hago yo y lo apunto yo».
 
-«Exacto. Lo apuntas tú». Me subió la rabia a la cara, pero lo oí, y se me quedó dentro como un tornillo suelto.
+«Exacto. Lo apuntas tú». Me subió la rabia a la cara, pero lo oí, y se me quedó dentro.
 
 «Vale».
 
@@ -609,7 +615,7 @@ El miércoles volví al instituto con el gorro hasta las cejas. En un instituto 
 
 Ya sonaba el timbre. Se subió el casco y se fue pasillo arriba esquivando mochilas, y yo me quedé con la sensación de que me había leído entero y no me iba a contar lo que había leído.
 
-En el recreo me fui al rincón de la escalera de atrás, junto a la puerta del gimnasio, para no tener que estar con nadie. Me quedé quieto con el bocadillo en la mano, mirando un charco que había dejado la fregona de la limpiadora, y una hormiga que cargaba una miga como una mudanza. El agua estaba tan quieta que en ella se veía la escalera entera, la barandilla verde, el trozo de cielo del ventanal.
+En el recreo me fui al rincón de la escalera de atrás, junto a la puerta del gimnasio, para no tener que estar con nadie. Me quedé quieto con el bocadillo en la mano, mirando un charco que había dejado la fregona de la limpiadora, y una hormiga que cargaba una miga. El agua estaba tan quieta que en ella se veía la escalera entera, la barandilla verde, el trozo de cielo del ventanal.
 
 Y en el último escalón del charco había alguien.
 
@@ -619,7 +625,7 @@ Levanté la cabeza para verlo de verdad. El escalón estaba vacío.
 
 Volví a mirar el charco. Y allí estaba otra vez, con el mismo gesto tranquilo, como si solo pudiera estar del otro lado del agua.
 
-La hormiga se había parado en el borde con su miga a cuestas. Una mosca, a un palmo de mi bocadillo, estaba quieta en el aire con las alas abiertas, como clavada en un corcho. El ruido del patio seguía, los gritos, el balón contra la valla. Era solo aquel rincón: alrededor de aquel escalón el tiempo parecía más pesado.
+La hormiga se había parado en el borde con su miga a cuestas. Una mosca, a un palmo de mi bocadillo, estaba quieta en el aire con las alas abiertas. El ruido del patio seguía, los gritos, el balón contra la valla. Era solo aquel rincón: alrededor de aquel escalón el tiempo parecía más pesado.
 
 En el agua, el chico giró la cabeza, muy lento, y me miró. Tenía cara de alguien que lleva años esperando en una parada y por fin ve llegar el autobús.
 
@@ -633,7 +639,7 @@ En el charco vi que se le llenaban los ojos de agua.
 
 Sonaron tacones en el pasillo.
 
-Él se tensó como un gato. La doctora Ibarra venía con una carpeta contra el pecho y las gafas encima de los rizos, hablando por el móvil. En el charco, el chico se levantó sin ruido y se pegó a la sombra del pilar, justo detrás de mí. Y dejó de estar. En el agua había un chico, y de pronto había un hueco.
+Él se tensó. La doctora Ibarra venía con una carpeta contra el pecho y las gafas encima de los rizos, hablando por el móvil. En el charco, el chico se levantó sin ruido y se pegó a la sombra del pilar, justo detrás de mí. Y dejó de estar. En el agua había un chico, y de pronto había un hueco.
 
 La doctora me saludó con la mano libre al pasar. Y se detuvo.
 
@@ -665,11 +671,11 @@ Tres segundos. Ni uno más. Me había costado una noche en el suelo del baño ap
 
 Tiré.
 
-El comedor se quedó parado, metido en un tarro de luz vieja y quieta. El chorro de una jarra colgaba entre el pico y el vaso como un hilo de vidrio. Hugo, con la boca abierta en mitad de la carcajada. Dani, con una pierna en el aire y la bandeja sujeta solo con tres dedos. Me supo la lengua a tierra seca.
+El comedor se quedó parado, metido en un tarro de luz vieja y quieta. El chorro de una jarra colgaba entre el pico y el vaso. Hugo, con la boca abierta en mitad de la carcajada. Dani, con una pierna en el aire y la bandeja sujeta solo con tres dedos. Se me quedaron las manos frías, de agua de pozo.
 
 Me levanté. Uno. Crucé el pasillo entre las mesas sin rozar a nadie, y cada paso dentro de aquel tarro sonaba a sirope. Dos. Llegué a Dani por el lado de la bandeja, la agarré por el borde de abajo, donde no tenía los dedos, y la empujé hacia arriba y hacia él con todas mis fuerzas, hasta que se inclinó contra su pecho y las lentejas empezaron a salirse del plato, quietas en el aire. Tres. Volví corriendo a mi silla, más deprisa de lo que corro nunca, me senté y cogí la cuchara.
 
-El ruido volvió. La bandeja de Dani dio media vuelta en el aire, como una tortilla, y le cayó entera en el pecho: el plato de lentejas, el chorizo, el pan y el yogur de fresa, que reventó contra la camiseta del equipo. Dani se quedó con los brazos abiertos, chorreando caldo marrón hasta las zapatillas. Una lenteja se le había quedado pegada en la ceja.
+El ruido volvió. La bandeja de Dani dio media vuelta en el aire y le cayó entera en el pecho: el plato de lentejas, el chorizo, el pan y el yogur de fresa, que reventó contra la camiseta del equipo. Dani se quedó con los brazos abiertos, chorreando caldo marrón hasta las zapatillas. Una lenteja se le había quedado pegada en la ceja.
 
 Hubo un segundo de silencio del normal.
 
@@ -697,7 +703,7 @@ No era una pregunta. Tenía la mentira de siempre a mano, «se le ha resbalado»
 
 Bruno soltó el aire por la nariz.
 
-«No sé cómo. Estabas en la otra punta y no te has levantado. Y no me lo cuentes, ¿eh? Hoy no. No me lo voy a creer hasta que lo vea con mis ojos y a sesenta fotogramas». Se subió las gafas con el nudillo. «Pero eras el único del comedor que no miraba a Dani. Nadie se come las lentejas tan tranquilo mientras se ríe todo el mundo. Solo el que ya sabía que iba a pasar».
+«No sé cómo. Estabas en la otra punta y no te has levantado. Y no me lo cuentes, ¿eh? Hoy no. No me lo voy a creer hasta que lo vea con mis ojos y a sesenta fotogramas». Se miró los zapatos. «Pero eras el único del comedor que no miraba a Dani. Nadie se come las lentejas tan tranquilo mientras se ríe todo el mundo. Solo el que ya sabía que iba a pasar».
 
 «Lo que decía de mi padre...».
 
@@ -709,9 +715,11 @@ No lo negué. Por una vez, la verdad me salía más barata que lo otro.
 
 «Por lo menos esta vez no me dices que es un montaje».
 
-Se me cerró la garganta. «Perdona. Lo del patio. Lo del montaje».
+Se me cerró la garganta. No me salió ninguna disculpa que no sonara a excusa.
 
-«Sigo enfadado, ¿eh?». Se encogió de hombros. «Pero contigo. Llevo una semana y pico enfadado yo solo en mi cuarto y es un rollo. Enfadado contigo, por lo menos, tengo con quién hablar».
+«Que conste que sigo enfadado», dijo, mirando el patio vacío. «Una bandeja no arregla nada».
+
+No se levantó. Eso fue todo, y me bastó para quedarme yo.
 
 Una sombra se nos puso delante. Nora, con los cascos al cuello y la mochila colgando de un hombro.
 
@@ -731,11 +739,9 @@ Bruno se las quitó, las miró a contraluz y se las limpió con la sudadera, con
 
 «La espía tiene nombre», dijo Nora.
 
-Antes de llegar a la plaza, Bruno ya había hecho un grupo de tres y le había puesto *LOS DEL GLITCH*. Nora le cambió el nombre por *grupo*, en minúsculas, y escribió el primer mensaje: *mañana a la entrada. los tres.* Bruno contestó con un pulgar, Nora le contestó *un pulgar no es una respuesta*, y yo me reí andando por la acera, y los dos discutiendo por escrito a un metro de mí.
+Antes de llegar a la plaza, Nora había hecho un grupo de tres, *grupo*, en minúsculas, y escribió el primer mensaje: *mañana a la entrada. los tres.* Bruno no contestó. Se puso En línea, se quedó ahí un rato, y se salió sin escribir nada.
 
-Esa noche, en la cama, me reí solo dos veces, con la cara en la almohada.
-
-Después me acordé de la pantalla de Dani, apagada otra vez. Me di la vuelta. Me di otra. Pasada la medianoche seguía con los ojos abiertos, mirando el techo, y lo de la tarde ya no me hacía ninguna gracia.
+Esa noche, en la cama, me acordé de la pantalla de Dani, apagada otra vez. Me di la vuelta. Me di otra. Pasada la medianoche seguía con los ojos abiertos, mirando el techo, y lo de la tarde ya no me hacía ninguna gracia.
 
 Pensaba en mañana. En el pasillo de primero, en lo que haría Dani en cuanto se secara las lentejas, en quién habría visto algo. Se me fue tan lejos la cabeza que las rayas de la persiana, en el techo, se pusieron rojizas. Empecé a contar las rayas, once, y a la once volvieron a ser de la farola, y el techo, techo.
 
@@ -749,7 +755,7 @@ Mi padre había tenido un taller en el patio de abajo, junto a la relojería, un
 
 A las dos y cuarenta y siete de la madrugada, en el grupo, Bruno ponía *En línea*. Le escribí aparte, a él solo: *perdona*. Me quedé mirando la palabra con el pulgar encima de enviar, y le di.
 
-Contestó en cuatro segundos. *ya me lo has dicho. sigo enfadado. duérmete.* Y luego otro: *contigo.*
+Contestó en cuatro segundos. *leído. sigo enfadado. duérmete.* Y luego otro: *contigo.*
 
 No me dormí. Me levanté. Si mi padre había dejado algo en alguna parte, estaba detrás de una puerta a la que yo no me había atrevido a llamar.
 
@@ -761,7 +767,7 @@ Los tic tac, que iban cada uno a su aire, se fueron juntando cuando di el primer
 
 Probé la llave en la puerta del taller. No giraba. Miré por el ojo de la cerradura: la mesa de trabajo tapada con una sábana, la silla de ruedas de mi padre girada hacia la puerta, como recién dejada por alguien, y la pizarra borrada, gris de tiza vieja.
 
-«Detrás del grande», dijo una voz muy bajita, que sonó por dentro, como un pensamiento ajeno.
+«Detrás del grande», dijo una voz muy bajita, que sonó por dentro de mi cabeza.
 
 Miré alrededor. No había nadie. Segundero se rascaba la pata torcida con el pico, a lo suyo.
 
@@ -781,7 +787,7 @@ Su letra era pequeña y recta, de ingeniero, con unos números como de máquina 
 
 Fui pasando páginas con la linterna en la boca. Una tabla con el título *LEVANTE* y, abajo, en rojo: *«El aire no trae las cosas. Las devuelve. ¿Quién?».* Me acordé de él en el balcón las noches de levante, diciendo «ahora voy, ahora voy», y no yendo nunca.
 
-Luego el cerro del Espíritu Santo, cortado por la mitad como un hormiguero, y dentro, a lápiz, muy flojo, un pueblo: casas, una iglesia con su torre, humo recto. Era el pueblo que yo había visto un segundo con la mano de Nora en la mía.
+Luego el cerro del Espíritu Santo, cortado por la mitad, y dentro, a lápiz, muy flojo, un pueblo: casas, una iglesia con su torre, humo recto. Era el pueblo que yo había visto un segundo con la mano de Nora en la mía.
 
 *Vera, 1518. Debajo del cerro. El terremoto. ¿A qué hora? Nadie lo apuntó.* Y más abajo, con otra tinta, subrayado dos veces: *Yo creo que lo sé.*
 
@@ -835,7 +841,7 @@ Tardó en contestar. Miró el reloj del Sindicato.
 
 «Porque los relojes de esta tienda se habrían parado todos. Y no se han parado». Se pasó la mano por la cara y tosió, tapándose con la manga. «Son cosas de viejo, Edu. No me hagas caso. Vuelve a la cama, que es tarde, y mañana te cuento lo que pueda».
 
-Pasé a su lado con el cuaderno ardiendo contra la barriga. Él se quedó de pie debajo del reloj del Sindicato, con la lámpara colgando, mirando aquel minuto de más con cara de cobrador.
+Pasé a su lado con el cuaderno ardiendo contra la barriga. Él se quedó de pie debajo del reloj del Sindicato, con la lámpara colgando, mirando aquel minuto de más.
 
 En mi cuarto abrí el cuaderno por la tapa de atrás. Había un papel doblado en cuatro, pegado con celo al cuero.
 
@@ -855,7 +861,7 @@ Lo recuerdo todo. Esa es la mala noticia.
 
 La noche antes fue una noche normal. Eso es lo que más rabia me da: que no hubo aviso, que nadie tocó un violín de fondo para que yo supiera que tenía que fijarme bien.
 
-Mi padre subió a cenar, como todas las noches, y esa vez con Íñigo, como casi todos los lunes, con una bandeja de berenjenas con miel que olían desde la escalera. Mi madre libraba. Pusieron Mecano muy alto en el altavoz de la cocina y los tres cantaron *Hijo de la luna* a gritos, con los brazos abiertos, desafinando cada uno por un lado, mientras yo me tapaba los oídos y me moría de vergüenza y de felicidad, que es una mezcla que solo se tiene a los nueve años. Mi madre se reía tanto que se tuvo que sentar en el suelo.
+Mi padre subió a cenar, como todas las noches, y esa vez con Íñigo, como casi todos los lunes, con una bandeja de berenjenas con miel que olían desde la escalera. Mi madre libraba. Pusieron Mecano muy alto en el altavoz de la cocina y los tres cantaron *Hijo de la luna* a gritos, con los brazos abiertos, desafinando cada uno por un lado, mientras yo me tapaba los oídos y me moría de vergüenza y de felicidad. Mi madre se reía tanto que se tuvo que sentar en el suelo.
 
 Después del postre, mi padre sacó el cronómetro. Era su juego. Medíamos cosas absurdas y las apuntábamos en una hoja pegada en la puerta de la nevera: cuánto tardaba una gota de miel en caer de la cuchara al plato (cuatro segundos y treinta y una centésimas), cuánto aguantaba Íñigo sin parpadear (cuarenta y ocho segundos, récord absoluto), cuánto tardaba mi madre en decir «Raúl, ya» (nunca más de un minuto).
 
@@ -867,13 +873,11 @@ Al día siguiente, en la escalera, le dije las quince palabras. Ya están contad
 
 Durante tres años he pensado que lo de la mañana y lo de la tarde iban juntos. Que si en la escalera le hubiera dejado darme el beso, no me habría pedido que no le buscara.
 
-Lo que no he contado es lo de la escalera.
+De la escalera de los nueve años, lo que nunca conté es lo que había debajo de las sombras: tierra roja, entre las dos manchas de lluvia que dejaron sus rodillas. Lo vi un parpadeo, antes de acabar de contar.
 
-Abrí los ojos antes de acabar. Mi padre ya no estaba en el rellano. El polvo de la escalera colgaba quieto en la luz del ventanuco, y las sombras de la barandilla, del paraguas verde y la mía se habían girado hacia otro sol. Debajo de cada una asomaba tierra roja, como si el suelo tuviera agujeros con nuestra forma. Duró lo que un parpadeo largo. Después las sombras estaban en su sitio, y la pared, con su mancha de humedad en forma de pez.
+Bajé los tres pisos gritando «¡papá!». En la pared del portal había un reloj de los vecinos, de plástico, con pilas. Marcaba las 4:17. Y se había parado. Fuera llovía como desde por la mañana, con una vecina corriendo con una bolsa en la cabeza y un perro sacudiéndose.
 
-Bajé los tres pisos gritando «¡papá!», con el paraguas verde en la mano. En la pared del portal había un reloj de los vecinos, de plástico, con pilas. Marcaba las 4:17. Y se había parado. La puerta estaba abierta de par en par, y fuera llovía como llovía desde por la mañana, con una vecina corriendo con una bolsa en la cabeza y un perro sacudiéndose.
-
-Lo tomé por un mareo, y a los pocos días ya lo daba por soñado. No se lo conté a nadie. Tres años después me paró el mundo un balón, y ni se me ocurrió juntarlo con aquello.
+Tres años después me paró el mundo un balón, y ni se me ocurrió juntarlo con aquello.
 
 Mi madre llegó una hora más tarde, empapada y blanca. Me abrazó tan fuerte que me hizo daño. No me preguntó nada. Dijo que papá había tenido que irse. Que no sabía cuándo volvía. Que no era culpa mía.
 
@@ -919,7 +923,7 @@ Le di un minuto. Le di muchos. El reloj de la cocina, uno de plástico blanco co
 
 Saqué del bolsillo del pijama la tira del fotomatón y la dejé encima del cuaderno, con la cara de mi padre hacia ella.
 
-A mi madre se le soltó algo en la cara, como un nudo que no aguanta más. Cogió la foto por el borde, con dos dedos.
+A mi madre se le soltó algo en la cara. Cogió la foto por el borde, con dos dedos.
 
 «La feria de Mojácar», dijo. «Tú querías montar en la noria y te dio miedo arriba y lloraste todo el rato. Íñigo te compró un algodón de azúcar más grande que tu cabeza para que te callaras».
 
@@ -935,7 +939,7 @@ Era mi frase. No sabía que la tuviéramos los dos.
 
 «¿Por qué?».
 
-«Porque cada vez que alguien te nombraba a tu padre te quedabas una semana sin hablar». Le tembló la boca. «Y porque yo tampoco podía».
+«Porque cada vez que alguien te nombraba a tu padre te quedabas una semana sin hablar». Miró la mesa. «Y porque yo tampoco podía».
 
 Se limpió la cara con la manga del jersey. Cuando siguió, fue mirando la foto y no a mí.
 
@@ -957,7 +961,7 @@ Miró la línea y apartó los ojos. «Luego, Edu. Eso luego».
 
 «¿Y lo protegieron?».
 
-Se quedó muy callada, con los labios apretados y la barbilla temblándole, aguantándose un grito.
+Se quedó muy callada, con los labios apretados, aguantándose un grito.
 
 «Mamá».
 
@@ -1010,7 +1014,7 @@ Récord: 61 alrededor de una sola persona. Íñigo, en la puerta de casa de su m
 
 Alto: unos 70 cm posado. Peso: desconocido, no he conseguido que se pose en la báscula (tampoco lo he intentado en serio). Es de cal viva. Lo he comprobado: el polvo que deja, con agua, hierve, echa humo y quema. Me he hecho una ampolla en el índice izquierdo. Medida: 6 mm. Récord personal de estupidez.
 
-Marca que deja: una raya blanca, de cal, en la cola de la ceja derecha. A mí me salió la primera semana. Í. cree que es una cana. Le dejo creerlo.
+Marca que deja: una raya blanca, de cal, en la cola de la ceja derecha. A mí me salió la primera semana. Í. cree que es una cana. Le dejo creerlo. Cada vez que cruzo, algo mío se queda allí. Lo blanco es lo que ya no está aquí.
 
 Hipótesis que no me gusta: cuanto más tiempo para alguien, más grande se hace el pájaro y más cerca se posa.
 
@@ -1020,15 +1024,3 @@ Hipótesis que me gusta todavía menos: hay alguien que sabe leerlo. Que mira d�
 
 *(Margen, otra tinta:)* Papá pasa cada mañana por siete puertas. Creí que era costumbre. Los mira. Es lo único que parece sostenerlos.
 
----
-
-**CUADERNO DE R. M. · Página 44**
-*(lápiz. Una calle de casas encaladas vista desde el lado: solo la pared de delante, sostenida por puntales de madera.)*
-
-**FACHADAS.** Del otro lado, esto: tierra roja, ramblas, lomas peladas, un sol que no se mueve. Como Tabernas, pero sin cámaras. Yo lo llamo el Destiempo. No me gusta el nombre, pero no se me ocurre otro. Hay pueblos enteros de decorado, casas con la cara y sin nada detrás.
-
-Y hay gente igual. Casi siempre chavales. Se escondieron tanto, y durante tanto tiempo, que al otro lado solo les queda lo que enseñaban: la frente. Por delante son como cualquiera: andan, hablan, sonríen. Por detrás no hay nada. Madera seca, polvo, el aire de allí. No saben que están huecas. Se esconden hasta que nadie los mira. Sin mirada se quedan sin dentro.
-
-No sé cuántas hay. No sé si se vuelve de ahí.
-
-*(Margen, muy pequeño:)* No contarle nada de esto a Edu todavía. Todavía.

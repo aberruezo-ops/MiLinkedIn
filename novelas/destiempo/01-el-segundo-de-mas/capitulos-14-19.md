@@ -5,9 +5,7 @@
 
 ### 14. Esto es miedo
 
-Mi madre tardó una hora en contarme lo que sabía, y lo que sabía cabía en una servilleta.
-
-Que mi padre llevaba meses durmiendo mal y apuntando cosas. Que una tarde vino al hospital una mujer amable con una carpeta azul. Que firmó. Que cuatro días después mi padre ya no estaba, y que esa misma noche la llamaron de un número oculto para decirle tres palabras: «Os lo devolveremos». Que cada vez que había intentado preguntar, alguien muy educado le había recordado que tenía un hijo.
+De la noche en la cocina no quedaba nada por repetir. Faltaba lo que mi madre había callado a medias: que esa misma noche la llamaron de un número oculto para decirle tres palabras, «Os lo devolveremos», y que cada vez que intentó preguntar, alguien muy educado le recordó que tenía un hijo.
 
 «¿Y el abuelo?».
 
@@ -17,7 +15,7 @@ Le pregunté si había algo más. Tardó un segundo de más en decir que no. Ya 
 
 Después abrió el cuaderno de mi padre y lo hojeó sin leerlo, con la yema del dedo, hasta la página del LEVANTE.
 
-«El anillo de la abuela Julia», dijo, poniendo el dedo en una línea. «Me acuerdo de esa mañana. Apareció en la maceta de la entrada, entre los geranios. Tu abuelo lo había buscado veinte años. Se lo guardó en el bolsillo del chaleco y no dijo nada en todo el día. Por la noche lo oí llorar desde la escalera».
+«El anillo de la abuela Julia», dijo, poniendo el dedo en una línea. «Me acuerdo de esa mañana. Apareció en la maceta de la entrada, entre los geranios. Tu abuelo lo había buscado treinta años. Se lo guardó en el bolsillo del chaleco y no dijo nada en todo el día. Por la noche lo oí llorar desde la escalera».
 
 «¿Y papá?».
 
@@ -61,7 +59,7 @@ No sé por qué se lo dije. Sí lo sé: con ella las verdades pequeñas se escap
 
 «Paso».
 
-«Vale». Peló una mandarina. «Entonces pregunto yo y tú me dices si es una pregunta buena o mala. Una buena te hace pensar algo que no habías pensado. Una mala solo quiere sacarte una respuesta. Yo hago de las dos, que es mi trabajo».
+«Vale». Peló una mandarina. «Entonces pregunto yo y tú me dices si es una pregunta buena o mala. Una buena te hace pensar algo que no habías pensado. Una mala solo quiere sacarte una respuesta. Yo hago de las dos».
 
 Eso era lo que me desconcertaba de la doctora Ibarra. Lo que te enseñaba funcionaba de verdad.
 
@@ -123,7 +121,7 @@ Estaba parado en las once y cuarto. Sin que nadie lo tocara, hizo tic.
 
 Uno solo. Tan bajito que, si no llega a ser porque en el despacho no había más relojes, no lo habría oído nadie.
 
-La doctora Ibarra se quedó blanca como el papel. Le temblaba la barbilla. Cogió el reloj con dos dedos, lo metió en su cajita y cerró el cajón.
+La doctora Ibarra se quedó sin color. Cogió el reloj con dos dedos, lo metió en su cajita y cerró el cajón.
 
 «Cuatro años», dijo, para ella. «Cuatro años sin un tic».
 
@@ -185,7 +183,7 @@ Abrió la libreta, la cerró.
 
 Era una respuesta tan razonable que no se me ocurrió seguir preguntando.
 
-«En el otro instituto tenía dos amigos», dijo Nora de pronto, sin mirarme. «Un chico y una chica. Hacíamos todo juntos. Un poco como Bruno y tú, pero sin un vídeo de por medio».
+«En Zaragoza tenía dos amigos», dijo Nora de pronto, sin mirarme. «Un chico y una chica. Hacíamos todo juntos. Un poco como Bruno y tú, pero sin un vídeo de por medio».
 
 Eso tampoco se lo había contado yo. Se lo habría contado Bruno, que en una semana le había contado a Nora más cosas que a mí en un año.
 
@@ -241,7 +239,7 @@ Fermín suspiró.
 
 «De la Consejería. Todo viene de la Consejería. Hasta el papel del váter». Volvió a subir el periódico. «Dejadla y salid. Y no toquéis las mandarinas, que las cuenta».
 
-«He vivido en cuatro sitios», me susurró Nora. «En los cuatro había un Fermín».
+«Me he mudado dos veces», me susurró Nora. «En los tres sitios había un Fermín».
 
 Tiré del pomo hacia arriba. Clic.
 
@@ -277,7 +275,7 @@ Los sitios eran los míos. A las doce y cuarenta, en el gimnasio, a mí se me ha
 
 Nora leía por encima de mi hombro.
 
-«Mira», dijo, y le tembló un poco la voz de puro convencimiento. «Todo apuntado, hora y sitio. Eso no se hace mirando. Se hace llamándolo. Ibarra llama al pájaro, te lo dije».
+«Mira», dijo, muy convencida. «Todo apuntado, hora y sitio. Eso no se hace mirando. Se hace llamándolo. Ibarra llama al pájaro, te lo dije».
 
 Yo leo columnas de horas como otros leen cartas. Pasé el dedo por el margen.
 
@@ -321,7 +319,7 @@ Cuatro minutos y medio. Se oyeron pasos en el pasillo.
 
 Eran de suela blanda, de zapato de piel, y no sonaron hasta que estuvieron muy cerca. Nora se apretó los cascos contra las orejas con la cara torcida de dolor: el viento había subido. Los pasos llegaron a la puerta. Se pararon. Por la rendija de abajo se veían dos zapatos negros, muy limpios, y alrededor, sobre las baldosas, una mancha de agua que se iba agrandando. Olía a musgo de acequia. Llevaba tres semanas sin llover.
 
-El frío me subió por el estómago, y el zumbido de piscina. *Ahora no.* Miré cinco cosas: la planta, el cuenco, el marco bocabajo, el clavo vacío, los nudillos blancos de Nora. El zumbido bajó. Yo no toqué la puerta.
+El frío me subió por el estómago y los dedos se me quedaron sin tacto. *Ahora no.* Miré cinco cosas: la planta, el cuenco, el marco bocabajo, el clavo vacío, los nudillos blancos de Nora. Los dedos volvieron a notar el móvil. Yo no toqué la puerta.
 
 Los zapatos siguieron hasta la fotocopiadora. La máquina arrancó con su zumbido de nevera vieja.
 
@@ -425,13 +423,13 @@ Nos dejó asomarnos de dos en dos, unos segundos cada uno. Bruno y un chaval de 
 
 Al principio solo vi cristales y mi cara repetida veinte veces, deformada en las superficies. Luego la luz pequeña de la guía se movió, y vi las sombras.
 
-Cada cristal echaba la suya sobre el de al lado, larga y fina como una aguja. Pero la luz estaba a mi izquierda y las sombras no caían hacia la derecha. Caían todas hacia el fondo, hacia un sol que no estaba en la cueva. Y debajo de cada una, donde tenía que haber yeso, se abría tierra roja: una rambla seca, piedras con su propia sombra, y un cielo de un naranja sucio detrás del cristal más grande, el que cruzaba la geoda de lado a lado como una viga.
+Cada cristal echaba la suya sobre el de al lado, larga y fina como una aguja. Pero la luz estaba a mi izquierda y las sombras no caían hacia la derecha. Caían todas hacia el fondo, hacia un sol que no estaba en la cueva. Y debajo de cada una, donde tenía que haber yeso, se abría tierra roja: una rambla seca, piedras con su propia sombra, y un cielo de un naranja sucio detrás del cristal más grande, el que cruzaba la geoda de lado a lado.
 
 Allí era de día. Había un pueblo.
 
-Casas encaladas subiendo por un monte, calles empedradas, una iglesia de piedra arriba del todo con una campana en la espadaña. No salía humo de ninguna chimenea. El cristal me lo enseñaba un poco de lado, y de lado las casas eran delgadas como cartones: la pared de delante y detrás unos puntales de madera, igual que en la página 44 del cuaderno de mi padre. Lo había visto un segundo en el cerro del Espíritu Santo, con la mano de Nora en la mía. Lo había leído en su letra: *Vera, 1518, debajo del cerro.*
+Casas encaladas subiendo por un monte, calles empedradas, una iglesia de piedra arriba del todo con una campana en la espadaña. No salía humo de ninguna chimenea. El cristal me lo enseñaba un poco de lado, y de lado las casas eran delgadas como cartones: la pared de delante y detrás unos puntales de madera, igual que en los dibujos del cuaderno de mi padre. Lo había visto un segundo en el cerro del Espíritu Santo, con la mano de Nora en la mía. Lo había leído en su letra: *Vera, 1518, debajo del cerro.*
 
-Se había quedado en pie por delante, parada, en un sitio sin hora, y el cristal la tenía dentro como una ventana. En la iglesia, el reloj de sol llevaba la sombra clavada en las cuatro y algo. Allí el sol no se movía.
+Se había quedado en pie por delante, parada, en un sitio sin hora, y el cristal la tenía dentro. En la iglesia, el reloj de sol llevaba la sombra clavada en las cuatro y algo. Allí el sol no se movía.
 
 Y en la calle principal, entre dos fachadas, de espaldas, había un hombre. Alto, con una chaqueta de lana azul que yo conocía de una foto, y los hombros un poco subidos, como los lleva cuando piensa. Andaba. Era lo único que se movía en todo el pueblo. Iba mirando una puerta tras otra, buscando una que se abriera.
 
@@ -463,7 +461,7 @@ Brillaba con una luz suya, desde dentro, fría y verdosa, como resina al trasluz
 
 Quince chavales de doce años, una guía y una psicóloga, a sesenta metros bajo tierra, mirando cómo latía una cueva.
 
-La geoda latía como el reloj de una torre, justo con el de mi sudadera. En mitad del frío de sesenta metros me llegó un calor de horno en la nuca y un olor a tierra seca. Mi sombra, la que me echaba la linterna de alguien, seguía estirada hacia el cristal, y tuve la certeza de que la cueva esperaba a ver si daba el paso.
+La geoda latía justo con el reloj de mi sudadera. En mitad del frío de sesenta metros me pesó el aire en los hombros y los llantos de los demás se me quedaron lejos. Mi sombra, la que me echaba la linterna de alguien, seguía estirada hacia el cristal, y tuve la certeza de que la cueva esperaba a ver si daba el paso.
 
 Me obligué a mirar.
 
@@ -479,7 +477,7 @@ Y en la boca, sal. Me estaba cayendo una lágrima y no me había dado cuenta.
 
 Solté.
 
-La geoda dejó de latir. La luz verdosa se fue apagando cristal a cristal, como las ventanas de un pueblo cuando la gente se va a dormir. En el mismo segundo en que se apagó el último, arrancó el generador, se encendieron las bombillas y todo el mundo gritó de alivio. Dani dijo «yo no he llorado, eh, que conste», y Hugo dijo «sí que has llorado, tío, te he oído», y todos se rieron demasiado fuerte, como se ríe la gente que acaba de pasar mucho miedo.
+La geoda dejó de latir. La luz verdosa se fue apagando cristal a cristal, como las ventanas de un pueblo cuando la gente se va a dormir. En el mismo segundo en que se apagó el último, arrancó el generador, se encendieron las bombillas y todo el mundo gritó de alivio. Dani dijo «yo no he llorado, eh, que conste», y Hugo dijo «sí que has llorado, tío, te he oído», y todos se rieron demasiado fuerte.
 
 La guía, temblando, dijo que era la primera vez en cinco años que fallaba el generador. Que lo de la luz sería fosforescencia, que algunos minerales la tienen. Lo dijo dos veces. La segunda, más bajito, para ella.
 
@@ -529,7 +527,7 @@ Le apreté la mano. Ella me la apretó a mí. Con la otra, dentro del bolsillo, 
 
 ### 17. Yo paso el pan
 
-A Bruno lo perdí por una mentira, lo recuperé a medias por unas lentejas y entero por una pelea.
+A Bruno lo perdí por una mentira y lo recuperé entero por una pelea.
 
 Esa misma tarde, a la salida, Bruno se había quedado atrás recogiendo el dron de los de Tecnología, y Dani me esperaba en el pasillo de las taquillas, con Hugo y con Lucas. Yo iba con el gorro calado y las fotos de la libreta del pájaro quemándome en el bolsillo.
 
@@ -539,7 +537,7 @@ Esa misma tarde, a la salida, Bruno se había quedado atrás recogiendo el dron 
 
 «Enséñanos el truco. El de desaparecer». Se rio alto, para los de detrás. «Aunque eso os viene de familia, ¿no? Tu padre también lo hacía de lujo. Y de la manita».
 
-Hugo hizo el gesto. Lleva cuatro años haciendo el mismo gesto, y sigue esperando que tenga gracia.
+Hugo hizo el gesto. Lleva tres años haciendo el mismo gesto, y sigue esperando que tenga gracia.
 
 Hice lo de siempre. Mirar al suelo y sacar una matrícula de la cabeza. La del coche de Salcedo, 4156 FGP. Cuatro más uno más cinco más seis, dieciséis: múltiplo de cuatro. FGP: *Fuera, Gente Pesada*. Me puse rojo desde el cuello y odié ponerme rojo. Nunca he tenido vergüenza de mi padre. Ni un día. La vergüenza era de quedarme callado.
 
@@ -557,7 +555,7 @@ Dani dio un paso hacia mí, que era lo fácil. Me empujó con las dos manos en e
 
 No pensé. Sentí el aire en la cabeza, *la ceja, van a ver la ceja*, y el frío me subió desde el estómago.
 
-El aire se espesó. Zumbido de piscina. Un calor de horno en la nuca y un olor a tierra seca que en el pasillo de las taquillas no tenía de dónde salir.
+El aire se espesó. Los gritos de los de detrás se me quedaron lejos y olí a tomillo quemado, que en el pasillo de las taquillas no tenía de dónde salir.
 
 Todo se paró. El gorro colgaba de la mano de Hugo, a medio camino. Dani tenía la boca abierta en una risa que no llegaba. Bruno, con el brazo estirado hacia mí, tenía una gota de sudor quieta en la sien.
 
@@ -565,7 +563,7 @@ Cogí el gorro. Me lo puse. Pasé entre los tres, de lado, sin tocarlos. Doblé 
 
 Un segundo y medio, calculé. Dos minutos y pico de factura. Me metí en el baño de profesores, eché el pestillo y me senté en el suelo a esperar.
 
-Del apagón me queda una sola cosa, como el color suelto que queda de un sueño entero: una rambla muy larga con una luz roja que no se movía, alguien al fondo, de espaldas, silbando una canción de Mecano, y una voz que decía, como se riñe a un crío por mojarse los zapatos: «Otra vez por un gorro, campeón. Ya te vale. Esto no se hace por un gorro».
+Del apagón me queda una sola cosa: una rambla muy larga con una luz roja que no se movía, alguien al fondo, de espaldas, silbando una canción de Mecano, y una voz que decía, como se riñe a un crío por mojarse los zapatos: «Otra vez por un gorro, campeón. Ya te vale. Esto no se hace por un gorro».
 
 Cuando volví tenía sangre en el labio y a alguien aporreando la puerta.
 
@@ -669,7 +667,7 @@ Bruno se sentó en la cama y se miró el sensor del brazo, sin tocarlo. Estuvo u
 
 «Pues yo paso el pan», dijo, «y tú me pasas lo tuyo. Todo. Aunque suene a mentira. Sobre todo si suena a mentira». Me tendió la mano para que le diera la libreta roja. «Y la próxima vez que desaparezcas, avisa. Que casi me da algo, y al que se le cae el azúcar del susto es a mí».
 
-Se la di. La abrió por la primera página y se puso a leer con el dedo, moviendo los labios, como cuando lee las instrucciones de un aparato nuevo.
+Se la di. La abrió por la primera página y se puso a leer con el dedo, moviendo los labios.
 
 Detrás de la puerta, en la cocina, se oyó la voz de su madre diciendo algo, y la de su padre contestándole, directo, sin pasar por nadie. Bruno levantó la cabeza de la libreta. Los dos lo oímos. Ninguno dijo nada.
 
@@ -697,7 +695,7 @@ La señora se giró, me miró la cara y se levantó con la caja.
 
 «A ver, rey. Ponte esto encima, que una gallina es un calefactor y te asienta el estómago. Mi Paco se mareaba en el coche de línea y yo lo arreglaba así».
 
-Me puso la caja en las rodillas. Dentro, la gallina cacareó ofendida, se removió y se acomodó contra mi pierna, caliente como un pan. Intenté contar curvas y se me caían las cuentas, así que conté cacareos. En la cuarta curva se me fue el mareo. En la quinta, la gallina puso cara de concentración y todo el autobús oyó un cloqueo largo y satisfecho, de los de después.
+Me puso la caja en las rodillas. Dentro, la gallina cacareó ofendida, se removió y se acomodó contra mi pierna, caliente. Intenté contar curvas y se me caían las cuentas, así que conté cacareos. En la cuarta curva se me fue el mareo. En la quinta, la gallina puso cara de concentración y todo el autobús oyó un cloqueo largo y satisfecho, de los de después.
 
 «Si vomitas encima de mí», dijo Nora, mirando por la ventana, «te borro de mi libreta».
 
@@ -825,7 +823,7 @@ En la escalera le pregunté a mi abuelo cuántos años tenía la señora Pilar.
 
 ### 19. El padre de Dani también mide
 
-No sé por qué fui al partido de Dani. La respuesta más honrada que tengo es esta: porque me había devuelto el reloj caliente. Lo había tenido en la mano mucho rato. Lo había abierto. Y había dicho «yo no he visto nada», que es lo contrario de lo que dice alguien que no ha visto nada.
+No sé por qué fui al partido de Dani. La respuesta más honrada que tengo es esta: porque me había devuelto el reloj caliente. Lo había tenido en la mano mucho rato. Lo había abierto. Y había dicho «yo no he visto nada», que solo lo dice alguien que ha visto algo.
 
 El domingo a las once los infantiles jugaban en el campo municipal contra uno de Huércal-Overa. Le dije a mi madre que iba a casa de Bruno y me fui andando, con la capucha encima del gorro.
 
@@ -867,7 +865,7 @@ La grada de los de fuera se levantó gritando. La de casa se quedó en silencio.
 
 Y en el silencio se oyó al padre de Dani.
 
-No voy a poner lo que dijo, aunque me acuerdo de cada palabra: era el mote. El mío. El de mi padre. La misma palabra que llevaba cuatro años oyendo en el pasillo de las taquillas, dicha con la misma voz grande, desde una grada, a un niño de doce años sentado en un césped falso.
+No voy a poner lo que dijo, aunque me acuerdo de cada palabra: era el mote. El mío. El de mi padre. La misma palabra que llevaba tres años oyendo en el pasillo de las taquillas, dicha con la misma voz grande, desde una grada, a un niño de doce años sentado en un césped falso.
 
 Así que era de ahí.
 
@@ -875,7 +873,7 @@ Gritó otra vez la misma palabra, un poco más alto, y miró a los padres de al 
 
 Unas filas más arriba, solo, muy recto, había un señor con una chaqueta de pana verde oscuro y el pelo blanco peinado hacia atrás. El señor de la llave. No miraba el partido. Me miraba a mí. Con el pulgar acariciaba la llave de hierro que le colgaba del cuello, por fuera de la camisa. Cuando volví a mirar, ya no estaba. En el cemento, donde había tenido los pies, quedaban dos manchas mojadas.
 
-Y noté el aire espesarse, con el zumbido de piscina en los oídos y la boca seca, como si hubiera comido tierra. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó junto a su boca.
+Y noté el aire espesarse y un frío en las manos que me subió hasta los codos. El grito del padre se estiró, grave, larguísimo, y la pipa de la señora se quedó junto a su boca.
 
 En ese segundo estirado vi la cara de Dani.
 
@@ -959,7 +957,7 @@ Se me heló la espalda.
 
 «Más de lo que crees».
 
-Me miró de verdad, por primera vez en cuatro años. A mí, y no al mote ni al hijo de ni al raro de las matrículas. Y abrió la boca para preguntar algo.
+Me miró de verdad, por primera vez en tres años. A mí, y no al mote ni al hijo de ni al raro de las matrículas. Y abrió la boca para preguntar algo.
 
 «¡DANIEL!».
 
@@ -969,7 +967,7 @@ Dani cogió la bolsa y se fue corriendo, sin despedirse, con las espinilleras as
 
 ---
 
-El lunes por la tarde bajé a la tienda a las cinco menos diez, como siempre. Segundero ya estaba en el dintel. Mi abuelo tenía abierto un despertador de cliente y me pasó la pinza de punta curva sin mirarme, que es su manera de decir hola.
+El lunes por la tarde bajé a la tienda a las cinco menos diez, como siempre. Segundero ya estaba en el dintel. Mi abuelo tenía abierto un despertador de cliente y me pasó la pinza de punta curva sin mirarme. Su manera de decir hola.
 
 A las cinco y cuatro sonó la campanilla.
 
@@ -1027,11 +1025,11 @@ Olía a acequia. Se quedó un segundo así, muy cerca, como si esperara que yo d
 
 «Piénsalo. No hace falta que me contestes hoy. La cita ya la tienes».
 
-Salió de lado, sin darme la espalda, como se sale de delante de un rey. Desde la puerta, con la mano en el picaporte, dijo: «Saluda a tu madre de mi parte, Eduardo. Firma muy bonito».
+Salió de lado, sin darme la espalda. Desde la puerta, con la mano en el picaporte, dijo: «Saluda a tu madre de mi parte, Eduardo. Firma muy bonito».
 
 La campanilla sonó al cerrarse. Por el cristal le vi subirse al coche verde oscuro, agachando la cabeza, y cerrar la puerta. *1518 JTV.* Esta vez no lo sumé.
 
-Mi abuelo tardó en volverse. Cuando lo hizo, tenía la cara del color del papel de las esquelas. Me cogió de los hombros con las dos manos y me miró la cara, los ojos, la ceja, como se mira un reloj después de una caída.
+Mi abuelo tardó en volverse. Cuando lo hizo, tenía la cara del color del papel de las esquelas. Me cogió de los hombros con las dos manos y me miró la cara, los ojos, la ceja.
 
 «No vuelvas a quedarte a solas con ese hombre. Nunca. ¿Me oyes?».
 

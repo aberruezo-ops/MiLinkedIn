@@ -8,7 +8,7 @@ Antes de sacar la llave vi que el toldo estaba torcido. El lado de la izquierda 
 
 Había un pájaro encima.
 
-Era grande, más que una gaviota, más que las garzas que bajan a la rambla en invierno, y estaba quieto en el borde de la lona con las patas hundidas en ella. Era blanco, pero sin el brillo de las palomas ni de las gaviotas. Tenía el blanco de las fachadas de Vera en agosto, el de la cal recién dada, ese que no brilla y te hace daño en los ojos de todas formas. Las plumas del cuello las tenía agrietadas, como pintura seca, y cada vez que movía la cabeza se le soltaba un polvillo que caía en la acera y se quedaba allí, en una mancha redonda. Me miró con un ojo que no era de ningún color.
+Era grande, más que una gaviota, más que las garzas que bajan a la rambla en invierno, y estaba quieto en el borde de la lona con las patas hundidas en ella. Era blanco, pero sin el brillo de las palomas ni de las gaviotas. Tenía el blanco de las fachadas de Vera en agosto, el de la cal recién dada, ese que no brilla y te hace daño en los ojos de todas formas. Las plumas del cuello las tenía agrietadas, y cada vez que movía la cabeza se le soltaba un polvillo que caía en la acera y se quedaba allí, en una mancha redonda. Me miró con un ojo que no era de ningún color.
 
 Lo que me dio fue la sensación de cuando subes un escalón que no está.
 
@@ -65,7 +65,7 @@ Entró un hombre grande, más viejo que mi abuelo, con la barriga por encima del
 
 «Tomás».
 
-No se dieron la mano. Don Ernesto me vio y se le cambió la cara: me miró como se mira a alguien de una foto antigua.
+No se dieron la mano. Don Ernesto me vio y se le cambió la cara.
 
 «Este es el nieto».
 
@@ -105,7 +105,7 @@ El hombre que entró no era de por aquí. En Vera eso se nota antes de que nadie
 
 «Buenas tardes». Tenía la voz suave y no necesitaba subirla. Me miró a mí primero y me tendió la mano. A mí no me da la mano nadie. «Tú debes de ser Eduardo. Encantado».
 
-Tenía la mano fría y húmeda, como recién sacada del agua. Olía a musgo de acequia. En las punteras de los zapatos mojados traía pegado un polvillo blanco, el de la acera de fuera.
+Tenía la mano fría y húmeda. Olía a musgo de acequia. En las punteras de los zapatos mojados traía pegado un polvillo blanco, el de la acera de fuera.
 
 «Pasaba por la calle», le dijo el hombre a mi abuelo, con la misma voz de dar las buenas tardes, «y he visto que tenías visita en el toldo. Hacía mucho que no se posaba uno en tu casa, Tomás. Desde el setenta y uno, ¿no?».
 
@@ -209,7 +209,7 @@ Le solté la mano para levantarme, y me pareció que el segundero daba un salto.
 
 Me quedé quieto.
 
-Lo cuento ya, porque es corto. Mi padre es gay. Se lo dijo a mi madre cuando yo tenía cinco años, y a mí me lo contaron los dos juntos a los seis, en esta misma casa, con un bizcocho en medio por si la cosa se torcía. No se torció. Pregunté si eso quería decir que papá se iba y me dijeron que bajaba un piso, a casa del abuelo, y que subiría a cenar todas las noches. Subió todas las noches. Algunas subía también Íñigo, que traía el postre y perdía al parchís a propósito.
+Lo cuento ya, porque es corto. Mi padre es gay. Se lo dijo a mi madre cuando yo tenía cinco años y él treinta y siete, y a mí me lo contaron los dos juntos a los seis, en esta misma casa, con un bizcocho en medio por si la cosa se torcía. No se torció. Pregunté si eso quería decir que papá se iba y me dijeron que bajaba un piso, a casa del abuelo, y que subiría a cenar todas las noches. Subió todas las noches. Algunas subía también Íñigo, que traía el postre y perdía al parchís a propósito.
 
 Mis padres no se divorciaron. Una vez le pregunté a mi madre por qué y me dijo: «Porque no hemos encontrado un motivo». Cuando tienen que presentarse no dicen «mi marido» ni «mi ex». Dicen «mi persona».
 En mi casa se podía hablar de todo. Por eso me quedé clavado: mi madre nunca me había pedido que no hablara de algo.
@@ -248,7 +248,7 @@ Se acercó demasiado y me habló con una sonrisa.
 
 Lo noté.
 
-El aire empezaba a espesarse. Me subió desde el estómago el frío de siempre, y el zumbido de piscina en los oídos. La voz de Dani se volvía más grave y más lenta.
+Me subió desde el estómago el frío de siempre y el ruido de la plaza se me fue apagando. La voz de Dani se volvía más grave y más lenta.
 
 *Ahora no. Aquí no.*
 
@@ -256,7 +256,7 @@ Cinco cosas que veas, había dicho mi madre.
 
 La torre de la iglesia. Un chicle pegado al suelo. El cordón desatado de Dani. Una paloma, pero no Segundero. El reloj rojo de la farmacia. Luego cuatro que toques, tres que oigas, dos que huelas. Las fui diciendo por dentro, una detrás de otra, hasta la última: la sangre de la uña, que todavía me sabía en la boca.
 
-Y el aire volvió a ser aire. El zumbido se fue. Dani seguía hablando a su velocidad normal.
+Y la plaza volvió a hacer ruido. Dani seguía hablando a su velocidad normal.
 
 Pero en ese rato de calma, justo detrás del miedo, noté otra cosa: un sabor a tierra seca en la lengua. Sabía lo que venía. Si me dejaba, el mundo se iba a parar.
 
@@ -284,7 +284,7 @@ En cuanto lo dijo, se deshicieron todas en el aire, sin echar a volar. La del pu
 
 Se fue casi corriendo, con la bolsa golpeándole las piernas. Comprendí con muchísima rabia que acababa de sentir lástima por el chico que me había tirado un balón a la cara.
 
-Me miré el puño. Me froté los ojos con los nudillos, por si era el sol.
+Me miré el puño. Me froté los ojos con el dorso de la mano, por si era el sol.
 
 *Se puede*, pensé. *Se puede contar y que no pase.*
 
@@ -316,7 +316,7 @@ Bajé la persiana del todo. Al rato la subí un palmo para mirar. El coche ya no
 
 El sábado mi madre volvió del turno y, en vez de acostarse, dijo que nos íbamos a Garrucha a comprar pescado.
 
-Mi madre no compra pescado. Cuando dice «vamos a comprar pescado» quiere decir «vamos a estar juntos en un sitio donde no podamos escaparnos», que es el coche.
+Mi madre no compra pescado. Cuando dice «vamos a comprar pescado» quiere decir «vamos a estar juntos en un sitio donde no podamos escaparnos», o sea, el coche.
 
 Durante cinco minutos no habló nadie. Luego puso Estopa.
 
@@ -340,7 +340,7 @@ Fue ahí donde se me cerró la garganta.
 
 No me había dado cuenta hasta que me senté. Era el mismo sitio. Los mismos balaustres gordos, pintados de blanco, con la pintura saltada. Ese tramo exacto, entre la farola grande y el quiosco de helados. Yo tenía ocho años, iba en patinete contándolos, y detrás venían mi padre e Íñigo de la mano. En el banco de la papelera verde estaban sentados Dani y sus primos, comiendo pipas.
 
-Me fui. Otra vez delante en el patinete, contando, y ellos detrás, de la mano. Cuando bajé la vista, las sombras de los balaustres caían hacia un sol rojo y bajo, y entre una y otra el cemento era tierra. No me asusté. Estaba a gusto allí, y eso era lo raro.
+Me fui. Otra vez delante en el patinete, contando, y ellos detrás, de la mano. Cuando bajé la vista, las sombras de los balaustres caían hacia un sol rojo y bajo, y entre una y otra el cemento era tierra. Estaba a gusto allí, sin asustarme, y eso era lo raro.
 
 Conté los balaustres sin querer. Ciento cuarenta y dos hasta la farola. Seguían siendo ciento cuarenta y dos, y las sombras estaban otra vez echadas hacia el mar.
 
@@ -360,7 +360,7 @@ Mi madre no dijo nada mientras hablaba. Se le fue cayendo un churro de la mano h
 
 «Sí».
 
-«Cuatro años, y yo pensando que eras callado de nacimiento». Se le rompió la voz en la última palabra. «¿Por qué no me lo dijiste?».
+«Cuatro años, y yo pensando que eras callado de nacimiento». «¿Por qué no me lo dijiste?».
 
 «Porque tú ya tenías bastante».
 
@@ -404,7 +404,7 @@ Me tapé la cara con las manos. Olían a churro.
 
 «¿Y lo del rellano?».
 
-«Eso no lo sé». Le temblaba la barbilla. «No sé por qué te dijo eso, y no te voy a decir que lo sé. Pero lo de los besos no fue. Eso sí lo sé, porque me lo contó él».
+«Eso no lo sé». Miró al mar. «No sé por qué te dijo eso, y no te voy a decir que lo sé. Pero lo de los besos no fue. Eso sí lo sé, porque me lo contó él».
 
 Me eché a llorar. Delante del quiosco de helados, con doce años, con la boca llena de azúcar. Ella no dijo nada más. Me apretó contra su hombro, que olía a hospital y a churros, y esperó a que se me pasara.
 
@@ -418,7 +418,7 @@ Y fue a por más churros.
 
 ---
 
-Mientras ella hacía cola, me fui hasta el final del espigón, que es lo que hago cuando me duele algo: andar en línea recta hasta que se acaba el suelo.
+Mientras ella hacía cola, me fui hasta el final del espigón. Es lo que hago cuando me duele algo: andar en línea recta hasta que se acaba el suelo.
 
 El espigón de Garrucha es un brazo de piedras grandes metido en el mar, con un camino de cemento por encima. Con levante, las olas venían con ganas.
 
@@ -426,7 +426,7 @@ Y el levante me quitó la gorra.
 
 Era la de mi madre, una gorra azul del hospital, con letras blancas. La vi irse volando por encima de las rocas y caer en una piedra plana, tres metros más abajo, justo donde rompían las olas.
 
-No lo pensé. Bajé por las rocas.
+Bajé por las rocas sin pensarlo.
 
 Estaban verdes de verdín y resbalaban. A la segunda piedra ya me arrepentía, a la tercera ya no podía volver. Llegué a la piedra plana. Cogí la gorra. Me di la vuelta para subir.
 
@@ -452,7 +452,7 @@ Se me puso la cara caliente por algo que no era la ola, parecido al miedo pero t
 
 «¿Cómo has...?».
 
-Miró el mar con los ojos entornados, igual que miraría el cielo antes de salir a faenar.
+Miró el mar con los ojos entornados.
 
 «Hoy el tiempo está raro», dijo. «Ha bajado en un momento, como la marea en una vaciante, y luego ha vuelto a subir. ¿No lo has notado? Con levante pasa mucho. Mi padre, que es pescador en la lonja, dice que se nota en los oídos».
 
@@ -524,19 +524,19 @@ El vídeo duraba seis segundos y tenía once mil cuatrocientas vistas. A media m
 
 Me temblaban los dedos. Me los metí en los bolsillos y cerré la mano alrededor del reloj, frío, quieto.
 
-Bruno estaba en la puerta del instituto, apoyado en la pared, con ojeras de no haber dormido y el pelo de punta sin mojar, sin ni siquiera intentarlo. Llevaba la cajita de las pastillas de glucosa en la mano en vez de en el bolsillo izquierdo. La apretaba como una piedra.
+Bruno estaba en la puerta del instituto, apoyado en la pared, con ojeras de no haber dormido y el pelo de punta sin mojar, sin ni siquiera intentarlo. Llevaba la cajita de las pastillas de glucosa en la mano en vez de en el bolsillo izquierdo. La apretaba fuerte.
 
 «Edu, déjame...».
 
 «¿Lo has subido tú?».
 
-Se subió las gafas con el nudillo. Le vi abrir la boca para decir lo que traía preparado, se le notaba: que solo a unos pocos, que iba a borrarlo, que alguien lo había capturado. La cerró.
+Le vi abrir la boca para decir lo que traía preparado, se le notaba: que solo a unos pocos, que iba a borrarlo, que alguien lo había capturado. La cerró.
 
 «Sí», dijo. «Anoche. Al canal. No fue sin querer, Edu. Le di yo».
 
 No supe qué contestar.
 
-«Estaba en mi cuarto», siguió, mirando la cajita. «En el salón mis padres no se hablaban, que era lo de siempre, y yo tenía en el móvil un vídeo que sabía que se iba a ver. Te mandé el perdón antes de darle. Antes, ¿entiendes? Ya sabía que estaba mal y le di igual». Se le quebró la voz. «Porque por una vez alguien me iba a mirar a mí».
+«Estaba en mi cuarto», siguió, mirando la cajita. «En el salón mis padres no se hablaban, que era lo de siempre, y yo tenía en el móvil un vídeo que sabía que se iba a ver. Te mandé el perdón antes de darle. Antes, ¿entiendes? Ya sabía que estaba mal y le di igual». «Porque por una vez alguien me iba a mirar a mí».
 
 Quise gritarle. Noté la rabia subir desde el estómago, y supe que si abría la boca le iba a decir cosas que no se pueden recoger después. Pero vi sus ojos. Y en los ojos de Bruno, debajo del susto, había algo que reconocí enseguida, porque lo veo en el espejo todas las mañanas: una vergüenza enorme de querer que alguien te mire.
 
@@ -560,7 +560,7 @@ En el patio me acorralaron. Eran quince o veinte, con Dani delante, con el móvi
 
 «¿Es un truco de magia? ¿Hay hilos?».
 
-Tenía el reloj en el bolsillo, un zumbido en los oídos y a Bruno a mi lado, quieto. Y supe, con una claridad horrible, lo que iba a hacer.
+Tenía el reloj en el bolsillo, las palmas sudadas y a Bruno a mi lado, quieto. Y supe, con una claridad horrible, lo que iba a hacer.
 
 «Es un montaje», dije.
 
@@ -589,6 +589,7 @@ Todos se rieron. Dani soltó un «¡qué crack!» con admiración. Alguien le di
 Hubo dos risas.
 
 Fue como si me hubieran abierto la sudadera delante de todos. Me subió el frío desde el estómago, y yo no quería, porque si el patio se paraba iba a quedarme allí de pie, el único con las manos sueltas, mirando a veinte chicos congelados. Conté cinco cosas. La mancha de la pared. Las zapatillas de Lucía. Un cordón. Pegué los brazos al cuerpo, bajé los hombros y miré al suelo para ocupar menos sitio, como si mi manera de estar de pie dijera algo que yo no sabía que decía.
+
 Raro. Como su padre. Dos palabras, y yo repasando cómo estaba parado.
 
 Ninguna polilla había venido a por mí. Me miré los brazos, la sudadera, por si acaso. Nada. Yo ya había decidido antes de abrir la boca.
@@ -671,7 +672,7 @@ Esa noche no encendí el móvil. Me senté en la cama a oscuras, con el reloj de
 
 Un vídeo con ochenta mil visitas. Un amigo desde los cuatro años al que había dejado por mentiroso delante de veinte personas, y que había sonreído para que me saliera bien. Y un chico en un charco, mirándome, que no estaba en la puerta y al que no veía nadie más, aunque se notaba que llevaba mucho tiempo allí.
 
-Eso era lo que no me dejaba tumbarme. Nadie le veía porque nadie miraba. Fermín llevaba cuarenta años fregando ese pasillo y nadie le veía a él tampoco. Con mi padre había pasado lo mismo. El pueblo dijo que se había ido con otro, lo dijo en una frase y dejó de mirar. Mi madre dejó de preguntar. Mi abuelo decía «cuando sea el momento». Y yo llevaba tres años sumando matrículas para no acordarme de la escalera.
+Eso era lo que no me dejaba tumbarme. Nadie le veía porque nadie miraba. Fermín llevaba cuarenta años fregando ese pasillo y casi nadie le veía a él tampoco. Con mi padre había pasado lo mismo. El pueblo dijo que se había ido con otro, lo dijo en una frase y dejó de mirar. Mi madre dejó de preguntar. Mi abuelo decía «cuando sea el momento». Y yo llevaba tres años sumando matrículas para no acordarme de la escalera.
 
 Lo de los besos me lo había quitado mi madre de encima el sábado, en el malecón. La cabeza se lo había creído. El estómago seguía en aquel escalón, apartando la cara.
 

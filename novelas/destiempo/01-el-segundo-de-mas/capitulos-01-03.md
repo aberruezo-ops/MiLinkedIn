@@ -17,17 +17,17 @@ Y durante un momento el mundo se quedó quieto.
 
 Lo cuento como lo vi. Mi padre seguía de rodillas, mirándome, con el pelo goteando en el escalón, y una gota se había quedado colgada en el aire entre su flequillo y el suelo. La luz del tragaluz se había vuelto de otro color, más roja y más baja que ninguna que yo conociera. Parpadeé y volvió a ser la de siempre. Lo tomé por un mareo. No se lo conté a nadie, y a los pocos días ya lo daba por soñado.
 
-Mi padre me dijo una cosa, con la voz rota, y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
+Mi padre me dijo una cosa al oído y me pidió que cerrara los ojos y contara hasta cien. Lo hice. Tenía nueve años y era mi padre.
 
 Llegué a cien y abrí los ojos.
 
 El suelo, donde sus rodillas habían dejado dos manchas de lluvia, estaba seco. Ya no se oían sus pasos. No había olor a chaqueta mojada. Solo se oía, muy lejos, un golpe de metal enorme, como de una campana a kilómetros de allí.
 
-Bajé a buscarlo. Fui contando los escalones sin querer, que es lo que hago cuando algo no me cabe en la cabeza. En el último tramo salieron trece.
+Bajé a buscarlo. Fui contando los escalones sin querer. Es lo que hago cuando algo no me cabe en la cabeza. En el último tramo salieron trece.
 
-Hace tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro, que es lo más fácil de creer y lo único que seguro no pasó.
+Hace tres años de eso. Mi padre no ha vuelto. En el pueblo dicen que se fue con otro. Es lo más fácil de creer y lo único que seguro no pasó.
 
-Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Esta vez podía moverme, y notaba en la nuca un calor seco que no era del gimnasio. Entonces no se me ocurrió pensar en la escalera.
+Este otoño, un jueves, en clase de Educación Física, un balón me vino a la cara y el mundo se paró. Esta vez podía moverme, y tenía las manos heladas en pleno octubre. Entonces no se me ocurrió pensar en la escalera.
 
 Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo se fía de que son los que son. Yo ya no.
 
@@ -42,7 +42,7 @@ Si me lees, hazme un favor. Cuenta los escalones de tu casa. Casi todo el mundo 
 
 En Educación Física hay dos clases de personas: las que quieren que las elijan y las que rezan para que no las elijan. Yo era de una tercera clase, la de los que quieren que se los trague el suelo.
 
-Aquel jueves de octubre jugábamos a balón prisionero, que es un deporte inventado por alguien que odiaba a los niños. Las reglas son sencillas: dos equipos, un balón que dicen que es de espuma pero que tiene la dureza de una piedra con ambiciones, y la obligación de darle al contrario en cualquier parte del cuerpo. La cabeza no vale. En teoría.
+Aquel jueves de octubre jugábamos a balón prisionero, un deporte inventado por alguien que odiaba a los niños. Las reglas son sencillas: dos equipos, un balón que dicen que es de espuma pero que tiene la dureza de una piedra con ambiciones, y la obligación de darle al contrario en cualquier parte del cuerpo. La cabeza no vale. En teoría.
 
 Antes de que llegara el profesor, Lucía y dos de su grupo grababan un baile en la esquina de las colchonetas, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos hasta que salía perfecto o hasta que una se reía. Los de fútbol se pasaban un balón con el empeine, contando en voz alta. En el altavoz de alguien sonaba un reguetón que en octubre ya nadie soportaba y todos cantaban.
 
@@ -68,19 +68,19 @@ En mi casa aquello nunca fue un problema. Era lo mejor que teníamos, y ya lo co
 
 El profesor Salcedo sopló el silbato. Dani Roca, del otro equipo, cogió el balón.
 
-Dani no es un monstruo. Quiero dejarlo claro desde el principio porque después de lo que pasó se contaron muchas cosas y casi todas eran falsas. Dani es un chico al que le sobra cuerpo, con la nariz un poco torcida de un balonazo que le dieron a él, que lanza fuerte porque no sabe lanzar de otra manera y que, cuando algo le sale mal, se ríe alto para que nadie vea que le importa. Pero aquel día tenía los ojos puestos en mí. Yo estaba demasiado quieto y los animales como Dani huelen la quietud.
+Dani no es un monstruo. Quiero dejarlo claro desde el principio porque después de lo que pasó se contaron muchas cosas y casi todas eran falsas. Dani es un chico al que le sobra cuerpo, con la nariz un poco torcida de un balonazo que le dieron a él, que lanza fuerte porque no sabe lanzar de otra manera y que, cuando algo le sale mal, se ríe alto para que nadie vea que le importa. Pero aquel día tenía los ojos puestos en mí. Yo estaba demasiado quieto.
 
 Lo vi tomar impulso.
 
 Escribo «lo vi» y me quedo corto. Lo vi todo, con una claridad que aún me da un poco de mareo.
 
-Antes de que se fuera el ruido me fui yo: ya estaba en el pasillo del lunes, con la nariz sangrando y todos mirando. Después se fue el ruido, igual que cuando metes la cabeza bajo el agua en la piscina y el mundo se queda en un zumbido muy lejano. Después el aire se puso espeso. Notaba el pecho apretado por una mano enorme y tibia, y entendí con una exactitud extraña que mi corazón seguía latiendo, pero tan lento que entre un latido y otro cabía un pensamiento entero.
+Antes de que se fuera el ruido me fui yo: ya estaba en el pasillo del lunes, con la nariz sangrando y todos mirando. Después se fue el ruido, igual que cuando metes la cabeza bajo el agua en la piscina y el mundo se queda en un zumbido muy lejano. Después el aire me pesó en los hombros. Notaba el pecho apretado, y entendí con una exactitud extraña que mi corazón seguía latiendo, pero tan lento que entre un latido y otro cabía un pensamiento entero.
 
 El balón venía hacia mi cara, y a medio metro se quedó quieto.
 
-Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Las motas de polvo del gimnasio estaban clavadas en un rayo de sol que se había vuelto ámbar, caliente como el cristal de una botella que lleva toda la tarde en la playa.
+Tenía una costura medio despegada y un pelo, un solo pelo castaño, pegado al caucho, que debía de ser de Dani. Las motas de polvo del gimnasio estaban clavadas en un rayo de sol que se había vuelto ámbar.
 
-Quise apartarme y el cuerpo me hizo caso solo a medias, como si me moviera dentro de una piscina de jarabe. Los ojos sí iban a su ritmo.
+Quise apartarme y el cuerpo me hizo caso solo a medias. Los ojos sí iban a su ritmo.
 
 Así que miré.
 
@@ -110,11 +110,11 @@ Después, lo contrario del silencio: todos hablando al mismo tiempo.
 
 «¡Se ha movido raro, en plan vídeo con lag!».
 
-Yo seguía de pie, pero ya no donde había estado. Había tres metros de suelo entre mi sitio de antes y el de ahora, y para los demás yo no los había cruzado. Eso se me da bien, medir a ojo: tres metros y veinte centímetros. Tenía las manos en los bolsillos y no recordaba haberlas metido. Las saqué. Las yemas de los dedos se me habían arrugado, como al salir de la piscina. Del segundo quieto me acordaba entero, pero no de cómo se había acabado, y me faltaba un trozo pequeño de tarde. Un hueco del tamaño de un estornudo.
+Yo seguía de pie, pero ya no donde había estado. Había tres metros de suelo entre mi sitio de antes y el de ahora, y para los demás yo no los había cruzado. Eso se me da bien, medir a ojo: tres metros y veinte centímetros. Tenía las manos en los bolsillos y no recordaba haberlas metido. Las saqué. Las yemas de los dedos se me habían arrugado. Del segundo quieto me acordaba entero, pero no de cómo se había acabado, y me faltaba un trozo pequeño de tarde. Un hueco del tamaño de un estornudo.
 
 Miré a los ventanales.
 
-En el alféizar de fuera, donde un segundo antes no había nada, había un pájaro. Era más grande que una gaviota y más blanco que ninguna, de un blanco que no parecía de plumas: el de las fachadas de Vera en junio, cuando las acaban de encalar y hace daño mirarlas. Tenía la cabeza girada hacia el sitio donde yo había estado antes, tres metros más a la derecha. Miraba el suelo vacío con mucha atención, igual que mira una gaviota el agua antes de tirarse.
+En el alféizar de fuera, donde un segundo antes no había nada, había un pájaro. Era más grande que una gaviota y más blanco que ninguna, de un blanco que no parecía de plumas: el de las fachadas de Vera en junio, cuando las acaban de encalar y hace daño mirarlas. Tenía la cabeza girada hacia el sitio donde yo había estado antes, tres metros más a la derecha. Miraba el suelo vacío con mucha atención.
 
 Parpadeé y ya no estaba. En el cristal quedaba un polvillo blanco, como de tiza.
 
@@ -128,9 +128,9 @@ El profesor Salcedo se acercó con el ceño fruncido.
 
 «Buenos reflejos», dijo Dani, con cara de haber visto pasar un tren por su salón. Después se rio, alto, demasiado alto, y le dio un codazo a otro. «¡Acho, buenos reflejos, Moral!».
 
-Todos se rieron, y la clase continuó. En la esquina, Lucía miraba su móvil con la frente arrugada: el vídeo de su baile tenía un salto en medio, decía. Lo borró y lo volvió a grabar. A la media hora nadie hablaba de ello porque los chicos tenemos una capacidad enorme para dejar de hablar de lo que no entendemos. Pero Bruno no se rio.
+Todos se rieron, y la clase continuó. En la esquina, Lucía miraba su móvil con la frente arrugada: el vídeo de su baile tenía un salto en medio, decía. Lo borró y lo volvió a grabar. A la media hora nadie hablaba de ello. Pero Bruno no se rio.
 
-En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo que casi todos, con el flequillo castaño pegado a la frente y las orejas de soplillo de mi padre rojas como dos ventanas encendidas. Bruno me cogió del brazo, con fuerza.
+En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo que casi todos, con el flequillo castaño pegado a la frente y las orejas de soplillo de mi padre rojas. Bruno me cogió del brazo, con fuerza.
 
 «Tío», susurró. «Te he visto. Estabas ahí, y luego ahí. Sin nada en medio».
 
@@ -156,7 +156,7 @@ No contesté. Tenía la boca seca. Y en el bolsillo del pantalón, donde Bruno l
 
 Saqué el reloj de mi abuelo.
 
-Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes, como Bruno su zumo pequeño. Lo había abierto una sola vez, aquella noche, y no había vuelto a levantar la tapa. No hacía falta: estaba parado, y yo lo sabía.
+Era un reloj de bolsillo de latón gastado, con la tapa grabada con una flor que ya no se distinguía. Llevaba casi tres años parado en las 4:17. Desde el día en que mi padre se fue y mi abuelo me lo puso en la mano sin decir una palabra. Yo lo llevaba conmigo a todas partes. Lo había abierto una sola vez, aquella noche, y no había vuelto a levantar la tapa. No hacía falta: estaba parado, y yo lo sabía.
 
 Lo abrí.
 
@@ -168,7 +168,7 @@ Pero la fina, la del segundero, esa que llevaba tres años clavada en el mismo s
 
 Una sola vez. Después se detuvo.
 
-Bruno me miraba. Yo miraba el reloj. En el vestuario olía a calcetines y a desinfectante, y fuera el levante golpeaba las ventanas como si quisiera entrar.
+Bruno me miraba. Yo miraba el reloj. En el vestuario olía a calcetines y a desinfectante, y fuera el levante golpeaba las ventanas.
 
 «Edu», dijo Bruno, muy bajito. «¿Qué es eso?».
 
@@ -206,7 +206,7 @@ Fui a mi cuarto y me planté en medio.
 
 «Vale», me dije. «A ver».
 
-No pasó nada. Claro.
+Claro que no pasó nada.
 
 Probé con lo lógico. Contuve la respiración, cerré los puños, miré el reloj de pared a ver si la aguja se arrastraba. Pensé «quiero que se pare» y me sentí tonto.
 
@@ -234,7 +234,7 @@ Esta vez no me lo pensé. Empujé el aire, metí la mano por debajo y cogí el v
 
 Clic.
 
-Las sombras en su sitio. Ruido. Aire. Mi corazón recuperando su ritmo, un caballo que arranca.
+Las sombras en su sitio. Ruido. Aire. Mi corazón recuperando su ritmo.
 
 Tenía el vaso en la mano, derecho, con la leche casi entera. En la baldosa había once gotas. Las conté. Respiré hondo, sonriendo como un idiota, y pensé: *Lo he hecho. Lo sé hacer.*
 
@@ -278,7 +278,7 @@ Apagó la luz. Yo no.
 
 Me quedé en la cocina hasta que empezó a clarear, sentado en mi silla, sin tocar la otra, con la leche calentándose en el vaso.
 
-Hacia las tres me quedé mirando la silla de mi padre. Me acordé de cómo se sentaba a cenar con la camisa por fuera, de su «cuéntame tu día» y de lo mal que lo decía cuando venía cansado. Me fui. Cuando volví, las sombras de las patas apuntaban a la pared contraria y debajo de cada una había un cuadrado de tierra roja. Metí un pie en uno. Estaba caliente como una baldosa en agosto. Conté las baldosas hasta la puerta, veintidós, y las patas volvieron a su sombra de siempre.
+Hacia las tres me quedé mirando la silla de mi padre. Me acordé de cómo se sentaba a cenar con la camisa por fuera, de su «cuéntame tu día» y de lo mal que lo decía cuando venía cansado. Me fui. Cuando volví, las sombras de las patas apuntaban a la pared contraria y debajo de cada una había un cuadrado de tierra roja. Metí un pie en uno. Estaba caliente. Conté las baldosas hasta la puerta, veintidós, y las patas volvieron a su sombra de siempre.
 
 A las 7:02 el cielo del patio se puso del color de un moratón que se está curando. Y a las 7:11, cuando me levanté por fin a tirar la leche al fregadero, vi el pájaro.
 
@@ -316,7 +316,7 @@ Nora cruzó la clase por el pasillo de en medio. De cerca era más alta que yo, 
 
 Se sentó justo detrás de mí.
 
-No lo hizo adrede, me dije. Era el único sitio libre. Los cascos estaban desconectados: lo vi cuando se inclinó para dejar la mochila. El cable colgaba suelto. No sonaba nada. Los llevaba como un casco de moto con la visera bajada.
+Sería el único sitio libre, me dije. Los cascos estaban desconectados: lo vi cuando se inclinó para dejar la mochila. El cable colgaba suelto. No sonaba nada. Los llevaba como un casco de moto con la visera bajada.
 
 «Tío, ¿has visto eso?», me susurró Bruno desde el pupitre de al lado. «La nueva tiene aura de espía. Seguro que es hija de un agente del CNI».
 
@@ -326,7 +326,7 @@ No lo hizo adrede, me dije. Era el único sitio libre. Los cascos estaban descon
 
 No quería mirarla. Pero la miré, de reojo, y comprendí que Bruno tenía razón a su manera: Nora nos miraba a todos con la cara muy quieta y el ceño apenas fruncido. Era la cara que pone mi madre cuando le duele la cabeza y no hay pastillas en casa.
 
-Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta, todo el rato, muy fino. Una vez me giré con la excusa de pasar unas fotocopias y la pillé dibujando rayitas onduladas de un lado a otro de la página, como el mapa del viento en la tele cuando sopla el levante. Tapó la página con el brazo, sin disimular nada, y me miró como diciendo: tú también tienes cosas que tapar. En el recreo intenté perderme entre los de primero, que son muchos y no te miran, y me fui al fondo de la pista, junto a la valla, donde nadie va porque está llena de chicles pegados. Estaba contando las rejillas cuando alguien se puso a mi lado.
+Aguanté tres horas. Detrás de mí oía el lápiz de Nora rasgando una libreta, todo el rato, muy fino. Una vez me giré con la excusa de pasar unas fotocopias y la pillé dibujando rayitas onduladas de un lado a otro de la página, como el mapa del viento en la tele cuando sopla el levante. Tapó la página con el brazo, sin disimular nada, y me miró: tú también tienes cosas que tapar. En el recreo intenté perderme entre los de primero, que son muchos y no te miran, y me fui al fondo de la pista, junto a la valla, donde nadie va porque está llena de chicles pegados. Estaba contando las rejillas cuando alguien se puso a mi lado.
 
 «No te asustes», dijo una voz. «A mí me pasa cuando alguien se me acerca por la espalda. Perdona».
 
@@ -344,7 +344,7 @@ Abrió los ojos.
 
 «Fue un reflejo».
 
-«Claro». No lo dijo con retintín, pero se le bajaron un poco los hombros: había venido a por otra respuesta y no la había encontrado. «Me he mudado cuatro veces en tres años. He aprendido a mirar quién se queda solo en los recreos. Casi siempre es el que más ve».
+«Claro». No lo dijo con retintín, pero se le bajaron un poco los hombros: había venido a por otra respuesta y no la había encontrado. «Me he mudado dos veces en dos años. He aprendido a mirar quién se queda solo en los recreos. Casi siempre es el que más ve».
 
 No supe qué decir. Era la frase más rara y más amable que me habían dicho en mucho tiempo.
 
@@ -404,7 +404,7 @@ Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al 
 
 «Ya lo he visto».
 
-«Pero lo he pensado mucho, ¿eh? Mucho». Se aplastó el pelo de punta con la mano y se le volvió a levantar. «Tío, es que es un vídeo que no se repite. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe.».
+«Pero lo he pensado mucho, ¿eh? Mucho». Se aplastó el pelo de punta con la mano y se le volvió a levantar. «Tío, es que es un vídeo que no se repite. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe».
 
 Se rio. Yo también, un poco. No nos habíamos reído desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. Bruno y yo siempre hemos funcionado así: nos ponemos de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
 
@@ -430,7 +430,7 @@ La doctora Ibarra tenía una voz buena. Esa fue mi primera impresión, y por eso
 
 «Eso que habéis contado», dijo, «es vuestro. Nadie más lo puede contar por vosotros. Cuando tengáis miedo, empezad por ahí».
 
-Recorrió la sala con los ojos mientras hablaba. Pasó por los de primero, los de segundo, los profesores. Pasó por Dani. Pasó por Bruno, que se hundió en su silla como una tortuga.
+Recorrió la sala con los ojos mientras hablaba. Pasó por los de primero, los de segundo, los profesores. Pasó por Dani. Pasó por Bruno, que se hundió en su silla.
 
 Y se detuvo en mí.
 

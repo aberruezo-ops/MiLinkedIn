@@ -2,7 +2,7 @@
 
 Me despertó una paloma.
 
-Estaba posada en mi rodilla, que es un sitio donde una paloma de plaza no se posa jamás, y me miraba con un ojo redondo de cerco anaranjado. Tenía una pata torcida.
+Estaba posada en mi rodilla, donde una paloma de plaza no se posa jamás, y me miraba con un ojo redondo de cerco anaranjado. Tenía una pata torcida.
 
 «Segundero», dije, con la boca dormida de frío.
 
@@ -14,7 +14,7 @@ Echó a volar hasta la barandilla de la pasarela. Allí había un señor mayor s
 
 «Tu padre se venía aquí cuando se peleaba con el mundo. A ver los flamencos, de chico y de mayor. He pensado que la sangre tira». Señaló a la paloma con la barbilla. «Esta se me ha subido al hombro en la puerta de casa y no ha habido forma de bajarla. Y Ernesto, que me ha traído en el coche y está ahí arriba, en el camino, rezando por cómo conduce».
 
-Del camino a la pasarela hay quinientos metros de arena blanda. Mi abuelo no andaba quinientos metros seguidos desde hacía dos inviernos. Tenía los labios morados y respiraba con un silbido de fuelle.
+Del camino a la pasarela hay quinientos metros de arena blanda. Mi abuelo no andaba quinientos metros seguidos desde hacía dos inviernos. Tenía los labios morados y respiraba con un silbido.
 
 «Abuelo, tú no puedes...».
 
@@ -26,7 +26,7 @@ Al inclinarme para devolverle el termo, el cordón del cronómetro se me salió 
 
 Se lo di. Lo sostuvo en la palma abierta, sin cerrar los dedos. 8:43.
 
-«Esa noche bajó a mi casa con esto», dijo, con una voz que le salía de otro sitio. «A las once y pico. Tú ya dormías arriba. Entró en la cocina en calcetines, contento como un crío, y me lo puso delante de la cara: "Papá, ocho cuarenta y tres. Se ha quedado frito en mis piernas en ocho cuarenta y tres. Mañana lo apunto en la nevera"».
+«Esa noche bajó a mi casa con esto», dijo, con una voz que le salía de otro sitio. «A las once y pico. Tú ya dormías arriba. Entró en la cocina en calcetines, contento, y me lo puso delante de la cara: "Papá, ocho cuarenta y tres. Se ha quedado frito en mis piernas en ocho cuarenta y tres. Mañana lo apunto en la nevera"».
 
 En el agua, un flamenco cambió de pata.
 
@@ -46,7 +46,7 @@ La laguna se había puesto rosa y estaba tan quieta que el cielo salía dos vece
 
 «También es verdad». Apoyó las dos manos en el puño del bastón. «Yo llevo toda la vida dejando conversaciones para mañana. Es lo único que he hecho mal de verdad. Lo demás han sido averías».
 
-Se quitó las gafas y las limpió con el borde de la rebeca antes de seguir. «Tu padre tenía treinta y un años cuando vino a decirme que le gustaban los hombres. Tú eras así». Puso la mano a la altura de una mesa. «Entró en la tienda un martes, a la hora de cerrar, blanco como una pared. Me lo soltó de pie, con el abrigo puesto, por si tenía que irse corriendo. ¿Y sabes lo que hice yo?».
+Se quitó las gafas y las limpió con el borde de la rebeca antes de seguir. «Tu padre tenía treinta y siete años cuando vino a decirme que le gustaban los hombres. Tú eras así». Puso la mano a la altura de una mesa. «Entró en la tienda un martes, a la hora de cerrar, blanco. Me lo soltó de pie, con el abrigo puesto, por si tenía que irse corriendo. ¿Y sabes lo que hice yo?».
 
 «¿Qué?».
 
@@ -68,19 +68,17 @@ Me pasó un brazo por los hombros. Pesaba poco. Olía a aceite de máquina y a c
 
 «Te voy a contar otra cosa, y no es la que quieres oír. Esa, más adelante. Hay cosas que, si las sabes antes de hora, haces justo la tontería que te mata. Lo sé porque yo la hice. Se llamaba Julia».
 
-Mi abuela. Yo la conocía por la foto en blanco y negro del pasillo de abajo: una chica riéndose con la boca muy abierta delante de un Seiscientos. Mi padre decía que se daba un aire a Penélope Cruz. Mi abuelo decía que era al revés.
+Mi abuela. La conocía por la foto en blanco y negro del pasillo de abajo: una chica riéndose con la boca muy abierta delante de un Seiscientos.
 
-«Se puso mala con treinta y seis años. Los médicos le dieron meses. Y yo no quise entenderlo. Yo arreglaba cosas, ¿comprendes? La gente me traía un reloj muerto y se lo llevaba andando. No me cabía en la cabeza que algo no tuviera arreglo si uno le echaba horas».
+«Se puso mala cuando tu padre tenía cuatro años. Los médicos le dieron meses. Yo arreglaba cosas, ¿comprendes? No me cabía en la cabeza que algo no tuviera arreglo si uno le echaba horas».
 
 «¿Y qué hiciste?».
 
-Se miró las manos.
-
-«Mirarla. Parece poco. Dejé de mirar el escaparate y el periódico y la miré a ella, entera, cada día, como si se me fuera a olvidar la cara. Los médicos dijeron que eso no curaba nada. Pero vivió dos años más de lo que dijeron, y tu padre tenía once cuando se fue. Le dio tiempo a acordarse de ella».
+«Mirarla. Dejé de mirar el escaparate y el periódico y la miré a ella, entera, cada día. Los médicos dijeron que eso no curaba nada. Pero vivió siete años más de lo que dijeron, y tu padre tenía once cuando se fue».
 
 «Eso está bien».
 
-«Eso está muy bien. Lo otro no». Bajó la voz. «El último invierno ella ya no quería. Estaba cansada. Me lo decía: "Tomás, déjame ir a mi hora". Y yo seguía sin apartar los ojos, como si mirar fuera agarrar. Nunca he sabido si lo hacía por ella o por mí, porque no sabía quedarme sin ella».
+«Eso está muy bien. Lo otro no». Bajó la voz. «El último invierno ella ya no quería. Me lo decía: "Tomás, déjame ir a mi hora". Y yo seguía sin apartar los ojos. Nunca he sabido si lo hacía por ella o por mí». Se frotó la cara. «Tu padre, el año después, no dijo una palabra. Doce años, y un año entero callado. Yo creí que era por su madre. No estoy seguro de que fuera solo eso».
 
 Segundero ahuecó las plumas.
 
@@ -156,9 +154,9 @@ Me enseñó a coger la corona con el pulgar y el índice, a girarla poco a poco,
 
 «No te emociones».
 
-A la quinta vez noté el muelle apretarse entre los dedos como una respiración que se contiene. Solté. Y el reloj echó a andar en mi mano, tranquilo, después de años parado.
+A la quinta vez noté el muelle apretarse entre los dedos. Solté. Y el reloj echó a andar en mi mano, tranquilo, después de años parado.
 
-Me reí como un crío, por un reloj que no valía nada.
+Me reí, por un reloj que no valía nada.
 
 «Eso es dar cuerda», dijo bajito. «Le das un poco de tu fuerza a una cosa parada, y la cosa anda. Y a ti te cuesta un poco de atención. No mucho. Pero un poco cada día, durante cincuenta años, es mucho».
 
@@ -176,7 +174,7 @@ Segundero bajó del respaldo, cogió con el pico el tornillo más pequeño de la
 
 Cuando ya me iba, me agarró de la muñeca.
 
-«La llave del cuarto de tu padre. Ya has entrado por la esfera del reloj, que es la puerta de atrás. La de delante la guardé la noche que se fue, en la tienda, en uno de los sobres de reparación. No te voy a decir en cuál. Si sabes cuál es, es que te toca entrar. Si no, mejor». Me apretó un poco. «Ahí dentro hay un aparato que hizo él solo. No lo enciendas tú. Que lo mire ese amigo tuyo, el de las gafas azules».
+«La llave del cuarto de tu padre. Ya has entrado por la esfera del reloj, la puerta de atrás. La de delante la guardé la noche que se fue, en la tienda, en uno de los sobres de reparación. No te voy a decir en cuál. Si sabes cuál es, es que te toca entrar. Si no, mejor». Me apretó un poco. «Ahí dentro hay un aparato que hizo él solo. No lo enciendas tú. Que lo mire ese amigo tuyo, el de las gafas azules».
 
 «¿Conoces a Bruno?».
 
@@ -350,17 +348,15 @@ Dile a Í. que el récord de no parpadear sigue siendo suyo. Dile a M. que se co
 
 ### 25. Cuatro moratones
 
-Al taller fuimos al día siguiente, los tres. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Se limpió en el pantalón sin decir nada. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
+Al taller fuimos al día siguiente, los tres. Bruno pasó la yema del dedo por la hora de la esquina de la pizarra y se la miró: tiza fresca. Más arriba, donde el borrador no había llegado, había un monigote con el pelo de punta y una flecha: *EDU, 7 AÑOS, ME HA GANADO AL AJEDREZ (LE HE DEJADO)*. Me tuve que dar la vuelta un momento.
 
-En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tamaño de una tostadora, con un cristal redondo en el centro y, detrás del cristal, ruedas de relojería soldadas a una placa verde llena de chips. En la tapa, con rotulador: CRONÓGRAFO.
+En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tamaño de una tostadora, con un cristal redondo en el centro y, detrás, ruedas de relojería soldadas a una placa verde llena de chips. En la tapa, con rotulador: CRONÓGRAFO.
 
 Bruno le dio vueltas una hora con las manos a la espalda, sin tocarlo. Al final acercó la linterna del móvil al cristal. La luz entró por un lado y salió por tres, partida.
 
-«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». Se quedó mirándolo con la boca abierta. «Acho, tu padre estaba fatal. En el buen sentido».
+«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». «Acho, tu padre estaba fatal. En el buen sentido».
 
-Catorce veces había bajado mi padre a la geoda, y cada vez a buscar un trozo.
-
-Nora había venido, como dijo por teléfono. Antes de saludar me dio una página arrancada de su libreta, con su letra pequeña de lápiz:
+Nora se había sentado en el suelo, con la espalda contra la pata de la mesa y los cascos puestos. «Aquí no se oye nada», dijo. «Desde los diez años no entraba en un sitio tan callado». Se los quitó y me dio una página arrancada de su libreta, con su letra pequeña de lápiz:
 
 *Edu, jueves: naranja con borde azul, muy roto.*
 *Edu, viernes: igual, con una raya blanca en el medio. Me da miedo.*
@@ -378,51 +374,31 @@ Al salir, una furgoneta blanca con CAJAS DE HIELO escrito en la puerta se paró 
 
 «Más o menos».
 
-Se rio y entró en la pescadería con la caja. Me hormigueaba el brazo, justo donde me había agarrado en la ola. Miré el paso de cebra y conté las rayas. Eran siete. Las conté otra vez. Bruno iba mirando el sensor y no se enteró de nada. Nora, a mi lado, miró hacia la puerta de la pescadería, luego a mí, y se bajó los cascos al cuello. No dijo nada.
+Entró en la pescadería con la caja. Me hormigueaba el brazo, justo donde me había agarrado en la ola. Conté las rayas del paso de cebra. Siete. Nora se llevó una mano a los cascos y miró hacia la puerta hasta que Iván salió otra vez, sin caja, y se fue.
 
-Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas. Así pasaron los días.
+«Ha subido», dijo solo.
 
-El miércoles Nora no vino a clase. A media mañana le escribí y no contestó. A las cuatro me llamó su tía al fijo de mi abuelo, que no sé de dónde sacó el número, con una voz que intentaba sonar tranquila y no le salía: si estaba Nora conmigo, si sabía algo, que había salido a las siete con la mochila de excursión y el móvil apagado.
+Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas.
 
-A las ocho y media sonó la campanilla de la tienda.
-
-Era ella. Traía las zapatillas blancas manchadas de un polvo rosado que yo conocía, el de los sesenta metros bajo tierra, y arañazos en el dorso de las dos manos. Tenía el puño derecho cerrado, apretado contra el estómago.
-
-«Tu tía ha llamado tres veces», le dije.
-
-«Ya. Ahora voy». Se sentó en el taburete que cojea. Le temblaban las piernas. «He ido a Almería. Al oculista».
-
-Miré el polvo de sus zapatillas. Ella vio que lo miraba. No lo explicó.
-
-«¿Qué llevas en la mano?».
-
-Apretó más el puño. Mi abuelo, desde el banco, dejó la pinza y se puso a mirar un reloj que no tenía nada que mirar, para no estar.
-
-«Es la segunda vez», dije. «La goma de la geoda y el oculista».
-
-Se levantó. En la puerta se dio la vuelta, y por un momento pensé que iba a abrir la mano.
-
-«Cuando te lo enseñe», dijo, «vas a querer no haberme conocido. Déjame una semana más de que no quieras».
-
-Se fue corriendo hacia su calle, con el puño cerrado.
-
-El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza, que me iba a traer en el portátil los horarios de la doctora. La torre dio las doce, y después sonó una más, grave, que subía de debajo del cerro. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado como la otra vez, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
+El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza, que me iba a traer en el portátil los horarios de la doctora. La torre dio las doce, y después sonó una más, grave, que subía de debajo del cerro. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
 
 «Tú también la oyes», dijo.
 
 «¿Quién eres?».
 
-«Lía. De Antas». Pasó una página. Estaba llena de horas, con los segundos. «Llevo dos años apuntándolas. Esta ha llegado cuatro segundos tarde. Desde octubre llegan todas tarde». Cerró la libreta y se colgó la mochila. «Desde que tú estás».
+«Lía. De Antas». Pasó una página, llena de horas con los segundos. «Llevo dos años apuntándolas. Esta ha llegado cuatro segundos tarde. Desde octubre llegan todas tarde». Cerró la libreta y se colgó la mochila. «Desde que tú estás».
 
-Se fue antes de que Bruno doblara la esquina.
+Se fue antes de que Bruno doblara la esquina. Me vibró el móvil:
 
-El sábado, al salir de la tienda, el del mono de invernadero me estaba esperando en el portal. Me cogió del brazo, por encima del codo, y apretó hasta que me dolió el hueso. Olía a tierra roja y a abono. Había sol bajo y larguísimo: el buzón, el contenedor y yo teníamos cada uno su sombra tendida por la acera. Él no. Tenía los pies en el suelo y nada detrás.
+*el viento ha subido a las doce y ha vuelto a bajar. ha sonado algo verdad?*
+
+El sábado por la mañana, Nora me había escrito: *hoy el viento viene de tu calle. no salgas sin mí*. Salí igual. El del mono de invernadero me esperaba en el portal. Me cogió del brazo, por encima del codo, y apretó hasta que me dolió el hueso. Olía a tierra roja y a abono. Había sol bajo y larguísimo: el buzón, el contenedor y yo teníamos cada uno su sombra tendida por la acera. Él no. Tenía los pies en el suelo y nada detrás.
 
 Hablaba mirando un punto encima de mi cabeza, con la voz plana de un recado repetido sin entenderlo:
 
 «El martes, Eduardo. A las cuatro y diecisiete. No faltes, que hay gente esperando».
 
-No me salía ningún número. Quise rodearle, ver qué había por detrás, y no pude moverme. Fue Segundero quien bajó del dintel y se le tiró a la cara a aletazos, y el hombre me soltó para taparse los ojos. Me metí en el portal y cerré con las dos manos. Al otro lado del cristal se quedó un rato mirando la puerta, con un arañazo en la mejilla que no se tocó y cara de no saber qué hacía en aquel portal.
+No me salía ningún número. Quise rodearle y no pude moverme. Fue Segundero quien bajó del dintel y se le tiró a la cara a aletazos, y el hombre me soltó para taparse los ojos. Me metí en el portal y cerré con las dos manos. Se quedó un rato mirando la puerta, con un arañazo en la mejilla que no se tocó y cara de no saber qué hacía allí.
 
 Esa noche tenía en el brazo cuatro moratones redondos, uno por dedo.
 
@@ -430,17 +406,11 @@ El domingo tuvimos la conversación que mi madre había prometido. Puso dos vaso
 
 «Empieza por donde quieras», dijo. «Yo no me levanto».
 
-Empecé por el balón. Luego el vaso de leche, las doce gotas, la silla tibia. Ella no dijo nada. Cuando llegué a las pruebas de la libreta roja, a los seis segundos y los treinta y seis minutos en el suelo del baño, siguió sin decir nada, pero le caían las lágrimas por los lados de la nariz sin que se las limpiara.
-
-«¿Y la ceja?».
-
-«Eso fue en Garrucha. En el autobús».
-
-Le enseñé los moratones del brazo. Le conté lo del señor de la llave, que me había parado el corazón con dos dedos en la tienda del abuelo, y lo del hombre del mono, que no tenía sombra. Ahí apretó tanto los dientes que se le marcó un músculo en la mejilla que yo no sabía que tenía.
+Empecé por el balón. Luego el vaso de leche, las doce gotas, la silla tibia. Ella no dijo nada. Cuando llegué a los seis segundos y a los treinta y seis minutos en el suelo del baño, siguió sin decir nada, pero le caían las lágrimas por los lados de la nariz sin que se las limpiara. Le conté lo de la ceja, el autobús, el señor de la llave que me había parado el corazón con dos dedos en la tienda del abuelo, y el hombre del mono, que no tenía sombra. Ahí apretó tanto los dientes que se le marcó un músculo en la mejilla que yo no sabía que tenía.
 
 Cuando terminé, se quedó un rato mirándome la ceja.
 
-«Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». Se bebió el agua de un trago. «Una cosa te pido. Antes de abrir ninguna puerta, me lo dices. Aunque sea por el móvil. Aunque sea un mensaje con una letra».
+«Vale», dijo. «Ahora ya somos dos los que lo sabemos. De momento eso es lo único que cambia, y es mucho». «Una cosa te pido. Antes de abrir ninguna puerta, me lo dices. Aunque sea un mensaje con una letra».
 
 «Vale».
 
@@ -448,7 +418,9 @@ Cuando terminé, se quedó un rato mirándome la ceja.
 
 Se lo prometí sabiendo que a lo mejor no podía cumplirlo, y creo que ella también lo sabía.
 
-Esa noche, en el calendario de la cocina, el martes 25 seguía sin nada escrito. Lo estuve mirando un rato largo.
+Esa noche, en el calendario de la cocina, el martes 25 seguía sin nada escrito. Lo estuve mirando hasta que me vibró el móvil:
+
+*el viento ha parado. todo. es peor*
 
 ---
 
@@ -518,7 +490,7 @@ En el centro, sobre una baldosa más oscura que las otras, había una silla de c
 
 No lo había visto nunca, y lo conocía como se conoce una voz. Lo había oído en el cerro, con la mano de Nora en la mía. Lo había oído cada viernes de levante de mi vida, a las doce de la noche, en la plaza, después de la duodécima. La que sobra. La trece.
 
-El reloj de bolsillo me empezó a latir contra el pecho. Y el trozo de campana, sin que nadie lo tocara, empezó a vibrar con él, un zumbido grave que se notaba más en los dientes que en los oídos.
+El reloj de bolsillo me empezó a latir contra el pecho. Y el trozo de campana, sin que nadie lo tocara, empezó a vibrar con él, una vibración grave que se notaba más en los dientes que en los oídos.
 
 «No la toques», dijo Nora, agarrándome del brazo. Se había llevado el otro puño a la sien. «Aquí abajo hay viento, Edu. Con los cascos y todo. No lo había oído tan fuerte nunca».
 
@@ -548,17 +520,11 @@ Nos quedamos. No sé por qué. Creo que porque ella no se había movido del esca
 
 Sacó una mandarina del bolsillo. Debía de llevarlas siempre. Empezó a pelarla sin mirarla, con el pulgar, y la piel se le fue quedando en trocitos naranjas sobre el escalón, uno detrás de otro, en fila, hasta que de la mandarina ya no quedó nada que se pudiera comer y ella siguió pelando.
 
-«Os lo cuento una vez, que para dos no tengo fuerzas, y os lo cuento claro. Tu padre dejó media historia en su cuaderno. La otra media me la contó Aurelio».
+«Os lo cuento una vez, que para dos no tengo fuerzas. Tu padre dejó media historia en su cuaderno. La otra media me la contó Aurelio».
 
 Dio una vuelta al anillo del pulgar.
 
-«En 1518 hubo un terremoto. Vera estaba arriba, en el cerro, y era de noche. En la torre había un chico de diecinueve años, Aurelio, el hijo del partidor de aguas, y le tocaba dar la campana a rebato para que el pueblo saliera de las casas. Cuando la torre empezó a moverse, se quedó helado de miedo. Soltó la cuerda. Y el mundo se paró con él».
-
-Señaló con la barbilla el trozo de campana. «Esa campana se quedó a medio toque. Y lo que se queda helado no desaparece, va a parar a un sitio. Tu padre lo llamaba el Destiempo. Un desierto con un sol que no se mueve, donde todo sigue como se quedó. Hay pueblos enteros que son solo decorado, casas con la cara y sin nada detrás. La Vera de 1518 es uno. Y hay gente que acaba igual. Fachadas. Personas que se escondieron tanto que al otro lado solo les ha quedado lo de delante. Por detrás no hay nada, y ellas no lo saben. No dan sombra. No se dan la vuelta, porque no hay nada que enseñar».
-
-Me acordé de los pies del hombre del mono en la acera, sin una sombra detrás.
-
-«Aurelio es la fachada más antigua. Quinientos años, perfecto por delante y vacío por detrás. Quiere volver a estar entero, y para eso necesita el dentro de alguien que no se haya escondido del todo. El tuyo». Se limpió los dedos en el jersey. «El del mono, los del autobús, los que bajarán cuando él quiera, son fachadas. Hacen lo que les dicen y no saben por qué».
+«En 1518 hubo un terremoto. En la torre había un chico de diecinueve años, Aurelio, el hijo del partidor de aguas, y le tocaba dar la campana a rebato. Cuando la torre empezó a moverse, se quedó helado de miedo. Soltó la cuerda. Y el mundo se paró con él». Señaló con la barbilla el trozo de campana. «Lo que se queda helado no desaparece, va a parar a un sitio. Tu padre lo llamaba el Destiempo. Un desierto con un sol que no se mueve. Y hay gente que acaba allí por haberse escondido tanto que solo les ha quedado lo de delante. Fachadas. Aurelio es la más antigua. Quiere volver a estar entero, y para eso necesita el dentro de alguien que no se haya escondido del todo. El tuyo».
 
 «Y el trato», dije.
 
@@ -586,7 +552,7 @@ Cerró los ojos. «Dilo otra vez».
 
 «Marcos».
 
-«Nadie lo dice. Ni mi hermano se acuerda de que tuve un hijo». Le temblaba la boca. «Una noche de tormenta le grité. Por un cuatro en Matemáticas, Edu, por un cuatro. Vi cómo se le iban los bordes, como la tinta de una esquela cuando la moja el levante, y seguí gritando porque no entendía lo que veía. Cuando paré, quedaba la silla. La traje yo, para tenerla cerca».
+«Nadie lo dice. Ni mi hermano se acuerda de que tuve un hijo». Se pasó el dorso de la mano por la boca. «Una noche de tormenta le grité. Por un cuatro en Matemáticas, Edu, por un cuatro. Vi cómo se le iban los bordes, como la tinta de una esquela cuando la moja el levante, y seguí gritando porque no entendía lo que veía. Cuando paré, quedaba la silla. La traje yo, para tenerla cerca».
 
 «Llevo un mes comiéndome tus mandarinas», dije. Me sorprendió lo tranquila que me salió la voz.
 
