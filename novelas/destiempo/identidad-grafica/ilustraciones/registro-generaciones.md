@@ -210,3 +210,5 @@ Referencia: portada v10b (e954a1a2). Solo se corrige la anatomía de la mano que
 - v11a 65bf7522-b9a6-40cc-9030-5c921b77279d (palma abierta, oficial provisional)
 - v11b f2f1007f-88b2-4987-86d5-717da4228235 (reloj contra el estómago)
 - v11c ff741ba0-c136-4b94-bcf0-7e42aed0632b (brazo extendido)
+
+Decision del autor: la portada oficial pasa a ser v11b (reloj contra el estomago). v11a y v11c quedan como alternativas.
