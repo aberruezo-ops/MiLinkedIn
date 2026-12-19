@@ -204,3 +204,9 @@ Quitar lluvia, gorro y ceja solo en el tercio exterior, sin auricular ni pulsera
 - cap-18 eefd79ef-be46-4e28-a8d3-f84f9445df24
 - cap-24 cdb9435e-1f31-464a-82e3-1fbdbf75723b
 - cap-25 b66644fe-1b9a-4b2d-bc97-d8ee110b4d57
+
+## Portada: arreglo de la mano (v11)
+Referencia: portada v10b (e954a1a2). Solo se corrige la anatomía de la mano que sostiene el reloj.
+- v11a 65bf7522-b9a6-40cc-9030-5c921b77279d (palma abierta, oficial provisional)
+- v11b f2f1007f-88b2-4987-86d5-717da4228235 (reloj contra el estómago)
+- v11c ff741ba0-c136-4b94-bcf0-7e42aed0632b (brazo extendido)
