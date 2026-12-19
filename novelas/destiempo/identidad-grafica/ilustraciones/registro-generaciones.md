@@ -144,3 +144,16 @@ Aurelio deja el traje gris (pana verde, llave de compuerta, manos mojadas, huell
 20 créditos. Pendiente menor: en 20 y 26 la piel de Nora sale algo clara por la luz cálida.
 
 | caras/edu-retrato-v9-ceja.png | 7c92db16-48ee-4e71-983b-b0637b76aaaf | Retrato con la ceja derecha blanca en lugar del mechón, basado en el v8 (parecido suave). 2 créditos. |
+
+## Plan de ilustraciones v3: referencias nuevas (19 de diciembre de 2026)
+
+| Archivo | Job | Notas |
+|---|---|---|
+| portadas-v6/portada-1-v10a.png | 445c3d42-8245-4e85-afb8-931e05da655c | Variante A: Edu sentado abajo, calero grande en el pasamanos, agujeros de tierra roja en los peldaños. |
+| portadas-v6/portada-1-v10b.png | 66381de7-a1b2-44af-93f5-89283c36dc96 | Variante B: Edu mirando por encima del hombro, su sombra con el desierto dentro, ceja blanca visible. Pájaro pequeño (paloma), por retocar si se elige. |
+| portadas-v6/portada-1-v10c.png | 196cb7d8-a086-4879-9feb-57c25829cd71 | Variante C: plano general de Edu de pie en la escalera. |
+| hojas/hoja-edu-v4.png (= hoja-edu.png) | 6117e582-c026-449f-8f3c-ac9dd9903efb | Frente, tres cuartos con gorro en la mano y perfil. Pelo oscuro, ceja derecha con el tercio exterior blanco. Sustituye a v3 (mechón). |
+| hojas/hoja-ivan.png | 303a7e43-0ca7-48b9-b756-df1436523bac | Rapado, moreno, medalla de la Virgen del Carmen, botas de goma. Parece algo mayor y muy sucio. |
+| hojas/hoja-bestiario.png | cab24708-268c-4cd9-a69c-6652766d96b1 | Calero, quizases y fachada (frente, lado y espalda con puntales). Segunda versión: la primera (669ffd17) tenía a un chico parecido a Edu. |
+
+14 créditos.
