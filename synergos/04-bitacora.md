@@ -366,3 +366,7 @@ Parte de la mañana. Hestía Thalassa salió a las 8:00 (Madrid) como estaba pro
 Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 25 dic. Nada sale hoy. Indra y Minsait en 24 horas: ambas comunican la venta de Minsait Business Consulting a Waterland Private Equity (Forward2030), Minsait publica además una newsletter sobre IA en redes de operadoras, Indra un acto con estudiantes en TU Delft y Indra Air Traffic un contrato de torre digital en Singapur. Ninguna encaja con Synergós y rige A10. Comentarios de las 7:50: propuestos José Daniel Ramos García, Oscar P. y Carlos Blanca, a la espera de decisión.
 
 18 dic, 10:30. Publicados por Publora, a su orden, los comentarios de José Daniel Ramos García y Carlos Blanca (variante a) con sus reacciones. El de Oscar P. dio LINKEDIN_COMMENTS_RESTRICTED (comentarios restringidos para el perfil en ese post) y queda descartado, sin reacción. Cupo del día en Publora: 3 de 5 comentarios (uno fallido cuenta) y 2 de 5 reacciones.
+
+## 19 dic 2026
+
+Parte de la mañana (sábado, solo parte 1). Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 26 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir.
