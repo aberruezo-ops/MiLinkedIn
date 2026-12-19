@@ -1,4 +1,7 @@
 # DESTIEMPO I: EL SEGUNDO DE MÁS
+
+> **AVISO (diciembre de 2026).** Este documento es anterior a la reescritura del libro I. Manda `01-el-segundo-de-mas/argumento-libro-1.md`. Superado: la app Bienestar+, las pulseras, Cronos o el Partidor como IA, la Junta, las tandas como código, RM, los del auricular, elegir versiones, los légamos, el tiempo prestado o comido, la deuda de 1518, la muerte de Tomás, el mechón blanco en el pelo (ahora es la cola de la ceja derecha) y el entierro del capítulo 29. Vigente: Vera, el terremoto de 1518, la geoda de Pulpí, el levante que devuelve objetos, el calero, los quizases, las fachadas, el Destiempo como desierto de sol quieto, Aurelio como la fachada más antigua, Tomás que mira a siete personas, y Edu que empieza a descubrir que le gustan los chicos.
+
 ### Libro 1 de la trilogía Destiempo · Esquema de 29 capítulos (cuarto borrador, noviembre de 2026)
 
 **Regla de oro del libro I: Edu cree que es el único.** No conoce a nadie con un don como el suyo y se lo cuestiona todo: ¿estoy enfermo, estoy loco? Esa soledad es el motor emocional. Solo en el funeral descubre que hay más, y ese descubrimiento desencadena el golpe que abre el libro II.

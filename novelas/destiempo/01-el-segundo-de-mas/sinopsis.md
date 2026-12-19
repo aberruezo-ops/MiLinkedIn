@@ -1,14 +1,14 @@
 # El segundo de más · Sinopsis
 
 ## Frase de venta
-Un chico que puede estirar el tiempo descubre que cada segundo de más lo paga alguien.
+Cuando Edu se esconde, el mundo se para. Y al otro lado hay un desierto lleno de gente que se escondió demasiado.
 
 ## Contraportada
 
-En Vera el levante devuelve lo que el tiempo pierde: una llave, un guante, una carta que nunca llegó. Edu Moral tiene doce años, suma matrículas para no oír lo que dicen de su padre, que bajó la escalera una tarde de lluvia a las 4:17 y no volvió, y no espera que el viento le traiga nada.
+En Vera el levante devuelve lo que el tiempo pierde: una llave, un guante, una carta que nunca llegó. Edu Moral tiene doce años, suma matrículas para no pensar y tiene una sola estrategia: que nadie le mire. Hace casi tres años su padre bajó la escalera del portal a las 4:17 y no volvió, y Edu cree que fue por algo que le dijo esa mañana.
 
-Hasta que un balón le vuela a la cara y el mundo se queda quieto.
+Hasta que un balón le vuela a la cara y el mundo se queda quieto. Las sombras giran hacia otro sol, y debajo asoma una tierra roja que no es de Vera.
 
-Edu puede estirar los segundos. Lo que no sabe es quién los paga. Su abuelo, el relojero, lo sabe desde hace cincuenta años, y calla.
+Su abuelo, el relojero, lo sabe desde hace cincuenta años y calla. Un señor de manos frías que nunca se da la vuelta también lo sabe. Y alguien, al otro lado, lleva quinientos años esperando a que Edu se quede.
 
-*Hay personas que viven a otra hora.*
+*Hay sitios donde nadie te mira. No te conviene quedarte.*

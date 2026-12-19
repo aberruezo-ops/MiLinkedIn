@@ -69,14 +69,14 @@ Estilo manga con una sensibilidad realista y original. Ropa de calle de hoy, nad
 
 | Personaje | Diseño (rasgos del texto del libro I) | Rasgo firma |
 |---|---|---|
-| **Edu** | 12 años, flaco y bajo, flequillo castaño oscuro que se aparta con dos dedos, orejas de soplillo como su padre, uñas mordidas, sudadera gris oversize, mochila gastada, gorro de lana | **Mechón blanco** encima de la oreja derecha que va creciendo; el reloj de bolsillo con cadena. Se ríe tapándose la boca |
+| **Edu** | 12 años, flaco y bajo, flequillo castaño oscuro que se aparta con dos dedos, orejas de soplillo como su padre, uñas mordidas, sudadera gris oversize, mochila gastada, gorro de lana | **Cola de la ceja derecha blanca como cal** (sin mechón en el pelo, que es todo oscuro); el gorro calado hasta las cejas para taparla; el reloj de bolsillo con cadena |
 | **Nora** | 12 años, alta para su edad, pelo negro liso hasta media espalda con flequillo cortado por ella y sujeto tras la oreja izquierda, cejas gruesas y rectas, piel morena, cicatriz blanca en la barbilla, camiseta mostaza, auriculares sin música | **Cada uña de un color**, como los rotuladores de su libreta; las emociones de los demás como halos de color en sus escenas |
 | **Bruno** | 12 años, bajito y ancho, cara redonda con pecas en nariz y pómulos, pelo rubio rojizo de punta, gafas de pasta azul que se sube con el nudillo, sudadera dos tallas grande | Inhalador en el bolsillo izquierdo; los **elementos de pantalla** le acompañan |
 | **Tomás** | 74 años, bajo, espalda curvada de trabajar inclinado, calvo arriba con pelo blanco a los lados peinado hacia atrás, bigote blanco recortado, gafas de lupa colgadas de una cadenita, **rebeca gris**, ojos grises, manos grandes y finísimas | **Polvo dorado** cuando presta tiempo; huele a aceite de relojes y jabón Lagarto |
 | **Marta** | 38 años, delgada y alta, pelo castaño claro en coleta baja que se le deshace, ojeras, manos rojas y secas de gel, uniforme azul de urgencias | Un colmillo torcido que asoma cuando sonríe de verdad |
 | **Raúl** | 41 años, moreno, barba de tres días con gris en la barbilla, gafas redondas de metal, las orejas de Edu | Siempre un poco movido en las fotos; en el Destiempo, de espaldas o medio rostro en sombra |
 | **Doctora Ibarra** | 43 años, menuda, pelo oscuro rizado con mechas grises, gafas subidas encima de los rizos, jersey de punto verde salvia, anillo en el pulgar que gira al escuchar | Sin color: la única figura que en las escenas de Nora **no tiene halo** |
-| **Aurelio Quintana** | Aspecto de 50, alto y recto, pelo blanco espeso hacia atrás, chaqueta de pana antigua verde agua de balsa, camisa blanca abotonada sin corbata | **Llave de hierro de compuerta al cuello**, que acaricia con el pulgar; manos húmedas; zapatos mojados y huellas de agua; coche verde oscuro 1518 JTV |
+| **Aurelio Quintana** | Aspecto de 50, alto y recto, pelo blanco espeso hacia atrás, chaqueta de pana antigua verde agua de balsa, camisa blanca abotonada sin corbata | **Llave de hierro de compuerta al cuello**, que acaricia con el pulgar; manos húmedas; zapatos mojados y huellas de agua; **no proyecta sombra**; coche verde oscuro 1518 JTV. Es la fachada más antigua: por delante perfecto, por detrás no hay nada |
 | **Señora Pilar** | 112 años y aparenta 70, diminuta, encorvada, moño blanco con horquillas negras, ojos negros vivísimos, bata de flores | Reloj de señora colgado del cuello; geranios que florecen de noche |
 | **Íñigo** | 39 años, alto, pelo rizado y canoso, barba recortada, camisa de lino arremangada | Dedos manchados de tinta de delineante |
 | **Marcos** | 16 años, muy alto y delgado, pálido, pelo castaño claro largo tras las orejas, sudadera gris corta de mangas | Reloj de plástico azul con velcro parado en las 11:15; sus bordes **se corren como tinta mojada**; en tiempo normal solo aparece reflejado en agua quieta |
@@ -158,7 +158,7 @@ Lo que distingue una cara de Destiempo de cualquier otro manga está en los ojos
 2. **El brillo es una aguja.** En vez del brillo redondo habitual, el reflejo del ojo es una aguja fina en ámbar.
 3. **La pupila refleja la hora crítica.** En los personajes con don (Edu, Nora, Tomás, Marcos, Lía, Iván), en la pupila de uno de los dos ojos se refleja una esfera de reloj, pequeña, como un brillo sobre el ojo mojado, con las agujas ámbar en su hora crítica. El ojo es normal, no se sustituye por un reloj. Esa esfera marca la hora crítica, la que les partió la vida. Edu: las 4:17 (la escalera). Marcos: las 11:15 (la noche que se borró). Tomás: las 4:17. Nora, Lía e Iván: su hora se fija en el libro II. El otro ojo es normal. Es la única pista visual de quién tiene don, y el texto nunca la describe.
 4. **Personas sin don** (Bruno, Marta, Dani): iris de esfera con brillo blanco redondo normal, sin ámbar.
-5. **Aurelio:** ojos vacíos, sin marcas ni brillo, y siempre la llave de la compuerta a la vista. Vive de tiempo ajeno, no tiene hora propia.
+5. **Aurelio:** ojos vacíos, sin marcas ni brillo, y siempre la llave de la compuerta a la vista. Sin sombra en el suelo. Nunca se le ve de espaldas, salvo en el callejón, donde se da la vuelta y por detrás solo hay tablones y tierra roja.
 6. **Ojeras de trama.** Todas las caras llevan la ojera como media luna de puntos de trama, nunca sombreado liso.
 7. **Evolución.** Tomás al morir: las agujas se paran en 4:17. Edu al renunciar al don (libro III): las dos agujas coinciden por primera vez y pasan de ámbar a blanco.
 
@@ -202,3 +202,13 @@ El autor ha elegido `ilustraciones/portadas-v6/portada-1-v7-b.png` (job 9e88df43
 ## Retratos del reparto (noviembre de 2026)
 
 Nora, Bruno, Tomás e Ibarra están rehechos en el estilo de la portada elegida y sustituyen a los de `ilustraciones/caras/` y `ilustraciones/personajes/` de versiones anteriores. Están en `ilustraciones/caras/*-retrato-v7.png`, con un montaje en `reparto-v7.png`. Nora y Bruno están retocados para que coincidan con la ficha. El pelo de Bruno sale algo rosado: el ilustrador debe llevarlo a rubio rojizo.
+
+
+## Nueva mecánica visual (diciembre de 2026, manda sobre lo anterior)
+- **El desierto asoma por las sombras, no por las paredes.** Cuando Edu se va del presente, las sombras apuntan a otro sol, rojo y bajo, y debajo de cada una asoma tierra roja. Nada de paredes que se vuelven transparentes.
+- **Las fachadas** (la criatura central): personas que solo tienen frente. Vistas de frente parecen normales, vistas de lado son finas como una tabla, y por detrás son puntales de madera y tierra roja. No proyectan sombra.
+- **El calero:** pájaro grande de cal viva, blanco, con las plumas del cuello agrietadas; deja polvo blanco.
+- **Los quizases:** polillas transparentes de dos cabezas que nacen alrededor de quien duda.
+- **El Destiempo:** desierto de tierra roja con ramblas secas y un sol bajo y quieto, como Tabernas; pueblos de decorado con casas solo por delante.
+- **Marcos:** en nuestro mundo solo en agua quieta; en el desierto, de perfil, casi sin perfil.
+- **Pendiente de rehacer en las imágenes:** portada, hoja de Edu y cabeceras 1, 2, 3, 5, 6, 9, 10, 11, 13, 16, 20, 22, 26 a 30 (mechón en el pelo, paredes de cristal, légamos, tiempo prestado, entierro de la 29).

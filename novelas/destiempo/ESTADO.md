@@ -3,17 +3,22 @@
 Trilogía juvenil de Alex Berr (firma de la saga; los libros de Lúa van como Alex Berruezo). Narrador en primera persona, Edu Moral, 12 años (antes Valdés; cambiado en nov. 2026, Marta conserva Valdés). Ambientada en **Vera (Almería)** y su comarca (antes era Madrid; ya está todo trasladado).
 
 ## Documentos que mandan
-- `trilogia.md` y `personajes.md`: estructura, mitología, reparto (versión vigente).
+- `01-el-segundo-de-mas/argumento-libro-1.md`, `personajes-libro-1.md` y `resumen.md`: lo vigente del libro I.
+- `trilogia.md`, `personajes.md`, `biblia-de-serie.md` y `01-el-segundo-de-mas/esquema.md`: con un aviso al principio, anteriores a la reescritura de diciembre de 2026.
 - `biblia-de-serie.md`: tono, escenario de Vera y comarca, tabla de escenarios pintorescos por escena, referencias al mundo real (criterio para que no caduquen), el código KAIRÓS (sec. 15), los ojos de esfera (sec. 16), Cronos como IA.
 - `estructura-y-ritmo.md`, `01-el-segundo-de-mas/esquema.md`, `01-el-segundo-de-mas/sinopsis.md` (contraportada).
 - `identidad-grafica/libro-de-estilo.md`, `identidad-grafica/codigo-kairos.md`, `identidad-grafica/registro-generaciones.md` (IDs de Higgsfield).
 
-## Estado del libro I, «El segundo de más»
-- **Al día (30 de noviembre de 2026):** séptimo borrador, unas 59.150 palabras. Panel 6 (`01-el-segundo-de-mas/panel-lectores-6.md`): media 8,0 y enganche 7,9. Según el editor puede ir a imprenta con cambios menores, y esos cambios ya están aplicados. La portada del libro I está elegida: `identidad-grafica/portada-libro-1.png`.
-- **29 capítulos** y tres interludios en tercer borrador (`01-el-segundo-de-mas/capitulos-*.md`), unas **59.000 palabras** (noviembre de 2026, quinta pasada final con Parte IV más desarrollada, apagones como aviso del padre y terapia sin demonizar; antes, cuarta pasada: costuras del segundo panel, `panel-lectores-2.md`, y pulido de estilo con una sola voz; contraportada nueva; semilla de Kairós en el capítulo 18, ver `trilogia.md` 2 ter). Tercer borrador: aplicadas las tres tandas del panel de lectores (`panel-lectores.md`) y la versión 3 de `personajes.md` (venganza de Edu contra Dani, misión de Nora, culpa de aquella mañana, merienda con Pilar, Rosa y Lía sembradas, consecuencias de la huida y del hackeo, Ibarra que ayuda de verdad, Cronos como herramienta de la Junta, mérito del clímax para Edu, RM nombrado, tiempo parado en ámbar, 4:17 en siete momentos). Antes, segundo borrador de 65.700 palabras: Pasada de ampliación completa con más realismo mágico, adolescentes de hoy y mezcla de miedo, humor, tristeza, aventura e intriga; cinco capítulos nuevos (6, 16, 18, 19 y 24; el 16 es la excursión a la geoda de Pulpí, elemento central de la trama). Final reescrito con golpe: primer vencimiento de Pilar esa misma madrugada (ver biblia). Eliminados los parecidos con *Stranger Things*, *Momo*, *Dark*, *Miss Peregrine* e *In Time*. Cambios de originalidad: la Junta de las horas de agua, la campanada trece, el Destiempo como la Vera de 1518 y las esquelas (detalle al principio de `trilogia.md`; **mandan sobre el resto de ese documento**). **Ojo: el manuscrito está renumerado; la biblia y las notas antiguas usan la numeración de 24 capítulos. Tabla de equivalencias al principio de `esquema.md`.** 
-- Nuevas indicaciones del autor: más magia y sobrenatural (biblia, sec. 9) y jerga, música y actitudes de adolescentes de hoy. Criterio en `biblia-de-serie.md`, sec. 8, tras la tabla de referencias.
-- Hechos clave ya escritos: familia de Edu (Raúl gay, Marta y él «mi persona», Íñigo), acoso escolar por su padre (Dani), la K grabada en el reloj (cap. 4), Cronos IA (cap. 22), muerte de Tomás (cap. 22), funeral con los siete y Pilar/Ernesto/Rosa con sus letras griegas (cap. 23), «Hola, papá» y la herencia (cap. 24). Caps. 18-19 en el Salar de los Canos con flamencos. Cap. 16 en el autobús de Garrucha.
-- Datos de Vera escritos de memoria, pendientes de comprobar: ver lista en la biblia.
+## Estado del libro I, «El segundo de más» (diciembre de 2026)
+- **Reescrito de arriba abajo en diciembre de 2026:** 30 capítulos, prólogo y tres interludios, unas **61.950 palabras**. Última lectura de un editor simulado sobre el libro entero: 8 de 10 y enganche 8. Las notas de los lectores simulados oscilan entre 7,5 y 8,5 y no se pueden tomar como definitivas: hacen falta lectores reales.
+- **Documento que manda:** `01-el-segundo-de-mas/argumento-libro-1.md` (versión 2 y su sección «Segunda ronda de originalidad»), con `personajes-libro-1.md` y `resumen.md`. `plan-reescritura-libro-1.md` es el plan ya ejecutado.
+- **La regla del mundo:** cuando Edu se va del presente (miedo, nostalgia, ansiedad), el mundo se queda quieto, las sombras apuntan a otro sol y debajo asoma el Destiempo, un desierto de sol quieto. Contar lo cierra. Precio: apagón (segundos al cuadrado en minutos) y la ceja derecha blanca. Criaturas: el calero, los quizases y las fachadas. Aurelio es la fachada más antigua. Tomás no presta tiempo: mira a siete personas cada mañana y no muere, pierde la memoria.
+- **Fuera para siempre:** la app Bienestar+, las pulseras, el Partidor, Cronos, la Junta, las tandas como código, RM, los del auricular, elegir versiones, los légamos, el tiempo prestado, robar o comer tiempo, la deuda de 1518, la muerte de Tomás.
+- **Tema de fondo:** Edu empieza a darse cuenta de que le gustan los chicos (Iván) y le aterra que se note. El mensaje: importa que estés aquí.
+- **Ilustraciones:** siguen con la versión antigua. La cara oficial de Edu es `identidad-grafica/ilustraciones/caras/edu-retrato-v9-ceja.png`. Hay que rehacer la hoja de Edu, la portada y la mayoría de cabeceras (lista en el libro de estilo).
+
+## Historial (versiones anteriores, superado)
+Lo que sigue hasta «Pasada de estilo» describe los borradores anteriores a diciembre de 2026 y está superado.
 
 ## Pasada de estilo (dic. 2026)
 - Humanizador aplicado a todo el libro; jerga actual solo en diálogos de chavales (tío, bro, literal, en plan, NPC, qué fuerte, me raya... con toques de «illo» y «acho» en Dani, Hugo e Iván). Nora y los adultos, sin jerga. Narrador sin jerga.
@@ -30,17 +35,9 @@ Trilogía juvenil de Alex Berr (firma de la saga; los libros de Lúa van como Al
 - Cap. 1: «tres años exactos» chocaba con el aniversario del cap. 12; ahora es «casi tres años».
 
 ## Pendiente
-0. El libro II tiene que arrancar en la madrugada del primer cobro de Pilar (la geoda de Pulpí es la vía natural) (¿consigue Edu dar tiempo? ¿a qué precio?). Ajustar `trilogia.md` cuando se planifique.
-1. Hecho: libro I en ~60.000 palabras. Queda actualizar `resumen.md` y `sinopsis.md` con los capítulos nuevos si se quiere.
-2. Pasada de revisión y continuidad del libro I.
-3. Libros II y III completos.
-4. Decidir el habla (castellano neutro o con sabor almeriense).
-5. Ilustraciones interiores (22 letras griegas del código interior, tabla letra/hora/capítulo por cerrar).
-6. Portadas a resolución de imprenta (ahora ~247 ppp) y maquetación KDP.
-
-## Identidad gráfica vigente
-- Portadas: `identidad-grafica/ilustraciones/portadas-v4-almeria/` (I salar con flamencos, II puerto de Garrucha, III desierto de Tabernas con Calar Alto), envejecidas, letras griegas semiescondidas.
-- Retratos españolizados con ojos de esfera: `identidad-grafica/ilustraciones/caras/` e infografía `identidad-grafica/infografia/personajes-destiempo.png`.
-
-## Preferencias del autor
-Español, tono conversacional y directo, sin rayas «—» ni iconos, texto humanizado. Decir siempre la verdad y avisar del coste en créditos. No afirmar que lo hecho con IA es humano (KDP pide declararlo).
+1. Lectura del autor del libro I entero, y hacerlo suyo.
+2. Rehacer las ilustraciones con la mecánica nueva: hoja de Edu, portada y cabeceras (60 a 80 créditos de Higgsfield).
+3. Vigilar a Nora (perdió su escena de la mina) y el peso emocional del final, más corto que antes.
+4. Planificar los libros II y III con la regla nueva (`trilogia.md`, sección «Líneas para el II y el III»).
+5. Decidir el habla (castellano neutro o con sabor almeriense).
+6. Maquetación KDP (interior y cubierta completa) cuando el libro esté cerrado.

@@ -1,4 +1,7 @@
 # DESTIEMPO · La trilogía (versión 2)
+
+> **AVISO (diciembre de 2026).** Este documento es anterior a la reescritura del libro I. Manda `01-el-segundo-de-mas/argumento-libro-1.md`. Superado: la app Bienestar+, las pulseras, Cronos o el Partidor como IA, la Junta, las tandas como código, RM, los del auricular, elegir versiones, los légamos, el tiempo prestado o comido, la deuda de 1518, la muerte de Tomás, el mechón blanco en el pelo (ahora es la cola de la ceja derecha) y el entierro del capítulo 29. Vigente: Vera, el terremoto de 1518, la geoda de Pulpí, el levante que devuelve objetos, el calero, los quizases, las fachadas, el Destiempo como desierto de sol quieto, Aurelio como la fachada más antigua, Tomás que mira a siete personas, y Edu que empieza a descubrir que le gustan los chicos.
+
 ### Plan maestro. Sustituye a todo lo anterior sobre estructura.
 
 > **Cambios de originalidad (diciembre de 2026). Mandan sobre lo que diga el resto de este documento:**
@@ -196,3 +199,12 @@ Cada libro: unas 65.000 palabras y 24 capítulos. Tapa blanda de 5,5 x 8,5 pulga
 ## Ajustes de originalidad (diciembre de 2026, esta nota manda)
 
 Cronos pasa a ser el Partidor. Aurelio, el señor de la llave: pana verde, llave de compuerta, manos frías y mojadas, coche verde oscuro. Regla del tiempo: el segundo que se cae al quedarse helado de miedo corre bajo el pueblo como el agua y lo desvía quien tiene la llave (se dice una vez, Ibarra, cap. 27). Segundero, paloma corriente con anilla de Garrucha. Marcos solo en agua quieta. Códigos «TANDA 0412». La nave es la casa del Sindicato de Riegos (cap. 26, «La casa de las compuertas»). Fuera el gag del cordón (cap. 20 acaba con «Doble nudo» de manos) y la fuerza de Iván (nota las mareas del tiempo). El cuaderno está en el reloj del Sindicato de Riegos. La campanada trece viene de la campana enterrada de 1518, solo viernes de levante. Títulos actuales: 4 «Doscientos relojes y el señor de la llave», 8 «Una alarma cansada», 25 «Cuatro moratones», 26 «La casa de las compuertas», 27 «Mi hijo, a cambio de ti», 28 «Hoy es tu cita», 29 «Deja siete», 30 «4:18». La Junta se mantiene para el libro II con este mismo vocabulario.
+
+
+## Líneas para el II y el III con la regla vigente (provisional, diciembre de 2026)
+
+**Libro II.** Tomás vive sin memoria y los siete empiezan a quedarse planos, la primera Pilar. Edu pasa cada mañana por sus puertas y los mira, pero no llega a todos. El calero, cebado con todo lo que Edu ha cruzado, crece. Edu y Nora bajan al desierto buscando a Raúl y a los dos amigos de Nora (Pablo y Leyre, que se nombran aquí por primera vez) entre pueblos de decorado. Descubren que muchas fachadas fueron niños. Ibarra, fuera del instituto, sigue buscando a Marcos. Edu empieza a entender que Iván también se queda quieto a veces. Marcos vuelve a nuestro mundo a medias. Edu consigue sacar a su padre una noche y el precio es lo que se queda de él en el desierto.
+
+**Libro III.** Aurelio, con la grieta que le abrió la mirada de Tomás, ya no puede esperar y fuerza la silla del sótano en la noche en que vuelve a tocar la campanada trece. Edu no puede ganar escondiéndose ni mirando desde lejos: tiene que ser visto del todo. Se descubre ante quien más teme. El desierto no se destruye: se recorre hasta el final y los que se escondieron vuelven si alguien los mira. Aurelio suelta por fin la cuerda de 1518. Raúl vuelve distinto. Tomás, una tarde cualquiera, mira cómo Edu le da cuerda a un reloj y durante un segundo le reconoce.
+
+**Idea de la saga:** no hace falta esconderse para estar a salvo, y que te vean no es el peligro: es lo que te mantiene entero.

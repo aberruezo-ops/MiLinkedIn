@@ -1,5 +1,8 @@
 # Personajes de Destiempo (versión 3, noviembre de 2026)
 
+> **AVISO (diciembre de 2026).** Este documento es anterior a la reescritura del libro I. Manda `01-el-segundo-de-mas/argumento-libro-1.md`. Superado: la app Bienestar+, las pulseras, Cronos o el Partidor como IA, la Junta, las tandas como código, RM, los del auricular, elegir versiones, los légamos, el tiempo prestado o comido, la deuda de 1518, la muerte de Tomás, el mechón blanco en el pelo (ahora es la cola de la ceja derecha) y el entierro del capítulo 29. Vigente: Vera, el terremoto de 1518, la geoda de Pulpí, el levante que devuelve objetos, el calero, los quizases, las fachadas, el Destiempo como desierto de sol quieto, Aurelio como la fachada más antigua, Tomás que mira a siete personas, y Edu que empieza a descubrir que le gustan los chicos.
+
+
 La pregunta de la trilogía es *¿cuánto vale tu tiempo y a quién se lo das?* En esta versión cada personaje tiene una respuesta propia a esa pregunta, y casi todas son en parte equivocadas.
 
 De cada uno se cuenta su historia, su trauma, su miedo, su virtud, el error que comete y por qué, su contradicción, su cara y su arco en los tres libros. Hay una regla que vale para todos: nadie existe solo para ayudar a Edu. Cada uno quiere algo suyo, y a veces eso choca con lo que Edu necesita.

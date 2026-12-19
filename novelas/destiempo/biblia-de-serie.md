@@ -1,4 +1,7 @@
 # DESTIEMPO
+
+> **AVISO (diciembre de 2026).** Este documento es anterior a la reescritura del libro I. Manda `01-el-segundo-de-mas/argumento-libro-1.md`. Superado: la app Bienestar+, las pulseras, Cronos o el Partidor como IA, la Junta, las tandas como código, RM, los del auricular, elegir versiones, los légamos, el tiempo prestado o comido, la deuda de 1518, la muerte de Tomás, el mechón blanco en el pelo (ahora es la cola de la ceja derecha) y el entierro del capítulo 29. Vigente: Vera, el terremoto de 1518, la geoda de Pulpí, el levante que devuelve objetos, el calero, los quizases, las fachadas, el Destiempo como desierto de sol quieto, Aurelio como la fachada más antigua, Tomás que mira a siete personas, y Edu que empieza a descubrir que le gustan los chicos.
+
 ### Biblia de la serie
 
 > **Documentos vigentes.** Para estructura, mitología, revelaciones y reparto, mandan `trilogia.md` y `personajes.md` (versión 3). Estado del libro I y capítulo a capítulo: `01-el-segundo-de-mas/esquema.md` (cuarto borrador, 29 capítulos). Toda referencia a capítulos en esta biblia usa la numeración actual de 29. Esta biblia sigue vigente para **tono y voz, escenario de Vera (Almería), tecnología, realismo mágico, fundamento psicológico y formato**. Las secciones 5 (libros), 7 (personajes), 10 (hilo de misterio) y 12 (finales) están sustituidas por los dos documentos anteriores.
