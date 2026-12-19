@@ -157,3 +157,50 @@ Aurelio deja el traje gris (pana verde, llave de compuerta, manos mojadas, huell
 | hojas/hoja-bestiario.png | cab24708-268c-4cd9-a69c-6652766d96b1 | Calero, quizases y fachada (frente, lado y espalda con puntales). Segunda versión: la primera (669ffd17) tenía a un chico parecido a Edu. |
 
 14 créditos.
+| portadas-v6/portada-1-v10b-calero.png → portada-libro-1.png | e954a1a2-ad57-4835-84c4-714fb65d6e21 | **Portada oficial (diciembre de 2026).** Variante B con el calero en el pasamanos en lugar de la paloma. El pelo de Edu sale más oscuro que en el retrato v9. La anterior (v9c) queda como portada-1-v9c-anterior.png. 2 créditos. |
+
+## Cabeceras rehechas, lote 1 (19 de diciembre de 2026)
+Las versiones anteriores están en cabeceras/anteriores/.
+
+| Archivo | Job | Notas |
+|---|---|---|
+| cabeceras/cap-01.png | 41185eb2-dbce-4a38-a6ca-9e201b57d874 | Balón congelado, sombra del balón como agujero de tierra roja, calero en la ventana. |
+| cabeceras/cap-02.png | 6676b894-29e6-4c68-8fb2-75bb2b93d176 | Vaso de leche en el aire, Nora en su ventana. |
+| cabeceras/cap-03.png | 64f9cc6e-83d6-43f1-bbda-587bddb4278e | Ibarra con la mandarina. Banderas de la Comunidad Valenciana: se retoca. |
+| cabeceras/cap-06.png | 24497743-704b-496c-b8c0-d74d70131a9a | Ola congelada, Iván agarrando a Edu, agujero con el desierto. |
+| cabeceras/cap-08.png | fdf71781-39ec-4c5b-bbc1-2bb7ddc67e15 | Edu siguiendo la ronda de Tomás ante el balcón de Pilar. |
+| cabeceras/cap-09.png | 73fc63d3-3791-4e85-bdb7-6378b82962b6 | Edu sujetando a don Nicanor, calero en la farola. |
+| cabeceras/cap-13.png | 30e90513-4469-4f95-a622-c574dbb33fdf | Escalera con la lluvia quieta, destello rojo entre dos gotas. |
+
+## Cabeceras rehechas, lote 2 (19 de diciembre de 2026)
+
+| Archivo | Job | Notas |
+|---|---|---|
+| cabeceras/cap-03.png | a659318d-5f3c-4380-94f4-cfe954e3eb13 | Retoque del lote 1: banderas de España, Andalucía y la Unión Europea. |
+| cabeceras/cap-15.png | 6b870702-c854-4906-ade8-3bbc4effb8dc | Edu y Nora ante el cajón de Ibarra con la libreta y la foto de Marcos; zapatos mojados bajo la puerta. |
+| cabeceras/cap-20.png | f6d5dc12-432a-47a8-a3c2-ad0a9ec88b2f | Autobús en ámbar, cuatro pasajeros de pie sin sombra, Edu juntando las manos de Nora y Bruno. |
+| cabeceras/cap-21.png | acee0a64-c23c-4055-b594-98b0bd83a105 | Bruno con el vídeo del balón fotograma a fotograma: sol rojo y Marcos de perfil. |
+| cabeceras/cap-22.png | bd92fea9-f920-41d6-a65a-ac7219dcb16a | La imagen clave: Vera de fachada en el desierto, mesa para dos y Bruno cenando solo. |
+| cabeceras/cap-29.png | bc9bc740-3f81-4ad9-bd68-0c2a76338bd0 | Tomás con la lupa y los siete mirándole. |
+| cabeceras/cap-30.png | bae7a7d1-ac1e-49da-b1de-72a5920e805d | Balcón de Pilar con geranios blancos y el calero en el tejado. |
+| cabeceras/cap-28.png (v2, pendiente) | d68ddc08-9ee7-4e30-b6df-29f51960be91 | Aurelio con la espalda vacía. Nora salía como una mujer adulta con coleta: se repite con la hoja de Nora (99aa79a2). |
+
+## Retoques (19 de diciembre de 2026)
+
+| Archivo | Job | Notas |
+|---|---|---|
+| cabeceras/cap-04.png | f775883a-076f-4ffe-b605-633fb1e50a06 | Aurelio no proyecta sombra en las baldosas; Edu sin marca. |
+| cabeceras/cap-12.png | 095bc524-fc5b-4da6-8d19-928f6638a7de | Edu con gorro y ceja blanca. Todavía llueve tras la puerta de cristal (pendiente). |
+| cabeceras/cap-27.png | ffe1198e-965e-4e27-834f-f1633da13b28 | Sótano sin la máquina, silla bajo el trozo de campana. |
+| cabeceras/cap-28.png | 99aa79a2-558f-4b79-972f-01d6a809bf55 | Nora corregida (12 años, flequillo, pelo liso). Sustituye a d68ddc08. |
+
+## Retoques de continuidad (lote final)
+Quitar lluvia, gorro y ceja solo en el tercio exterior, sin auricular ni pulsera. Modelo gpt_image_2_6, 2k.
+- cap-10 ebd0bc49-75d9-43d2-bdbd-f6727f572a7f
+- cap-12 b223beff-90c1-42e4-8a1b-128265e81dfa
+- cap-14 fb74dbf9-5d2c-4fdc-8ef6-4e42d9ca5b57
+- cap-16 d635ad8c-e805-41a4-a1ae-5be7ecdad0a7
+- cap-17 08c1cffe-535d-4afb-83de-c021cd9a4dd1
+- cap-18 eefd79ef-be46-4e28-a8d3-f84f9445df24
+- cap-24 cdb9435e-1f31-464a-82e3-1fbdbf75723b
+- cap-25 b66644fe-1b9a-4b2d-bc97-d8ee110b4d57
