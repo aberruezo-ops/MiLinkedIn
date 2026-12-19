@@ -212,3 +212,8 @@ Referencia: portada v10b (e954a1a2). Solo se corrige la anatomía de la mano que
 - v11c ff741ba0-c136-4b94-bcf0-7e42aed0632b (brazo extendido)
 
 Decision del autor: la portada oficial pasa a ser v11b (reloj contra el estomago). v11a y v11c quedan como alternativas.
+
+## Retoques 23 y 26
+- cap-23 94118676-2b05-4350-8dc1-8ac9f06056e6 (sin mechón blanco)
+- cap-26 32103a25-3bec-4495-8c80-86a0bb198c47 (sin mechón, Bruno con pastillas de glucosa y sensor, sin inhalador)
+- 487044a7-6b28-481c-a8a6-45956fd822d4: generación enviada por error (descartada, 2 créditos perdidos)
