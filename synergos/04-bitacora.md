@@ -370,3 +370,7 @@ Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11
 ## 19 dic 2026
 
 Parte de la mañana (sábado, solo parte 1). Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 26 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir.
+
+## 20 dic 2026
+
+Parte de la mañana (domingo, solo parte 1). Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 27 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir.
