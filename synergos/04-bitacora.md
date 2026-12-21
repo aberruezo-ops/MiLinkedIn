@@ -374,3 +374,7 @@ Parte de la mañana (sábado, solo parte 1). Publora sin cambios: 4 usados de 15
 ## 20 dic 2026
 
 Parte de la mañana (domingo, solo parte 1). Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 27 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir.
+
+## 21 dic 2026
+
+Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 28 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait: ninguna publicación en las últimas 24 horas; la comprobación con "week" devuelve 8, así que la búsqueda por página funciona (lo más reciente: Indra Defence y Rheinmetall MAN Military Vehicles, hace 2 días; sin encaje con Synergós, A10). Comentarios de las 7:50: propuestos Toni García Micó, Julio Cotroneo Diez y David GUT, a la espera de decisión.
