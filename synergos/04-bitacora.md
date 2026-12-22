@@ -386,3 +386,5 @@ Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11
 Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 29 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait (24 h): Minsait sobre web agéntica y experiencias digitales; Indra Group sobre una profesional de Defensa (vídeo de empleo) y la renovación del reconocimiento CMMI. Ninguna encaja con Synergós.
 
 22 dic, 7:50. Comentarios propuestos: María José Echeverri (recomendado), Ricardo Tayar López y Javier Martínez Aldanondo. Sin confirmar nada de momento; no se registra.
+
+22 dic, 10:30. Publicados por Publora, a su orden, los tres comentarios de las 7:50 (variante a, todos) con sus reacciones, sin errores. Cupo del día en Publora: 3 de 5 comentarios y 3 de 5 reacciones.
