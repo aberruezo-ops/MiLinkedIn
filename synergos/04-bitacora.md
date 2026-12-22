@@ -380,3 +380,9 @@ Parte de la mañana (domingo, solo parte 1). Publora sin cambios: 4 usados de 15
 Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 28 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait: ninguna publicación en las últimas 24 horas; la comprobación con "week" devuelve 8, así que la búsqueda por página funciona (lo más reciente: Indra Defence y Rheinmetall MAN Military Vehicles, hace 2 días; sin encaje con Synergós, A10). Comentarios de las 7:50: propuestos Toni García Micó, Julio Cotroneo Diez y David GUT, a la espera de decisión.
 
 21 dic, 10:30. Publicados por Publora, a su orden ("Publica"), los tres comentarios de las 7:50 (variante a) con sus reacciones, sin errores. Cupo del día en Publora: 3 de 5 comentarios y 3 de 5 reacciones.
+
+## 22 dic 2026
+
+Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 29 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait (24 h): Minsait sobre web agéntica y experiencias digitales; Indra Group sobre una profesional de Defensa (vídeo de empleo) y la renovación del reconocimiento CMMI. Ninguna encaja con Synergós.
+
+22 dic, 7:50. Comentarios propuestos: María José Echeverri (recomendado), Ricardo Tayar López y Javier Martínez Aldanondo. Sin confirmar nada de momento; no se registra.
