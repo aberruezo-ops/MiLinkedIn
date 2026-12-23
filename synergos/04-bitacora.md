@@ -388,3 +388,9 @@ Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11
 22 dic, 7:50. Comentarios propuestos: María José Echeverri (recomendado), Ricardo Tayar López y Javier Martínez Aldanondo. Sin confirmar nada de momento; no se registra.
 
 22 dic, 10:30. Publicados por Publora, a su orden, los tres comentarios de las 7:50 (variante a, todos) con sus reacciones, sin errores. Cupo del día en Publora: 3 de 5 comentarios y 3 de 5 reacciones.
+
+## 23 dic 2026
+
+Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 30 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait (24 h): Minsait propone empezar a usar IA en una tarea concreta al implantar SAP; Indra Defence busca talento en Safety Engineering (oferta); Indra Group, capítulo de "Café con…" sobre generaciones en Defensa. La de Minsait es la única afín al método (empezar por una tarea concreta); regla A10, sin comentar en nombre de Synergós.
+
+23 dic, 7:50. Comentarios propuestos: Luis Javier Suárez Orvañanos (recomendado), Antonio C. Montes e Ismael Triana Artola. Sin confirmar nada de momento; no se registra.
