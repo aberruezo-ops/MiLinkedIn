@@ -402,3 +402,5 @@ Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11
 24 dic, 7:50. Comentarios propuestos: Iván Díaz González (recomendado), Francisco Velásquez y Julia Díaz. Sin confirmar nada de momento; no se registra.
 
 24 dic, 10:30. Publicados por Publora, a su orden ("Publica tu"), los tres comentarios de las 7:50 (variante a) con sus reacciones, sin errores. Cupo del día en Publora: 3 de 5 comentarios y 3 de 5 reacciones.
+
+24 dic, 17:41. Rutina de métricas de la semana: sin piezas propias, solo se añade la sección en 12-metricas.md; no se lanzan búsquedas de Apify. Sin cambios que proponer, el balance de A24 sigue como se decidió el 17 dic.
