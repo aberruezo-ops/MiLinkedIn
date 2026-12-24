@@ -298,7 +298,7 @@ Una en la farola de la plaza y otra en el cristal de la relojería, pegada por f
 
 *Deja siete.*
 
-En el bar decían que se había muerto y que la nuera no quería contarlo por algo de unos papeles. En la panadería, que era una broma de críos. La funeraria llamó a mi madre para jurarle que ellos no habían sido.
+En el bar decían que se había muerto y que la nuera no quería contarlo por algo de unos papeles. En la panadería, que era una broma de críos, de esas de internet. La funeraria llamó a mi madre para jurarle que ellos no habían sido.
 
 Mi madre arrancó las dos con las uñas. A la mañana siguiente había otras dos iguales, en los mismos sitios, con la misma línea. Las volvió a arrancar. El viernes ya no. Se quedó mirando la de la relojería un rato largo, con las llaves en la mano.
 
@@ -338,17 +338,17 @@ Pasó así toda la tarde, contento, sin arreglar nada.
 
 Cuando salí a bajar el cierre, Dani Roca estaba al otro lado del cristal. Solo, sin Hugo ni Lucas, con el chándal del equipo. Miraba la esquela. Luego miró dentro, a mi abuelo en su banco con la lupa puesta, y se le fue el color. Abrió la boca, y yo pensé: *hoy no, Dani.*
 
-«Yo no he dicho nada», dijo muy rápido, mirando al suelo. «Lo que vi. No se lo he dicho a nadie ni se lo voy a decir».
+«Yo no he dicho nada», dijo muy rápido, mirando al suelo. «Lo que vi, no lo he subido ni se lo he contado a nadie. Ni al grupo de clase. Y no lo voy a hacer».
 
 «¿Por qué?».
 
 Se encogió de hombros. Tenía los ojos rojos.
 
-«Tu abuelo me arregló un reloj de mi madre. No me cobró. Me dijo que yo no era bruto, que iba adelantado. Que ya me pondría en hora». Se miró las zapatillas. «Perdón por lo del mote».
+«Tu abuelo me arregló un reloj de mi madre. No me cobró. Me dijo que yo no era bruto, que iba adelantado. Que ya me pondría en hora». Se miró las zapatillas. «Perdón por lo del mote. Me pasé».
 
 «Lo de las lentejas fui yo», dije. «Perdón».
 
-«Ya me lo imaginaba. Desde el partido». Casi sonrió, y se fue antes de que a ninguno de los dos nos diera tiempo a no saber qué hacer con las manos.
+«Ya me lo imaginaba. Desde lo del partido». Casi sonrió, y se fue antes de que a ninguno de los dos nos diera tiempo a no saber qué hacer con las manos.
 
 ---
 
@@ -402,7 +402,7 @@ El domingo subí al banco del cerro. Nora estaba sentada en el respaldo, con la 
 
 Esperé.
 
-«Lo oigo desde los diez años. Un viento seco que no mueve nada. Por eso los cascos. Hace dos años que no duermo una noche entera». Se tiró de las mangas hasta cubrirse las manos. «Tenía dos amigos, compañeros de clase en Zaragoza. Una tarde se asustaron mucho, los dos, y yo los oí quedarse sin fondo. Sentados en el patio, y de lado casi no se les veía. Una mañana sus sitios estaban ocupados por otros y nadie preguntó. Nadie se acuerda más que yo».
+«Lo oigo desde los diez años. Un viento seco que no mueve nada. Por eso los cascos. Hace dos años que no duermo una noche entera». Se tiró de las mangas hasta cubrirse las manos. «Tenía dos amigos, compañeros de clase en Zaragoza. Una tarde se asustaron mucho, los dos, y yo los oí quedarse sin fondo. Sentados en el patio, y de lado casi no se les veía. Una mañana sus sitios estaban ocupados por otros y nadie preguntó. Ni estaban ya en el grupo de clase. Nadie se acuerda más que yo».
 
 «Nora...».
 
@@ -472,7 +472,7 @@ Era un dictáfono. De los antiguos, de casete pequeño, con el cristal ahumado y
 
 Bruno lo miró un rato sin tocarlo.
 
-«Esto no se ha mojado aquí», dijo. «Esto viene mojado de otro sitio».
+«Esto no se ha mojado aquí», dijo. «Esto viene mojado de otro sitio, literal».
 
 Lo abrió con un destornillador de los de gafas, lo secó con el secador de mi madre, le cambió las pilas por las del mando de la tele y le dio a una tecla. El casete giró.
 
@@ -540,7 +540,7 @@ Se me paró algo por dentro. Remedios me miró a mí y luego a él, y se hizo la
 
 «Sí».
 
-«Pues este verano te enseño. Que nadas con miedo, y eso se quita». Bajó la voz. «Oye, y lo de aquel día no fue casualidad. A mí también se me para el mar a veces, en la calma chicha, cuando no se mueve ni una gaviota. Por eso te vi». Se besó la medalla, arrancó, y desde la esquina levantó dos dedos.
+«Pues este verano te enseño. Eso del miedo se quita, ya verás». Bajó la voz. «Oye, y lo de aquel día no fue casualidad. A mí también se me para el mar a veces, en la calma chicha, cuando no se mueve ni una gaviota. Por eso te vi». Se besó la medalla, arrancó, y desde la esquina levantó dos dedos.
 
 No bajé la vista. Lo seguí con los ojos hasta que dobló, y no me importó quién me viera.
 

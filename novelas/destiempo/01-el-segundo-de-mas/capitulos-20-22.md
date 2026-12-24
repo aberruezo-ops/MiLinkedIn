@@ -8,15 +8,15 @@ Esa tarde, en la puerta del instituto, una señora con un carrito de la compra y
 
 Cada día alguien distinto. Y a ninguno le vi nunca la espalda.
 
-«Me sigue gente», le escribí a Nora. «Gente normal. Pero rara».
+«Me sigue gente», le escribí a Nora. «Gente normal. Pero van de NPC».
 
-*ya. desde hace semanas. ahora ni disimulan*
+*ya. llevan semanas. ahora ni disimulan*
 
-*te has fijado en que no se dan la vuelta nunca?*
+*te has fijado en que nunca se giran? ni una vez*
 
 Me había fijado. No lo había querido sumar.
 
-*cuando se acercan el viento se me pone a mil. y ellos no suenan, es como si no hubiera nadie dentro. no vayas solo a ningún sitio*
+*cuando se acercan el viento se me pone a mil. y ellos no suenan, como si no hubiera nadie dentro. no vayas solo a ningún sitio, vale?*
 
 El jueves quedamos los tres a la salida. En la verja había dos, uno a cada lado, con los brazos caídos. Bruno los miró y no dijo nada.
 
@@ -34,7 +34,7 @@ En la última fila, pegada a la ventanilla, iba una chica mayor que nosotros, co
 
 Tenía el móvil en la mano, grabando la puerta sin darse cuenta. Nora le puso un dedo encima de la pantalla y se la bajó. Bruno se miró la mano.
 
-«Perdón. Es que si no lo grabo no me creo que esté pasando».
+«Perdón. Es que si no lo grabo, ni yo me creo que esté pasando».
 
 El conductor cerró las puertas. Las volvió a abrir.
 
@@ -150,7 +150,7 @@ Me tenía la cara entre las manos, y las manos estaban heladas y blancas, y le t
 
 La puerta se abrió sin llamar. Era un chaval rapado, con la medalla de la Virgen por fuera de la camiseta, el mismo de las rocas. Me miró a mí, tirado en el suelo, y dijo «acho, cómo ha bajado hoy, como la marea de septiembre. Ya subirá», con la misma cara con que mi abuelo dice que va a llover. Luego dijo «ahí no entra ni mi padre» y se fue a seguir descargando cajas. Me tiré de la manga hasta taparme media cara. No sabía de qué me escondía, y me escondí igual.
 
-«Han venido los cuatro», dijo Bruno, sentado en un cubo, sin color. «Se han quedado delante de la puerta, de cara, con cuarenta tíos descargando cajas al lado. Al rato se han ido hacia atrás, Edu. Todo el paseo hacia atrás, como una peli al revés». Tragó. «Y yo, por mi parte, un segundo estaba en el autobús y al siguiente en un quiosco de helados, cogido de la mano de Nora, que sudaba. Y pensaba que era mía».
+«Han venido los cuatro», dijo Bruno, sentado en un cubo, sin color. «Se han quedado delante de la puerta, de cara, con cuarenta tíos descargando cajas al lado. Al rato se han ido hacia atrás, Edu. Todo el paseo hacia atrás, como un vídeo al revés». Tragó. «Y yo estaba en el autobús y, de repente, en un quiosco de helados, como un glitch, cogido de la mano de Nora, que sudaba. Y pensaba que era mía».
 
 «Era mía», dijo Nora.
 
@@ -192,7 +192,7 @@ Llamaron a la puerta del cuarto. Bruno cerró el armario con el cuerpo, tan ráp
 
 «Para que merendéis». Se le quedaron los ojos en mi ceja un buen rato. «Edu, hijo. ¿Y esa ceja?».
 
-«Es tinte», dijo Bruno, antes de que yo abriera la boca. «Lo llevan todos en los vídeos».
+«Es tinte», dijo Bruno, antes de que yo abriera la boca. «Lo llevan todos en TikTok».
 
 «Pues a ti ni se te ocurra». Y a mí, más suave: «A ti te queda bien. Pareces mayor. Un abuelito interesante».
 
@@ -200,7 +200,7 @@ Se fue.
 
 «"Un abuelito interesante"», dijo Bruno. «Te lo pongo en una camiseta». Se sentó en el suelo con el portátil en las piernas. Le pitó el sensor del brazo. Miró el móvil, se bebió el zumo de la mochila sin apartar los ojos de la pantalla y siguió. Encima del aro de luz había pegado un papel con lo que yo le había contado: *Martes 25. Las cuatro y diecisiete.* Y debajo, con su letra apretada: *¿Qué pasa a esa hora?*
 
-«Llevo tres noches con el vídeo del balón», dijo. «El bueno, el de sesenta fotogramas. El que dijiste que era un montaje». Me miró un segundo. «Perdona, ya sé que no lo era».
+«Llevo tres noches viendo el vídeo del balón», dijo. «El bueno, el de sesenta fotogramas. El que dijiste que estaba editado». Me miró un segundo. «Perdona, ya sé que no lo era».
 
 «Perdonado».
 
@@ -214,11 +214,11 @@ Al principio no vi nada raro. Luego vi las sombras.
 
 En el patio del instituto, a las once de la mañana, las sombras son cortas y se tumban hacia la izquierda. En ese cuadro se tumbaban todas hacia la derecha, largas, de tarde. La de la canasta. La del poste. La mía. Y en lo alto, pegado al borde, había un sol pequeño y rojo, del tamaño de un botón, que no estaba en ningún otro cuadro.
 
-«El sol no puede estar en dos sitios», dijo Bruno. «O miente la sombra o miente el sol. Y dura dieciséis milésimas de segundo. Es lo único de todo el vídeo que no tendría que estar». «Y mira al fondo».
+«El sol no puede estar en dos sitios», dijo Bruno. «O miente la sombra o miente el sol. Y dura dieciséis milésimas de segundo. Es lo único del vídeo que no pinta nada ahí». «Y mira al fondo».
 
 Donde tenía que estar la esquina del gimnasio no había esquina. Había una loma pelada. Y delante de la loma, de pie, un chaval flaco con sudadera, tan de perfil que si hubiera girado un poco más no habría estado. Se le veía el borde de una nariz y un puño apretado dentro de la manga, y en la muñeca, una cosa azul y pequeña.
 
-«No sale en ningún otro cuadro», dijo Bruno. «Lo he mirado en la lista de clase y en las orlas de otros años. Cada vez que lo miro lo veo más flaco».
+«No sale en ningún otro frame», dijo Bruno. «Lo he buscado en la lista de clase, en el grupo y en las orlas de otros años. Cada vez que lo miro lo veo más flaco».
 
 «Es Marcos».
 

@@ -240,11 +240,11 @@ Se acercó demasiado y me habló con una sonrisa.
 
 «No hay truco».
 
-«Anda ya, acho. Ayer en el gimnasio parecías un teletransportador». Me puso una mano en el hombro. Pesaba. «Dime cómo se hace y no se lo digo a nadie».
+«Anda ya, acho. Ayer en el gimnasio parecías un glitch con patas». Me puso una mano en el hombro. Pesaba. «Dime cómo se hace y no se lo digo a nadie».
 
 «No sé de qué hablas».
 
-«Que no te voy a hacer nada, Edu. Es que me flipó».
+«Que no te voy a hacer nada, Edu. Es que fue lo más random que he visto en mi vida».
 
 Lo noté.
 
@@ -510,14 +510,14 @@ Por la mañana pasé por el quiosco de la plaza a por un chicle de fresa, que co
 
 El lunes a las ocho y cuarto, el instituto entero había visto cómo me teletransportaba.
 
-Se notaba antes de cruzar la puerta. Había grupos de chicos agachados sobre un solo móvil, y todos levantaban la cabeza al verme llegar. Una chica de tercero me señaló con la barbilla. Un crío de primero me dijo «¡qué locura, tío!» y salió corriendo.
+Se notaba antes de cruzar la puerta. Había grupos de chicos agachados sobre un solo móvil, y todos levantaban la cabeza al verme llegar. Una chica de tercero me señaló con la barbilla. Un crío de primero me dijo «¡Tío, sales en todos los TikToks!» y salió corriendo.
 
 El vídeo duraba seis segundos y tenía once mil cuatrocientas vistas. A media mañana tenía ochenta mil. Alguien le había puesto música épica y un zoom a mi cara con un círculo rojo. Un streamer de Madrid lo había enseñado en un directo de madrugada y había dicho «esto es fake cien por cien, pero me encanta».
 
 *Chico se teletransporta en clase de EF #glitch #real #nofake.* Mi espalda ocupaba media pantalla. Dani, con el balón. Un fotograma después yo ya no estaba donde estaba, y entre los dos, un mosaico de cuadraditos. Debajo, los comentarios, que me enseñó una chica sin que se lo pidiera, riéndose:
 
-*es CGI jajaja*
-*eso es un fallo de compresión, no flipéis*
+*es CGI jajaja ya ni se esfuerzan*
+*eso es lag de compresión, no os montéis películas*
 *mi primo estudia ahí, es el Moral ese*
 *alguien sabe cómo se llama el chaval?*
 *alguien sabe dónde es esto?? (cuenta nueva, sin foto)*
@@ -556,7 +556,7 @@ En el patio me acorralaron. Eran quince o veinte, con Dani delante, con el móvi
 
 «Moral, tío, ¿eso es verdad?».
 
-«¿Cómo lo has hecho?».
+«¿Cómo lo has hecho? ¿Me lo enseñas para mi story?».
 
 «¿Es un truco de magia? ¿Hay hilos?».
 
@@ -566,7 +566,7 @@ Tenía el reloj en el bolsillo, las palmas sudadas y a Bruno a mi lado, quieto. 
 
 Alguien se rio.
 
-«Lo hizo Bruno», seguí. Me salió la voz muy firme, y me dio asco lo bien que me salió. «Con una aplicación de efectos. Cuesta tres euros. Yo no hice nada: me pidió que me moviera y me dijo que lo iba a editar».
+«Lo hizo Bruno», seguí. Me salió la voz muy firme, y me dio asco lo bien que me salió. «Con una app de efectos. Cuesta tres euros. Yo no hice nada: me pidió que me moviera y me dijo que lo iba a editar».
 
 «¿Es verdad?», le preguntó alguien a Bruno.
 
@@ -578,7 +578,7 @@ Bruno, que tenía un canal con cuarenta y tres suscriptores, que me había dicho
 
 Después sonrió. Le salió una sonrisa enorme, de payaso al que le han dicho que sonría.
 
-«Sí», dijo. «Un montaje. ¿A que quedó de locos?».
+«Sí», dijo. «Un montaje. ¿A que quedó pro?».
 
 Las polillas se deshicieron. Las suyas primero, todas juntas. Luego las de los demás, de una en una, a medida que cada uno decidía que eso era lo que había pasado. La de Lucía fue la última. Se le quedó un momento en el flequillo, con las dos cabezas tirando cada una para un lado, y se borró cuando Lucía se encogió de hombros.
 
@@ -612,7 +612,7 @@ No me miró cuando me senté.
 
 Con el pulgar iba pasando las notificaciones de su canal sin abrirlas. Tenía novecientos suscriptores nuevos desde la noche anterior. Novecientos. Llevaba dos años intentando llegar a cien.
 
-«Y lo peor sabes qué es», dijo, viendo que lo miraba. «Que miro el número y me alegro. Me alegro y me dan ganas de vomitar». Bloqueó el móvil. «Mañana se van a ir todos, cuando vean que no subo nada más. Te miran un día y al siguiente miran a otro».
+«Y lo peor sabes qué es», dijo, viendo que lo miraba. «Que miro el contador de vistas y me alegro. Me alegro y me dan ganas de vomitar». Bloqueó el móvil. «Mañana se me van a ir los seguidores en cuanto vean que no subo nada más. Te miran un día y al siguiente miran a otro».
 
 «Lo siento, Bruno».
 
@@ -698,11 +698,11 @@ El reloj no hizo tic. Me metí en la cama con los pies helados y la sensación d
 **GRUPO DE CLASE «1ºB LOS SUPERVIVIENTES» (31 participantes)**
 **Lunes, 21:47**
 
-**Dani:** jajaja el vídeo del moral qué fuerte
-**Lucía:** pero es falso no?? dijo bruno q era una app
-**Bruno:** era un montaje!! 3 euros el filtro
+**Dani:** jajaja el vídeo del moral ya está en todos los tiktoks
+**Lucía:** pero es falso no?? bruno puso en su story q era una app
+**Bruno:** era un montaje!! literal 3 euros el filtro
 **Dani:** ya clarooo
-**Sergio:** mi hermano dice q en el vídeo sale alguien más
+**Sergio:** mi hermano dice q en el vídeo se ve a alguien más al fondo
 **Lucía:** en serio?? dónde
 **Sergio:** nada, olvídalo
 **Sergio:** *Este mensaje se eliminó*

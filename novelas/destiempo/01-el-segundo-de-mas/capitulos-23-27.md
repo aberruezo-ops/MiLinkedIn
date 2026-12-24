@@ -310,7 +310,7 @@ Mamá
 
 Tío: me alegro de que estés en casa. Ya está, no lo repito.
 Tu abuelo me ha pasado dos rosquillas por la ventana y me ha dicho que cuide de ti. Da cosa, tu abuelo. Buen miedo, eh. Pero miedo.
-Mañana llevo el portátil. No me contestes con un pulgar que te mato.
+Mañana llevo el portátil. No me contestes solo con un pulgar, que te dejo en visto una semana.
 B.
 
 ---
@@ -321,7 +321,7 @@ B.
 
 *(Azul, letra de su padre, debajo:)* Dile a tu madre que vale, pero que el sensor nuevo lo compra ella, que el último me tocó a mí.
 
-*(Rotulador negro, en el margen, letra de Bruno:)* Soy el cartero. No cobro. Le he añadido yo un «gracias» a mi padre, que no ponía nada.
+*(Rotulador negro, en el margen, letra de Bruno:)* Soy el cartero. Cero propinas. Le he añadido yo un «gracias» a mi padre, que no ponía nada.
 
 ---
 
@@ -354,7 +354,7 @@ En la mesa, debajo de la sábana, estaba el aparato: una caja de latón del tama
 
 Bruno le dio vueltas una hora con las manos a la espalda, sin tocarlo. Al final acercó la linterna del móvil al cristal. La luz entró por un lado y salió por tres, partida.
 
-«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». «Acho, tu padre estaba fatal. En el buen sentido».
+«Esto no es vidrio», dijo. «Es yeso. Cristal de yeso, como los de la geoda». «Tu padre estaba fatal, tío. Flipas. En el buen sentido».
 
 Nora se había sentado en el suelo, con la espalda contra la pata de la mesa y los cascos puestos. «Aquí no se oye nada», dijo. «Desde los diez años no entraba en un sitio tan callado». Se los quitó y me dio una página arrancada de su libreta, con su letra pequeña de lápiz:
 
@@ -380,19 +380,19 @@ Entró en la pescadería con la caja. Me hormigueaba el brazo, justo donde me ha
 
 Mi abuelo no me contó nada, ni ese día ni los siguientes: cada vez que le miraba, se ponía a toser o a buscar las gafas.
 
-El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza, que me iba a traer en el portátil los horarios de la doctora. La torre dio las doce, y después sonó una más, grave, que subía de debajo del cerro. La trece. La gente de la fuente ni levantó la cabeza. Solo la chica de la trenza, sentada en el escalón del mercado, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
+El viernes, a medianoche, con mi madre de guardia y el castigo roto por primera vez, esperé a Bruno en la plaza, que me iba a traer en el portátil los horarios de la doctora. La torre dio las doce, y después sonó una más, grave, que subía de debajo del cerro. La trece. La gente de la fuente ni levantó la cabeza del móvil. Solo la chica de la trenza, sentada en el escalón del mercado, la apuntó en su libreta, y luego me miró a mí, que también la había contado.
 
 «Tú también la oyes», dijo.
 
 «¿Quién eres?».
 
-«Lía. De Antas». Pasó una página, llena de horas con los segundos. «Llevo dos años apuntándolas. Esta ha llegado cuatro segundos tarde. Desde octubre llegan todas tarde». Cerró la libreta y se colgó la mochila. «Desde que tú estás».
+«Lía. De Antas». Pasó una página, llena de horas con los segundos. «Llevo dos años apuntándolas. Esta ha llegado con lag, cuatro segundos tarde. Desde octubre llegan todas tarde». Cerró la libreta y se colgó la mochila. «Desde que tú estás».
 
 Se fue antes de que Bruno doblara la esquina. Me vibró el móvil:
 
-*el viento ha subido a las doce y ha vuelto a bajar. ha sonado algo verdad?*
+*el viento ha subido a las doce y ha vuelto a bajar. a mí literal nada. te ha sonado algo a ti?*
 
-El sábado por la mañana, Nora me había escrito: *hoy el viento viene de tu calle. no salgas sin mí*. Salí igual. El del mono de invernadero me esperaba en el portal. Me cogió del brazo, por encima del codo, y apretó hasta que me dolió el hueso. Olía a tierra roja y a abono. Había sol bajo y larguísimo: el buzón, el contenedor y yo teníamos cada uno su sombra tendida por la acera. Él no. Tenía los pies en el suelo y nada detrás.
+El sábado por la mañana, Nora me había escrito: *hoy el viento viene de tu calle. no salgas sin mí, en serio. avísame cuando lo leas*. Salí igual. El del mono de invernadero me esperaba en el portal. Me cogió del brazo, por encima del codo, y apretó hasta que me dolió el hueso. Olía a tierra roja y a abono. Había sol bajo y larguísimo: el buzón, el contenedor y yo teníamos cada uno su sombra tendida por la acera. Él no. Tenía los pies en el suelo y nada detrás.
 
 Hablaba mirando un punto encima de mi cabeza, con la voz plana de un recado repetido sin entenderlo:
 
@@ -430,13 +430,13 @@ La doctora Ibarra salía los martes a las tres y diez y nadie sabía adónde. Br
 
 Era martes 25. A las cuatro y diecisiete tenía una cita con alguien a quien no había visto nunca de frente, y prefería llegar sabiendo algo. Mi madre estaba de guardia. Antes de salir le mandé la letra que le había prometido, P, de puerta, y apagué el móvil.
 
-Seguirla a pie era una tontería, así que esperamos en un banco frente al aparcamiento de profesores, Bruno con el móvil en alto grabándolo todo y Nora con los cascos puestos. A las tres y diez el utilitario blanco de la doctora, con su abollón en la puerta, salió marcha atrás.
+Seguirla a pie era una tontería, así que esperamos en un banco frente al aparcamiento de profesores, Bruno con el móvil en alto grabándolo todo, como en un directo, y Nora con los cascos puestos. A las tres y diez el utilitario blanco de la doctora, con su abollón en la puerta, salió marcha atrás.
 
 En la verja del aparcamiento, con las plumas de cal sin una mota de polvo, estaba el pájaro. Cuando el coche arrancó, echó a volar detrás, bajo, sin ruido, por encima de los coches. Se le veía de lejos, un trozo de pared blanca cruzando el aire.
 
 «Va detrás de ella», dije.
 
-«¿Quién?». Bruno miró a todas partes. «Yo no veo nada». Apuntó el móvil al cielo. «Tú señalas, yo grabo».
+«¿Quién?». Bruno miró a todas partes. «Yo no veo nada». Apuntó el móvil al cielo. «Vaya directo más soso. Tú señalas, yo grabo».
 
 Nora se había subido los cascos a la frente. «Yo no lo veo, pero lo oigo», dijo. «El viento va detrás de él, como un perro».
 
@@ -462,7 +462,7 @@ Dentro hacía fresco y olía a cal húmeda. Un zaguán de baldosas hidráulicas,
 
 Al fondo, una puerta de hierro con diez teclas de metal atornilladas al lado, sin un cable. De las de toda la vida.
 
-«No, no, no», dijo Bruno, agachándose con el portátil. «Esto no está conectado a nada. No hay nada que hackear. Solo adivinar».
+«No, no, no», dijo Bruno, agachándose con el portátil. «Esto no tiene ni wifi. No hay nada que hackear. Solo adivinar».
 
 Me acerqué. Ocho teclas brillaban, limpias. Dos estaban mates de dedos, el uno y el cinco, y el uno más gastado. Cuatro cifras, tres unos y un cinco: cuatro combinaciones.
 
@@ -474,7 +474,7 @@ El teclado se quedó pensando un segundo larguísimo. La puerta hizo clac.
 
 Bruno me miró con la boca abierta.
 
-«¿Cómo...?».
+«¿Cómo...? ¿A la primera?».
 
 «Luego».
 
@@ -590,7 +590,7 @@ Arriba, la puerta de chapa. Pasos en los escalones de hierro. No corrían.
 
 «Les escribí mientras bajabais», dijo la doctora, muy deprisa. «Les pedí media hora. Os dije que no había avisado, y os mentí».
 
-«Pues se la han saltado», dijo Bruno.
+«Pues han pasado de la media hora», dijo Bruno.
 
 Ya estaba en pie. No la había visto moverse. «Al reloj grande. Todos. Ya».
 

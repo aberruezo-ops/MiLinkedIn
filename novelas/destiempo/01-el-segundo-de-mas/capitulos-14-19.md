@@ -43,7 +43,7 @@ Me bajó el gorro otra vez hasta las cejas, un poco torcido, y se le quedó la m
 
 Se quedó mirándome entre el orgullo y el susto. Creo que nunca me había oído razonar como alguien a quien le pasan cosas.
 
-Me calé el gorro y fui. En el grupo, Bruno había escrito *suerte con la psico*. Debajo, Nora: *no le cuentes nada*. Y Bruno otra vez: *eso no hace falta decírselo. no contar nada es su personalidad*.
+Me calé el gorro y fui. En el grupo, Bruno había escrito *suerte con la psico*. Debajo, Nora: *no le cuentes nada*. Y Bruno otra vez: *eso no hace falta decírselo. no contar nada es su marca personal*.
 
 ---
 
@@ -357,9 +357,9 @@ El autobús salió a las ocho y media. Tres clases de primero, la tutora, Salced
 
 Me sonrió. Yo me fui al fondo.
 
-Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz. Bruno con los de Tecnología, que llevaban un dron en una caja y le habían guardado sitio para que lo viera, girándose cada dos minutos a hacerme muecas por encima del respaldo hasta que Salcedo le pitó. Lucía y sus amigas grabándose un baile en el pasillo. Y Nora, sola, junto a la ventanilla, con el asiento de al lado guardado con la mochila.
+Dani y los suyos en la última fila, ocupando cinco asientos para tres, con un altavoz. Bruno con los de Tecnología, que llevaban un dron en una caja y le habían guardado sitio para que lo viera, girándose cada dos minutos a hacerme muecas por encima del respaldo hasta que Salcedo le pitó. Lucía y sus amigas grabándose un TikTok en el pasillo. Y Nora, sola, junto a la ventanilla, con el asiento de al lado guardado con la mochila.
 
-Cuando llegué a su fila, quitó la mochila. Llevábamos sin hablar desde el patio del jueves, ni siquiera en el grupo, donde Bruno se había pasado la noche preguntando *q os pasa* y *hola??* y al final *vale, me hablo yo solo*. A la altura de Cuevas me pasó una galleta, y así hicimos los cuarenta minutos de carretera, entre invernaderos y montes pelados del color del cartón. Con Nora eso era casi una conversación.
+Cuando llegué a su fila, quitó la mochila. Llevábamos sin hablar desde el patio del jueves, ni siquiera en el grupo, donde Bruno se había pasado la noche preguntando *q os pasa* y *hola??*, *ya me habéis dejado en visto los dos* y al final *vale, me hablo yo solo*. A la altura de Cuevas me pasó una galleta, y así hicimos los cuarenta minutos de carretera, entre invernaderos y montes pelados del color del cartón. Con Nora eso era casi una conversación.
 
 En la última fila, Dani ponía reguetón, Salcedo pitaba, Dani lo bajaba y lo volvía a subir. Así todo el viaje.
 
@@ -419,7 +419,7 @@ La luz entraba por un lado y salía por todos.
 
 Me dio un escalofrío.
 
-Nos dejó asomarnos de dos en dos, unos segundos cada uno. Bruno y un chaval de Tecnología. Lucía y una amiga, que se olvidó de grabar. Dani y Hugo, que se quedaron muy callados. Y luego Nora y yo.
+Nos dejó asomarnos de dos en dos, unos segundos cada uno. Bruno y un chaval de Tecnología. Lucía y una amiga, que se olvidó de grabar, cosa que en ella no pasa nunca. Dani y Hugo, que se quedaron muy callados. Y luego Nora y yo.
 
 Al principio solo vi cristales y mi cara repetida veinte veces, deformada en las superficies. Luego la luz pequeña de la guía se movió, y vi las sombras.
 
@@ -535,7 +535,7 @@ Esa misma tarde, a la salida, Bruno se había quedado atrás recogiendo el dron 
 
 «Déjame pasar, Dani».
 
-«Enséñanos el truco. El de desaparecer». Se rio alto, para los de detrás. «Aunque eso os viene de familia, ¿no? Tu padre también lo hacía de lujo. Y de la manita».
+«Enséñanos el truco. El de desaparecer, que lo grabo y lo subo». Se rio alto, para los de detrás. «Aunque eso os viene de familia, ¿no? Tu padre también lo hacía de lujo. Y de la manita».
 
 Hugo hizo el gesto. Lleva tres años haciendo el mismo gesto, y sigue esperando que tenga gracia.
 
@@ -575,7 +575,7 @@ Abrí. Bruno entró, echó el pestillo él mismo y se quedó mirándome, resopla
 
 «Fue un reflejo», dije, por costumbre.
 
-«¡NO ME DIGAS REFLEJO!». Le salió un gallo. Bajó la voz. «Me dijiste que el vídeo estaba mal comprimido. Yo edito vídeo, Edu. Me estuve tres noches mirando esos cuarenta fotogramas, pensando que el tonto era yo. Y lo de esta mañana en la mina. Yo no miraba la geoda. Te miraba a ti. Latía cuando tú respirabas».
+«¡NO ME DIGAS REFLEJO!». Le salió un gallo. Bajó la voz. «Me dijiste que el vídeo tenía un glitch de compresión. Yo edito vídeo, Edu. Me estuve tres noches mirando en bucle esos cuarenta fotogramas, pensando que el tonto era yo. Y lo de esta mañana en la mina. Yo no miraba la geoda. Te miraba a ti. Latía cuando tú respirabas».
 
 «No eres tonto».
 
@@ -599,11 +599,11 @@ Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
 «No lo paro. Se para solo. Y luego me faltan unos minutos que no sé dónde he pasado».
 
-«Mi mejor amigo para el tiempo y pierde minutos por el camino, una orientadora lo tiene apuntado en una libreta con las horas de un pájaro, su padre está atrapado no se sabe dónde, y a mí me lo cuenta el último».
+«Mi mejor amigo para el tiempo y pierde minutos por el camino, una orientadora lo tiene apuntado en una libreta con las horas de un pájaro, su padre está atrapado no se sabe dónde, y yo me entero el último, como el NPC del grupo».
 
 «El segundo. La primera fue Nora».
 
-«¿Nora lo sabe todo? ¿Desde antes de las lentejas?». Se quedó con la boca abierta. «¿Una que conoces de hace tres semanas? ¿Y en el grupo hacíais como que nada?».
+«¿Nora lo sabe todo? ¿Desde antes de las lentejas?». Se quedó con la boca abierta. «¿Una que conoces de hace tres semanas? ¿Y en el grupo de clase os poníais stickers como si nada?».
 
 «Es que ella no se iba a reír».
 
@@ -611,11 +611,11 @@ Bruno escuchó sin interrumpir, que en él es más raro que parar el tiempo.
 
 «Perdón. De verdad».
 
-«Que vale, pesado». Me dio un puñetazo flojo en el hombro. Luego otro, menos flojo. «Ese por la mitad que no me contabas».
+«Que vale, pesado. Estás perdonado, pero me debes un directo entero de explicaciones». Me dio un puñetazo flojo en el hombro. Luego otro, menos flojo. «Ese por la mitad que no me contabas».
 
 Me reí. Me dolía el labio.
 
-«Dani también lo ha visto», dijo. «Estaba más cerca que yo. Hugo ha preguntado "¿dónde se ha metido?" y Dani le ha dicho "se ha ido corriendo, imbécil, ¿no lo has visto?". Ha mentido por ti. No sé por qué».
+«Dani también lo ha visto», dijo. «Estaba más cerca que yo. Hugo ha preguntado "¿dónde se ha metido?" y Dani le ha dicho "se ha ido corriendo, imbécil, ¿no lo has visto?". Ha mentido por ti. Plot twist, y no sé por qué».
 
 Lo dejé en un rincón de la cabeza, para más tarde.
 
@@ -635,7 +635,7 @@ Abrí el reloj. Seguía parado en la hora de siempre. Pero en el cristal había 
 
 ---
 
-«Vente a cenar», dijo Bruno. «Los viernes mi madre hace croquetas. Y así me traes la libreta roja y las fotos».
+«Vente a cenar», dijo Bruno. «Los viernes mi madre hace croquetas, y no te las voy a subir a stories, tranqui. Y así me traes la libreta roja y las fotos».
 
 Bruno vive en un tercero sin ascensor de la calle del Mar. La cocina es pequeña, con una mesa pegada a la pared y una nevera forrada de pósits amarillos. Me puse a leerlos sin querer, como leo las matrículas. *Recibo del agua: pagado. Sin firma.* *Viernes: el niño cena con un amigo.* *Quien gaste el último huevo, que compre.* Dos letras distintas, ninguna contestando a la otra.
 

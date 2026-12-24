@@ -49,11 +49,11 @@ En la verja, Fermín, el conserje, abría la cancela con el manojo de llaves de 
 
 Dani me alcanzó en el pasillo de primero, al lado de las taquillas, con dos de su equipo, los tres oliendo a desodorante de bote.
 
-«Eh, Moral. Dicen que hoy vas al loquero».
+«Eh, Moral. Ya lo sabe todo el grupo de clase: hoy vas al loquero».
 
 No contesté. Saqué una matrícula de la cabeza, la del coche de la directora, 0408 HJT. Cero más cuatro más cero más ocho, doce: múltiplo de cuatro. Cuatrocientos ocho más ochocientos cuatro, mil doscientos doce. Más dos mil ciento veintiuno, tres mil trescientos treinta y tres: capicúa. HJT: *Hoy Jueves Tranquilo*. Era martes. Daba igual.
 
-«Que es broma, tío, no te rayes». Me pasó un brazo por los hombros. «Con un padre así, yo también iría, literal. ¿Te va a preguntar si te gustan los tíos? Porque eso se hereda, ¿eh? Lo dice mi padre».
+«Que es broma, tío, no te lo tomes a pecho». Me pasó un brazo por los hombros. «Con un padre así, yo también iría, literal. ¿Te va a preguntar si te gustan los tíos? Porque eso se hereda, ¿eh? Lo dice mi padre».
 
 Los otros dos se rieron. Me ardió la cara. Miré al suelo, como si el suelo pudiera taparme. Me quité su brazo de encima y seguí andando. Detrás oí la palabra de siempre, la que no pienso escribir, una risa y una puerta. A la hora de comer ya no se acordaría nadie. A mí se me iba a quedar hasta la noche.
 
@@ -245,13 +245,13 @@ Me senté a su lado. Él se movió dos dedos hacia la izquierda, que en idioma B
 
 «Lo del vídeo», dije. «Gracias por decir que era un montaje».
 
-«Ya. Desde entonces me llaman mentiroso en los comentarios». Por fin me miró, con la cara de cuando juega online y le matan con trampas. «Pero lo que me raya no es eso, tío. Es que tú sabes lo que pasó y yo sé lo que pasó, y tú me miras a la cara y me dices que no pasó nada. Como si fuera tonto».
+«Ya. Desde entonces me llaman mentiroso en los comentarios y dos de clase me han dejado de seguir». Por fin me miró, con la cara de cuando juega online y le matan con trampas. «Pero lo que me raya no es eso, tío. Es que tú sabes lo que pasó y yo sé lo que pasó, y tú me miras a la cara y me dices que no pasó nada. Como si fuera un NPC».
 
 Pensé en contarle lo del pájaro. Bruno habría hecho una gráfica.
 
 «No puedo, Bruno».
 
-«Vale». Se puso el otro casco. «Pues cuando puedas, me escribes».
+«Vale». Se puso el otro casco. «Pues cuando puedas, me escribes. Y no me dejes en visto».
 
 En lo alto de la canasta no había ningún pájaro. Lo comprobé dos veces.
 
@@ -295,7 +295,7 @@ No hubo más preguntas, y se me aflojaron los hombros sin que me diera cuenta.
 
 «¿A la qué?».
 
-«Una cueva de cristales, en una mina, aquí al lado». Se encogió de hombros demasiado deprisa. «Nada. Dicen que pasan cosas raras. Era por preguntar».
+«Una cueva de cristales, en una mina, aquí al lado». Se encogió de hombros demasiado deprisa. «Nada. Dicen que pasan cosas raras, en plan leyendas. Era por preguntar».
 
 Nadie pregunta eso por preguntar. Pero yo tenía algo más urgente.
 
@@ -411,7 +411,7 @@ Se me enfriaron las manos. La bola quedó colgada sobre las cabezas. Fui hasta e
 
 La bola estaba dentro, sin haber rozado el borde.
 
-«¡TOMA!», gritó Hugo, que era de los de Dani y se le olvidó. «¡El Moral, sin mirar!».
+«¡TOMA!», gritó Hugo, que era de los de Dani y se le olvidó. «¡El Moral, sin mirar! ¡Eso es un clip!».
 
 Alguien aplaudió. La profesora dijo «Eduardo, haz el favor», pero se le escapaba la risa. Y yo me reí de verdad, con la mano en la boca, con un ataque de los que suben por la tripa, mientras detrás Nora decía entre dientes: «Para».
 
@@ -423,7 +423,7 @@ Nora me esperaba en la puerta del baño, y me llevó a la valla de los chicles. 
 
 «Delante de la gente no, Edu». Me cogió la muñeca. «La gente mira. Y luego alguien apunta lo que ha mirado».
 
-«Ha sido increíble».
+«Ha sido épico».
 
 «Ya lo sé. Lo he visto». Se tocó los cascos. «Contigo todo se calla, ya te lo dije. Lo que no sé es qué hay cuando se calla. Por eso no me hace gracia».
 
@@ -679,7 +679,7 @@ El ruido volvió. La bandeja de Dani dio media vuelta en el aire y le cayó ente
 
 Hubo un segundo de silencio del normal.
 
-Se rio todo el comedor, no una mesa sola. Hugo el primero, que era de los suyos. Lucía, doblada. Alguien gritó «¡el Roca se ha meado lentejas!», y ya no hubo manera de parar. Dani miraba a todas partes buscando a quién pegar, y no había nadie, porque yo estaba en la otra punta, en la mesa del fondo, comiéndome las lentejas con el gorro puesto. Era la primera vez en cuatro años que toda mi clase se reía junta y no era de mí.
+Se rio todo el comedor, no una mesa sola. Hugo el primero, que era de los suyos. Lucía, doblada. Alguien gritó «¡el Roca se ha meado lentejas! ¡Subidlo!», y ya no hubo manera de parar. Dani miraba a todas partes buscando a quién pegar, y no había nadie, porque yo estaba en la otra punta, en la mesa del fondo, comiéndome las lentejas con el gorro puesto. Era la primera vez en cuatro años que toda mi clase se reía junta y no era de mí.
 
 Bueno, toda no. En la mesa de los de Tecnología, Bruno no se reía: tenía el tenedor en el aire y me miraba a mí. Bajé la vista a mi plato antes de que me pillara mirándole.
 
@@ -703,7 +703,7 @@ No era una pregunta. Tenía la mentira de siempre a mano, «se le ha resbalado»
 
 Bruno soltó el aire por la nariz.
 
-«No sé cómo. Estabas en la otra punta y no te has levantado. Y no me lo cuentes, ¿eh? Hoy no. No me lo voy a creer hasta que lo vea con mis ojos y a sesenta fotogramas». Se miró los zapatos. «Pero eras el único del comedor que no miraba a Dani. Nadie se come las lentejas tan tranquilo mientras se ríe todo el mundo. Solo el que ya sabía que iba a pasar».
+«No sé cómo. Estabas en la otra punta y no te has levantado. Ha sido como un glitch. Y no me lo cuentes, ¿eh? Hoy no. No me lo voy a creer hasta que lo vea con mis ojos y a sesenta fotogramas». Se miró los zapatos. «Pero eras el único del comedor que no miraba a Dani. Nadie se come las lentejas tan tranquilo mientras se ríe todo el mundo. Solo el que ya sabía que iba a pasar».
 
 «Lo que decía de mi padre...».
 
@@ -723,7 +723,7 @@ No se levantó. Eso fue todo, y me bastó para quedarme yo.
 
 Una sombra se nos puso delante. Nora, con los cascos al cuello y la mochila colgando de un hombro.
 
-«Delante de todo el comedor», me dijo.
+«Delante de todo el comedor y con medio instituto grabando», me dijo.
 
 «Te dije vale».
 
@@ -755,7 +755,7 @@ Mi padre había tenido un taller en el patio de abajo, junto a la relojería, un
 
 A las dos y cuarenta y siete de la madrugada, en el grupo, Bruno ponía *En línea*. Le escribí aparte, a él solo: *perdona*. Me quedé mirando la palabra con el pulgar encima de enviar, y le di.
 
-Contestó en cuatro segundos. *leído. sigo enfadado. duérmete.* Y luego otro: *contigo.*
+Contestó en cuatro segundos. *visto. sigo enfadado. duérmete.* Y luego otro: *contigo.*
 
 No me dormí. Me levanté. Si mi padre había dejado algo en alguna parte, estaba detrás de una puerta a la que yo no me había atrevido a llamar.
 
