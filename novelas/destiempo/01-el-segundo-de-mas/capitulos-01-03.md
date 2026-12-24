@@ -7,7 +7,7 @@
 ## PRÓLOGO
 ### El peldaño trece
 
-Mi escalera tiene doce escalones entre cada piso. Los he contado desde que sé contar, y salen doce. Siempre doce.
+Mi escalera tiene doce escalones entre cada piso. Los he contado desde que sé contar y salen doce. Siempre doce, sin bugs.
 
 Una vez salieron trece.
 
@@ -44,7 +44,7 @@ En Educación Física hay dos clases de personas: las que quieren que las elijan
 
 Aquel jueves de octubre jugábamos a balón prisionero, un deporte inventado por alguien que odiaba a los niños. Las reglas son sencillas: dos equipos, un balón que dicen que es de espuma pero que tiene la dureza de una piedra con ambiciones, y la obligación de darle al contrario en cualquier parte del cuerpo. La cabeza no vale. En teoría.
 
-Antes de que llegara el profesor, Lucía y dos de su grupo grababan un baile en la esquina de las colchonetas, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos hasta que salía perfecto o hasta que una se reía. Los de fútbol se pasaban un balón con el empeine, contando en voz alta. En el altavoz de alguien sonaba un reguetón que en octubre ya nadie soportaba y todos cantaban.
+Antes de que llegara el profesor, Lucía y dos de su grupo grababan un trend de TikTok en la esquina de las colchonetas, con el móvil apoyado en una zapatilla, repitiendo los mismos ocho segundos hasta que salía perfecto o hasta que una se reía. Los de fútbol se pasaban un balón con el empeine, contando en voz alta. En el altavoz de alguien sonaba un reguetón que en octubre ya nadie soportaba y todos cantaban.
 
 Y en el grupo de clase, que vibraba en treinta bolsillos, alguien había abierto una encuesta: *¿a quién va a reventar hoy Dani?* Cuatro nombres. El mío iba ganando, con dieciocho votos. Yo no había votado. Lo había visto, que es peor.
 
@@ -104,9 +104,11 @@ Silencio.
 
 Después, lo contrario del silencio: todos hablando al mismo tiempo.
 
-«¡Tío! ¿Cómo ha hecho eso?».
+«¡Bro! ¿Eso qué ha sido?».
 
 «¡Estaba ahí y de repente estaba ahí!».
+
+«¡Se ha teletransportado, literal!».
 
 «¡Se ha movido raro, en plan vídeo con lag!».
 
@@ -136,7 +138,7 @@ En el vestuario me miré en el espejo de los lavabos. Un chico flaco, más bajo 
 
 «Me he apartado, Bruno».
 
-«Eso no es apartarse, tío. Eso es un glitch de los gordos».
+«Eso no es apartarse, tío. Eso es un glitch, pero de los gordos. Literal».
 
 Sacó el móvil a escondidas, porque en el instituto no se puede, y me puso la pantalla delante de la cara. Bruno tiene un canal de vídeos que se llama *Bruno Glitch*. Pero el canal es lo de menos. Bruno lo graba todo, a sesenta fotogramas por segundo, desde que a los siete años tuvo una bajada en clase de Lengua y se desmayó entre dos mesas, y nadie se dio cuenta hasta que la profesora tropezó con su mochila. Esa mañana había dejado el móvil en la espaldera, grabando la clase entera, como siempre.
 
@@ -144,7 +146,7 @@ En la pantalla me vi a mí, quieto, con el balón a medio metro de la cara. Un f
 
 «No lo subas», dije.
 
-«¿Cómo que no lo suba? Esto es oro, Edu».
+«¿Cómo que no lo suba? Esto peta, Edu. Esto peta mazo».
 
 «Bruno».
 
@@ -195,6 +197,8 @@ A las ocho empezaron los mensajes.
 **Bruno:** a cámara lenta, a supermegalenta
 **Bruno:** no hay corte. NO HAY CORTE EDU
 **Bruno:** el vídeo está bien. eres tú el que se corta
+**Bruno:** edu
+**Bruno:** EDU CONTESTA
 
 Le contesté que sería un fallo de la cámara, que el móvil se había quedado pillado. Me mandó un audio de un minuto y medio que no escuché entero, porque a los veinte segundos dijo «esto es de locos, esto es enorme» con una voz que no le había oído nunca, y me dio miedo. Le puse un pulgar. Me dejó en visto.
 
@@ -340,7 +344,7 @@ Detrás de nosotros había trescientos chavales gritando. No dije nada.
 
 Abrió los ojos.
 
-«Te vi anoche», dijo. «En tu cocina. Y esta mañana he visto el montaje que se pasan. Solo quería decirte que no me hace gracia. Se ríen todos y a mí no me hace gracia nada».
+«Te vi anoche», dijo. «En tu cocina. Y esta mañana he visto el montaje que se pasan. Solo quería decirte que me parece cringe, y que a mí no me hace ninguna gracia. Se ríen todos y yo ni una».
 
 «Fue un reflejo».
 
@@ -404,7 +408,7 @@ Bruno me alcanzó en el pasillo, de camino al salón de actos, y se me pegó al 
 
 «Ya lo he visto».
 
-«Pero lo he pensado mucho, ¿eh? Mucho». Se aplastó el pelo de punta con la mano y se le volvió a levantar. «Tío, es que es un vídeo que no se repite. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe».
+«Pero lo he pensado mucho, ¿eh? Mucho». Se aplastó el pelo de punta con la mano y se le volvió a levantar. «Tío, es que es contenido que no se va a repetir en la vida. Y no puedo subirlo porque sale mi mejor amigo haciendo algo que no existe».
 
 Se rio. Yo también, un poco. No nos habíamos reído desde el vestuario, y me dio tanto alivio que se me olvidó contestarle a lo importante. Él tampoco insistió. Bruno y yo siempre hemos funcionado así: nos ponemos de acuerdo en no hablar de una cosa durante el rato justo para seguir siendo amigos.
 
