@@ -400,3 +400,5 @@ Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11
 Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 31 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait (24 h): cinco publicaciones. Indra Group: incorporación de Amper al programa de modernización del sistema contra aeronaves no tripuladas para Defensa, reconocimiento de HPE como partner estratégico de networking y felicitación navideña. Minsait: resumen de The Best of the Americas 2026 en Bogotá sobre implantaciones SAP y felicitación navideña. Ninguna encaja con Synergós (regla A10).
 
 24 dic, 7:50. Comentarios propuestos: Iván Díaz González (recomendado), Francisco Velásquez y Julia Díaz. Sin confirmar nada de momento; no se registra.
+
+24 dic, 10:30. Publicados por Publora, a su orden ("Publica tu"), los tres comentarios de las 7:50 (variante a) con sus reacciones, sin errores. Cupo del día en Publora: 3 de 5 comentarios y 3 de 5 reacciones.
