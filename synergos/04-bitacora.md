@@ -394,3 +394,9 @@ Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11
 Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 30 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait (24 h): Minsait propone empezar a usar IA en una tarea concreta al implantar SAP; Indra Defence busca talento en Safety Engineering (oferta); Indra Group, capítulo de "Café con…" sobre generaciones en Defensa. La de Minsait es la única afín al método (empezar por una tarea concreta); regla A10, sin comentar en nombre de Synergós.
 
 23 dic, 7:50. Comentarios propuestos: Luis Javier Suárez Orvañanos (recomendado), Antonio C. Montes e Ismael Triana Artola. Sin confirmar nada de momento; no se registra.
+
+## 24 dic 2026
+
+Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11 restantes; horizonte hasta el 31 dic. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait (24 h): cinco publicaciones. Indra Group: incorporación de Amper al programa de modernización del sistema contra aeronaves no tripuladas para Defensa, reconocimiento de HPE como partner estratégico de networking y felicitación navideña. Minsait: resumen de The Best of the Americas 2026 en Bogotá sobre implantaciones SAP y felicitación navideña. Ninguna encaja con Synergós (regla A10).
+
+24 dic, 7:50. Comentarios propuestos: Iván Díaz González (recomendado), Francisco Velásquez y Julia Díaz. Sin confirmar nada de momento; no se registra.
