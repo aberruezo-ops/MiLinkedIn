@@ -404,3 +404,9 @@ Parte de la mañana. Publora sin cambios: 4 usados de 15, 0 programados de 3, 11
 24 dic, 10:30. Publicados por Publora, a su orden ("Publica tu"), los tres comentarios de las 7:50 (variante a) con sus reacciones, sin errores. Cupo del día en Publora: 3 de 5 comentarios y 3 de 5 reacciones.
 
 24 dic, 17:41. Rutina de métricas de la semana: sin piezas propias, solo se añade la sección en 12-metricas.md; no se lanzan búsquedas de Apify. Sin cambios que proponer, el balance de A24 sigue como se decidió el 17 dic.
+
+## 25 dic 2026
+
+Parte de la mañana. Publora cuenta 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 1 ene. Hay un post nuevo de la página de Hestía que no estaba registrado: la felicitación de Navidad en vídeo (Alex y Fran), publicada el 24 dic a las 12:29 Madrid (id urn:li:ugcPost:7541827355791519744). Añadido como h8 en hestia.json y en gen-enlaces.py; cupo.json actualizado a 5 usados y 10 restantes. Página subida: datasets hestia (v6) y cupo (v20), con la herramienta nueva de artefactos; borrados los archivos antiguos. Indra y Minsait: ninguna publicación en las últimas 24 horas; la comprobación con "week" devuelve 12, así que la búsqueda funciona. Hoy no sale nada propio.
+
+25 dic, 7:50. Comentarios propuestos: Álvaro Moya (recomendado), Camilo Serna Zamora y Rafael Pliego Castro. Sin confirmar nada de momento; no se registra.

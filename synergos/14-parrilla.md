@@ -1,6 +1,6 @@
 # Parrilla LinkedIn
 
-Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 24 dic 2026, 8:30. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
+Qué sale cada día en Synergós y en Hestía, el estado del perfil y las ofertas de empleo. La página tiene una pestaña para cada línea; los datos de Hestía, perfil y empleos están en datos-parrilla/ (hestia.json, perfil.json, empleos.json) y salen de Publora, 07-perfil.md y 13-empleo.md. La actualiza cada mañana la rutina "Parte de la mañana" a partir de Publora (list_posts), de 03-backlog-posts.md y de la bitácora. Última actualización: 25 dic 2026, 8:30. La columna Material enlaza el texto, el vídeo, la portada y la publicación en LinkedIn de cada pieza; los mismos enlaces están en la página (datos-parrilla/gen-enlaces.py los genera). Vista en página: https://claude.ai/artifact/DSuA3NPAqej4y4RrD6ki7V (privada).
 
 Cómo se llama cada pieza (regla del 15 nov 2026): tipo, un punto y el título tal como lo leerá la gente, por ejemplo «Artículo · La bola negra: quién decide quién cabe». La fecha va en su columna. Los códigos internos del cuaderno (AR3, B11, C4...) no se usan en esta página; la equivalencia está en la tabla de abajo.
 
@@ -8,7 +8,7 @@ Estados: **publicado**, **programado** (en Publora, sale solo), **aprobado** (te
 
 ## Hoy y lo que viene
 
-Hoy es jueves 24 dic. Desde el 7 dic tus posts y artículos están en pausa hasta enero. Siguen activos los comentarios en posts ajenos, las respuestas y este parte. Quedan guardados el artículo AR6, el post B25 y el B10, con sus vídeos.
+Hoy es viernes 25 dic. Desde el 7 dic tus posts y artículos están en pausa hasta enero. Siguen activos los comentarios en posts ajenos, las respuestas y este parte. Quedan guardados el artículo AR6, el post B25 y el B10, con sus vídeos.
 
 | Día | Pieza | Pilar | Estado | Qué falta y quién | Material |
 |---|---|---|---|---|---|
@@ -56,13 +56,13 @@ En el banco, sin fecha: B19 (volumen o conversión), B20 (el marco al que le fal
 
 Las métricas por pieza están en 12-metricas.md (las actualiza la rutina del jueves).
 
-Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov, 2 dic (agenda navideña) 11 dic (Mar libre en Navidad, publicado a las 22:41 Madrid) y 17 dic (Thalassa libre en Navidad, publicado a las 8:00), con sus enlaces en la pestaña Hestía de la página. Programado: nada.
+Hestía (página de empresa, también por Publora): 28 oct, 2 nov, 9 nov, 2 dic (agenda navideña) 11 dic (Mar libre en Navidad, publicado a las 22:41 Madrid), 17 dic (Thalassa libre en Navidad, publicado a las 8:00) y 24 dic (felicitación de Navidad en vídeo, publicada a las 12:29 Madrid), con sus enlaces en la pestaña Hestía de la página. Programado: nada.
 
 ## Cupo de Publora
 
 Plan Starter: 15 posts al mes, 3 programados a la vez, 5 comentarios y 5 reacciones al día, 6 acciones por minuto. Horizonte de programación: hasta el 18 dic.
 
-A 24 dic, Publora cuenta 4 posts usados de 15 (Synergós 1 dic, Hestía 2 dic, Hestía Mar 11 dic y Hestía Thalassa 17 dic) y 0 programados de 3. Quedan 11. Horizonte de programación: hasta el 31 dic. Previstos sin programar: 0 (tus posts y artículos están en pausa hasta enero). Faltan: 0.
+A 25 dic, Publora cuenta 5 posts usados de 15 (Synergós 1 dic, Hestía 2 dic, Hestía Mar 11 dic, Hestía Thalassa 17 dic y felicitación de Hestía 24 dic) y 0 programados de 3. Quedan 10. Horizonte de programación: hasta el 1 ene. Previstos sin programar: 0 (tus posts y artículos están en pausa hasta enero). Faltan: 0.
 
 ## Decisiones pendientes de Alejandro
 
