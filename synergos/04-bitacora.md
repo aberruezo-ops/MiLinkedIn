@@ -412,3 +412,7 @@ Parte de la mañana. Publora cuenta 5 usados de 15, 0 programados de 3, 10 resta
 25 dic, 7:50. Comentarios propuestos: Álvaro Moya (recomendado), Camilo Serna Zamora y Rafael Pliego Castro. Sin confirmar nada de momento; no se registra.
 
 25 dic, 10:30. Publicados por Publora, a su orden ("Tu", leído como "publícalos tú"), los tres comentarios de las 7:50 (variante a; en Moya, la versión corregida sin experiencia inventada) con sus reacciones, sin errores. Cupo del día en Publora: 3 de 5 comentarios y 3 de 5 reacciones.
+
+## 26 dic 2026
+
+Parte de la mañana (sábado, solo parte 1). Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 2 ene. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir.
