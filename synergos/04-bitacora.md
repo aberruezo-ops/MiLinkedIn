@@ -420,3 +420,9 @@ Parte de la mañana (sábado, solo parte 1). Publora sin cambios: 5 usados de 15
 ## 27 dic 2026
 
 Parte de la mañana (domingo, solo parte 1). Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 3 ene. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir.
+
+## 28 dic 2026
+
+Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 4 ene. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait: ninguna publicación en las últimas 24 horas; la comprobación con "week" devuelve resultados, así que la búsqueda funciona.
+
+28 dic, 7:50. Comentarios propuestos: Nicolás Carreño (recomendado), Bernardo Parrales y José Francisco Quijada García. Sin confirmar nada de momento; no se registra.
