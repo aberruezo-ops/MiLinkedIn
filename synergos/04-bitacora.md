@@ -426,3 +426,9 @@ Parte de la mañana (domingo, solo parte 1). Publora sin cambios: 5 usados de 15
 Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 4 ene. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait: ninguna publicación en las últimas 24 horas; la comprobación con "week" devuelve resultados, así que la búsqueda funciona.
 
 28 dic, 7:50. Comentarios propuestos: Nicolás Carreño (recomendado), Bernardo Parrales y José Francisco Quijada García. Sin confirmar nada de momento; no se registra.
+
+## 29 dic 2026
+
+Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 5 ene. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait: 2 publicaciones en 24 horas (alianza con HPE de Minsait y vídeo de empleo internacional de Indra), ninguna encaja con Synergós.
+
+29 dic, 7:50. Comentarios propuestos: Anabel Granado Agudo (recomendado), Paola Segura Azuara y Pilar Bellod. Los del 28 dic (Carreño, Parrales, Quijada) quedaron sin aprobar. Nada se registra sin confirmación.
