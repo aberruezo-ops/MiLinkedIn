@@ -4,21 +4,21 @@ CSS = '''
 @page{size:A4;margin:0}
 :root{--ink:#16231B;--mute:#5E665F;--rule:#DAD6C8;--verde:#2C6D3F;--dk:#16382A;--dk2:#1F4B37;--gold:#C89A2A;--cream:#F6F2E8;--tint:#F1F3EC}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:210mm;background:#fff;color:var(--ink);font-family:'Bitstream Charter','Charter','Liberation Serif',serif;font-size:8.5pt;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{width:210mm;background:#fff;color:var(--ink);font-family:'Bitstream Charter','Charter','Liberation Serif',serif;font-size:8.5pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{width:210mm;height:297mm;overflow:hidden;page-break-after:always;position:relative}
 .page:last-child{page-break-after:auto}
 .sans{font-family:Inter,'Liberation Sans',sans-serif}
-.band{background:linear-gradient(120deg,var(--dk) 0%,var(--dk2) 100%);color:#F6F2E8;padding:13mm 16mm 8mm 16mm;position:relative}
+.band{background:linear-gradient(120deg,var(--dk) 0%,var(--dk2) 100%);color:#F6F2E8;padding:10mm 16mm 6.5mm 16mm;position:relative}
 .band:after{content:"";position:absolute;left:16mm;right:16mm;bottom:0;height:.5mm;background:var(--gold)}
 .hd{display:grid;grid-template-columns:1fr 36mm;column-gap:8mm;align-items:center}
-h1{font-family:Fr,'Liberation Serif',serif;font-weight:300;font-size:33pt;line-height:1.02;letter-spacing:-.5pt;color:#FBF8F0}
+h1{font-family:Fr,'Liberation Serif',serif;font-weight:300;font-size:31pt;line-height:1.02;letter-spacing:-.5pt;color:#FBF8F0}
 h1 b{font-weight:600;color:#E7C25A}
 .role{font-family:Fr,'Liberation Serif',serif;font-style:italic;font-size:12pt;line-height:1.25;margin-top:3.2mm;color:#E7C25A}
 .contact{display:flex;gap:0;margin-top:5mm;font-family:Inter,'Liberation Sans',sans-serif;font-size:7.2pt;color:#DDE6DF;letter-spacing:.2pt}
 .contact span+span{margin-left:4mm;padding-left:4mm;border-left:.25mm solid rgba(231,194,90,.55)}
 .foto{width:35mm;height:35mm;border-radius:50%;background:#ccc url(data:image/jpeg;base64,__FOTO__) center/cover;justify-self:end;box-shadow:0 0 0 .8mm var(--dk),0 0 0 1.5mm var(--gold)}
 .body{padding:0 16mm}
-.sec{margin-top:6mm}
+.sec{margin-top:4.4mm}
 .st{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.9pt;font-weight:600;letter-spacing:1.6pt;text-transform:uppercase;color:var(--verde);display:flex;align-items:center;gap:3mm;margin-bottom:2.6mm}
 .st:after{content:"";flex:1;height:.25mm;background:var(--rule)}
 p{margin-bottom:1.8mm}
@@ -27,7 +27,7 @@ p{margin-bottom:1.8mm}
 .apt div{border-top:.35mm solid var(--gold);padding-top:1.6mm}
 .apt em{font-family:Fr,'Liberation Serif',serif;font-style:normal;font-size:9.5pt;color:var(--gold);font-weight:500;margin-right:1.2mm}
 .apt h3{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:9pt;line-height:1.2;color:var(--ink);margin-bottom:.8mm}
-.apt p{font-size:7.9pt;line-height:1.34;margin:0;color:#2E342F}
+.apt p{font-size:7.9pt;line-height:1.33;margin:0;color:#2E342F}
 .job .ti{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:11pt;line-height:1.2}
 .job .co{display:flex;justify-content:space-between;font-style:italic;color:var(--mute);font-size:8.4pt;margin:.6mm 0 2mm}
 .job .co .dt{font-style:normal}
@@ -41,33 +41,43 @@ p{margin-bottom:1.8mm}
 ul.b{list-style:none}
 ul.b li{position:relative;padding-left:3.4mm;margin-bottom:.9mm}
 ul.b li:before{content:"";position:absolute;left:.2mm;top:.62em;width:1.1mm;height:1.1mm;background:var(--gold);transform:rotate(45deg)}
-.old{margin-bottom:2.2mm}
+.old{margin-bottom:1.5mm}
 .old .r{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
 .old .ti{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:9.2pt}
-.old p{margin:0;font-size:8.2pt}
-.met{background:linear-gradient(120deg,var(--dk) 0%,var(--dk2) 100%);color:#EEF2EC;padding:9mm 16mm 8mm 16mm;position:relative}
-.met:after{content:"";position:absolute;left:16mm;right:16mm;bottom:0;height:.5mm;background:var(--gold)}
-.met .k{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.9pt;font-weight:600;letter-spacing:1.8pt;text-transform:uppercase;color:#E7C25A}
-.met .q{font-family:Fr,'Liberation Serif',serif;font-weight:300;font-size:22pt;line-height:1.08;letter-spacing:-.3pt;color:#FBF8F0;margin:2.4mm 0 3mm}
-.met .q i{font-style:italic;color:#E7C25A;font-weight:400}
-.met p{font-size:8.4pt;line-height:1.42;color:#D6E0D8;margin-bottom:3mm;max-width:158mm}
-.flow{display:flex;align-items:flex-start;justify-content:space-between;position:relative;margin:2mm 0 3.4mm}
-.flow:before{content:"";position:absolute;left:4mm;right:4mm;top:4mm;height:.3mm;background:rgba(231,194,90,.5)}
+.old p{margin:0;font-size:7.9pt}
+.met{background:#1F1D1A;color:#EEF2EC;padding:4.5mm 16mm 0 16mm;position:relative}
+.met .stripe{display:flex;height:1.6mm;margin:3.6mm -16mm 0 -16mm}
+.met .stripe i{flex:1;display:block}
+.mt{display:grid;grid-template-columns:56mm 1fr;column-gap:8mm;align-items:center}
+.mt img{width:56mm;display:block}
+.met .k{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.6pt;font-weight:600;letter-spacing:1.8pt;text-transform:uppercase;color:#7CC090}
+.met .q{font-family:Fr,'Liberation Serif',serif;font-weight:300;font-size:25pt;line-height:1.05;letter-spacing:-.4pt;color:#FBF8F0;margin-top:1.4mm}
+.met .q i{font-style:italic;color:#7CC090;font-weight:400}
+.met p{font-size:8.2pt;line-height:1.38;color:#D2DAD4;margin:2mm 0 2.6mm}
+.pil{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 5mm;margin-bottom:2.8mm}
+.pil div{border-top:1.1mm solid;padding-top:1.6mm}
+.pil .c1{border-color:#7CC090}.pil .c2{border-color:#B5512A}.pil .c3{border-color:#C89A2A}
+.pil h4{font-family:Fr,'Liberation Serif',serif;font-weight:500;font-size:9.6pt;color:#FBF8F0;margin-bottom:.5mm}
+.pil p{font-size:7.6pt;line-height:1.34;color:#C7D1CA;margin:0}
+.flow{display:flex;align-items:flex-start;justify-content:space-between;position:relative;margin:0 0 1.6mm}
+.flow:before{content:"";position:absolute;left:4mm;right:4mm;top:4mm;height:.3mm;background:rgba(124,192,144,.55)}
 .ph{width:25mm;text-align:center;position:relative}
-.ph i{display:flex;align-items:center;justify-content:center;width:8mm;height:8mm;margin:0 auto 1.4mm;border-radius:50%;background:var(--dk);border:.35mm solid #E7C25A;font-family:Fr,'Liberation Serif',serif;font-style:normal;font-size:10pt;color:#E7C25A}
-.ph b{display:block;font-family:Fr,'Liberation Serif',serif;font-weight:500;font-size:9.2pt;color:#FBF8F0}
-.ph span{display:block;font-family:Inter,'Liberation Sans',sans-serif;font-size:6.2pt;line-height:1.25;color:#B9C8BD;margin-top:.4mm}
-.gate{width:2.6mm;height:2.6mm;background:#E7C25A;transform:rotate(45deg);margin-top:2.7mm;position:relative}
-.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 6mm}
-.three div{border-top:.3mm solid rgba(231,194,90,.6);padding-top:1.6mm}
-.three h4{font-family:Fr,'Liberation Serif',serif;font-weight:500;font-size:9pt;color:#FBF8F0;margin-bottom:.6mm}
-.three p{font-size:7.6pt;line-height:1.36;color:#C9D6CC;margin:0}
+.ph i{display:flex;align-items:center;justify-content:center;width:8mm;height:8mm;margin:0 auto 1.3mm;border-radius:50%;background:#1F1D1A;border:.35mm solid #7CC090;font-family:Fr,'Liberation Serif',serif;font-style:normal;font-size:10pt;color:#7CC090}
+.ph b{display:block;font-family:Fr,'Liberation Serif',serif;font-weight:500;font-size:9pt;color:#FBF8F0}
+.ph span{display:block;font-family:Inter,'Liberation Sans',sans-serif;font-size:6.1pt;line-height:1.25;color:#AEBBB2;margin-top:.3mm}
+.gate{width:2.6mm;height:2.6mm;background:#C89A2A;transform:rotate(45deg);margin-top:2.7mm;position:relative}
+.gcap{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.5pt;color:#AEBBB2;text-align:center;letter-spacing:.2pt}
 .cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 6mm}
 .cols3 h4{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.6pt;font-weight:600;letter-spacing:1pt;text-transform:uppercase;color:var(--ink);margin-bottom:1.2mm}
-.cols3 p,.cols3 li{font-size:7.8pt;line-height:1.33;margin-bottom:1mm}
+.cols3 p,.cols3 li{font-size:7.8pt;line-height:1.32;margin-bottom:.9mm}
 .cols3 ul{list-style:none}
 .chips{display:flex;flex-wrap:wrap;gap:1mm;margin:0 0 1.4mm}
 .chips span{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.4pt;background:var(--tint);border:.2mm solid var(--rule);padding:.5mm 2mm;color:var(--ink)}
+.top2{background:#1F1D1A;color:#DDE6DF;padding:3.6mm 16mm 3.2mm;display:flex;justify-content:space-between;font-family:Inter,'Liberation Sans',sans-serif;font-size:6.8pt;letter-spacing:.3pt}
+.top2 b{font-weight:600;color:#E7C25A}
+.met{padding:5mm 16mm 5mm 16mm}
+.foot{position:absolute;left:16mm;right:16mm;bottom:6mm;display:flex;justify-content:space-between;border-top:.3mm solid var(--gold);padding-top:1.8mm;font-family:Inter,'Liberation Sans',sans-serif;font-size:6.5pt;color:var(--mute);letter-spacing:.2pt}
+.kw{font-size:7.6pt;line-height:1.38;color:#2E342F;margin:0}
 '''
 HTML = '''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Alejandro Berruezo Márquez, CV</title><style>__CSS__</style></head><body>
 <div class="page">
@@ -81,7 +91,7 @@ HTML = '''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Alej
 </div>
 <div class="body">
 
-<div class="sec" style="margin-top:6.5mm">
+<div class="sec" style="margin-top:5mm">
   <p class="lead">Llevo 30 años haciendo que la tecnología llegue al trabajo real en organizaciones con muchos actores y mucha regulación: sector público, banca privada, industria y servicios.</p>
   <p>Combino análisis, asesoría y gobierno de programas y plataformas con desarrollo de negocio. He dirigido equipos de hasta 25 personas, programas de más de 300 profesionales y ofertas de gran tamaño. Soy ingeniero informático y hoy me dedico al aterrizaje y la puesta en marcha de los modelos que implanto, hasta que alcanzan velocidad de crucero. Lo he formalizado en Synergós, mi método propio para dirigir transformaciones con IA, que publico cada semana.</p>
 </div>
@@ -111,17 +121,26 @@ HTML = '''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Alej
 </div></div>
 
 <div class="sec"><div class="st">Emprendimiento</div>
-  <div class="old"><div class="r"><span class="ti">Fundador, Synergós</span><span class="dt">2024 a hoy</span></div><p>Método propio para dirigir transformaciones con IA, con origen en MINEsait. Versión 1.5. Comité de puertas integrado en el gobierno del programa, escala de autonomía de cuatro niveles con criterio, responsable y registro, e inventario de sistemas y riesgos con una columna de personas y conocimiento.</p></div>
-  <div class="old"><div class="r"><span class="ti">Cofundador, Hestía, your home!</span><span class="dt">Dic 2016 a hoy</span></div><p>Alojamiento turístico propio en Vera Playa, Almería, en marcha desde hace casi diez años y convertido en referencia local: operación, comercialización y relación con clientes.</p></div>
+  <div class="old"><div class="r"><span class="ti">Fundador, Synergós</span><span class="dt">2024 a hoy</span></div><p>Método propio para dirigir transformaciones con IA, con origen en MINEsait. Versión 1.5: comité de puertas integrado en el gobierno del programa, escala de autonomía de cuatro niveles e inventario de sistemas y riesgos.</p></div>
+  <div class="old"><div class="r"><span class="ti">Cofundador, Hestía, your home!</span><span class="dt">Dic 2016 a hoy</span></div><p>Alojamiento turístico propio en Vera Playa, Almería, en marcha desde hace casi diez años: operación, comercialización y relación con clientes.</p></div>
 </div>
 </div>
+<div class="foot"><span>Alejandro Berruezo Márquez · aberruezo@gmail.com · linkedin.com/in/alejandro-berruezo</span><span>Página 1 de 2</span></div>
 </div>
 
 <div class="page">
+<div class="top2"><span><b>Alejandro Berruezo Márquez</b> · Adopción de IA, transformación digital y gobierno de programas</span><span>Madrid · +34 620 316 370</span></div>
 <div class="met">
-  <div class="k">Método Synergós</div>
-  <div class="q">Crecer <i>con un orden.</i></div>
-  <p>Así adopto la IA en una organización. Las personas, el conocimiento y la tecnología avanzan en una secuencia pensada, y si la tecnología se adelanta, la transformación se rompe sin que nadie lo note.</p>
+  <div class="mt">
+    <img src="data:image/svg+xml;base64,__LOGO__" alt="Synergós">
+    <div><div class="k">Método Synergós</div><div class="q">Crecer <i>con un orden.</i></div></div>
+  </div>
+  <p>Así adopto la IA en una organización: el método que he creado para dirigir transformaciones con IA. Tres elementos pesan lo mismo y avanzan en una secuencia pensada, y si la tecnología se adelanta, la transformación se rompe sin que nadie lo note.</p>
+  <div class="pil">
+    <div class="c1"><h4>Conocimiento</h4><p>Lo que se sabe y lo que nadie escribió: se mapea en el diagnóstico.</p></div>
+    <div class="c2"><h4>Personas</h4><p>Quién hace el trabajo y cómo cambia, antes de elegir la herramienta.</p></div>
+    <div class="c3"><h4>Tecnología</h4><p>La IA donde el diagnóstico lo indica, con responsable, reglas, registro y derecho a parar.</p></div>
+  </div>
   <div class="flow">
     <div class="ph"><i>1</i><b>Diagnóstico</b><span>qué problema real y por qué</span></div><div class="gate"></div>
     <div class="ph"><i>2</i><b>Diseño</b><span>qué se cambia y con qué</span></div><div class="gate"></div>
@@ -129,15 +148,12 @@ HTML = '''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Alej
     <div class="ph"><i>4</i><b>Escala</b><span>extender lo que funciona</span></div><div class="gate"></div>
     <div class="ph"><i>5</i><b>Sostenimiento</b><span>que siga cuando el equipo se vaya</span></div>
   </div>
-  <div class="three">
-    <div><h4>Puerta entre fases</h4><p>Cada puerta puede pasar, ajustar o retirar. Retirar a tiempo es buena noticia.</p></div>
-    <div><h4>Diagnóstico antes que solución</h4><p>Se nombra la restricción real, se mide la línea base y se mapea lo que nadie escribió.</p></div>
-    <div><h4>La IA donde el diagnóstico lo indica</h4><p>Con responsable, reglas de uso, registro y derecho a parar.</p></div>
-  </div>
+  <div class="gcap">Entre fase y fase, una puerta de decisión: pasar, ajustar o retirar.</div>
+  <div class="stripe"><i style="background:#7CC090"></i><i style="background:#B5512A"></i><i style="background:#C89A2A"></i></div>
 </div>
 <div class="body">
 
-<div class="sec" style="margin-top:6mm"><div class="st">Antes de Minsait</div>
+<div class="sec" style="margin-top:3.2mm"><div class="st">Antes de Minsait</div>
   <div class="job" style="margin-bottom:2.4mm"><div class="old"><div class="r"><span class="ti">Senior Manager y Presales Manager</span><span class="dt">Sep 2018 a may 2019</span></div><p style="font-style:italic;color:var(--mute)">Enzyme Advising Group, Madrid</p></div>
     <div class="fig" style="margin-top:0"><div><b>≈10</b>personas en la oficina de Madrid</div><div><b>≈25</b>oportunidades en cartera</div><div><b>0,8 a 0,9 M€</b>de volumen total aproximado</div></div>
     <ul class="b"><li>Puesta en marcha de la oficina de Madrid, con soporte de servicios desde Barcelona: preventa, desarrollo de negocio y cuentas estratégicas.</li></ul></div>
@@ -158,7 +174,13 @@ HTML = '''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Alej
   <div><h4>Certificaciones e idiomas</h4><ul><li>Certified Scrum Master, 2018</li><li>Design Thinking Professional, 2024</li><li>ITIL (EXIN), 2008</li><li>Castellano nativo; inglés B2, First Certificate de la Universidad de Edimburgo</li></ul></div>
   <div><h4>Sectores y tecnología</h4><div class="chips"><span>Administración Pública</span><span>Seguridad Social</span><span>Banca privada</span><span>Industria</span><span>Sanidad y servicios</span><span>Retail</span></div><p>Cloud, APIs, DevOps, big data, Scrum y Lean, IA generativa, ITIL, ISO 9001 y CMMi.</p></div>
 </div></div>
+
+<div class="sec"><div class="st">Competencias clave</div>
+<p class="kw">Transformación digital (digital transformation); adopción y gobierno de la IA (AI adoption, AI governance); gobierno de programas y de tecnología; modelo operativo; preventa y desarrollo de negocio (presales, bid management); alianzas y ecosistemas (partner management); innovación aplicada; gestión del cambio; casos de negocio y medición del valor; ITIL, ISO 9001, CMMi; Scrum, Design Thinking.</p></div>
 </div>
+<div class="foot"><span>Alejandro Berruezo Márquez · aberruezo@gmail.com · linkedin.com/in/alejandro-berruezo</span><span>Página 2 de 2</span></div>
 </div>
 </body></html>'''
-open('cv-evolve.tpl.html', 'w', encoding='utf-8').write(HTML.replace('__CSS__', CSS))
+import base64 as _b
+_LOGO=_b.b64encode(open('../../imagenes/logo-synergos-dark.svg','rb').read()).decode()
+open('cv-evolve.tpl.html', 'w', encoding='utf-8').write(HTML.replace('__CSS__', CSS).replace('__LOGO__', _LOGO))
