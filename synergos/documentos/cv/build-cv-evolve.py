@@ -1,89 +1,104 @@
-import math
-cols={'prog':'#7CC090','nexus':'#C89A2A','getr':'#2C6D3F','trans':'#B5512A','mins':'#1F1D1A'}
-legend=[('prog','1996 a 1998','Software AG y Thales','Programador, con Telefónica y la GISS como clientes'),
-('nexus','1998 a 2006','Nexus IT y Business Integration (BT)','Preventa, consultoría y proyectos'),
-('getr','2006 a 2017','Getronics (antes Thales)','De la preventa a la dirección de alianzas y oferta'),
-('trans','2017 a 2019','Estudios y Enzyme','Máster de Big Data y nueve meses montando una oficina'),
-('mins','2019 a hoy','Minsait (Indra)','Gobierno de la transformación digital de la GISS')]
-LEG=''.join(f'<li><i style="background:{cols[k]}"></i><span class="ly">{y}</span><span><b>{n}</b> {d}</span></li>' for k,y,n,d in legend)
-
-CSS='''
+# CV de Evolve, diseño v2 (30 dic 2026). Genera cv-evolve.tpl.html con el marcador __FOTO__.
+CSS = '''
 @font-face{font-family:Fr;src:url('file:///home/user/MiLinkedIn/synergos/imagenes/fonts/Fraunces.ttf');font-weight:100 900}
 @page{size:A4;margin:0}
-:root{--ink:#1F1D1A;--mute:#5E625C;--rule:#D9DED9;--verde:#2C6D3F;--terra:#B5512A;--albero:#C89A2A;--tint:#EEF3EF;--r:3.2mm 0 3.2mm 0}
+:root{--ink:#16231B;--mute:#5E665F;--rule:#DAD6C8;--verde:#2C6D3F;--dk:#16382A;--dk2:#1F4B37;--gold:#C89A2A;--cream:#F6F2E8;--tint:#F1F3EC}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:210mm;background:#fff;color:var(--ink);font-family:'Bitstream Charter','Charter','Liberation Serif',serif;font-size:8.6pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{width:210mm;height:297mm;overflow:hidden;padding:12mm 16mm 8mm 16mm;page-break-after:always;position:relative}
+html,body{width:210mm;background:#fff;color:var(--ink);font-family:'Bitstream Charter','Charter','Liberation Serif',serif;font-size:8.5pt;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;overflow:hidden;page-break-after:always;position:relative}
 .page:last-child{page-break-after:auto}
-.row{display:grid;grid-template-columns:34mm 1fr;column-gap:7mm;margin-top:5.8mm}
-.lab{font-family:Fr,'Liberation Serif',serif;font-style:italic;font-weight:400;font-size:11pt;color:var(--verde);line-height:1.15;padding-top:.3mm}
 .sans{font-family:Inter,'Liberation Sans',sans-serif}
-header{display:grid;grid-template-columns:1fr 34mm;column-gap:7mm;align-items:end}
-h1{font-family:Fr,'Liberation Serif',serif;font-weight:360;font-size:31pt;line-height:1;letter-spacing:-.6pt;color:var(--ink)}
-.role{font-family:Fr,'Liberation Serif',serif;font-size:11.2pt;line-height:1.25;margin-top:3mm;color:var(--ink)}
-.foto{width:33mm;height:33mm;border-radius:50%;background:#ccc url(data:image/jpeg;base64,__FOTO__) center/cover;justify-self:end}
-.contact{display:flex;gap:5mm;margin-top:4.2mm;padding-top:2.2mm;border-top:.3mm solid var(--ink);font-family:Inter,'Liberation Sans',sans-serif;font-size:7.3pt;color:var(--ink)}
-.contact span+span{padding-left:5mm;border-left:.25mm solid var(--rule)}
+.band{background:linear-gradient(120deg,var(--dk) 0%,var(--dk2) 100%);color:#F6F2E8;padding:13mm 16mm 8mm 16mm;position:relative}
+.band:after{content:"";position:absolute;left:16mm;right:16mm;bottom:0;height:.5mm;background:var(--gold)}
+.hd{display:grid;grid-template-columns:1fr 36mm;column-gap:8mm;align-items:center}
+h1{font-family:Fr,'Liberation Serif',serif;font-weight:300;font-size:33pt;line-height:1.02;letter-spacing:-.5pt;color:#FBF8F0}
+h1 b{font-weight:600;color:#E7C25A}
+.role{font-family:Fr,'Liberation Serif',serif;font-style:italic;font-size:12pt;line-height:1.25;margin-top:3.2mm;color:#E7C25A}
+.contact{display:flex;gap:0;margin-top:5mm;font-family:Inter,'Liberation Sans',sans-serif;font-size:7.2pt;color:#DDE6DF;letter-spacing:.2pt}
+.contact span+span{margin-left:4mm;padding-left:4mm;border-left:.25mm solid rgba(231,194,90,.55)}
+.foto{width:35mm;height:35mm;border-radius:50%;background:#ccc url(data:image/jpeg;base64,__FOTO__) center/cover;justify-self:end;box-shadow:0 0 0 .8mm var(--dk),0 0 0 1.5mm var(--gold)}
+.body{padding:0 16mm}
+.sec{margin-top:6mm}
+.st{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.9pt;font-weight:600;letter-spacing:1.6pt;text-transform:uppercase;color:var(--verde);display:flex;align-items:center;gap:3mm;margin-bottom:2.6mm}
+.st:after{content:"";flex:1;height:.25mm;background:var(--rule)}
 p{margin-bottom:1.8mm}
-.lead{font-size:10.3pt;line-height:1.42}
-.apt{display:grid;grid-template-columns:1fr 1fr;gap:3.2mm 6mm}
-.apt h3{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:9.2pt;color:var(--ink);line-height:1.2;margin-bottom:.5mm}
-.apt p{font-size:8.5pt;line-height:1.36;margin:0;color:#2E322D}
-.job .ti{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:10pt;line-height:1.22;color:var(--ink)}
-.job .co{font-style:italic;color:var(--mute);font-size:8.4pt;margin-bottom:1.2mm}
-.dt{font-family:Inter,'Liberation Sans',sans-serif;font-size:7.2pt;color:var(--mute);padding-top:.7mm;line-height:1.35;font-variant-numeric:tabular-nums}
-.dt b{display:block;font-weight:600;color:var(--ink)}
+.lead{font-family:Fr,'Liberation Serif',serif;font-size:11.2pt;line-height:1.38;font-weight:380;color:var(--ink)}
+.apt{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3.6mm 6mm}
+.apt div{border-top:.35mm solid var(--gold);padding-top:1.6mm}
+.apt em{font-family:Fr,'Liberation Serif',serif;font-style:normal;font-size:9.5pt;color:var(--gold);font-weight:500;margin-right:1.2mm}
+.apt h3{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:9pt;line-height:1.2;color:var(--ink);margin-bottom:.8mm}
+.apt p{font-size:7.9pt;line-height:1.34;margin:0;color:#2E342F}
+.job .ti{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:11pt;line-height:1.2}
+.job .co{display:flex;justify-content:space-between;font-style:italic;color:var(--mute);font-size:8.4pt;margin:.6mm 0 2mm}
+.job .co .dt{font-style:normal}
+.dt{font-family:Inter,'Liberation Sans',sans-serif;font-size:7pt;color:var(--mute);letter-spacing:.2pt;font-variant-numeric:tabular-nums}
+.fig{display:flex;margin:1.2mm 0 2.4mm;border-top:.25mm solid var(--rule);border-bottom:.25mm solid var(--rule)}
+.fig div{flex:1;padding:1.8mm 2mm 1.6mm;font-family:Inter,'Liberation Sans',sans-serif;font-size:6.3pt;line-height:1.2;color:var(--mute)}
+.fig div+div{border-left:.25mm solid var(--rule)}
+.fig b{display:block;font-family:Fr,'Liberation Serif',serif;font-weight:400;font-size:15pt;line-height:1.1;color:var(--verde);white-space:nowrap;margin-bottom:.4mm}
+.box{background:var(--cream);border-left:.9mm solid var(--gold);padding:2.4mm 4mm 1.4mm;margin:1.4mm 0 2.2mm}
+.box .ti{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:9.8pt;margin-bottom:.8mm}
 ul.b{list-style:none}
 ul.b li{position:relative;padding-left:3.4mm;margin-bottom:.9mm}
-ul.b li:before{content:"";position:absolute;left:.2mm;top:.58em;width:1.1mm;height:1.1mm;border-radius:50%;background:var(--verde)}
-.fig{display:flex;gap:1.8mm;margin:1.6mm 0 2mm}
-.fig div{flex:1;background:var(--tint);border-radius:var(--r);padding:1.4mm 2.2mm 1.3mm;font-family:Inter,'Liberation Sans',sans-serif;font-size:6.5pt;line-height:1.2;color:var(--mute)}
-.fig b{display:block;font-family:Fr,'Liberation Serif',serif;font-weight:500;font-size:13pt;line-height:1.1;color:var(--verde);white-space:nowrap}
-.box{background:var(--tint);border-radius:var(--r);padding:2.6mm 3.8mm 1.6mm;margin:1.4mm 0 2.2mm}
-.box .ti{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:10pt;margin-bottom:.8mm}
-.sun{display:flex;gap:0}
-.legend{list-style:none}
-.legend li{display:grid;grid-template-columns:3mm 21mm 1fr;align-items:baseline;gap:0 2mm;margin-bottom:1.5mm;font-size:8.2pt;line-height:1.3}
-.legend i{width:2.4mm;height:2.4mm;border-radius:50%;display:block;margin-top:.5mm}
-.ly{font-family:Inter,'Liberation Sans',sans-serif;font-size:7.2pt;color:var(--mute);font-variant-numeric:tabular-nums}
-.cap{font-size:7.4pt;color:var(--mute);font-style:italic;margin-top:1.2mm}
+ul.b li:before{content:"";position:absolute;left:.2mm;top:.62em;width:1.1mm;height:1.1mm;background:var(--gold);transform:rotate(45deg)}
 .old{margin-bottom:2.2mm}
-.hd{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
+.old .r{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
 .old .ti{font-family:Fr,'Liberation Serif',serif;font-weight:600;font-size:9.2pt}
-.old p{margin:0;font-size:8.3pt}
-.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 5mm}
-.cols3 h4{font-family:Inter,'Liberation Sans',sans-serif;font-size:7pt;font-weight:600;color:var(--ink);margin-bottom:1mm}
-.cols3 p,.cols3 li{font-size:7.9pt;line-height:1.32;margin-bottom:1.1mm}
+.old p{margin:0;font-size:8.2pt}
+.met{background:linear-gradient(120deg,var(--dk) 0%,var(--dk2) 100%);color:#EEF2EC;padding:9mm 16mm 8mm 16mm;position:relative}
+.met:after{content:"";position:absolute;left:16mm;right:16mm;bottom:0;height:.5mm;background:var(--gold)}
+.met .k{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.9pt;font-weight:600;letter-spacing:1.8pt;text-transform:uppercase;color:#E7C25A}
+.met .q{font-family:Fr,'Liberation Serif',serif;font-weight:300;font-size:22pt;line-height:1.08;letter-spacing:-.3pt;color:#FBF8F0;margin:2.4mm 0 3mm}
+.met .q i{font-style:italic;color:#E7C25A;font-weight:400}
+.met p{font-size:8.4pt;line-height:1.42;color:#D6E0D8;margin-bottom:3mm;max-width:158mm}
+.flow{display:flex;align-items:flex-start;justify-content:space-between;position:relative;margin:2mm 0 3.4mm}
+.flow:before{content:"";position:absolute;left:4mm;right:4mm;top:4mm;height:.3mm;background:rgba(231,194,90,.5)}
+.ph{width:25mm;text-align:center;position:relative}
+.ph i{display:flex;align-items:center;justify-content:center;width:8mm;height:8mm;margin:0 auto 1.4mm;border-radius:50%;background:var(--dk);border:.35mm solid #E7C25A;font-family:Fr,'Liberation Serif',serif;font-style:normal;font-size:10pt;color:#E7C25A}
+.ph b{display:block;font-family:Fr,'Liberation Serif',serif;font-weight:500;font-size:9.2pt;color:#FBF8F0}
+.ph span{display:block;font-family:Inter,'Liberation Sans',sans-serif;font-size:6.2pt;line-height:1.25;color:#B9C8BD;margin-top:.4mm}
+.gate{width:2.6mm;height:2.6mm;background:#E7C25A;transform:rotate(45deg);margin-top:2.7mm;position:relative}
+.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 6mm}
+.three div{border-top:.3mm solid rgba(231,194,90,.6);padding-top:1.6mm}
+.three h4{font-family:Fr,'Liberation Serif',serif;font-weight:500;font-size:9pt;color:#FBF8F0;margin-bottom:.6mm}
+.three p{font-size:7.6pt;line-height:1.36;color:#C9D6CC;margin:0}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 6mm}
+.cols3 h4{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.6pt;font-weight:600;letter-spacing:1pt;text-transform:uppercase;color:var(--ink);margin-bottom:1.2mm}
+.cols3 p,.cols3 li{font-size:7.8pt;line-height:1.33;margin-bottom:1mm}
 .cols3 ul{list-style:none}
-.chips{display:flex;flex-wrap:wrap;gap:1mm;margin-top:1mm}
-.chips span{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.5pt;background:var(--tint);padding:.6mm 2mm;border-radius:2.2mm 0 2.2mm 0;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:1mm;margin:0 0 1.4mm}
+.chips span{font-family:Inter,'Liberation Sans',sans-serif;font-size:6.4pt;background:var(--tint);border:.2mm solid var(--rule);padding:.5mm 2mm;color:var(--ink)}
 '''
-HTML=f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Alejandro Berruezo Márquez, CV</title><style>{CSS}</style></head><body>
+HTML = '''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Alejandro Berruezo Márquez, CV</title><style>__CSS__</style></head><body>
 <div class="page">
-<header>
-  <div><h1>Alejandro Berruezo Márquez</h1>
-  <div class="role">Adopción de IA, transformación digital y gobierno de programas</div></div>
-  <div class="foto" role="img" aria-label="Alejandro Berruezo"></div>
-</header>
-<div class="contact"><span>Madrid</span><span>+34 620 316 370</span><span>aberruezo@gmail.com</span><span>linkedin.com/in/alejandro-berruezo</span></div>
+<div class="band">
+  <div class="hd">
+    <div><h1>Alejandro<br><b>Berruezo</b> Márquez</h1>
+    <div class="role">Adopción de IA, transformación digital y gobierno de programas</div></div>
+    <div class="foto" role="img" aria-label="Alejandro Berruezo"></div>
+  </div>
+  <div class="contact"><span>Madrid</span><span>+34 620 316 370</span><span>aberruezo@gmail.com</span><span>linkedin.com/in/alejandro-berruezo</span></div>
+</div>
+<div class="body">
 
-<div class="row"><div class="lab">Perfil</div><div>
+<div class="sec" style="margin-top:6.5mm">
   <p class="lead">Llevo 30 años haciendo que la tecnología llegue al trabajo real en organizaciones con muchos actores y mucha regulación: sector público, banca privada, industria y servicios.</p>
-  <p>Combino análisis, asesoría y gobierno de programas y plataformas con desarrollo de negocio. He dirigido equipos de hasta 25 personas, programas de más de 300 profesionales y ofertas de gran tamaño. Soy ingeniero informático y hoy me dedico al aterrizaje y la puesta en marcha de los modelos que implanto, hasta que alcanzan velocidad de crucero. Creo nuevos modelos de trabajo y llevo la innovación a programas reales con criterio escrito. Lo he formalizado en Synergós, mi método propio para dirigir transformaciones con IA, que publico cada semana.</p>
+  <p>Combino análisis, asesoría y gobierno de programas y plataformas con desarrollo de negocio. He dirigido equipos de hasta 25 personas, programas de más de 300 profesionales y ofertas de gran tamaño. Soy ingeniero informático y hoy me dedico al aterrizaje y la puesta en marcha de los modelos que implanto, hasta que alcanzan velocidad de crucero. Lo he formalizado en Synergós, mi método propio para dirigir transformaciones con IA, que publico cada semana.</p>
+</div>
+
+<div class="sec"><div class="st">Lo que aporto</div><div class="apt">
+  <div><h3><em>01</em>Gobierno de programas</h3><p>Gobierno de la transformación digital de la GISS: un programa de más de 300 profesionales entre ingeniería, arquitectura, producto, operaciones y dirección del cliente.</p></div>
+  <div><h3><em>02</em>Preventa y negocio</h3><p>Más de 500 M€ en ofertas lideradas, con adjudicación cercana al 50 %, y propuestas de más de 30 M€. En Getronics, 3.800 oportunidades al año.</p></div>
+  <div><h3><em>03</em>Alianzas y ecosistemas</h3><p>Más de 30 partners al año con planes conjuntos en Getronics, con cerca de un 12 % más de oportunidades.</p></div>
+  <div><h3><em>04</em>Nuevos modelos de trabajo</h3><p>MINEsait dentro de Minsait: innovación colaborativa e intraemprendimiento. Más de 50 soluciones de transformación digital en cartera.</p></div>
+  <div><h3><em>05</em>IA y adopción</h3><p>Uso diario de IA generativa y método propio: puertas de decisión, escala de autonomía, registro y derecho a parar. Riesgos de uso y normativa europea.</p></div>
+  <div><h3><em>06</em>Procedimientos y control</h3><p>Definición, implantación y auditoría de procedimientos de oportunidades y proyectos. ITIL certificado, ISO 9001 y CMMi.</p></div>
 </div></div>
 
-<div class="row"><div class="lab">Lo que aporto</div><div class="apt">
-  <div><h3>Gobierno de programas y modelos operativos</h3><p>Gobierno de la transformación digital de la GISS, con un programa de más de 300 profesionales entre ingeniería, arquitectura, producto, operaciones y dirección del cliente.</p></div>
-  <div><h3>Preventa, ofertas y negocio</h3><p>Más de 500 M€ en ofertas lideradas, con adjudicación cercana al 50 %, y propuestas de más de 30 M€. En Getronics, 3.800 oportunidades al año y tasa de éxito del 11 al 19 %.</p></div>
-  <div><h3>Alianzas y ecosistemas</h3><p>Más de 30 partners al año con planes conjuntos en Getronics, con cerca de un 12 % más de oportunidades. Gobierno de plataformas y ecosistemas tecnológicos.</p></div>
-  <div><h3>Innovación y nuevos modelos de trabajo</h3><p>MINEsait dentro de Minsait: innovación colaborativa e intraemprendimiento. Cartera de más de 50 soluciones de transformación digital en Getronics.</p></div>
-  <div><h3>IA y adopción</h3><p>Uso diario de IA generativa y método propio: puertas de decisión, escala de autonomía, registro y derecho a parar. Análisis de riesgos de uso y de normativa europea.</p></div>
-  <div><h3>Procedimientos, calidad y control</h3><p>Definición, implantación y auditoría de procedimientos de oportunidades y de proyectos en Getronics. ITIL certificado, ISO 9001 y CMMi.</p></div>
-</div></div>
-
-<div class="row job"><div class="dt"><b>Jun 2019 a hoy</b>Madrid, híbrido</div><div>
+<div class="sec"><div class="st">Experiencia</div>
+<div class="job">
   <div class="ti">Senior Manager / Principal, Transformación Digital, Preventa y Proyectos</div>
-  <div class="co">Minsait (Indra)</div>
+  <div class="co"><span>Minsait (Indra), Madrid</span><span class="dt">Jun 2019 a hoy</span></div>
   <div class="fig"><div><b>+500 M€</b>en ofertas lideradas</div><div><b>≈50 %</b>de adjudicación en oportunidades clave</div><div><b>+30 M€</b>propuestas de mayor tamaño</div><div><b>+12</b>personas en equipos de oferta</div><div><b>400</b>personas en servicios ofertados</div></div>
   <div class="box"><div class="ti">Transformación digital de la GISS</div>
     <ul class="b"><li>Gerencia de Informática de la Seguridad Social: liderazgo de un programa de más de 300 profesionales.</li>
@@ -92,44 +107,58 @@ HTML=f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Aleja
     <li>Gobierno de plataformas, productos y ecosistemas tecnológicos; estrategias de transformación, modelos objetivo y hojas de ruta ejecutables en sector público y grandes entornos regulados.</li>
     <li><b>Nuevos modelos de trabajo.</b> Creación de MINEsait dentro de Minsait, un ecosistema de innovación colaborativa e intraemprendimiento que cambia cómo se organizan y colaboran los equipos.</li>
     <li><b>Innovación aplicada y bajo método.</b> La llevo a programas reales con criterios escritos, responsables y puertas de decisión, el enfoque que he formalizado en Synergós.</li>
-  </ul></div></div>
+  </ul>
+</div></div>
+
+<div class="sec"><div class="st">Emprendimiento</div>
+  <div class="old"><div class="r"><span class="ti">Fundador, Synergós</span><span class="dt">2024 a hoy</span></div><p>Método propio para dirigir transformaciones con IA, con origen en MINEsait. Versión 1.5. Comité de puertas integrado en el gobierno del programa, escala de autonomía de cuatro niveles con criterio, responsable y registro, e inventario de sistemas y riesgos con una columna de personas y conocimiento.</p></div>
+  <div class="old"><div class="r"><span class="ti">Cofundador, Hestía, your home!</span><span class="dt">Dic 2016 a hoy</span></div><p>Alojamiento turístico propio en Vera Playa, Almería, en marcha desde hace casi diez años y convertido en referencia local: operación, comercialización y relación con clientes.</p></div>
+</div>
+</div>
 </div>
 
 <div class="page">
-<div class="row" style="margin-top:0"><div class="lab">Método Synergós</div><div>
-  <p>Así adopto la IA en una organización. Synergós es mi método propio para dirigir programas de transformación. Parte de una idea: no es crecer a la vez, es crecer con un orden. Las personas, el conocimiento y la tecnología avanzan en una secuencia pensada, y si la tecnología se adelanta, la transformación se rompe sin que nadie lo note.</p>
-  <ul class="b">
-    <li><b>Cinco fases con puerta de decisión:</b> diagnóstico, diseño, piloto, escala y sostenimiento. Cada puerta puede pasar, ajustar o retirar.</li>
-    <li><b>Diagnóstico antes que solución:</b> se nombra la restricción real, se mide la línea base y se hace el mapa de lo que nadie escribió, el conocimiento tácito.</li>
-    <li><b>La IA donde el diagnóstico lo indica:</b> con responsable, reglas de uso, registro y derecho a parar.</li>
-    <li><b>Que dure:</b> dueño operativo y presupuesto recurrente cuando el equipo se va.</li>
-  </ul></div></div>
+<div class="met">
+  <div class="k">Método Synergós</div>
+  <div class="q">Crecer <i>con un orden.</i></div>
+  <p>Así adopto la IA en una organización. Las personas, el conocimiento y la tecnología avanzan en una secuencia pensada, y si la tecnología se adelanta, la transformación se rompe sin que nadie lo note.</p>
+  <div class="flow">
+    <div class="ph"><i>1</i><b>Diagnóstico</b><span>qué problema real y por qué</span></div><div class="gate"></div>
+    <div class="ph"><i>2</i><b>Diseño</b><span>qué se cambia y con qué</span></div><div class="gate"></div>
+    <div class="ph"><i>3</i><b>Piloto</b><span>probar en pequeño con gente real</span></div><div class="gate"></div>
+    <div class="ph"><i>4</i><b>Escala</b><span>extender lo que funciona</span></div><div class="gate"></div>
+    <div class="ph"><i>5</i><b>Sostenimiento</b><span>que siga cuando el equipo se vaya</span></div>
+  </div>
+  <div class="three">
+    <div><h4>Puerta entre fases</h4><p>Cada puerta puede pasar, ajustar o retirar. Retirar a tiempo es buena noticia.</p></div>
+    <div><h4>Diagnóstico antes que solución</h4><p>Se nombra la restricción real, se mide la línea base y se mapea lo que nadie escribió.</p></div>
+    <div><h4>La IA donde el diagnóstico lo indica</h4><p>Con responsable, reglas de uso, registro y derecho a parar.</p></div>
+  </div>
+</div>
+<div class="body">
 
-<div class="row"><div class="lab">Antes de Minsait</div><div>
-  <div class="job" style="margin-bottom:2.4mm"><div class="ti hd"><span>Senior Manager y Presales Manager</span><span class="dt">Sep 2018 a may 2019</span></div><div class="co">Enzyme Advising Group, Madrid</div>
-    <div class="fig" style="margin-top:.8mm"><div><b>≈10</b>personas en la oficina de Madrid</div><div><b>≈25</b>oportunidades en cartera</div><div><b>0,8 a 0,9 M€</b>de volumen total aproximado</div></div>
+<div class="sec" style="margin-top:6mm"><div class="st">Antes de Minsait</div>
+  <div class="job" style="margin-bottom:2.4mm"><div class="old"><div class="r"><span class="ti">Senior Manager y Presales Manager</span><span class="dt">Sep 2018 a may 2019</span></div><p style="font-style:italic;color:var(--mute)">Enzyme Advising Group, Madrid</p></div>
+    <div class="fig" style="margin-top:0"><div><b>≈10</b>personas en la oficina de Madrid</div><div><b>≈25</b>oportunidades en cartera</div><div><b>0,8 a 0,9 M€</b>de volumen total aproximado</div></div>
     <ul class="b"><li>Puesta en marcha de la oficina de Madrid, con soporte de servicios desde Barcelona: preventa, desarrollo de negocio y cuentas estratégicas.</li></ul></div>
-  <div class="job" style="margin-bottom:2.4mm"><div class="ti hd"><span>Presales, Alliances &amp; Offering Director</span><span class="dt">May 2012 a feb 2017</span></div><div class="co">Getronics, Madrid</div>
-    <div class="fig" style="margin-top:.8mm"><div><b>25</b>personas a cargo</div><div><b>3.800</b>oportunidades al año</div><div><b>+400 M€</b>de volumen</div><div><b>11 a 19 %</b>tasa de éxito</div><div><b>-20 %</b>coste del área en 3 años</div></div>
+  <div class="job" style="margin-bottom:2.4mm"><div class="old"><div class="r"><span class="ti">Presales, Alliances &amp; Offering Director</span><span class="dt">May 2012 a feb 2017</span></div><p style="font-style:italic;color:var(--mute)">Getronics, Madrid</p></div>
+    <div class="fig" style="margin-top:0"><div><b>25</b>personas a cargo</div><div><b>3.800</b>oportunidades al año</div><div><b>+400 M€</b>de volumen</div><div><b>11 a 19 %</b>tasa de éxito</div><div><b>-20 %</b>coste del área en 3 años</div></div>
     <ul class="b"><li>Dirección del área de preventa, desarrollo de negocio y consultoría.</li>
     <li>Alianzas, casi inexistentes hasta entonces: más de 30 partners al año con planes conjuntos y seguimiento de compromisos, cerca de un 12 % más de oportunidades.</li>
     <li>Cartera de más de 50 soluciones de transformación digital, con un 8 % más de oportunidades al año. Integración de equipos y procesos.</li></ul></div>
-  <div class="old"><div class="ti hd"><span>Presales &amp; Bid Director</span><span class="dt">Dic 2010 a may 2012</span></div><p>Getronics. Preventa nacional con foco en Administración Pública. Definición, implantación y auditoría de los procedimientos de gestión de oportunidades.</p></div>
-  <div class="old"><div class="ti hd"><span>Presales Manager</span><span class="dt">Jun 2006 a nov 2010</span></div><p>Getronics (antes Thales). Coordinación de la preventa técnica; definición, puesta en marcha y auditoría de procedimientos de oportunidades y proyectos.</p></div>
-  <div class="old"><div class="ti hd"><span>Presales Engineer, Consultant y Project Manager</span><span class="dt">Feb 1998 a may 2006</span></div><p>Nexus IT y después Business Integration (BT). Soluciones, estimación y gestión de proyectos; planes de calidad, manuales operativos y transición de servicios.</p></div>
-  <div class="old"><div class="ti hd"><span>Programador</span><span class="dt">1996 a 1998</span></div><p>Software AG (Natural y Adabas, para Telefónica) y Thales (en la GISS, el organismo que gobierno desde 2019).</p></div>
-</div></div>
+  <div class="old"><div class="r"><span class="ti">Presales &amp; Bid Director</span><span class="dt">Dic 2010 a may 2012</span></div><p>Getronics. Preventa nacional con foco en Administración Pública. Definición, implantación y auditoría de los procedimientos de gestión de oportunidades.</p></div>
+  <div class="old"><div class="r"><span class="ti">Presales Manager</span><span class="dt">Jun 2006 a nov 2010</span></div><p>Getronics (antes Thales). Coordinación de la preventa técnica; definición, puesta en marcha y auditoría de procedimientos de oportunidades y proyectos.</p></div>
+  <div class="old"><div class="r"><span class="ti">Presales Engineer, Consultant y Project Manager</span><span class="dt">Feb 1998 a may 2006</span></div><p>Nexus IT y después Business Integration (BT). Soluciones, estimación y gestión de proyectos; planes de calidad, manuales operativos y transición de servicios.</p></div>
+  <div class="old"><div class="r"><span class="ti">Programador</span><span class="dt">1996 a 1998</span></div><p>Software AG (Natural y Adabas, para Telefónica) y Thales (en la GISS, el organismo que gobierno desde 2019).</p></div>
+</div>
 
-<div class="row"><div class="lab">Emprendimiento</div><div>
-  <div class="old"><div class="ti hd"><span>Fundador, Synergós</span><span class="dt">2024 a hoy</span></div><p>Método propio para dirigir transformaciones con IA, con origen en MINEsait. Versión 1.5. Comité de puertas integrado en el gobierno del programa, escala de autonomía de cuatro niveles con criterio, responsable y registro, e inventario de sistemas y riesgos con una columna de personas y conocimiento.</p></div>
-  <div class="old"><div class="ti hd"><span>Cofundador, Hestía, your home!</span><span class="dt">Dic 2016 a hoy</span></div><p>Alojamiento turístico propio en Vera Playa, Almería, en marcha desde hace casi diez años y convertido en referencia local: operación, comercialización y relación con clientes.</p></div>
-</div></div>
 
-<div class="row"><div class="lab">Formación y competencias</div><div class="cols3">
+<div class="sec"><div class="st">Formación y competencias</div><div class="cols3">
   <div><h4>Formación</h4><ul><li>Ingeniero Superior en Informática, Universidad Autónoma de Madrid, 1996</li><li>Advanced Management Program y Programa Directivo, IE Business School, 2017</li><li>Máster en Big Data y Business Analytics, MSMK, 2018</li><li>Excelencia operativa, BTS, 2025</li></ul></div>
   <div><h4>Certificaciones e idiomas</h4><ul><li>Certified Scrum Master, 2018</li><li>Design Thinking Professional, 2024</li><li>ITIL (EXIN), 2008</li><li>Castellano nativo; inglés B2, First Certificate de la Universidad de Edimburgo</li></ul></div>
-  <div><h4>Sectores y tecnología</h4><div class="chips" style="margin:0 0 1.4mm"><span>Administración Pública</span><span>Seguridad Social</span><span>Banca privada</span><span>Industria</span><span>Sanidad y servicios</span><span>Retail</span></div><p>Cloud, APIs, DevOps, big data, Scrum y Lean, IA generativa, ITIL, ISO 9001 y CMMi.</p></div>
+  <div><h4>Sectores y tecnología</h4><div class="chips"><span>Administración Pública</span><span>Seguridad Social</span><span>Banca privada</span><span>Industria</span><span>Sanidad y servicios</span><span>Retail</span></div><p>Cloud, APIs, DevOps, big data, Scrum y Lean, IA generativa, ITIL, ISO 9001 y CMMi.</p></div>
 </div></div>
 </div>
+</div>
 </body></html>'''
-open('cv-evolve.tpl.html','w',encoding='utf-8').write(HTML)
+open('cv-evolve.tpl.html', 'w', encoding='utf-8').write(HTML.replace('__CSS__', CSS))
