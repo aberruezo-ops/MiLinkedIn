@@ -25,6 +25,7 @@ Patrón: no piden ingeniería, piden entender la tecnología a nivel de gestión
 - No poner el aviso público de "abierto a trabajar" en LinkedIn mientras siga en la empresa actual: lo ve cualquiera. LinkedIn permite mostrarlo solo a reclutadores; decide Alejandro.
 - Desde el 7 nov 2026 no se excluye a ninguna empresa, ni en comentarios ni en ofertas.
 - No se aplica a ninguna oferta sin orden expresa de Alejandro.
+- Redacción del método en los CV (orden de Alejandro, 30 dic 2026): no se dice "crecer a la vez", se dice "crecer con un orden" (personas, conocimiento y tecnología avanzan en una secuencia pensada). El CV de Evolve ya enviado el 30 dic dice la fórmula anterior; el script build-cv-evolve.py ya lleva la nueva y sirve de base para los siguientes. Pendiente de decidir si se corrige 10-metodo.md y los textos públicos, que también usan "crecer a la vez".
 
 ## Siguiente
 

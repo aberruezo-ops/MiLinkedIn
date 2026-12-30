@@ -97,7 +97,7 @@ HTML=f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Aleja
 
 <div class="page">
 <div class="row" style="margin-top:0"><div class="lab">Método Synergós</div><div>
-  <p>Así adopto la IA en una organización. Synergós es mi método propio para dirigir programas de transformación. Parte de una idea: las personas, el conocimiento y la tecnología tienen que crecer a la vez y en el mismo orden. Si la tecnología se adelanta, la transformación se rompe sin que nadie lo note.</p>
+  <p>Así adopto la IA en una organización. Synergós es mi método propio para dirigir programas de transformación. Parte de una idea: no es crecer a la vez, es crecer con un orden. Las personas, el conocimiento y la tecnología avanzan en una secuencia pensada, y si la tecnología se adelanta, la transformación se rompe sin que nadie lo note.</p>
   <ul class="b">
     <li><b>Cinco fases con puerta de decisión:</b> diagnóstico, diseño, piloto, escala y sostenimiento. Cada puerta puede pasar, ajustar o retirar.</li>
     <li><b>Diagnóstico antes que solución:</b> se nombra la restricción real, se mide la línea base y se hace el mapa de lo que nadie escribió, el conocimiento tácito.</li>
