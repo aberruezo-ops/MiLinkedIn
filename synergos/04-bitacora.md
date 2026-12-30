@@ -432,3 +432,9 @@ Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10
 Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 5 ene. Nada sale hoy. Datos de la página sin cambios, no se han vuelto a subir. Indra y Minsait: 2 publicaciones en 24 horas (alianza con HPE de Minsait y vídeo de empleo internacional de Indra), ninguna encaja con Synergós.
 
 29 dic, 7:50. Comentarios propuestos: Anabel Granado Agudo (recomendado), Paola Segura Azuara y Pilar Bellod. Los del 28 dic (Carreño, Parrales, Quijada) quedaron sin aprobar. Nada se registra sin confirmación.
+
+## 30 dic 2026
+
+Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 6 ene. Nada sale hoy. Datos de la página sin cambios. Indra y Minsait: 2 publicaciones en 24 horas (colaboración de Indra con el CSIC en defensa y seguridad; caso de patrocinio ejecutivo en una implantación SAP de Minsait). Ninguna encaja con Synergós por A10.
+
+30 dic, 7:50. Comentarios propuestos: Javier Martínez Aldanondo (recomendado), Mikel Secada y Juan Capdevila. Sin aprobar de momento; no se registra. La oferta de Evolve sigue en proceso, con llamada propuesta para hoy.
