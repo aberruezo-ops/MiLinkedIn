@@ -438,3 +438,5 @@ Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10
 Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10 restantes; horizonte hasta el 6 ene. Nada sale hoy. Datos de la página sin cambios. Indra y Minsait: 2 publicaciones en 24 horas (colaboración de Indra con el CSIC en defensa y seguridad; caso de patrocinio ejecutivo en una implantación SAP de Minsait). Ninguna encaja con Synergós por A10.
 
 30 dic, 7:50. Comentarios propuestos: Javier Martínez Aldanondo (recomendado), Mikel Secada y Juan Capdevila. Sin aprobar de momento; no se registra. La oferta de Evolve sigue en proceso, con llamada propuesta para hoy.
+
+30 dic, noche. Alejandro ordena publicar los tres comentarios de las 7:50 ("Publícalos tú"), con la variante a recomendada de cada uno. Publicados con Publora y reacciones puestas: Aldanondo (INTEREST), Secada (LIKE), Capdevila (APPRECIATION). Registrados en 06-comentarios.md. El de Aldanondo salió con casi 34 horas de vida del post.
