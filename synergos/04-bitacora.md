@@ -440,3 +440,7 @@ Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10
 30 dic, 7:50. Comentarios propuestos: Javier Martínez Aldanondo (recomendado), Mikel Secada y Juan Capdevila. Sin aprobar de momento; no se registra. La oferta de Evolve sigue en proceso, con llamada propuesta para hoy.
 
 30 dic, noche. Alejandro ordena publicar los tres comentarios de las 7:50 ("Publícalos tú"), con la variante a recomendada de cada uno. Publicados con Publora y reacciones puestas: Aldanondo (INTEREST), Secada (LIKE), Capdevila (APPRECIATION). Registrados en 06-comentarios.md. El de Aldanondo salió con casi 34 horas de vida del post.
+
+31 dic, 7:50. Comentarios propuestos: Julia Díaz (recomendada la a), Fernando Flechas y Ricardo Tayar. Sin aprobar de momento; no se registra.
+
+31 dic, 8:30. Parte de la mañana: Publora sin cambios (5 usados de 15, 0 programados, quedan 10, horizonte hasta el 7 ene). Indra y Minsait: Galileo y soberanía espacial (Indra), Top 30 Merco Talento (Indra) y caso de almacenes ECA-Endelis con SAP (Minsait); nada encaja con Synergós por A10. Llamada con María de Evolve el lunes 4 ene a las 13:00.
