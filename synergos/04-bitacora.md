@@ -444,3 +444,7 @@ Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10
 31 dic, 7:50. Comentarios propuestos: Julia Díaz (recomendada la a), Fernando Flechas y Ricardo Tayar. Sin aprobar de momento; no se registra.
 
 31 dic, 8:30. Parte de la mañana: Publora sin cambios (5 usados de 15, 0 programados, quedan 10, horizonte hasta el 7 ene). Indra y Minsait: Galileo y soberanía espacial (Indra), Top 30 Merco Talento (Indra) y caso de almacenes ECA-Endelis con SAP (Minsait); nada encaja con Synergós por A10. Llamada con María de Evolve el lunes 4 ene a las 13:00.
+
+1 ene 2027, 7:50. Comentarios propuestos: Carlos Sánchez Rodrigo, Mario Ardila y Rubén Cortés (autores nuevos esta semana). Sin aprobar de momento; no se registra.
+
+1 ene 2027, 8:30. Parte de la mañana: el cupo mensual de Publora se reinicia (0 usados de 15, 0 programados, horizonte hasta el 8 ene). Indra y Minsait: nada en las últimas 24 h (1 ene festivo); la búsqueda por semana funciona (7 posts, el último del 30 dic). Llamada con María de Evolve el lunes 4 ene a las 13:00.
