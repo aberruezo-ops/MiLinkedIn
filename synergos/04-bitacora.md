@@ -448,3 +448,5 @@ Parte de la mañana. Publora sin cambios: 5 usados de 15, 0 programados de 3, 10
 1 ene 2027, 7:50. Comentarios propuestos: Carlos Sánchez Rodrigo, Mario Ardila y Rubén Cortés (autores nuevos esta semana). Sin aprobar de momento; no se registra.
 
 1 ene 2027, 8:30. Parte de la mañana: el cupo mensual de Publora se reinicia (0 usados de 15, 0 programados, horizonte hasta el 8 ene). Indra y Minsait: nada en las últimas 24 h (1 ene festivo); la búsqueda por semana funciona (7 posts, el último del 30 dic). Llamada con María de Evolve el lunes 4 ene a las 13:00.
+
+2 ene 2027, 8:30. Parte de la mañana (sábado, sin Indra ni Minsait): Publora sin cambios (0 usados de 15, 0 programados, horizonte hasta el 9 ene). Los tres comentarios del 1 ene quedaron publicados y registrados. Sigue la pausa de posts propios. Llamada con María de Evolve el lunes 4 ene a las 13:00.
